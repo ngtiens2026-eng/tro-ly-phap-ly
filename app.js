@@ -1,0 +1,1960 @@
+
+    "use strict";
+    const DU_LIEU = window.__DU_LIEU__ || null;
+
+    const data = DU_LIEU || {};
+    const documents = data.van_ban || [];
+    const docs = new Map(documents.map(doc => [doc.id, doc]));
+    const units = new Map(Object.entries(data.don_vi || {}));
+    const edges = data.canh || [];
+    const questions = data.hoi_dap || [];
+    const sectors = [
+      ["xay_dung", "I. VĂN BẢN XÂY DỰNG"],
+      ["dau_thau", "II. VĂN BẢN ĐẤU THẦU"]
+    ];
+    const types = ["Luật", "Nghị định", "Thông tư", "Văn bản hợp nhất", "Văn bản khác"];
+    const levels = new Map(Object.entries({
+      chuong: "Chương", muc: "Mục", tieu_muc: "Tiểu mục", phan: "Phần",
+      dieu: "Điều", khoan: "khoản", diem: "điểm", phu_luc: "Phụ lục"
+    }));
+    const groups = new Map([
+      ["sua_doi", "Sửa đổi, bổ sung"], ["bo_sung", "Sửa đổi, bổ sung"],
+      ["bai_bo", "Bãi bỏ"], ["thay_cum_tu", "Thay cụm từ"],
+      ["dinh_chinh", "Đính chính"], ["thay_phu_luc", "Thay phụ lục"],
+      ["huong_dan", "Hướng dẫn bởi"]
+    ]);
+
+    const $ = id => document.getElementById(id);
+    const page = $("page"), dialog = $("dialog"), body = $("dialog-body");
+    const input = $("query"), results = $("results");
+    const mobile = matchMedia("(max-width: 899.98px)");
+    const legend = "Đã xác minh = chú thích văn bản hợp nhất / bảng hiệu lực; Suy luận = công cụ AI ghép, đã kiểm mã và câu trích; Máy bắt = dò mẫu câu — đối chiếu văn bản gốc trước khi trích dẫn";
+    const incoming = new Map(), outgoing = new Map(), changes = new Map();
+    const byDoc = new Map(), children = new Map(), parent = new Map(), orderCache = new Map();
+    let activeDoc = "", activeCode = "", mounted = null;
+    let pendingJump = "", generation = 0, anchor = null, searchTimer = 0;
+
+    function el(tag, text, cls) {
+      const node = document.createElement(tag);
+      if (text !== undefined && text !== null) node.textContent = text;
+      if (cls) node.className = cls;
+      return node;
+    }
+    function add(map, key, value) {
+      if (!map.has(key)) map.set(key, []);
+      map.get(key).push(value);
+    }
+    function fold(value) {
+      return String(value ?? "").toLowerCase().normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d")
+        .replace(/\s+/g, " ").trim();
+    }
+    function date(value) {
+      if (!value) return "";
+      const parts = /^(\d{4})-(\d{2})-(\d{2})$/.exec(value);
+      return parts ? `${parts[3]}/${parts[2]}/${parts[1]}` : value;
+    }
+    function owner(code) {
+      return units.get(code)?.id_vb || String(code || "").split("/")[0];
+    }
+    function docName(doc) {
+      return [doc.loai, doc.so_hieu].filter(Boolean).join(" ") || doc.id;
+    }
+    function typeOf(doc) {
+      return types.slice(0, -1).includes(doc.loai) ? doc.loai : "Văn bản khác";
+    }
+    function inGroup(sector, type) {
+      return documents.filter(doc => (doc.bo || []).includes(sector) && typeOf(doc) === type);
+    }
+    function referenceParts(code) {
+      const parts = String(code).split("/").slice(1);
+      const at = parts.findIndex(part => /^D\d+[a-zđ]*$/iu.test(part));
+      if (at < 0) return null;
+      const article = parts[at].slice(1);
+      const clause = /^K(\d+[a-zđ]*)$/iu.exec(parts[at + 1] || "")?.[1] || "";
+      const point = clause ? parts[at + 2] || "" : "";
+      return {article, clause, point};
+    }
+    function refName(code) {
+      if (docs.has(code)) return docName(docs.get(code));
+      const doc = docs.get(owner(code)), bits = referenceParts(code);
+      if (bits && doc) {
+        return [bits.point && `điểm ${bits.point}`, bits.clause && `khoản ${bits.clause}`,
+          `Điều ${bits.article}`, docName(doc)].filter(Boolean).join(" ");
+      }
+      const unit = units.get(code);
+      return unit && doc ? `${unitTitle(unit, code)} — ${docName(doc)}` : code;
+    }
+    function ngoaiName(code) {
+      /* Văn bản ngoài hệ thống: NGOAI:24/2026/QH16/D2/K4 -> "khoản 4 Điều 2 Văn bản 24/2026/QH16 (chưa có trong kho)" */
+      let rest = code.slice(6);
+      if (/^\d+$/.test(rest)) {          // chỉ có số: tìm số hiệu đầy đủ trong các liên kết khác
+        const full = DU_LIEU.canh.map(e => [e.nguon_ma, e.dich_ma]).flat().find(x => x.startsWith("NGOAI:" + rest + "/"));
+        if (full) rest = full.slice(6).split("/").filter(x => !/^(D|K|PL)\S+$|^[a-zđ]$/.test(x)).join("/");
+      }
+      const parts = rest.split("/");
+      const vi = [], so = [];
+      for (const x of parts) {
+        const m = /^(D|K|PL)(.+)$/.exec(x);
+        if (m && so.length >= 1 && !/^\d{4}$/.test(x)) vi.unshift(m[1] === "D" ? "Điều " + m[2] : m[1] === "K" ? "khoản " + m[2] : "Phụ lục " + m[2]);
+        else if (/^[a-zđ]$/.test(x)) vi.unshift("điểm " + x);
+        else so.push(x);
+      }
+      const sh = so.join("/");
+      const loai = /QH\d+$/.test(sh) ? "Luật số " : /NĐ-CP$/.test(sh) ? "Nghị định số " : /TT-/.test(sh) ? "Thông tư số " : /^\d+$/.test(sh) ? "văn bản số " : "văn bản số ";
+      return (vi.length ? vi.join(" ") + " " : "") + loai + sh + (/^\d+$/.test(sh) ? "/…" : "") + " (chưa có trong kho)";
+    }
+    function routeLink(code, caption) {
+      const label = caption || (code && code.startsWith("NGOAI:") ? ngoaiName(code) : refName(code)) || "Thiếu mã";
+      if (!code || code.startsWith("NGOAI:") || !docs.has(owner(code))) {
+        return el("span", label);
+      }
+      const link = el("a", label);
+      link.href = "#" + code.split("/").map(encodeURIComponent).join("/");
+      link.dataset.code = code;
+      if (!docs.has(code) && !units.has(code)) link.title = `${code} — chưa có nội dung đơn vị`;
+      return link;
+    }
+    function unitTitle(unit, code) {
+      const prefix = [levels.get(unit.cap) || "", unit.so].filter(Boolean).join(" ");
+      return [prefix, unit.tieu_de].filter(Boolean).join(". ") || code;
+    }
+    function badge(label) {
+      const cls = label === "Đã xác minh" ? "verified" : label === "Suy luận" ? "inferred" : "";
+      return el("span", label || "Chưa có nhãn", `badge ${cls}`);
+    }
+    function validity(doc) {
+      const node = el("span", undefined, "meta");
+      node.append(doc.hieu_luc ? `Hiệu lực từ ${date(doc.hieu_luc)}` : "Chưa có ngày hiệu lực trong dữ liệu");
+      if (doc.het_hieu_luc) node.append(" · ", el("span", `Hết hiệu lực từ ${date(doc.het_hieu_luc)}`, "expired"));
+      return node;
+    }
+
+    for (const edge of edges) {
+      if (groups.has(edge.loai)) add(incoming, edge.dich_ma, edge);
+      if (edge.loai === "dan_chieu") add(outgoing, edge.nguon_ma, edge);
+      if ((groups.has(edge.loai) && edge.loai !== "huong_dan") || edge.loai === "thay_the_van_ban") {
+        add(changes, owner(edge.dich_ma), edge);
+      }
+    }
+
+    // Giữ thứ tự con[]; bổ sung đơn vị có cha nhưng thiếu tên trong con[].
+    for (const [code, unit] of units) {
+      add(byDoc, unit.id_vb, code);
+      if (unit.cha && units.get(unit.cha)?.id_vb === unit.id_vb && unit.cha !== code) {
+        parent.set(code, unit.cha);
+      }
+    }
+    for (const [code, unit] of units) {
+      const ordered = new Set();
+      for (const child of unit.con || []) {
+        if (child === code || units.get(child)?.id_vb !== unit.id_vb) continue;
+        if (!parent.has(child)) parent.set(child, code);
+        if (parent.get(child) === code) ordered.add(child);
+      }
+      children.set(code, ordered);
+    }
+    for (const [child, code] of parent) children.get(code).add(child);
+
+    function orderedUnits(id) {
+      if (orderCache.has(id)) return orderCache.get(id);
+      const all = byDoc.get(id) || [], seen = new Set(), list = [];
+      function visit(start) {
+        const stack = [start];
+        while (stack.length) {
+          const code = stack.pop();
+          if (seen.has(code)) continue;
+          seen.add(code);
+          list.push(code);
+          const next = [...children.get(code)];
+          for (let i = next.length - 1; i >= 0; i--) stack.push(next[i]);
+        }
+      }
+      for (const code of all) if (!parent.has(code)) visit(code);
+      for (const code of all) if (!seen.has(code)) visit(code);
+      orderCache.set(id, list);
+      return list;
+    }
+
+    function details(label, open) {
+      const node = el("details");
+      node.open = open;
+      node.append(el("summary", label));
+      return node;
+    }
+    function ancestorChapter(code) {
+      const walked = new Set();
+      let cursor = code;
+      while (cursor && !walked.has(cursor)) {
+        walked.add(cursor);
+        const unit = units.get(cursor);
+        if (unit?.cap === "chuong") return [cursor, unitTitle(unit, cursor)];
+        if (!unit) {
+          const match = /^([^/]+\/C([^/]+))(?:\/|$)/u.exec(cursor);
+          if (match) return [match[1], `Chương ${match[2]} · thiếu tiêu đề`];
+        }
+        cursor = parent.get(cursor) || unit?.cha;
+      }
+      return null;
+    }
+    function makeToc(id) {
+      const nav = el("div", undefined, "toc");
+      const chapters = new Map(), selected = referenceParts(activeCode);
+      function chapterNode(chapter) {
+        if (!chapter) return nav;
+        if (!chapters.has(chapter[0])) {
+          const group = details(chapter[1], true);
+          chapters.set(chapter[0], group);
+          nav.append(group);
+        }
+        return chapters.get(chapter[0]);
+      }
+      for (const code of orderedUnits(id)) {
+        const unit = units.get(code);
+        if (unit.cap === "chuong") {
+          chapterNode([code, unitTitle(unit, code)]);
+        } else if (unit.cap === "dieu" || unit.cap === "phu_luc") {
+          const link = routeLink(code, unitTitle(unit, code));
+          if (code === activeCode || (selected && unit.cap === "dieu" &&
+              referenceParts(code)?.article === selected.article)) link.setAttribute("aria-current", "location");
+          chapterNode(ancestorChapter(code)).append(link);
+        }
+      }
+      return nav;
+    }
+    function renderTree() {
+      const tree = $("tree"), fragment = document.createDocumentFragment();
+      const scroll = $("catalog").scrollTop;
+      const previous = new Map([...tree.querySelectorAll("details[data-key]")]
+        .map(node => [node.dataset.key, node.open]));
+      for (const [sector, title] of sectors) {
+        const selected = docs.get(activeDoc);
+        const here = selected?.bo?.includes(sector);
+        const group = details(title, here || (previous.get(sector) ?? true));
+        group.dataset.key = sector;
+        for (const type of types) {
+          const members = inGroup(sector, type);
+          if (!members.length) continue;
+          const key = sector + "/" + type;
+          const bucket = details(type, (here && typeOf(selected) === type) || (previous.get(key) ?? type === "Luật"));
+          bucket.dataset.key = key;
+          for (const doc of members) {
+            const label = [doc.so_hieu, doc.ten].filter(Boolean).join(" — ");
+            const link = routeLink(doc.id, label);
+            link.title = label;
+            link.className = "doc-link";
+            bucket.append(link);
+            if (doc.id === activeDoc) {
+              link.classList.add("current");
+              if (activeCode === doc.id) link.setAttribute("aria-current", "page");
+              bucket.append(makeToc(doc.id));
+            }
+          }
+          group.append(bucket);
+        }
+        fragment.append(group);
+      }
+      tree.replaceChildren(fragment);
+      $("catalog").scrollTop = scroll;
+    }
+    function homePage() {
+      const head = el("header", undefined, "page-head");
+      head.className = "page-head hero";
+      head.append(el("p", "CƠ SỞ DỮ LIỆU LIÊN KẾT ĐIỀU KHOẢN", "kicker"), el("h1", "Trợ lý pháp lý"),
+        el("p", "Luật – Nghị định – Thông tư xây dựng, đấu thầu: điều nào bị sửa, điều nào được hướng dẫn, bấm một lần là thấy.", "lede"));
+      page.append(head);
+      if (!DU_LIEU) {
+        head.append(el("p", "Chưa nhúng dữ liệu tra cứu.", "meta"));
+        return;
+      }
+      const dem = loai => edges.filter(e => loai.includes(e.loai)).length;
+      const tiles = el("div", undefined, "tiles");
+      for (const [so, nhan, lop] of [[documents.length, "văn bản", "t1"], [units.size, "điều, khoản, điểm", "t2"],
+          [dem(["sua_doi", "bo_sung", "bai_bo", "thay_cum_tu", "dinh_chinh", "thay_phu_luc"]), "liên kết sửa đổi", "t3"],
+          [dem(["huong_dan"]), "liên kết hướng dẫn", "t4"], [questions.length, "câu hỏi thường gặp", "t5"]]) {
+        const t = el("div", undefined, "tile " + lop);
+        t.append(el("b", so.toLocaleString("vi-VN")), el("span", nhan));
+        tiles.append(t);
+      }
+      head.append(tiles, el("p", `Dữ liệu tạo lúc ${data.tao_luc || "chưa ghi"}`, "meta"));
+      for (const [sector, title] of sectors) {
+        const section = el("section", undefined, "home-section bo-" + sector);
+        section.id = "bo-" + sector;
+        section.append(el("h2", title));
+        for (const type of types) {
+          const members = inGroup(sector, type);
+          if (!members.length) continue;
+          const list = el("ul");
+          section.append(el("h3", type), list);
+          for (const doc of members) {
+            const item = el("li");
+            const name = `${doc.loai} số ${doc.so_hieu}` +
+              (doc.ngay_ban_hanh ? ` ngày ${date(doc.ngay_ban_hanh)}` : "") +
+              (doc.ten ? ` — ${doc.ten}` : "");
+            item.append(routeLink(doc.id, name), " ", validity(doc));
+            list.append(item);
+          }
+        }
+        page.append(section);
+      }
+      const note = el("p", undefined, "note muted");
+      note.append(el("mark", "Chữ tô vàng"), " có liên kết sửa đổi hoặc hướng dẫn. Bấm vào chữ để xem nguồn. ", legend, ".");
+      page.append(note);
+    }
+
+    function family(id) {
+      return docs.get(id)?.hop_nhat_cua || id;
+    }
+    function renderQuestions() {
+      const list = $("questions"), field = $("field").value;
+      const matching = questions.filter(q => !field || q.linh_vuc === field);
+      function relevant(q) {
+        return !!activeDoc && (q.can_cu || []).some(code => family(owner(code)) === family(activeDoc));
+      }
+      matching.sort((a, b) => Number(relevant(b)) - Number(relevant(a)));
+      list.replaceChildren();
+      for (const q of matching) {
+        const button = el("button", undefined, "question");
+        button.type = "button";
+        button.append(el("span", q.cau_hoi));
+        button.addEventListener("click", () => showAnswer(q));
+        list.append(button);
+      }
+      if (!matching.length) list.append(el("p", "Chưa có câu hỏi trong mục này.", "muted"));
+    }
+    function prepareDialog(title, kind) {
+      if (dialog.open) dialog.close();
+      dialog.className = kind;
+      dialog.style.removeProperty("left");
+      dialog.style.removeProperty("top");
+      $("dialog-title").textContent = title;
+      body.replaceChildren();
+      dialog.scrollTop = 0;
+      anchor = null;
+    }
+    function showAnswer(q) {
+      prepareDialog(q.cau_hoi, "answer");
+      for (const paragraph of String(q.tra_loi || "Chưa có nội dung trả lời.").split(/\r?\n+/)) {
+        if (paragraph.trim()) body.append(el("p", paragraph));
+      }
+      body.append(el("h3", "Căn cứ:"));
+      const list = el("ul", undefined, "bases");
+      for (const code of q.can_cu || []) {
+        const item = el("li");
+        item.append(routeLink(code));
+        list.append(item);
+      }
+      body.append(list.childElementCount ? list : el("p", "Chưa có căn cứ trong dữ liệu."),
+        badge(q.nhan), el("p", "Tham khảo — đối chiếu văn bản gốc trước khi trích dẫn chính thức", "muted"));
+      dialog.showModal();
+    }
+    function positionDialog() {
+      if (!dialog.open || !anchor) return;
+      if (mobile.matches) {
+        dialog.style.removeProperty("left");
+        dialog.style.removeProperty("top");
+        return;
+      }
+      const rect = anchor.getBoundingClientRect();
+      const width = dialog.offsetWidth, height = dialog.offsetHeight;
+      const left = Math.max(10, Math.min(rect.left, document.documentElement.clientWidth - width - 10));
+      const below = rect.bottom + 6;
+      const top = below + height <= innerHeight - 10 ? below : Math.max(10, Math.min(rect.top - height - 6, innerHeight - height - 10));
+      dialog.style.left = left + "px";
+      dialog.style.top = top + "px";
+    }
+    function addQuote(container, value) {
+      if (!value) return;
+      const chars = Array.from(value), long = chars.length > 220;
+      const short = long ? chars.slice(0, 219).join("") + "…" : value;
+      const quote = el("p", short, "quote");
+      container.append(quote);
+      if (!long) return;
+      const button = el("button", "Xem thêm", "more");
+      button.type = "button";
+      button.setAttribute("aria-expanded", "false");
+      button.onclick = () => {
+        const expand = button.getAttribute("aria-expanded") === "false";
+        quote.textContent = expand ? value : short;
+        button.textContent = expand ? "Thu gọn" : "Xem thêm";
+        button.setAttribute("aria-expanded", String(expand));
+        positionDialog();
+      };
+      container.append(button);
+    }
+    function showEdges(code, trigger) {
+      prepareDialog("Nội dung này được sửa đổi / hướng dẫn bởi:", "edges");
+      anchor = trigger;
+      const grouped = new Map();
+      for (const edge of incoming.get(code) || []) add(grouped, groups.get(edge.loai), edge);
+      for (const title of new Set(groups.values())) {
+        if (!grouped.has(title)) continue;
+        body.append(el("h3", title));
+        for (const edge of grouped.get(title)) {
+          const item = el("div", undefined, "edge");
+          item.append(routeLink(edge.nguon_ma));
+          if (!units.has(edge.nguon_ma) && !docs.has(edge.nguon_ma) && !edge.nguon_ma.startsWith("NGOAI:")) {
+            item.append(el("div", "Chưa có nội dung đơn vị nguồn trong dữ liệu.", "muted"));
+          }
+          const meta = el("div", undefined, "meta");
+          meta.append(edge.hieu_luc_tu ? `Hiệu lực từ ${date(edge.hieu_luc_tu)} · ` : "Chưa có ngày hiệu lực · ", badge(edge.nhan));
+          item.append(meta);
+          addQuote(item, edge.trich);
+          body.append(item);
+        }
+      }
+      const current = units.get(code)?.ban_hien_hanh;
+      if (current) body.append(el("h3", "Nội dung hiện hành (theo văn bản hợp nhất)"), el("p", current, "original"));
+      dialog.showModal();
+      positionDialog();
+    }
+
+    function hitText(container, text, code) {
+      if (!text) return;
+      if (!incoming.has(code)) {
+        container.append(text);
+        return;
+      }
+      const hit = el("span", text, "hit");
+      hit.tabIndex = 0;
+      hit.setAttribute("role", "button");
+      hit.setAttribute("aria-haspopup", "dialog");
+      hit.dataset.code = code;
+      hit.onclick = () => showEdges(code, hit);
+      hit.onkeydown = event => {
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          showEdges(code, hit);
+        }
+      };
+      container.append(hit);
+    }
+    function refKey(article, clause, point) {
+      return [article, clause || "", point || ""].join("/").toLocaleLowerCase("vi");
+    }
+    function appendContent(container, text, code) {
+      if (!text) return;
+      const references = outgoing.get(code) || [];
+      if (!references.length) {
+        hitText(container, text, code);
+        return;
+      }
+      const targets = new Map();
+      for (const edge of references) {
+        if (edge.dich_ma.startsWith("NGOAI:")) continue;
+        const bits = referenceParts(edge.dich_ma);
+        if (!bits || !docs.has(owner(edge.dich_ma))) continue;
+        const key = refKey(bits.article, bits.clause, bits.point);
+        if (!targets.has(key)) targets.set(key, new Set());
+        targets.get(key).add(edge.dich_ma);
+      }
+      const pattern = /(?<![\p{L}\p{N}_])(?:điểm\s+([a-zđ])\s+)?(?:khoản\s+(\d+[a-zđ]?)\s+)?điều\s+(\d+[a-zđ]?)(?![\p{L}\p{N}_])/giu;
+      let end = 0;
+      for (const match of text.matchAll(pattern)) {
+        const options = targets.get(refKey(match[3], match[2], match[1]));
+        if (options?.size !== 1) continue;
+        const target = options.values().next().value;
+        hitText(container, text.slice(end, match.index), code);
+        const link = routeLink(target, match[0]);
+        link.className = incoming.has(code) ? "reference hit" : "reference";
+        if (incoming.has(code)) link.dataset.code = code;
+        container.append(link);
+        end = match.index + match[0].length;
+      }
+      hitText(container, text.slice(end), code);
+    }
+    function unitNode(code) {
+      const unit = units.get(code), wrapper = el("section", undefined, "unit");
+      if (["khoan", "diem"].includes(unit.cap)) wrapper.classList.add(unit.cap);
+      const root = docs.has(code);
+      const small = unit.cap === "diem" || unit.cap === "khoan";
+      if (!root && !small) {
+        const heading = el(["chuong", "muc", "phan", "tieu_muc"].includes(unit.cap) ? "h2" : "h3");
+        hitText(heading, unitTitle(unit, code), code);
+        if (["dieu", "chuong"].includes(unit.cap)) {
+          const mm = el("button", "🧠 Sơ đồ", "mm-unit-btn");
+          mm.type = "button";
+          mm.title = "Sơ đồ tư duy " + unitTitle(unit, code);
+          mm.addEventListener("click", ev => {
+            ev.stopPropagation();
+            try { mmOpen({ kind: unit.cap, code, docId: unit.id_vb }, mm); }
+            catch (e) { mm.textContent = "Không dựng được"; }
+          });
+          heading.append(" ", mm);
+        }
+        wrapper.append(heading);
+      }
+      const paragraph = el("p");
+      if (small) {
+        const prefix = unit.so ? `${unit.so}${unit.cap === "diem" ? ")" : "."} ` : "";
+        hitText(paragraph, prefix + (unit.tieu_de ? unit.tieu_de + " " : ""), code);
+      }
+      appendContent(paragraph, unit.noi_dung || "", code);
+      if (incoming.get(code)?.some(e => e.loai === "bai_bo")) hitText(paragraph, " (đã bị bãi bỏ)", code);
+      if (paragraph.hasChildNodes()) wrapper.append(paragraph);
+      return wrapper;
+    }
+
+    function documentHead(doc) {
+      const head = el("header", undefined, "page-head");
+      const title = el("h1");
+      hitText(title, doc.ten || docName(doc), doc.id);
+      head.append(el("p", docName(doc), "number"), title);
+      const dates = el("p", undefined, "meta");
+      dates.append(validity(doc));
+      if (doc.ngay_ban_hanh) dates.append(` · Ban hành ngày ${date(doc.ngay_ban_hanh)}`);
+      head.append(dates);
+      if (incoming.get(doc.id)?.some(e => e.loai === "bai_bo")) head.append(el("p", "(đã bị bãi bỏ)", "expired"));
+      for (const other of documents) {
+        if (other.hop_nhat_cua !== doc.id) continue;
+        const line = el("p", undefined, "meta");
+        line.append(routeLink(other.id, `Xem văn bản hợp nhất · ${other.so_hieu}`));
+        head.append(line);
+      }
+      if (doc.hop_nhat_cua) {
+        const line = el("p", undefined, "meta");
+        line.append("Văn bản gốc: ", routeLink(doc.hop_nhat_cua));
+        head.append(line);
+      }
+      const seen = new Set();
+      for (const edge of changes.get(doc.id) || []) {
+        const id = owner(edge.nguon_ma), type = edge.loai === "thay_the_van_ban" ? "Thay thế bởi" : groups.get(edge.loai);
+        const key = `${type}/${id}`;
+        if (seen.has(key)) continue;
+        seen.add(key);
+        const line = el("p", undefined, "meta");
+        line.append(type + " · ", routeLink(id));
+        head.append(line);
+      }
+      if (doc.ghi_chu) head.append(el("p", doc.ghi_chu, "meta"));
+      head.append(mmRequestBox(doc));
+      return head;
+    }
+
+    function jump(node) {
+      node.scrollIntoView({block: "start", behavior: "instant"});
+      node.tabIndex = -1;
+      node.focus({preventScroll: true});
+      node.classList.remove("flash");
+      void node.offsetWidth;
+      node.classList.add("flash");
+      clearTimeout(node.flashTimer);
+      node.flashTimer = setTimeout(() => node.classList.remove("flash"), 2000);
+    }
+    function tryJump(done = false) {
+      if (!mounted || !pendingJump) return;
+      const node = mounted.nodes.get(pendingJump);
+      if (!node) return;
+      // Attendre que le texte sous la cible permette de la placer sous la barre.
+      const room = document.documentElement.scrollHeight - (scrollY + node.getBoundingClientRect().top);
+      if (!done && room < innerHeight) return;
+      pendingJump = "";
+      jump(node);
+    }
+    function mountDocument(doc) {
+      const token = generation;
+      const head = documentHead(doc), missing = el("p", undefined, "note");
+      missing.hidden = true;
+      const content = el("article"), list = orderedUnits(doc.id);
+      page.replaceChildren(head, missing, content);
+      mounted = {id: doc.id, missing, nodes: new Map(), done: false};
+      if (!list.length) content.append(el("p", "Chưa có nội dung toàn văn trong dữ liệu.", "muted"));
+      let at = 0;
+      function batch() {
+        if (generation !== token) return;
+        const fragment = document.createDocumentFragment(), start = performance.now();
+        let count = 0;
+        while (at < list.length && count < 70 && performance.now() - start < 9) {
+          const code = list[at++], node = unitNode(code);
+          mounted.nodes.set(code, node);
+          if (node.hasChildNodes()) fragment.append(node);
+          count++;
+        }
+        content.append(fragment);
+        mounted.done = at === list.length;
+        tryJump(mounted.done);
+        if (!mounted.done) requestAnimationFrame(batch);
+      }
+      requestAnimationFrame(batch);
+    }
+
+    function setDrawer(open) {
+      document.body.classList.toggle("drawer", open);
+      $("menu").setAttribute("aria-expanded", String(open));
+    }
+    function hideResults() {
+      clearTimeout(searchTimer);
+      results.hidden = true;
+    }
+    function getHash() {
+      const raw = location.hash.slice(1);
+      try { return decodeURIComponent(raw); } catch { return raw; }
+    }
+    function route() {
+      const code = getHash(), id = code ? owner(code) : "";
+      setDrawer(false);
+      hideResults();
+      if (dialog.open) dialog.close();
+      activeCode = code;
+      activeDoc = docs.has(id) ? id : "";
+      pendingJump = "";
+      if (!mounted || mounted.id !== activeDoc || !activeDoc) {
+        generation++;
+        mounted = null;
+        page.replaceChildren();
+        if (!code) homePage();
+        else if (activeDoc) mountDocument(docs.get(activeDoc));
+        else page.append(el("h1", "Không tìm thấy văn bản"), el("p", `Mã yêu cầu: ${code}`, "note"));
+        window.scrollTo(0, 0);
+      }
+      document.title = activeDoc ? `${docName(docs.get(activeDoc))} | Trợ lý pháp lý` : "Trợ lý pháp lý";
+      renderTree();
+      renderQuestions();
+      if (!mounted) return;
+      mounted.missing.hidden = true;
+      if (code === activeDoc) {
+        window.scrollTo(0, 0);
+      } else if (!units.has(code)) {
+        mounted.missing.textContent = `Chưa có nội dung của ${code} trong dữ liệu.`;
+        mounted.missing.hidden = false;
+        window.scrollTo(0, 0);
+      } else {
+        pendingJump = code;
+        tryJump(mounted.done);
+      }
+    }
+
+    const docSearch = documents.map(doc => ({
+      doc, text: fold([doc.id, doc.loai, doc.so_hieu, doc.ten].join(" "))
+    }));
+    const unitSearch = new Map();
+    function searchText(code, unit) {
+      if (!unitSearch.has(code)) unitSearch.set(code, fold([code, unit.tieu_de, unit.noi_dung].join(" ")));
+      return unitSearch.get(code);
+    }
+    function docMatches(doc, term) {
+      const number = String(doc.so_hieu || "").split("/")[0];
+      if (/^\d+$/.test(term)) return number === term;
+      return fold(doc.so_hieu).includes(term) || fold(doc.id).includes(term) ||
+        fold(doc.ten).includes(term) || fold(doc.loai).includes(term);
+    }
+    function searchNow() {
+      const raw = input.value.trim(), query = fold(raw);
+      results.replaceChildren();
+      if (!query) { hideResults(); return; }
+      const found = new Map();
+      const articleRE = /(?:^|\s)(?:dieu|d)\s*(\d+[a-z]?)(?=\s|$)/;
+      const clauseRE = /(?:^|\s)(?:khoan|k)\s*(\d+[a-z]?)(?=\s|$)/;
+      const article = query.match(articleRE)?.[1], clause = query.match(clauseRE)?.[1];
+      if (article || clause) {
+        let rest = query.replace(articleRE, " ").replace(clauseRE, " ").trim();
+        const kind = rest.match(/(?:^|\s)(nghi dinh|nd|thong tu|tt|luat|vbhn|qd|cv)\s*(?=\d|\s|$)/);
+        const type = {nd: "Nghị định", "nghi dinh": "Nghị định", tt: "Thông tư", "thong tu": "Thông tư",
+          luat: "Luật", vbhn: "Văn bản hợp nhất", qd: "Quyết định", cv: "Công văn"}[kind?.[1]];
+        if (kind) rest = rest.replace(kind[0], " ").trim();
+        const terms = rest.split(/\s+/).filter(Boolean);
+        for (const doc of documents) {
+          if (type && doc.loai !== type) continue;
+          if (!terms.every(term => docMatches(doc, term))) continue;
+          for (const code of byDoc.get(doc.id) || []) {
+            const unit = units.get(code), bits = referenceParts(code);
+            if (!bits || unit.cap !== (clause ? "khoan" : "dieu")) continue;
+            if (article && fold(bits.article) !== article) continue;
+            if (clause && fold(bits.clause) !== clause) continue;
+            found.set(code, refName(code) + (unit.tieu_de ? ` — ${unit.tieu_de}` : ""));
+          }
+        }
+      } else {
+        const terms = query.split(" ");
+        for (const {doc, text} of docSearch) {
+          if (terms.every(term => text.includes(term))) found.set(doc.id, `${docName(doc)} — ${doc.ten}`);
+        }
+        for (const [code, unit] of units) {
+          if (found.size >= 41) break;
+          if (!terms.every(term => searchText(code, unit).includes(term))) continue;
+          const excerpt = unit.tieu_de || unit.noi_dung || "";
+          found.set(code, `${refName(code)}${excerpt ? " — " + excerpt.slice(0, 90) : ""}${excerpt.length > 90 ? "…" : ""}`);
+        }
+      }
+      for (const [code, label] of [...found].slice(0, 40)) results.append(routeLink(code, label));
+      if (!found.size) results.append(el("p", "Không tìm thấy kết quả trong dữ liệu đã nhúng.", "muted"));
+      if (found.size > 40) results.append(el("p", "Đang hiện 40 kết quả đầu. Nhập thêm từ khóa để thu hẹp.", "muted"));
+      results.hidden = false;
+    }
+
+    input.addEventListener("input", () => {
+      hideResults();
+      searchTimer = setTimeout(searchNow, 150);
+    });
+    input.addEventListener("focus", () => { if (input.value.trim()) searchNow(); });
+    $("search").onsubmit = event => {
+      event.preventDefault();
+      searchNow();
+      results.querySelector("a")?.click();
+    };
+    $("search").onkeydown = event => {
+      if (event.key === "Enter" && !event.isComposing) {   /* khung xem trên app điện thoại chặn submit form */
+        event.preventDefault();
+        searchNow();
+        results.querySelector("a")?.click();
+        return;
+      }
+      if (!["ArrowDown", "ArrowUp"].includes(event.key)) return;
+      if (results.hidden) searchNow();
+      const links = [...results.querySelectorAll("a")];
+      if (!links.length) return;
+      event.preventDefault();
+      const index = links.indexOf(document.activeElement);
+      const next = event.key === "ArrowDown" ? (index + 1) % links.length :
+        (index < 0 ? links.length - 1 : (index + links.length - 1) % links.length);
+      links[next].focus();
+    };
+    $("search").onfocusout = event => {
+      if (!event.currentTarget.contains(event.relatedTarget)) hideResults();
+    };
+    document.addEventListener("click", event => {
+      if (!event.target.closest("#search")) hideResults();
+      if (event.defaultPrevented || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      const link = event.target.closest("a[data-code], #home");
+      if (!link) return;
+      const code = link.dataset.code || "";
+      if (code === getHash()) {
+        event.preventDefault();
+        route();
+      }
+    });
+    $("field").onchange = renderQuestions;
+    $("menu").onclick = () => setDrawer(!document.body.classList.contains("drawer"));
+    $("shade").onclick = () => { setDrawer(false); $("menu").focus(); };
+    $("close").onclick = () => dialog.close();
+    dialog.addEventListener("click", event => {
+      if (event.target !== dialog) return;
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right ||
+          event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    });
+    document.addEventListener("keydown", event => {
+      if (event.key !== "Escape" || dialog.open) return;
+      if (!results.hidden) { input.focus(); hideResults(); }
+      if (document.body.classList.contains("drawer")) { setDrawer(false); $("menu").focus(); }
+    });
+    window.addEventListener("resize", () => {
+      if (!mobile.matches) setDrawer(false);
+      positionDialog();
+    });
+    window.addEventListener("scroll", positionDialog, {passive: true});
+    /* === SƠ ĐỒ TƯ DUY (Codex viết nháp 16/12/2026, Claude ghép) === */
+// Trong documentHead(doc), ngay sau khi gắn dòng meta cuối:
+// head.append(mmRequestBox(doc)); // Thay head bằng biến DOM chứa dòng meta.
+
+
+const mmLevels = {
+  chuong: "Chương", muc: "Mục", dieu: "Điều",
+  khoan: "Khoản", diem: "Điểm", phu_luc: "Phụ lục"
+};
+const mmVerbs = {
+  sua_doi: "Sửa đổi bởi", bo_sung: "Bổ sung bởi",
+  huong_dan: "Hướng dẫn bởi", bai_bo: "Bãi bỏ bởi",
+  thay_cum_tu: "Thay cụm từ bởi"
+};
+const mmRoman = Array.from({ length: 30 }, (_, i) => {
+  const n = i + 1;
+  return "X".repeat(Math.floor(n / 10))
+    + ["", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX"][n % 10];
+});
+const mmPalette = ["#2c63a6", "#169a84", "#d1574a"];
+let mmData;
+let mmFocus;
+let mmFrame = 0;
+let mmObserver;
+let mmInert = [];
+let mmRequestId = 0;
+let mmNoticeTimer;
+
+function mmFold(value) {
+  return fold(String(value ?? "")).toLowerCase().replace(/đ/g, "d")
+    .replace(/\s+/gu, " ").trim();
+}
+
+function mmIndex() {
+  if (mmData) return mmData;
+  const documents = docs instanceof Map ? [...docs.values()] : Object.values(docs);
+  const byId = new Map(documents.filter(doc => doc?.id).map(doc => [doc.id, doc]));
+  const byDoc = new Map();
+  const up = new Map();
+  const down = new Map();
+  const fromCon = new Map();
+  const codeOf = new Map();
+
+  for (const [code, unit] of units) {
+    codeOf.set(unit, code);
+    if (!byDoc.has(unit.id_vb)) byDoc.set(unit.id_vb, []);
+    byDoc.get(unit.id_vb).push(code);
+    for (const child of unit.con || []) {
+      if (!fromCon.has(child) && units.get(child)?.id_vb === unit.id_vb) {
+        fromCon.set(child, code);
+      }
+    }
+  }
+
+  for (const [code, unit] of units) {
+    const declared = units.get(unit.cha);
+    const parentCode = (declared?.id_vb === unit.id_vb && unit.cha !== code)
+      ? unit.cha : fromCon.get(code);
+    if (!parentCode || parentCode === code) continue;
+    up.set(code, parentCode);
+    if (!down.has(parentCode)) down.set(parentCode, []);
+    down.get(parentCode).push(code);
+  }
+
+  const order = new Map();
+  for (const [id, codes] of byDoc) {
+    const rows = orderedUnits(id);
+    const ordered = rows?.[Symbol.iterator] ? Array.from(rows, row => {
+      if (typeof row === "string") return row;
+      if (Array.isArray(row)) return row[0];
+      return codeOf.get(row) || row?.ma || row?.code;
+    }) : [];
+    const valid = ordered.filter(code => units.get(code)?.id_vb === id);
+    const sorted = [...new Set([...valid, ...codes])];
+    byDoc.set(id, sorted);
+    sorted.forEach((code, i) => order.set(code, i));
+  }
+
+  for (const codes of down.values()) {
+    codes.sort((a, b) => order.get(a) - order.get(b));
+  }
+
+  mmData = { byId, byDoc, up, down };
+  return mmData;
+}
+
+function mmAncestors(code) {
+  const result = [];
+  const seen = new Set([code]);
+  const { up } = mmIndex();
+  while (up.has(code)) {
+    code = up.get(code);
+    if (seen.has(code)) break;
+    seen.add(code);
+    result.push(code);
+  }
+  return result;
+}
+
+function mmAtLevel(code, level) {
+  return [code, ...mmAncestors(code)].find(key => units.get(key)?.cap === level);
+}
+
+function mmChildren(code, level) {
+  const codes = mmIndex().down.get(code) || [];
+  return level ? codes.filter(key => units.get(key).cap === level) : codes;
+}
+
+function mmTree(code) {
+  const result = [];
+  const seen = new Set();
+  const pending = [code];
+  while (pending.length) {
+    const key = pending.pop();
+    if (seen.has(key)) continue;
+    seen.add(key);
+    result.push(key);
+    const children = mmChildren(key);
+    for (let i = children.length - 1; i >= 0; i--) pending.push(children[i]);
+  }
+  return result;
+}
+
+function mmActiveDocId() {
+  return typeof activeDoc === "string" ? activeDoc : activeDoc?.id;
+}
+
+function mmDocName(doc) {
+  if (!doc) return "";
+  const title = doc.ten || doc.loai || doc.id;
+  return doc.so_hieu && !title.includes(doc.so_hieu) ? `${title} (${doc.so_hieu})` : title;
+}
+
+function mmIsVbhn(doc) {
+  return Boolean(doc.hop_nhat_cua)
+    || /vbhn|hop[ _-]*nhat/.test(mmFold(`${doc.vai || ""} ${doc.so_hieu || ""}`));
+}
+
+function mmRegexEscape(text) {
+  return text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+}
+
+function mmPickDoc(query, currentId) {
+  const { byId } = mmIndex();
+  const all = [...byId.values()];
+  const selected = new Set();
+  const typeNames = {
+    "nghi dinh": "nghi dinh", nd: "nghi dinh",
+    "thong tu": "thong tu", tt: "thong tu", luat: "luat"
+  };
+
+  function choose(candidates, mention) {
+    if (!candidates.length) throw new Error(`Dữ liệu thiếu văn bản “${mention}”.`);
+    const preferred = selected.values().next().value || currentId;
+    const originals = candidates.filter(doc => !mmIsVbhn(doc));
+    if (!candidates.some(doc => doc.id === preferred) && originals.length > 1) {
+      /* Nhiều văn bản cùng tên/số (vd Luật Đấu thầu 22/2023 và 60/2026): không tự chọn, hỏi lại */
+      throw new Error(`Tên văn bản gõ vào khớp ${originals.length} văn bản: ${originals.map(mmDocName).join("; ")}. Ghi thêm số hiệu, vd “luật 60/2026”.`);
+    }
+    const best = candidates.find(doc => doc.id === preferred)
+      || originals[0] || candidates[0];
+    selected.add(best.id);
+  }
+
+  const numbers = /\b(?:(nghi dinh|nd|thong tu|tt|luat)\s+(?:so\s+)?(\d+)(?:\s*\/\s*(\d{4})(?:\s*\/\s*([a-z0-9-]+))?)?|(\d+)\s*\/\s*(\d{4})(?:\s*\/\s*([a-z0-9-]+))?)\b/g;
+  let rest = query.replace(numbers, (mention, type, n1, y1, s1, n2, y2, s2) => {
+    const number = n1 || n2;
+    const year = y1 || y2;
+    const suffix = s1 || s2;
+    choose(all.filter(doc => {
+      const [n, y, s] = mmFold(doc.so_hieu).split(/\s*\/\s*/);
+      const actualType = mmFold(doc.loai);
+      const sameType = !type || actualType === typeNames[type]
+        || (mmIsVbhn(doc) && mmFold(doc.ten).includes(typeNames[type]));
+      const z = value => String(value ?? "").replace(/^0+(?=\d)/, "");
+      return z(n) === z(number) && (!year || y === year) && (!suffix || s === suffix) && sameType;
+    }), mention);
+    return " ";
+  });
+
+  const names = new Map([["luat xay dung", []], ["luat dau thau", []]]);
+  for (const doc of all) {
+    const title = mmFold(doc.ten);
+    const type = mmFold(doc.loai);
+    const forms = new Set([title]);
+    if (type && title && !title.startsWith(`${type} `)) forms.add(`${type} ${title}`);
+    for (const name of forms) {
+      if (name.length <= type.length || !name.includes(" ")) continue;
+      if (!names.has(name)) names.set(name, []);
+      names.get(name).push(doc);
+    }
+    const short = mmFold(doc.ten).match(/^(?:van ban hop nhat\s+)?(luat xay dung|luat dau thau)\b/);
+    if (short && !names.get(short[1]).includes(doc)) names.get(short[1]).push(doc);
+  }
+
+  for (const [name, candidates] of [...names].sort(([a], [b]) => b.length - a.length)) {
+    const pattern = new RegExp(`(^|[^a-z0-9])${mmRegexEscape(name)}(?=$|[^a-z0-9])`, "g");
+    rest = rest.replace(pattern, (_, prefix) => {
+      choose(candidates, name);
+      return `${prefix} `;
+    });
+  }
+
+  if (selected.size > 1) throw new Error("Có nhiều văn bản trong yêu cầu. Hãy nhập một số hiệu.");
+  const id = selected.values().next().value || currentId;
+  if (!byId.has(id)) throw new Error("Mở một văn bản trước.");
+  return { id, rest: rest.replace(/\s+/g, " ").trim() };
+}
+
+function mmNumber(level, value) {
+  if (level === "diem") {
+    const point = String(value ?? "").trim().toLowerCase().replace(/\)$/, "");
+    return /^(dd|mmddtoken)$/.test(point) ? "đ" : point;
+  }
+  const text = mmFold(value).replace(/^(?:chuong|muc|phu luc|dieu|khoan)\s+/, "");
+  if (["chuong", "muc", "phu_luc"].includes(level)) {
+    const roman = mmRoman.indexOf(text.toUpperCase());
+    if (roman >= 0) return String(roman + 1);
+  }
+  return text.replace(/^0+(?=\d)/, "");
+}
+
+function mmFindUnit(docId, level, raw, scope, idealCode) {
+  const number = mmNumber(level, raw);
+  const [base, duplicate] = number.split("~");
+  const candidates = (mmIndex().byDoc.get(docId) || []).filter(code => {
+    const unit = units.get(code);
+    if (unit.cap !== level) return false;
+    if (scope && !mmAncestors(code).includes(scope)) return false;
+    if (duplicate && !code.endsWith(`~${duplicate}`)) return false;
+    const so = mmNumber(level, unit.so);
+    return so === base || so === number
+      || (idealCode && code.toLowerCase().replace(/~\d+$/, "") === idealCode.toLowerCase());
+  });
+
+  if (!duplicate && idealCode) {
+    const canonical = candidates.find(code => code.toLowerCase() === idealCode.toLowerCase());
+    if (canonical) return canonical;
+  }
+  if (candidates.length === 1) return candidates[0];
+
+  if (candidates.length > 1 && mmActiveDocId() === docId) {
+    if (level === "muc" && !scope) {
+      const chapter = mmAtLevel(activeCode, "chuong");
+      const local = chapter ? candidates.filter(code => mmAncestors(code).includes(chapter)) : [];
+      if (local.length === 1) return local[0];
+    }
+    const viewing = mmAtLevel(activeCode, level);
+    if (candidates.includes(viewing)) return viewing;
+  }
+
+  const label = `${mmLevels[level]} ${raw}`;
+  if (candidates.length > 1) {
+    throw new Error(`Có nhiều bản ghi cho ${label}. Hãy ghi thêm phạm vi hoặc hậu tố mã nếu có.`);
+  }
+  const within = scope ? ` trong ${mmUnitName(scope)}` : " trong văn bản đã chọn";
+  throw new Error(`Dữ liệu thiếu ${label}${within}. Hãy kiểm tra số và phạm vi.`);
+}
+
+function mmWords(text) {
+  return mmFold(text).match(/[a-z0-9]+/g) || [];
+}
+
+function mmTopic(query, id) {
+  const text = query.replace(/\b(?:so do|tu duy|quy dinh|ve|lam|tao|cho|toi)\b/g, " ");
+  const keywords = [...new Set(mmWords(text))];
+  if (!keywords.length) return [];
+  const { byId, byDoc } = mmIndex();
+  const selected = byId.get(id);
+  const groups = new Set(Array.isArray(selected.bo) ? selected.bo : []);
+  const contains = (haystack, words) => {
+    const terms = new Set(mmWords(haystack));
+    return words.every(word => terms.has(word));
+  };
+
+  function matches(docId) {
+    const hits = [];
+    for (const code of byDoc.get(docId) || []) {
+      const unit = units.get(code);
+      if (unit.cap !== "dieu") continue;
+      const title = contains(unit.tieu_de, keywords);
+      if (!title) {
+        const fullText = [unit.tieu_de, ...mmTree(code).map(key => units.get(key).noi_dung || "")].join(" ");
+        if (!contains(fullText, keywords)) continue;
+      }
+      hits.push({ code, title, local: docId === id });
+    }
+    return hits;
+  }
+
+  const found = matches(id);
+  if (found.length < 3) {
+    for (const doc of byId.values()) {
+      if (doc.id !== id && Array.isArray(doc.bo) && doc.bo.some(group => groups.has(group))) {
+        found.push(...matches(doc.id));
+      }
+    }
+  }
+  return found.sort((a, b) => Number(b.title) - Number(a.title) || Number(b.local) - Number(a.local))
+    .slice(0, 12).map(hit => hit.code);
+}
+
+function parseRequest(text, docId) {
+  try {
+    // Giữ riêng điểm d và điểm đ khi gọi fold().
+    const raw = String(text ?? "").normalize("NFC").trim();
+    const protectedText = raw.replace(
+      /(^|[^\p{L}\p{N}])(?:điểm|diem)\s+đ(?=$|[^\p{L}\p{N}])/giu,
+      "$1diem mmddtoken"
+    );
+    const { id, rest } = mmPickDoc(mmFold(protectedText), docId);
+    const parts = new Map();
+    const refs = /\b(phu luc|chuong|muc|dieu|khoan|diem)\s+([a-z0-9]+(?:~[0-9]+)?)(?![a-z0-9~])/g;
+    for (const [, name, token] of rest.matchAll(refs)) {
+      const level = name === "phu luc" ? "phu_luc" : name;
+      const value = mmNumber(level, token);
+      const valid = level === "diem" ? /^[a-zđ]$/u.test(value)
+        : /^\d+[a-z]?(?:~\d+)?$/.test(value);
+      if (!valid) continue;
+      if (parts.has(level) && mmNumber(level, parts.get(level)) !== value) {
+        throw new Error(`Có nhiều số ${mmLevels[level].toLowerCase()}. Hãy ghi một phạm vi.`);
+      }
+      parts.set(level, level === "diem" ? value : token);
+    }
+
+    if (parts.has("phu_luc")) {
+      if (parts.size > 1) throw new Error("Hãy nhập riêng số Phụ lục cần xem.");
+      return { kind: "phu_luc", code: mmFindUnit(id, "phu_luc", parts.get("phu_luc")), docId: id };
+    }
+
+    if (parts.has("khoan") && !parts.has("dieu")) throw new Error("Hãy ghi thêm số Điều.");
+    if (parts.has("diem") && !parts.has("khoan")) throw new Error("Hãy ghi thêm số khoản và số Điều.");
+
+    let code;
+    for (const level of ["chuong", "muc", "dieu", "khoan", "diem"]) {
+      if (!parts.has(level)) continue;
+      const rawNumber = parts.get(level);
+      const base = mmNumber(level, rawNumber).split("~")[0];
+      let ideal;
+      if (level === "dieu") ideal = `${id}/D${base}`;
+      if (level === "khoan") ideal = `${code}/K${base}`;
+      if (level === "diem") ideal = `${code}/${base}`;
+      code = mmFindUnit(id, level, rawNumber, code, ideal);
+    }
+    if (code) return { kind: units.get(code).cap, code, docId: id };
+
+    if (!mmWords(rest).length
+      || /\b(?:tong quan|toan bo|toan van|ca luat|tong the|khai quat)\b/.test(rest)) {
+      return { kind: "overview", code: null, docId: id };
+    }
+
+    const codes = mmTopic(rest, id);
+    if (!codes.length) {
+      throw new Error("Chưa tìm được Điều phù hợp. Thử “điều 3”, “tổng quan” hoặc từ khóa ngắn hơn.");
+    }
+    return { kind: "topic", code: null, docId: id, codes, topic: raw };
+  } catch (error) {
+    return { error: error.message };
+  }
+}
+
+function mmCut(value, limit) {
+  const text = String(value ?? "").trim();
+  if (text.length <= limit) return text;
+  const start = text.slice(0, limit);
+  const boundary = start.search(/\s+\S*$/u);
+  return `${(boundary > 0 ? start.slice(0, boundary) : start).trimEnd()}…`;
+}
+
+function mmLead(value) {
+  const text = String(value ?? "").replace(/\s+/gu, " ").trim();
+  const low = text.toLowerCase();
+  const cuts = [" là ", " gồm ", " bao gồm "].map(w => low.indexOf(w)).filter(i => i > 0 && i < 90);
+  if (cuts.length) return text.slice(0, Math.min(...cuts)).trim();
+  const colon = text.indexOf(":");
+  if (colon > 0 && colon < 90) return text.slice(0, colon).trim();
+  return mmCut(text, 70);
+}
+
+function mmUnitName(code, title = false) {
+  const unit = units.get(code);
+  if (!unit) return code || "";
+  const label = [mmLevels[unit.cap], unit.so].filter(Boolean).join(" ") || code;
+  return title && unit.tieu_de?.trim() ? `${label}. ${unit.tieu_de.trim()}` : label;
+}
+
+function mmBasis(code) {
+  const unit = units.get(code);
+  const doc = mmIndex().byId.get(unit.id_vb);
+  const article = mmAtLevel(code, "dieu");
+  const clause = mmAtLevel(code, "khoan");
+  const docLabel = mmDocName(doc);
+  if (unit.cap === "diem") {
+    return [mmUnitName(code).replace(/^Điểm/, "điểm"), mmUnitName(clause).replace(/^Khoản/, "khoản"),
+      mmUnitName(article), docLabel].filter(Boolean).join(" ");
+  }
+  if (unit.cap === "khoan") {
+    return [mmUnitName(code).replace(/^Khoản/, "khoản"), mmUnitName(article), docLabel]
+      .filter(Boolean).join(" ");
+  }
+  return [mmUnitName(code), docLabel].filter(Boolean).join(" ");
+}
+
+function mmEdges(codes) {
+  return [...new Set(codes)].flatMap(code => {
+    const list = incoming instanceof Map ? incoming.get(code)
+      : typeof incoming === "function" ? incoming(code) : incoming?.[code];
+    return Array.isArray(list)
+      ? list.filter(edge => Object.prototype.hasOwnProperty.call(mmVerbs, edge.loai))
+      : [];
+  });
+}
+
+function mmDate(value) {
+  const date = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(value || ""));
+  return date ? `${date[3]}/${date[2]}/${date[1]}` : String(value || "");
+}
+
+function mmToday() {
+  const now = new Date();
+  const two = n => String(n).padStart(2, "0");
+  return `${now.getFullYear()}-${two(now.getMonth() + 1)}-${two(now.getDate())}`;
+}
+
+function mmFuture(value, today) {
+  return /^\d{4}-\d{2}-\d{2}$/.test(value || "") && value > today;
+}
+
+function mmSourceId(edge) {
+  return units.get(edge.nguon_ma)?.id_vb || String(edge.nguon_ma || "").split("/")[0];
+}
+
+function mmSourceName(edge) {
+  if (!edge.nguon_ma) return "nguồn chưa có mã";
+  if (units.has(edge.nguon_ma)) return refName(edge.nguon_ma) || edge.nguon_ma;
+  return edge.nguon_ma;
+}
+
+function mmSourceDoc(edge) {
+  const id = mmSourceId(edge);
+  const doc = mmIndex().byId.get(id);
+  return doc ? [doc.loai, doc.so_hieu || doc.ten].filter(Boolean).join(" ")
+    : id ? `${id} (thiếu bản ghi văn bản)` : "nguồn chưa có mã";
+}
+
+function mmTags(edges, grouped = false) {
+  if (!grouped) {
+    return edges.map(edge => ({
+      code: edge.nguon_ma,
+      text: `${mmVerbs[edge.loai]} ${mmSourceName(edge)}`
+        + (edge.hieu_luc_tu ? ` (HL ${mmDate(edge.hieu_luc_tu)})` : "")
+        + (mmFold(edge.nhan) === "suy luan" ? " · Suy luận" : "")
+    }));
+  }
+
+  const groups = new Map();
+  for (const edge of edges) {
+    const key = `${edge.loai}/${mmSourceId(edge)}`;
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key).push(edge);
+  }
+  return [...groups.values()].map(group => {
+    const first = group[0];
+    const dates = [...new Set(group.map(edge => mmDate(edge.hieu_luc_tu)).filter(Boolean))];
+    const inferred = group.filter(edge => mmFold(edge.nhan) === "suy luan").length;
+    return {
+      code: group.find(edge => units.has(edge.nguon_ma))?.nguon_ma,
+      text: `${mmVerbs[first.loai]} ${mmSourceDoc(first)} (${group.length} chỗ)`
+        + (dates.length === 1 ? ` · HL ${dates[0]}` : "")
+        + (inferred ? ` · ${inferred} cạnh suy luận` : "")
+    };
+  });
+}
+
+function mmCurrent(code, today) {
+  const text = units.get(code)?.ban_hien_hanh;
+  if (!text?.trim()) return "";
+  /* Chỉ hiện bản hiện hành khi đơn vị thật sự bị sửa/bổ sung/thay cụm từ (VBHN lệch chữ OCR thì bỏ qua) */
+  if (!mmEdges([code]).some(edge => ["sua_doi", "bo_sung", "thay_cum_tu"].includes(edge.loai))) return "";
+  const dates = [...new Set(mmEdges([code])
+    .filter(edge => ["sua_doi", "bo_sung", "thay_cum_tu"].includes(edge.loai) && mmFuture(edge.hieu_luc_tu, today))
+    .map(edge => mmDate(edge.hieu_luc_tu)))];
+  const timing = dates.length ? `[Áp dụng từ ${dates.join(", ")}] ` : "";
+  return `${timing}${mmCut(text, 300)}`;
+}
+
+function mmInactive(code, today) {
+  const doc = mmIndex().byId.get(units.get(code)?.id_vb);
+  const expired = /^\d{4}-\d{2}-\d{2}$/.test(doc?.het_hieu_luc || "")
+    && doc.het_hieu_luc <= today;
+  return expired || mmEdges([code, ...mmAncestors(code)])
+    .some(edge => edge.loai === "bai_bo" && !mmFuture(edge.hieu_luc_tu, today));
+}
+
+function mmRow(code, label, body, options = {}) {
+  return { code, label, body, basis: mmBasis(code), ...options };
+}
+
+function mmCaption(code) {
+  const lead = mmLead(units.get(code).noi_dung);
+  return [mmUnitName(code), lead].filter(Boolean).join(" · ");
+}
+
+function mmArticleRow(code, topic = false) {
+  const article = units.get(code);
+  const clauses = mmChildren(code, "khoan");
+  const list = clauses.slice(0, 6).map(mmCaption);
+  if (clauses.length > 6) list.push(`… và ${clauses.length - 6} khoản khác`);
+  return mmRow(code, mmUnitName(code, true), clauses.length ? "" : mmCut(article.noi_dung, 900), {
+    list,
+    small: topic ? mmDocName(mmIndex().byId.get(article.id_vb)) : "",
+    tags: mmTags(mmEdges(mmTree(code)), true)
+  });
+}
+
+function mmChapterRow(code, articles, doc) {
+  const keep = articles.length <= 16 ? articles.length : 14;
+  const list = articles.slice(0, keep).map(key => mmUnitName(key, true));
+  if (articles.length > keep) list.push(`… và ${articles.length - keep} Điều khác`);
+  const first = units.get(articles[0])?.so;
+  const last = units.get(articles[articles.length - 1])?.so;
+  const range = first && last ? `, Điều ${first}${first !== last ? `–${last}` : ""}` : "";
+  return mmRow(code, mmUnitName(code, true), articles.length ? "" : mmCut(units.get(code).noi_dung, 900), {
+    list, basis: `${mmUnitName(code)}${range} ${mmDocName(doc)}`
+  });
+}
+
+function mmOverviewIntro(doc, codes, chapters, articles) {
+  const values = [
+    doc.ngay_ban_hanh ? `Ban hành ${mmDate(doc.ngay_ban_hanh)}` : "Thiếu ngày ban hành",
+    doc.hieu_luc ? `Hiệu lực từ ${mmDate(doc.hieu_luc)}` : "Thiếu ngày hiệu lực",
+    `${chapters.length} Chương, ${articles.length} Điều`
+  ];
+  if (doc.het_hieu_luc) values.push(`Mốc hết hiệu lực ${mmDate(doc.het_hieu_luc)}`);
+  const lines = [values.join(" · ")];
+  if (codes.some(code => units.get(code).cha && !mmIndex().up.has(code))) {
+    lines.push("Một số đơn vị thiếu bản ghi cha. Số liệu được đếm từ các bản ghi có sẵn.");
+  }
+  const frequency = new Map();
+  for (const edge of mmEdges(codes)) {
+    if (edge.loai === "bai_bo") continue;
+    const key = mmSourceId(edge);
+    const count = frequency.get(key) || { name: mmSourceDoc(edge), n: 0 };
+    count.n++;
+    frequency.set(key, count);
+  }
+  const top = [...frequency.values()].sort((a, b) => b.n - a.n).slice(0, 5);
+  if (top.length) {
+    lines.push(`Văn bản sửa đổi, bổ sung, hướng dẫn: ${top.map(item => `${item.name} (${item.n} chỗ)`).join(", ")}.`);
+  }
+  return lines;
+}
+
+function mmBuild(request) {
+  const { kind, code, docId } = request;
+  const { byId, byDoc } = mmIndex();
+  const doc = byId.get(docId);
+  const unit = units.get(code);
+  const today = mmToday();
+  const model = {
+    title: "", hub: "", detail: "", subtitle: mmDocName(doc), intro: [],
+    introTags: [], rows: [], docs: new Set([docId]), today
+  };
+
+  if (kind === "overview") {
+    const codes = byDoc.get(docId) || [];
+    const articles = codes.filter(key => units.get(key).cap === "dieu");
+    const chapters = codes.filter(key => units.get(key).cap === "chuong");
+    model.title = `Tổng quan ${doc.ten || doc.loai || doc.id}`;
+    model.hub = mmCut(doc.ten || doc.loai || doc.id, 55);
+    model.detail = doc.so_hieu || "";
+    model.intro = mmOverviewIntro(doc, codes, chapters, articles);
+    if (chapters.length) {
+      const byChapter = new Map(chapters.map(key => [key, []]));
+      const loose = [];
+      for (const article of articles) {
+        const chapter = mmAtLevel(article, "chuong");
+        if (byChapter.has(chapter)) byChapter.get(chapter).push(article);
+        else loose.push(article);
+      }
+      model.rows = chapters.map(key => mmChapterRow(key, byChapter.get(key), doc));
+      model.rows.push(...loose.map(key => mmArticleRow(key)));
+    } else {
+      model.rows = articles.map(key => mmArticleRow(key));
+    }
+  } else if (kind === "topic") {
+    model.title = request.topic;
+    model.hub = request.topic;
+    model.rows = request.codes.map(key => mmArticleRow(key, true));
+    model.docs = new Set(request.codes.map(key => units.get(key).id_vb));
+    model.subtitle = [...model.docs].map(id => mmDocName(byId.get(id))).filter(Boolean).join(" · ");
+    model.intro = [`Tìm được ${model.rows.length} Điều để hiển thị.`];
+  } else {
+    const article = mmAtLevel(code, "dieu");
+    const clause = mmAtLevel(code, "khoan");
+    const direct = mmEdges([code]);
+    /* Bãi bỏ: xét cả cấp cha (khoản, Điều, Mục, Chương); mỗi cạnh nói đúng đơn vị bị bãi bỏ */
+    const repeals = mmEdges([code, ...mmAncestors(code)]).filter(edge => edge.loai === "bai_bo");
+    const roleOf = edge => edge.dich_ma === code
+      ? (kind === "dieu" ? "Điều này" : `${mmUnitName(code)} này`)
+      : `${mmUnitName(edge.dich_ma)} (chứa nội dung này)`;
+    for (const edge of repeals) {
+      if (mmFuture(edge.hieu_luc_tu, today)) {
+        model.intro.push(`${roleOf(edge)} sẽ bị bãi bỏ từ ${mmDate(edge.hieu_luc_tu)} theo ${mmSourceName(edge)}.`);
+      } else if (edge.hieu_luc_tu) {
+        model.intro.push(`${roleOf(edge)} đã bị bãi bỏ bởi ${mmSourceName(edge)}.`);
+      } else {
+        model.intro.push(`${roleOf(edge)} bị bãi bỏ bởi ${mmSourceName(edge)} (dữ liệu thiếu ngày hiệu lực).`);
+      }
+    }
+    if (doc.het_hieu_luc && !mmFuture(doc.het_hieu_luc, today)) {
+      model.intro.push(`Mốc hết hiệu lực của văn bản: ${mmDate(doc.het_hieu_luc)}.`);
+    }
+
+    model.introTags = mmTags([
+      ...direct, ...repeals.filter(edge => !direct.includes(edge))
+    ]);
+    model.hub = mmUnitName(code);
+    if (kind === "diem") {
+      model.hub = [model.hub, mmUnitName(clause), mmUnitName(article)].filter(Boolean).join(" ");
+    } else if (kind === "khoan") {
+      model.hub = [model.hub, mmUnitName(article)].filter(Boolean).join(" ");
+    }
+    model.detail = unit.tieu_de || "";
+    model.title = [model.hub, model.detail].filter(Boolean).join(" · ");
+
+    if (kind === "dieu") {
+      const clauses = mmChildren(code, "khoan");
+      if (clauses.length && unit.noi_dung?.trim()) model.intro.push(mmCut(unit.noi_dung, 420));
+      model.rows = clauses.length ? clauses.map(key => {
+        const points = mmChildren(key, "diem");
+        return mmRow(key, mmCaption(key), mmCut(units.get(key).noi_dung, 420), {
+          list: points.map(point => `${units.get(point).so}) ${mmCut(units.get(point).noi_dung, 160)}`),
+          current: mmCurrent(key, today),
+          tags: [...mmTags(mmEdges([key])), ...points.flatMap(point =>
+            mmTags(mmEdges([point])).map(tag => ({ ...tag, text: `${mmUnitName(point)}: ${tag.text}` })))]
+        });
+      }) : [mmRow(code, "Nội dung", mmCut(unit.noi_dung, 900), {
+        current: mmCurrent(code, today)
+      })];
+    } else if (kind === "khoan") {
+      const points = mmChildren(code, "diem");
+      if (points.length && unit.noi_dung?.trim()) model.intro.push(unit.noi_dung);
+      const current = mmCurrent(code, today);
+      if (points.length && current) model.intro.push(`Bản hiện hành của khoản: ${current}`);
+      model.rows = points.length ? points.map(key =>
+        mmRow(key, mmCaption(key), units.get(key).noi_dung, {
+          current: mmCurrent(key, today), tags: mmTags(mmEdges([key]))
+        })
+      ) : (String(unit.noi_dung || "").match(/[^]*?(?:[;.](?=\s|$)|$)/g) || [])
+        .map(part => part.trim()).filter(Boolean)
+        .map((part, i) => mmRow(code, mmLead(part) || "Nội dung", part, {
+          current: i === 0 ? current : ""
+        }));
+    } else if (kind === "diem") {
+      model.rows = [mmRow(code, "Nội dung", unit.noi_dung, { current: mmCurrent(code, today) })];
+    } else {
+      const articles = (byDoc.get(docId) || []).filter(key =>
+        units.get(key).cap === "dieu" && mmAncestors(key).includes(code));
+      if (unit.noi_dung?.trim()) model.intro.push(mmCut(unit.noi_dung, 420));
+      model.rows = articles.map(key => mmArticleRow(key));
+      if (!model.rows.length && kind === "phu_luc") {
+        model.rows = mmChildren(code).map(key =>
+          mmRow(key, mmUnitName(key, true), mmCut(units.get(key).noi_dung, 900), {
+            tags: mmTags(mmEdges([key]))
+          }));
+      }
+    }
+
+    if (!model.rows.length) model.rows = [mmRow(code, "Nội dung", mmCut(unit.noi_dung, 900))];
+  }
+
+  if (!model.rows.length) throw new Error("Dữ liệu của văn bản chưa có đơn vị để dựng sơ đồ.");
+  return model;
+}
+
+function mmNode(tag, className, text) {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  if (text != null) node.textContent = text;
+  return node;
+}
+
+function mmButton(text, className, handler) {
+  const button = mmNode("button", className, text);
+  button.type = "button";
+  button.addEventListener("click", handler);
+  return button;
+}
+
+function mmGo(code) {
+  mmPeekHide();
+  mmClose(false);
+  location.hash = code;
+}
+let mmPeekCode = "";
+function mmJump(code) {      /* bấm nhánh: hiện nguyên văn tại chỗ, không rời sơ đồ */
+  const peek = document.getElementById("mm-peek");
+  const unit = units.get(code);
+  if (!peek || !unit) return mmGo(code);
+  mmPeekCode = code;
+  const name = mmBasis(code);
+  document.getElementById("mm-peek-title").textContent = name ? name.charAt(0).toUpperCase() + name.slice(1) : mmUnitName(code, true);
+  const body = document.getElementById("mm-peek-body");
+  body.replaceChildren();
+  for (const line of mmFullText(code, 12000).split("\n")) body.append(mmNode("p", "", line));
+  if (mmCurrent(code)) body.append(mmNode("h4", "", "Nội dung hiện hành (sau sửa đổi)"), mmNode("p", "", unit.ban_hien_hanh));
+  const tags = mmTags(mmEdges([code, ...mmAncestors(code)]));
+  if (tags.length) {
+    body.append(mmNode("h4", "", "Sửa đổi, hướng dẫn, bãi bỏ"));
+    for (const t of tags) body.append(mmNode("p", "", "• " + t.text));
+  }
+  peek.hidden = false;
+  body.scrollTop = 0;
+  document.getElementById("mm-peek-close").focus();
+}
+function mmPeekHide() { const p = document.getElementById("mm-peek"); if (p) p.hidden = true; }
+
+function mmRenderTags(container, tags) {
+  if (!tags?.length) return;
+  const list = mmNode("div", "mm-tags");
+  for (const item of tags) {
+    const exists = units.has(item.code);
+    list.append(exists ? mmButton(item.text, "mm-tag", () => mmJump(item.code))
+      : mmNode("span", "mm-tag", `${item.text} · Thiếu đơn vị nguồn để mở`));
+  }
+  container.append(list);
+}
+
+function mmRender(model) {
+  const sheet = document.getElementById("mm-sheet");
+  const shown = model.rows.slice(0, 60);
+  const board = mmNode("div", "mm-board");
+  const wires = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+  wires.classList.add("mm-wires");
+  wires.setAttribute("aria-hidden", "true");
+  const hub = mmNode("div", "mm-hub");
+  hub.style.gridRow = `1 / span ${shown.length}`;
+  hub.append(mmNode("strong", "", model.hub.toLocaleUpperCase("vi")));
+  if (model.detail) hub.append(mmNode("span", "", mmCut(model.detail, 60)));  /* vòng tròn chỉ chứa chữ ngắn; tên đầy đủ ở tiêu đề */
+  board.append(wires, hub);
+
+  for (const [i, item] of shown.entries()) {
+    const color = mmInactive(item.code, model.today) ? "#646d76" : mmPalette[i % mmPalette.length];
+    const row = mmNode("div", "mm-row");
+    const branch = mmButton(item.label, "mm-branch", () => mmJump(item.code));
+    const card = mmNode("div", "mm-card");
+    branch.style.setProperty("--mm-accent", color);
+    card.style.setProperty("--mm-accent", color);
+    if (item.small) branch.append(mmNode("small", "", item.small));
+
+    const body = mmNode("p");
+    body.append(mmNode("strong", "", "Nội dung: "));
+    if (item.pill) body.append(mmNode("span", "mm-pill", item.pill));
+    if (item.ai) {
+      mmRich(body, item.ai);
+    } else if (item.body || !item.list?.length) {
+      body.append(mmNode("span", "mm-verbatim", item.body || "Dữ liệu thiếu nội dung nguyên văn."));
+    }
+    card.append(body);
+
+    if (item.list?.length && !item.ai) {
+      const list = mmNode("ul");
+      for (const line of item.list) list.append(mmNode("li", "", line));
+      card.append(list);
+    }
+    if (item.current && !item.ai) {
+      const current = mmNode("p");
+      current.append(mmNode("strong", "", "Bản hiện hành: "), mmNode("span", "mm-verbatim", item.current));
+      card.append(current);
+    }
+
+    const basis = mmNode("p", "mm-basis");
+    basis.append(mmNode("strong", "", "Căn cứ: "), document.createTextNode(item.basis));
+    card.append(basis);
+    if (!item.ai) mmRenderTags(card, item.tags);
+    row.append(branch, card);
+    board.append(row);
+  }
+
+  const title = mmNode("h1", "mm-sheet-title", model.title);
+  const subtitle = mmNode("p", "mm-subtitle", model.subtitle);
+  const intro = mmNode("div", "mm-intro");
+  for (const line of model.intro) intro.append(mmNode("p", "", line));
+  if (!model.intro.length && !model.introTags.length) {
+    intro.append(mmNode("p", "", model.subtitle));
+  }
+  mmRenderTags(intro, model.introTags);
+  if (model.introNode) intro.append(model.introNode);
+
+  sheet.replaceChildren(title, subtitle, intro, board);
+  if (model.aiNote) sheet.insertBefore(model.aiNote, board);
+  if (model.rows.length > shown.length) {
+    sheet.append(mmNode("p", "mm-limit", `Còn ${model.rows.length - shown.length} mục — gõ cụ thể hơn`));
+  }
+
+  const legal = [...model.docs].map(id => mmDocName(mmIndex().byId.get(id))).filter(Boolean);
+  sheet.append(mmNode("p", "mm-footer", `Căn cứ pháp lý: ${legal.join("; ")}.`));
+  return board;
+}
+
+/* --- TÓM TẮT THEO MẪU bằng Claude (16/12/2026): chỉ chạy khi trang mở trong artifact có quyền "sample" --- */
+function mmRich(container, text) {
+  for (const [i, part] of String(text).split("**").entries()) {
+    if (!part) continue;
+    container.append(i % 2 ? mmNode("b", "", part) : document.createTextNode(part));
+  }
+}
+const mmSampleP = (window.claude && typeof window.claude.use === "function")
+  ? Promise.resolve(window.claude.use("sample")).catch(() => null) : Promise.resolve(null);
+const mmAiCache = new Map();
+let mmAiRun = 0;
+
+function mmFullText(code, limit) {
+  const out = [];
+  const walk = (key, depth) => {
+    const u = units.get(key);
+    if (!u || out.join("\n").length > limit) return;
+    const head = depth ? mmUnitName(key) + ": " : "";
+    out.push(head + [u.tieu_de, u.noi_dung].filter(Boolean).join(". "));
+    for (const child of children.get(key) || u.con || []) walk(child, depth + 1);
+  };
+  walk(code, 0);
+  return out.join("\n").slice(0, limit);
+}
+
+function mmAiPrompt(model, rows) {
+  const per = Math.max(350, Math.min(1500, Math.floor(14000 / rows.length)));
+  const data = rows.map((r, i) => ({
+    stt: i + 1, ma: r.code, nhan_hien_tai: r.label, can_cu: r.basis,
+    sua_doi_huong_dan: (r.tags || []).map(t => t.text).slice(0, 6),
+    ban_hien_hanh: r.current ? mmCut(r.current, 900) : undefined,
+    nguyen_van: mmFullText(r.code, per)
+  }));
+  return `Bạn là chuyên viên pháp chế ngành xây dựng – thủy lợi ở Việt Nam, đang làm SƠ ĐỒ TƯ DUY tóm tắt văn bản pháp luật cho cán bộ đọc nhanh.
+Đề: "${model.title}" — ${model.subtitle}.
+Mỗi nhánh dưới đây kèm nguyên văn. Viết lại từng nhánh theo khuôn:
+- "nhan": tên nhánh ngắn gọn, ≤ 40 ký tự, nói đúng việc (vd "Hoạt động xây dựng", "Thời hạn đăng KHLCNT").
+- "the": nhãn viên thuốc ≤ 26 ký tự nêu ý chốt hoặc mốc (vd "Đăng ≤ 05 ngày làm việc", "Tối đa 30%", "Định nghĩa", "Sửa đổi từ 01/03/2027", "Đã bãi bỏ").
+- "noi_dung": tóm ý bằng câu của mình, 25–60 từ, giữ ĐÚNG mọi con số, mốc, hạn mức, chủ thể; bọc con số và cụm then chốt trong **...** để in đậm. Nếu có "ban_hien_hanh" thì tóm theo bản hiện hành và nói rõ đã sửa bởi văn bản nào, từ ngày nào.
+- "can_cu": chép lại đúng trường can_cu (được rút gọn tên văn bản, không thêm điều khoản khác).
+Ngoài ra: "phu_de" (1 dòng nêu văn bản, hiệu lực, văn bản sửa đổi nếu có), "cach_doc" (1–2 câu: nhánh nào quan trọng, điểm cần lưu ý), "vong_tron" (≤ 24 ký tự, chữ phụ trong vòng tròn).
+CẤM bịa: chỉ dùng thông tin có trong dữ liệu; không chắc thì giữ sát nguyên văn. Trả về đúng một JSON:
+{"phu_de":"","cach_doc":"","vong_tron":"","nhanh":[{"stt":1,"nhan":"","the":"","noi_dung":"","can_cu":""}]}
+Dữ liệu:
+${JSON.stringify(data)}`;
+}
+
+function mmAiStatus(model, text, isErr, retry) {
+  const note = mmNode("div", "mm-ai" + (isErr ? " mm-ai-err" : ""), text);
+  if (retry) note.append(mmButton("Thử lại", "mm-control", retry));
+  model.aiNote = note;
+  const sheet = document.getElementById("mm-sheet");
+  const old = sheet.querySelector(".mm-ai");
+  if (old) old.replaceWith(note); else sheet.querySelector(".mm-board")?.before(note);
+}
+
+async function mmAi(model, key) {
+  const sample = await mmSampleP;
+  if (!sample) return;
+  const rows = model.rows.slice(0, 40);
+  const run = ++mmAiRun;
+  const apply = res => {
+    if (run !== mmAiRun || document.getElementById("mm-overlay").hidden) return;
+    const list = Array.isArray(res?.nhanh) ? res.nhanh : [];
+    rows.forEach((r, i) => {
+      const n = list.find(x => Number(x.stt) === i + 1) || list[i];
+      if (!n?.noi_dung) return;
+      r.ai = String(n.noi_dung); r.pill = String(n.the || "").slice(0, 40);
+      if (n.nhan) { r.label = String(n.nhan).slice(0, 60); r.small = ""; }
+    });
+    if (res?.phu_de) model.subtitle = String(res.phu_de);
+    if (res?.cach_doc) { model.intro = ["Cách đọc: " + String(res.cach_doc)]; model.introTags = []; }
+    if (res?.vong_tron) model.detail = String(res.vong_tron);
+    model.aiNote = mmNode("div", "mm-ai", "Nội dung đã được Claude tóm tắt từ nguyên văn. Bấm tên nhánh để mở nguyên văn đối chiếu trước khi trích dẫn.");
+    const board = mmRender(model);
+    mmObserver?.disconnect(); mmObserver?.observe(board);
+    mmScheduleDraw();
+  };
+  if (mmAiCache.has(key)) return apply(mmAiCache.get(key));
+  /* Có báo tiến độ + giới hạn thời gian: trước đây dùng sample.json, trên điện thoại chỉ thấy "đang tóm tắt" mà không biết chạy tới đâu */
+  const t0 = Date.now(), ctl = new AbortController();
+  let got = 0;
+  const tick = () => {
+    if (run !== mmAiRun) return clearInterval(timer);
+    const sec = Math.round((Date.now() - t0) / 1000);
+    mmAiStatus(model, got ? `Claude đang viết tóm tắt… ${got.toLocaleString("vi-VN")} ký tự (${sec} giây)`
+      : `Claude đang đọc nguyên văn để tóm tắt… ${sec} giây. Lần đầu có thể phải bấm cho phép trang dùng Claude.`);
+    if (sec >= 150) ctl.abort();
+  };
+  const timer = setInterval(tick, 1000);
+  tick();
+  try {
+    const out = await sample(mmAiPrompt(model, rows), {
+      modelTier: "default", signal: ctl.signal,
+      onText: ({ text }) => { got = (text || "").length; }
+    });
+    clearInterval(timer);
+    const txt = String(out?.text || "");
+    const i = txt.indexOf("{"), j = txt.lastIndexOf("}");
+    if (i < 0 || j <= i) throw { message: out?.truncated ? "câu trả lời bị cắt ngang" : "Claude không trả đúng khuôn" };
+    const res = JSON.parse(txt.slice(i, j + 1));
+    mmAiCache.set(key, res);
+    apply(res);
+  } catch (e) {
+    clearInterval(timer);
+    if (run !== mmAiRun) return;
+    if (ctl.signal.aborted) e = { message: "quá 150 giây chưa xong" };
+    if (e?.code === "not_granted") { model.aiNote = null; document.querySelector("#mm-sheet .mm-ai")?.remove(); return; }
+    mmAiStatus(model, "Chưa tóm tắt được (" + (e?.message || e?.code || "lỗi") + "). Đang hiện nguyên văn.", true,
+      e?.code === "rate_limited" ? null : () => mmAi(model, key));
+  }
+}
+
+function mmDraw() {
+  const overlay = document.getElementById("mm-overlay");
+  if (!overlay || overlay.hidden) return;
+  const board = overlay.querySelector(".mm-board");
+  const svg = board?.querySelector(".mm-wires");
+  if (!svg || getComputedStyle(svg).display === "none") return;
+  const origin = board.getBoundingClientRect();
+  const hub = board.querySelector(".mm-hub").getBoundingClientRect();
+  if (!origin.width || !origin.height) return;
+
+  svg.setAttribute("viewBox", `0 0 ${origin.width} ${origin.height}`);
+  const paths = document.createDocumentFragment();
+  for (const branch of board.querySelectorAll(".mm-branch")) {
+    const box = branch.getBoundingClientRect();
+    const x1 = hub.right - origin.left;
+    const y1 = hub.top + hub.height / 2 - origin.top;
+    const x2 = box.left - origin.left;
+    const y2 = box.top + box.height / 2 - origin.top;
+    const dx = (x2 - x1) * .55;
+    const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
+    path.setAttribute("d", `M ${x1} ${y1} C ${x1 + dx} ${y1}, ${x2 - dx} ${y2}, ${x2} ${y2}`);
+    path.setAttribute("fill", "none");
+    path.setAttribute("stroke", branch.style.getPropertyValue("--mm-accent"));
+    path.setAttribute("stroke-width", "1.6");
+    paths.append(path);
+  }
+  svg.replaceChildren(paths);
+}
+
+function mmScheduleDraw() {
+  cancelAnimationFrame(mmFrame);
+  mmFrame = requestAnimationFrame(mmDraw);
+}
+
+/* Tóm tắt SOẠN SẴN (Gemini soạn theo mẫu PDF, máy kiểm số liệu) — 16/12/2026 */
+const mmTT = (typeof window !== "undefined" && window.__TOM_TAT__) || /*__TOM_TAT__*/null || {};
+function mmPre(model, request) {
+  const { kind, code } = request;
+  let used = 0;
+  if (kind === "dieu" && mmTT[code]) {
+    const s = mmTT[code];
+    for (const r of model.rows) {
+      const n = s.nhanh?.[r.code];
+      if (!n?.noi_dung) continue;
+      r.ai = n.noi_dung; r.pill = n.the || ""; if (n.nhan) { r.label = n.nhan; r.small = ""; }
+      used++;
+    }
+    if (used) {
+      if (s.vong_tron) model.detail = s.vong_tron;
+      if (s.cach_doc) { model.intro = ["Cách đọc: " + s.cach_doc]; model.introTags = []; }
+    }
+  } else if (kind === "khoan") {
+    const d = mmAtLevel(code, "dieu"), n = d && mmTT[d]?.nhanh?.[code];
+    if (n?.noi_dung) {
+      model.intro = []; model.introTags = [];
+      const p = mmNode("p"); p.append(mmNode("strong", "", "Tóm tắt khoản: ")); mmRich(p, n.noi_dung);
+      model.introNode = p; used++;
+    }
+  } else {
+    for (const r of model.rows) {
+      const s = mmTT[r.code];
+      if (!s?.tom_tat) continue;
+      r.ai = s.tom_tat; r.pill = s.vong_tron || ""; used++;
+    }
+  }
+  if (used) model.aiNote = mmNode("div", "mm-ai", "Tóm tắt do AI soạn sẵn theo nguyên văn, máy đã kiểm con số. Bấm tên nhánh để xem nguyên văn trước khi trích dẫn.");
+  return used > 0;
+}
+
+function mmOpen(request, trigger) {
+  if (request.error) throw new Error(request.error);
+  const model = mmBuild(request);
+  const preDone = mmPre(model, request);
+  const overlay = document.getElementById("mm-overlay");
+  const wasOpen = !overlay.hidden;
+  if (!wasOpen) mmFocus = trigger;
+  const board = mmRender(model);
+  overlay.hidden = false;
+  overlay.scrollTop = 0;
+  document.body.classList.add("mm-open");
+  document.getElementById("mm-close").focus();
+  if (!wasOpen) {
+    mmInert = [...document.body.children].filter(node => node !== overlay && !node.hasAttribute("inert"));
+    for (const node of mmInert) node.setAttribute("inert", "");
+  }
+  if (typeof ResizeObserver === "function") {
+    mmObserver ||= new ResizeObserver(mmScheduleDraw);
+    mmObserver.disconnect();
+    mmObserver.observe(board);
+  }
+  mmScheduleDraw();
+  document.fonts?.ready.then(mmScheduleDraw);
+  if (!preDone) mmAi(model, JSON.stringify([request.kind, request.code, request.docId, request.query || ""]));
+}
+
+function mmClose(restoreFocus = true) {
+  const overlay = document.getElementById("mm-overlay");
+  if (overlay.hidden) return;
+  mmObserver?.disconnect();
+  cancelAnimationFrame(mmFrame);
+  overlay.hidden = true;
+  document.body.classList.remove("mm-open");
+  for (const node of mmInert) node.removeAttribute("inert");
+  mmInert = [];
+  if (restoreFocus && mmFocus?.isConnected) mmFocus.focus({ preventScroll: true });
+  mmFocus = null;
+}
+
+function mmRequestBox(doc) {
+  const form = mmNode("form", "mm-request");
+  const label = mmNode("label", "", "🧠 Sơ đồ tư duy");
+  const input = mmNode("input");
+  const status = mmNode("p", "mm-request-status");
+  const inputRow = mmNode("div", "mm-input-row");
+  const suggestions = mmNode("div", "mm-suggestions");
+  const submit = mmNode("button", "mm-control mm-control-primary", "Tạo sơ đồ");
+
+  form.dataset.mmDoc = doc.id;
+  input.type = "text";
+  input.id = `mm-query-${++mmRequestId}`;
+  input.placeholder = "vd: điều 3 · chương 3 · tổng quan · khoản 2 điều 88 · nhật ký thi công";
+  input.autocomplete = "off";
+  label.htmlFor = input.id;
+  status.id = `${input.id}-status`;
+  status.setAttribute("role", "status");
+  input.setAttribute("aria-describedby", status.id);
+  submit.type = "button";
+
+  function run(request, trigger) {
+    status.textContent = "";
+    input.removeAttribute("aria-invalid");
+    try {
+      mmOpen(request, trigger);
+    } catch (error) {
+      status.textContent = error.message;
+      input.setAttribute("aria-invalid", "true");
+    }
+  }
+
+  /* Không dựa vào submit: khung xem file / artifact trên điện thoại (sandbox) chặn gởi form */
+  const go = () => run(parseRequest(input.value, doc.id), submit);
+  form.addEventListener("submit", event => { event.preventDefault(); go(); });
+  submit.addEventListener("click", go);
+  input.addEventListener("keydown", event => {
+    if (event.key === "Enter" && !event.isComposing) { event.preventDefault(); go(); }
+  });
+  input.addEventListener("input", () => {
+    status.textContent = "";
+    input.removeAttribute("aria-invalid");
+  });
+
+  function addSuggestion(text, kind, code) {
+    const button = mmButton(text, "mm-control", () =>
+      run({ kind, code, docId: doc.id }, button));
+    suggestions.append(button);
+  }
+
+  addSuggestion("Tổng quan văn bản", "overview", null);
+  for (const [text, level] of [["Điều đang xem", "dieu"], ["Chương đang xem", "chuong"]]) {
+    const button = mmButton(text, "mm-control", () => {
+      const code = units.get(activeCode)?.id_vb === doc.id ? mmAtLevel(activeCode, level) : null;
+      if (!code) {
+        status.textContent = level === "dieu" ? "Bấm chọn một Điều ở mục lục trước." : "Điều đang xem không thuộc Chương nào.";
+        return;
+      }
+      run({ kind: level, code, docId: doc.id }, button);
+    });
+    suggestions.append(button);
+  }
+
+  inputRow.append(input, submit);
+  form.append(label, inputRow, suggestions, status);
+  return form;
+}
+
+function mmInit() {
+  const overlay = document.getElementById("mm-overlay");
+  if (!overlay) return;
+
+  document.getElementById("mm-close").addEventListener("click", () => { mmPeekHide(); mmClose(); });
+  document.getElementById("mm-peek-close").addEventListener("click", mmPeekHide);
+  document.getElementById("mm-peek-open").addEventListener("click", () => mmGo(mmPeekCode));
+  document.getElementById("mm-peek").addEventListener("click", ev => { if (ev.target.id === "mm-peek") mmPeekHide(); });
+  document.getElementById("mm-print").addEventListener("click", () => {
+    mmDraw();
+    window.print();
+  });
+
+  document.addEventListener("click", event => {
+    const button = event.target.closest?.("[data-mm-shortcut]");
+    if (!button) return;
+    const status = button.parentElement.querySelector(".mm-shortcut-status");
+    const activeId = mmActiveDocId();
+    const form = [...document.querySelectorAll(".mm-request")].find(node =>
+      node.dataset.mmDoc === activeId && node.getClientRects().length);
+    clearTimeout(mmNoticeTimer);
+    status.textContent = "";
+    if (!form) {
+      status.textContent = activeId ? "Chưa tìm thấy ô yêu cầu của văn bản đang mở." : "Mở một văn bản trước";
+      mmNoticeTimer = setTimeout(() => { status.textContent = ""; }, 3000);
+      return;
+    }
+    form.scrollIntoView({ block: "center" });
+    form.querySelector("input").focus({ preventScroll: true });
+  });
+
+  document.addEventListener("keydown", event => {
+    if (overlay.hidden) return;
+    if (event.key === "Escape") {
+      event.preventDefault();
+      const peek = document.getElementById("mm-peek");
+      if (peek && !peek.hidden) mmPeekHide(); else mmClose();
+    } else if (event.key === "Tab") {
+      const buttons = [...overlay.querySelectorAll("button:not([disabled])")];
+      const first = buttons[0];
+      const last = buttons[buttons.length - 1];
+      if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault();
+        first.focus();
+      }
+    }
+  });
+
+  window.addEventListener("resize", mmScheduleDraw);
+  overlay.addEventListener("scroll", mmScheduleDraw, { capture: true, passive: true });
+  window.addEventListener("beforeprint", mmDraw);
+  window.addEventListener("afterprint", mmScheduleDraw);
+  window.matchMedia("print").addEventListener("change", mmDraw);
+}
+
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", mmInit, { once: true });
+} else {
+  mmInit();
+}
+
+    window.addEventListener("hashchange", route);
+    $("footer").textContent = `Dữ liệu tạo lúc ${data.tao_luc || "chưa ghi"}; nhãn: ${legend}.`;
+    route();
+  
+    /* Khung nhắc khi rê chuột lên đoạn tô vàng (như thư viện pháp luật) */
+    (() => {
+      const tip = document.createElement("div");
+      tip.className = "tip"; tip.hidden = true; tip.setAttribute("role", "tooltip");
+      document.body.append(tip);
+      const canHover = matchMedia("(hover: hover)");
+      function fill(code) {
+        tip.replaceChildren();
+        const ds = incoming.get(code) || [];
+        const b = document.createElement("b");
+        const coSua = ds.some(e => e.loai !== "huong_dan"), coHd = ds.some(e => e.loai === "huong_dan");
+        b.textContent = coSua && coHd ? "Nội dung này được sửa đổi và hướng dẫn bởi:" : coSua ? "Nội dung này được sửa đổi, bổ sung bởi:" : "Nội dung này được hướng dẫn bởi:";
+        tip.append(b);
+        for (const e of ds.slice(0, 5)) {
+          const d = document.createElement("span"); d.className = "dong";
+          d.textContent = "• " + (groups.get(e.loai) || e.loai) + ": " + routeLink(e.nguon_ma).textContent + (e.hieu_luc_tu ? " (HL " + date(e.hieu_luc_tu) + ")" : "");
+          tip.append(d);
+        }
+        if (ds.length > 5) { const d = document.createElement("span"); d.className = "dong"; d.textContent = "… và " + (ds.length - 5) + " liên kết khác"; tip.append(d); }
+        const g = document.createElement("span"); g.className = "goi-y"; g.textContent = "Bấm vào phần tô vàng để xem chi tiết.";
+        tip.append(g);
+      }
+      function place(ev) {
+        const w = tip.offsetWidth, h = tip.offsetHeight;
+        let x = ev.clientX + 14, y = ev.clientY + 18;
+        if (x + w > innerWidth - 8) x = innerWidth - w - 8;
+        if (y + h > innerHeight - 8) y = ev.clientY - h - 12;
+        tip.style.left = Math.max(8, x) + "px"; tip.style.top = Math.max(8, y) + "px";
+      }
+      document.addEventListener("mouseover", ev => {
+        if (!canHover.matches) return;
+        const h = ev.target.closest?.(".hit[data-code]");
+        if (!h) return;
+        fill(h.dataset.code); tip.hidden = false; place(ev);
+      });
+      document.addEventListener("mousemove", ev => { if (!tip.hidden) place(ev); });
+      document.addEventListener("mouseout", ev => {
+        const h = ev.target.closest?.(".hit[data-code]");
+        if (h && !h.contains(ev.relatedTarget)) tip.hidden = true;
+      });
+      document.addEventListener("click", () => { tip.hidden = true; }, true);
+      addEventListener("scroll", () => { tip.hidden = true; }, { passive: true });
+    })();
+
+    /* Lối tắt trên thanh đầu trang */
+    (() => {
+      const st = document.getElementById("stats");
+      if (st && DU_LIEU) st.textContent = `${DU_LIEU.van_ban.length} văn bản · ${DU_LIEU.canh.length.toLocaleString("vi-VN")} liên kết · cập nhật ${String(DU_LIEU.tao_luc || "").split(" ")[0]}`;
+      for (const c of document.querySelectorAll(".chip[data-go]")) c.addEventListener("click", ev => {
+        const go = c.dataset.go;
+        if (go === "faq") { ev.preventDefault(); document.querySelector(".faq")?.scrollIntoView({ behavior: "smooth" }); return; }
+        if (go) {
+          const f = document.getElementById("field");
+          if (f) { f.value = go === "xay_dung" ? "Xây dựng" : "Đấu thầu"; f.dispatchEvent(new Event("change")); }
+          setTimeout(() => document.getElementById("bo-" + go)?.scrollIntoView({ behavior: "smooth", block: "start" }), 250);
+        }
+      });
+    })();
