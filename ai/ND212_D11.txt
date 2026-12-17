@@ -1,0 +1,5 @@
+MÃ: ND212/D11
+VĂN BẢN: Quản lý năng lực hoạt động xây dựng; hệ thống thông tin, cơ sở dữ liệu — Nghị định 212/2026/NĐ-CP; ban hành 17/06/2026; hiệu lực từ 01/07/2026
+Điều 11. Dữ liệu mở, dữ liệu chủ của Cơ sở dữ liệu quy hoạch đô thị và nông thôn
+1. Dữ liệu chung và một số dữ liệu chi tiết trong cơ sở dữ liệu quy hoạch đô thị và nông thôn là dữ liệu mở được Bộ Xây dựng hướng dẫn chi tiết và công bố trên cổng dữ liệu quốc gia, cổng thông tin điện tử của Bộ Xây dựng.
+2. Dữ liệu chủ của cơ sở dữ liệu quy hoạch đô thị và nông thôn gồm dữ liệu chung được quy định tại điểm a khoản 2, điểm a khoản 3 Điều 9 và mã định danh quy hoạch đô thị và nông thôn quy định tại Điều 10 Nghị định này.

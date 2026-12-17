@@ -1,0 +1,5 @@
+MÃ: ND212/D20
+VĂN BẢN: Quản lý năng lực hoạt động xây dựng; hệ thống thông tin, cơ sở dữ liệu — Nghị định 212/2026/NĐ-CP; ban hành 17/06/2026; hiệu lực từ 01/07/2026
+Điều 20. Dữ liệu mở, dữ liệu chủ của Cơ sở dữ liệu năng lực hoạt động xây dựng
+1. Dữ liệu chung và một số dữ liệu chi tiết trong cơ sở dữ liệu năng lực hoạt động xây dựng là dữ liệu mở được Bộ Xây dựng hướng dẫn chi tiết và công bố trên cổng dữ liệu quốc gia, cổng thông tin điện tử của Bộ Xây dựng.
+2. Dữ liệu chủ của cơ sở dữ liệu năng lực hoạt động xây dựng gồm dữ liệu chung quy định tại điểm a khoản 2, điểm a khoản 3 Điều 18 và mã định danh quy định tại Điều 19 Nghị định này.

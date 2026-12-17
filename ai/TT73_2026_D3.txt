@@ -1,0 +1,16 @@
+MÃ: TT73_2026/D3
+VĂN BẢN: Hệ thống mẫu biểu quyết toán vốn đầu tư dự án — Thông tư 73/2026/TT-BTC; ban hành 25/06/2026; hiệu lực từ 01/07/2026
+Điều 3. Hệ thống mẫu biểu 2
+Thông tin, số liệu được lấy tại ngày chủ đầu tư khóa sổ lập báo cáo quyết toán hoặc ngày có hiệu lực của văn bản cho phép dừng thực hiện của người có thẩm quyền quyết định đầu tư. Hệ thống mẫu biểu gồm:
+1. Báo cáo tổng hợp quyết toán vốn đầu tư dự án: Mẫu số 01/QTDA.
+2. Danh mục văn bản: Mẫu số 02/QTDA.
+3. Bảng đối chiếu số liệu: Mẫu số 03/QTDA.
+4. Chi tiết chi phí đầu tư đề nghị quyết toán: Mẫu số 04/QTDA.
+5. Chi tiết giá trị tài sản hình thành: Mẫu số 05/QTDA.
+6. Chi tiết giá trị vật tư, vật liệu, thiết bị tồn đọng: Mẫu số 06/QTDA.
+7. Tình hình công nợ của dự án: Mẫu số 07/QTDA.
+8. Báo cáo quyết toán vốn đầu tư dự án (dùng cho dự án quy hoạch, dự án chuẩn bị đầu tư, dự án dừng thực hiện chưa có khối lượng thi công xây dựng, lắp đặt thiết bị): Mẫu số 08/QTDA.
+9. Báo cáo kết quả phê duyệt tổng quyết toán vốn đầu tư dự án quan trọng quốc gia: Mẫu số 09/QTDA.
+10. Quyết định phê duyệt quyết toán vốn đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập, công trình, hạng mục công trình độc lập): Mẫu số 10/QTDA.
+11. Báo cáo tình hình quyết toán dự án sử dụng vốn đầu tư công trong năm: Mẫu số 11/QTDA (bao gồm cả phần lời và Mẫu biểu).
+12. Phiếu giao nhận Hồ sơ sơ quyết toán vốn đầu tư dự án: Mẫu số 12/QTDA.

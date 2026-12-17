@@ -1,0 +1,5 @@
+MÃ: ND212/D25
+VĂN BẢN: Quản lý năng lực hoạt động xây dựng; hệ thống thông tin, cơ sở dữ liệu — Nghị định 212/2026/NĐ-CP; ban hành 17/06/2026; hiệu lực từ 01/07/2026
+Điều 25. Cập nhật, điều chỉnh dữ liệu, thông tin trong Hệ thống thông tin về hoạt động xây dựng
+1. Khi nhận được đề xuất hoặc phát hiện thông tin trong Hệ thống thông tin về hoạt động xây dựng chưa đầy đủ, chưa chính xác hoặc có sai lệch giữa dữ liệu điện tử và hồ sơ tài liệu gốc thì cơ quan, tổ chức có thẩm quyền ban hành kết quả giải quyết thủ tục hoặc cơ quan, tổ chức tạo lập dữ liệu có trách nhiệm rà soát, cập nhật, chuẩn hóa, điều chỉnh dữ liệu theo quy định.
+2. Bộ Xây dựng ban hành hướng dẫn công tác nhập, cập nhật, điều chỉnh dữ liệu, thông tin; địa chỉ nhập, cập nhật dữ liệu; phân quyền quản trị, khai thác, sử dụng dữ liệu, thông tin trong Hệ thống thông tin về hoạt động xây dựng.

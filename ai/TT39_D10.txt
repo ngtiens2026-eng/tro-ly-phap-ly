@@ -1,0 +1,10 @@
+MÃ: TT39/D10
+VĂN BẢN: Hệ thống thông tin, cơ sở dữ liệu về hoạt động xây dựng — Thông tư 39/2026/TT-BXD; ban hành 26/06/2026; hiệu lực từ 01/07/2026
+Điều 10. Quy trình và biểu mẫu cập nhật dữ liệu
+1. Cơ quan, đơn vị được giao nhiệm vụ, cập nhật dữ liệu đăng nhập vào Hệ thống thông tin, dữ liệu về định mức xây dựng, giá xây dựng, chỉ số giá xây dựng tại địa chỉ https://cemia.gov.vn bằng tài khoản được cấp để cập nhật dữ liệu đã ban hành, công bố bằng một trong các hình thức sau:
+   a) Nhập trực tiếp dữ liệu trên giao diện của Hệ thống kèm theo bản chụp văn bản, tài liệu hoặc văn bản điện tử đã được ký số hợp lệ đã ban hành, công bố;
+   b) Nhập dữ liệu bằng việc tải lên hệ thống tệp tin theo các biểu mẫu quy định tại khoản 3 Điều này và bản chụp văn bản, tài liệu hoặc văn bản điện tử đã được ký số hợp lệ đã ban hành, công bố vào Hệ thống.
+2. Cơ quan được giao quản lý, vận hành Hệ thống kiểm tra, đối chiếu sự đầy đủ, chính xác giữa dữ liệu được cập nhật lên Hệ thống với dữ liệu đã ban hành, công bố kèm theo:
+   a) Trường hợp dữ liệu được cập nhật lên Hệ thống không trùng khớp với dữ liệu đã ban hành, công bố: trong thời gian 05 ngày làm việc nêu rõ lý do và thông báo cho chủ tài khoản để rà soát, cập nhật lại dữ liệu;
+   b) Trường hợp dữ liệu được cập nhật lên hệ thống trùng khớp với dữ liệu đã ban hành, công bố: trong thời gian 05 ngày làm việc duyệt đăng tải dữ liệu vào Hệ thống.
+3. Biểu mẫu để cập nhật dữ liệu về định mức xây dựng, giá xây dựng, chỉ số giá xây dựng được tải từ Hệ thống thông tin, dữ liệu về định mức xây dựng, giá xây dựng, chỉ số giá xây dựng.

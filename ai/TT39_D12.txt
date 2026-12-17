@@ -1,0 +1,8 @@
+MÃ: TT39/D12
+VĂN BẢN: Hệ thống thông tin, cơ sở dữ liệu về hoạt động xây dựng — Thông tư 39/2026/TT-BXD; ban hành 26/06/2026; hiệu lực từ 01/07/2026
+Điều 12. Trách nhiệm quản lý việc cập nhật dữ liệu
+1. Cơ quan có thẩm quyền ban hành, công bố dữ liệu định mức xây dựng, giá xây dựng, chỉ số giá xây dựng theo quy định của pháp luật về quản lý chi phí đầu tư xây dựng có trách nhiệm quản lý việc cập nhật dữ liệu theo quy định tại khoản 4 Điều 54 Nghị định số 212/2026/NĐ-CP.
+2. Cơ quan được giao quản lý, vận hành hệ thống có trách nhiệm:
+   a) Cấp tài khoản theo đề nghị của các cơ quan, đơn vị quy định tại khoản 1 Điều 11 Thông tư này; thiết lập, phân quyền truy cập, khai thác, cập nhật dữ liệu trên cơ sở thông tin đăng ký;
+   b) Khóa, tạm khóa tài khoản đối với các trường hợp chủ tài khoản cung cấp dữ liệu không tuân thủ quy định tại khoản 2 Điều 11 Thông tư này hoặc theo yêu cầu của cơ quan có thẩm quyền;
+   c) Quản lý việc cập nhật dữ liệu lên hệ thống theo quy định tại Điều 10 Thông tư này.

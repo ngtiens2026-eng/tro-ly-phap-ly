@@ -1,0 +1,5 @@
+MÃ: TT39/D4
+VĂN BẢN: Hệ thống thông tin, cơ sở dữ liệu về hoạt động xây dựng — Thông tư 39/2026/TT-BXD; ban hành 26/06/2026; hiệu lực từ 01/07/2026
+Điều 4. Thu thập, tạo lập, cập nhật dữ liệu quy hoạch đô thị và nông thôn
+1. Nội dung chi tiết về các trường dữ liệu nhiệm vụ quy hoạch, quy hoạch đô thị và nông thôn; trình tự, trách nhiệm của các tổ chức có liên quan trong việc thu thập, tạo lập, cập nhật dữ liệu vào Hệ thống thông tin về hoạt động xây dựng thực hiện theo quy định tại Phụ lục I ban hành kèm theo Thông tư này.
+2. Mã định danh quy hoạch đô thị và nông thôn được sử dụng để quản lý, liên kết, kế thừa và cập nhật dữ liệu trong quá trình thực hiện các thủ tục.

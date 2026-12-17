@@ -1,0 +1,9 @@
+MÃ: VBHN36/D104
+VĂN BẢN: Nghị định 214/2025/NĐ-CP (hợp nhất NĐ 165, 170, 349/2026) — Văn bản hợp nhất 36/VBHN-BTC; ban hành 23/09/2026; hiệu lực từ ; là văn bản hợp nhất của Nghị định 214/2025/NĐ-CP
+Điều 104. Quy trình mua sắm trực tuyến
+1. Hệ thống mạng đấu thầu quốc gia tự động trích xuất thông tin về kết quả lựa chọn nhà thầu đối với mua sắm tập trung vào danh mục hàng hóa, dịch vụ áp dụng mua sắm trực tuyến.
+2. Căn cứ danh mục hàng hóa, dịch vụ quy định tại khoản 1 Điều này, chủ đầu tư có nhu cầu mua sắm trực tuyến đặt mua hàng hóa, dịch vụ trực tiếp trên Hệ thống mạng đấu thầu quốc gia. Nội dung đơn hàng đối với từng hàng hóa, dịch vụ bao gồm: số lượng, khối lượng; phương thức vận chuyển và đơn giá vận chuyển (nếu có); đơn giá của hàng hóa, dịch vụ; phương thức thanh toán; địa điểm giao hàng hoặc địa điểm thực hiện; các thông tin cần thiết khác.
+3. Đối với mỗi yêu cầu đặt hàng, Hệ thống mạng đấu thầu quốc gia tự động gửi thông báo cho nhà thầu đã trúng thầu trong mua sắm tập trung trước đó. Nhà thầu có trách nhiệm xác nhận đơn hàng hoặc từ chối đơn hàng trên Hệ thống mạng đấu thầu quốc gia trong thời hạn 03 ngày làm việc kể từ ngày nhận được yêu cầu đặt hàng.
+4. Hệ thống mạng đấu thầu quốc gia hiển thị thông báo về việc xác nhận đơn hàng hoặc từ chối đơn hàng của nhà thầu và gửi thông báo đến đơn vị đặt mua.
+5. Công khai kết quả mua sắm trực tuyến.
+6. Việc hoàn thiện, ký kết và quản lý thực hiện hợp đồng thực hiện theo quy định tại Điều 34 và Điều 35 của Nghị định này. Nhà thầu quản lý các đơn hàng đã xác nhận và chịu trách nhiệm cung cấp hàng hóa, dịch vụ theo yêu cầu, đảm bảo chất lượng và tiến độ.

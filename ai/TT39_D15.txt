@@ -1,0 +1,16 @@
+MÃ: TT39/D15
+VĂN BẢN: Hệ thống thông tin, cơ sở dữ liệu về hoạt động xây dựng — Thông tư 39/2026/TT-BXD; ban hành 26/06/2026; hiệu lực từ 01/07/2026
+Điều 15. Tổ chức thực hiện
+1. Đối với quy hoạch xây dựng, quy hoạch đô thị được phê duyệt theo pháp luật về xây dựng, pháp luật về quy hoạch đô thị và còn hiệu lực mà chưa xây dựng hoặc chưa đầy đủ cơ sở dữ liệu thì cấp có thẩm quyền phê duyệt quy hoạch đô thị và nông thôn chỉ đạo rà soát để bổ sung, hoàn thiện cơ sở dữ liệu số cơ bản và cơ sở dữ liệu số pháp lý theo quy định của pháp luật về quy hoạch đô thị và nông thôn.
+2. Bộ Xây dựng có trách nhiệm:
+   a) Tổ chức xây dựng, quản lý, vận hành Hệ thống thông tin về hoạt động xây dựng; bảo đảm kết nối, tích hợp, chia sẻ dữ liệu với các hệ thống thông tin, cơ sở dữ liệu quốc gia, cơ sở dữ liệu chuyên ngành, hệ thống thông tin khác có liên quan;
+   b) Đôn đốc, kiểm tra việc thực hiện; tổ chức triển khai các giải pháp kỹ thuật bảo đảm an toàn thông tin, an ninh mạng, giám sát, vận hành, sao lưu, phục hồi dữ liệu; hỗ trợ kỹ thuật, đào tạo, hướng dẫn sử dụng Hệ thống và xử lý các vấn đề phát sinh trong quá trình vận hành;
+   c) Tổ chức đào tạo, tập huấn, hỗ trợ kỹ thuật trong quá trình quản lý, vận hành và sử dụng Hệ thống;
+   d) Trường hợp quy định của pháp luật có liên quan yêu cầu điều chỉnh, bổ sung các trường dữ liệu trong Cơ sở dữ liệu quốc gia về hoạt động xây dựng, Cơ sở dữ liệu chuyên ngành tại các Phụ lục ban hành kèm theo Thông tư này, Bộ Xây dựng ban hành hướng dẫn nội dung các trường dữ liệu phải thu thập, cập nhật, điều chỉnh vào Hệ thống thông tin về hoạt động xây dựng;
+   đ) Ban hành quy chế hoặc quy định nội bộ về nhập, cập nhật, quản lý, vận hành, khai thác và sử dụng dữ liệu đối với các dữ liệu chuyên ngành do Bộ Xây dựng quản lý bảo đảm phù hợp với quy định của Nghị định số 212/2026/NĐ-CP, Thông tư này và các quy định pháp luật có liên quan.
+3. Các bộ, cơ quan ngang bộ, Ủy ban nhân dân các cấp có trách nhiệm:
+   a) Tổ chức thu thập, số hóa, tạo lập, cập nhật, chuẩn hóa, quản lý dữ liệu thuộc phạm vi quản lý vào Hệ thống; bảo đảm dữ liệu đầy đủ, chính xác, kịp thời, thống nhất và chịu trách nhiệm về nội dung dữ liệu cung cấp;
+   b) Chỉ đạo các cơ quan, đơn vị trực thuộc tổ chức quản lý, khai thác, sử dụng dữ liệu; thực hiện kết nối, chia sẻ dữ liệu theo quy định; phối hợp bảo đảm thống nhất danh mục dữ liệu, cấu trúc dữ liệu, mã định danh và liên thông dữ liệu trong toàn Hệ thống;
+   c) Người đứng đầu bộ, cơ quan ngang bộ, Ủy ban nhân dân các cấp có trách nhiệm ban hành quy chế hoặc quy định nội bộ về nhập, cập nhật, quản lý, khai thác và sử dụng dữ liệu trong Hệ thống thông tin về hoạt động xây dựng bảo đảm phù hợp với quy định của Nghị định số 212/2026/NĐ-CP, Thông tư này và các quy định pháp luật có liên quan;
+   d) Tổ chức đào tạo, bồi dưỡng, hướng dẫn cán bộ, công chức, viên chức thực hiện việc cập nhật, quản lý, khai thác và sử dụng Hệ thống theo quy định.
+4. Việc cung cấp dịch vụ khai thác, sử dụng dữ liệu, thông tin không phải dữ liệu mở trong Hệ thống thông tin về hoạt động xây dựng thực hiện theo quy định tại khoản 7 Điều 22 Nghị định số 212/2026/NĐ-CP. Mẫu văn bản đề nghị cung cấp, khai thác thông tin và mẫu văn bản cung cấp thông tin về hoạt động xây dựng trên Hệ thống thông tin về hoạt động xây dựng theo quy định tại Phụ lục V ban hành kèm theo Thông tư này.

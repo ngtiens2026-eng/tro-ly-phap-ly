@@ -1,0 +1,40 @@
+MÃ: ND40_2026/D4
+VĂN BẢN: Quy định chi tiết một số điều của Luật Thủy lợi (thay NĐ 67/2018, NĐ 40/2023) — Nghị định 40/2026/NĐ-CP; ban hành 25/01/2026; hiệu lực từ 25/01/2026
+Điều 4. Phân loại công trình thủy lợi
+Loại công trình thủy lợi quy định tại khoản 2 Điều 16 Luật Thủy lợi được phân loại cụ thể như sau: |
+1. Đập, hồ chứa nước được phân loại theo quy định của Chính phủ về quản lý an toàn đập, hồ chứa nước.
+2. Trạm bơm tiêu, trạm bơm tưới tiêu kết hợp:
+   a) Trạm bơm lớn là trạm bơm có tổng lưu lượng từ 72.000 mŠ/h trở lên;
+   b) Trạm bơm vừa là trạm bơm có tổng lưu lượng từ 3.600 m°/h đến dưới 72.000 m”/h;
+   c) Trạm bơm nhỏ là trạm bơm có tổng lưu lượng dưới 3.600 mŠ/h.
+3. Trạm bơm tưới:
+   a) Trạm bơm lớn là trạm bơm có tổng lưu lượng từ 12.000 m°/h trở lên;
+   b) Trạm bơm vừa là trạm bơm có tổng lưu lượng từ 2.000 mŠ/h đến dưới 12.000 m°/h;
+   c) Trạm bơm nhỏ là trạm bơm có tổng lưu lượng dưới 2.000 m”/h.
+4. Cống:
+   a) Cống lớn là cống có tổng chiều rộng thông nước: Đối với vùng đồng bằng sông Cửu Long từ 20 m trở lên; Đối với vùng còn lại từ 10m trở lên.
+   b) Cống vừa là cống có tổng chiều rộng thông nước: Đối với vùng đồng bằng sông Cửu Long từ 3 m đến dưới 20 m; Đối với các vùng còn lại từ 1,5 m đến dưới 10m.
+   c) Cống nhỏ là cống có tổng chiều rộng thông nước: Đối với vùng đồng bằng sông Cửu Long dưới 3 m; Đối với các vùng còn lại dưới 1,5 m.
+   d) Đối với các cống qua đập phân loại theo loại công trình đập, hồ chứa.
+5. Hệ thống tiêu, thoát nước, tưới tiêu kết hợp
+   a) Kênh, mương, rạch, tuynel, xi phông, cầu máng lớn là công trình có các thông số: Đối với vùng đồng bằng sông Cửu Long có lưu lượng từ 50 m3/s trở lên hoặc có chiều rộng đáy kênh từ 20 m trở lên; Đối với các vùng khác có lưu lượng từ 20 m3/s trở lên hoặc có chiều rộng đáy kênh từ 10 m trở lên.
+   b) Kênh, mương, rạch, tuynel, xi phông, cầu máng vừa là công trình có thông số: Đối với vùng đồng bằng sông Cửu Long có lưu lượng từ 3 m3/s đến dưới 50 m3/s hoặc chiều rộng đáy kênh từ 5 m đến dưới 20 m; Đối với các vùng khác có lưu lượng từ 1,5 mw/s đến dưới 20 m3/s hoặc chiều rộng đáy kênh từ 3 m đến dưới 10m.
+   c) Kênh, mương, rạch, tuynel, xi phông, cầu máng nhỏ là công trình có các thông số: ì Đối với vùng đồng bằng sông Cửu Long có lưu lượng dưới 3 m3/s hoặc chiều rộng đáy kênh dưới 5 m; Đối với các vùng khác có lưu lượng dưới 1,5 mvŠ/s hoặc chiều rộng đáy kênh dưới 3 m.
+6. Hệ thống cấp, tưới nước
+   a) Kênh, mương, rạch, tuynel, xi phông, cầu máng lớn là công trình có các thông số: Đối với vùng đồng bằng sông Cửu Long có lưu lượng từ 20 mÈ/s trở lên hoặc có chiều rộng đáy kênh từ 10 m trở lên; Đối với các vùng khác có lưu lượng từ 10 m3/s trở lên hoặc có chiều rộng đáy kênh từ 5 m trở lên.
+   b) Kênh, mương, rạch, tuynel, xi phông, cầu máng vừa là công trình có thông số: Đối với vùng đồng bằng sông Cửu Long có lưu lượng từ 1 m3/s đến dưới 20 m3/s hoặc chiều rộng đáy kênh từ 1 m đến dưới 10 m; Đối với các vùng khác có lưu lượng từ 0,5 m3/s đến dưới 10 m3/s hoặc chiều rộng đáy kênh từ 0,5 m đến dưới 5 m.
+   c) Kênh, mương, rạch, tuynel, xi phông, cầu máng nhỏ là công trình có các thông số: | Đối với vùng đồng bằng sông Cửu Long có lưu lượng dưới 1 m3/s hoặc chiều rộng đáy kênh dưới 1 m; Đối với các vùng khác có lưu lượng dưới 0,5 m3/s hoặc chiều rộng đáy kênh dưới 0,5 m.
+7. Đường ống:
+   a) Đường ống lớn là đường ống dẫn lưu lượng từ 1,5 m3/s trở lên hoặc có đường kính trong từ 1.000 mm trở lên;
+   b) Đường ống vừa là đường ống dẫn lưu lượng từ 0,025 m3/s đến dưới 1,5 m3/s hoặc có đường kính trong từ 100 mm đến dưới 1.000 mm;
+   c) Đường ống nhỏ là đường ống dẫn lưu lượng dưới 0,025 m3/s hoặc có đường kính trong dưới 100 mm.
+8. Bờ bao thủy lợi:
+   a) Bờ bao lớn là bờ bao bảo vệ cho khu vực có diện tích từ 10.000 ha trở lên;
+   b) Bờ bao vừa là bờ bao bảo vệ cho khu vực có diện tích từ 500 ha đến dưới 10.000 ha;
+   c) Bờ bao nhỏ là bờ bao bảo vệ cho khu vực có diện tích dưới 500 ha.
+9. Hệ thống công trình thủy lợi:
+   a) Hệ thống công trình thủy lợi lớn là hệ thống có nhiệm vụ tưới, cấp nước cho diện tích đất nông nghiệp hoặc tiêu, thoát nước cho diện tích tự nhiên từ 20.000 ha trở lên;
+   b) Hệ thống công trình thủy lợi vừa là hệ thống có nhiệm vụ tưới, cấp nước cho diện tích đất nông nghiệp hoặc tiêu, thoát nước cho diện tích tự nhiên từ 2.000 ha đến dưới 20.000 ha;
+   c) Hệ thống công trình thủy lợi nhỏ là hệ thống có nhiệm vụ tưới, cấp nước cho diện tích đất nông nghiệp hoặc tiêu, thoát nước cho diện tích tự nhiên dưới 2.000 ha.
+LIÊN KẾT (đã ghi trong hệ thống):
+- Điều này: Điều 4 Nghị định 40/2026/NĐ-CP hướng dẫn khoản 2 Điều 16 Luật 08/2017/QH14 (từ 25/01/2026)

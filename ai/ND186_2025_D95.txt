@@ -1,0 +1,17 @@
+MÃ: ND186_2025/D95
+VĂN BẢN: Quy định chi tiết một số điều của Luật Quản lý, sử dụng tài sản công — Nghị định 186/2025/NĐ-CP; ban hành 01/07/2025; hiệu lực từ 01/07/2025
+Điều 95. Hóa đơn bán tài sản công
+1. Hóa đơn bán tài sản công sử dụng khi bán, chuyển nhượng các loại tài sản công sau đây:
+   a) Tài sản công tại cơ quan, tổ chức, đơn vị (bao gồm cả nhà ở thuộc tài sản công).
+   b) Tài sản kết cấu hạ tầng do Nhà nước đầu tư, quản lý (bao gồm cả trường hợp bán, chuyển nhượng quyền thu phí sử dụng tài sản kết cấu hạ tầng do Nhà nước đầu tư, quản lý, chuyển nhượng quyền khai thác tài sản kết cấu hạ tầng do Nhà nước đầu tư, quản lý).
+   c) Tài sản công được Nhà nước giao cho doanh nghiệp quản lý không tính thành phần vốn nhà nước tại doanh nghiệp.
+   d) Tài sản của dự án sử dụng vốn nhà nước.
+   đ) Tài sản được xác lập quyền sở hữu toàn dân.
+   e) Tài sản công bị thu hồi theo quyết định của cơ quan, người có thẩm quyền.
+   g) Vật tư, vật liệu thu hồi được từ việc bảo dưỡng, sửa chữa, xử lý tài sản công.
+2. Hóa đơn điện tử bán tài sản công:
+   a) Mẫu hóa đơn điện tử bán tài sản công thực hiện theo Mẫu số 07/TSC-HĐ ban hành kèm theo Nghị định này.
+   b) Cơ quan được giao nhiệm vụ tổ chức xử lý tài sản công xuất hóa đơn điện tử thông qua tổ chức cung cấp dịch vụ hóa đơn điện tử (đối với cơ quan là người nộp thuế giá trị gia tăng có mã số thuế) hoặc thông qua Cổng thông tin điện tử của Cục Thuế (đối với cơ quan không phải là người nộp thuế giá trị gia tăng có mã số thuế) theo quy định tại Nghị định của Chính phủ về hóa đơn, chứng từ cho người mua khi bán, chuyển nhượng các loại tài sản công quy định tại khoản 1 Điều này. Cơ quan được giao nhiệm vụ tổ chức xử lý tài sản công lập hóa đơn bán tài sản có mã của cơ quan thuế theo quy định áp dụng với tổ chức không kinh doanh nhưng có phát sinh giao dịch bán hàng hóa, cung cấp dịch vụ; không phải trả tiền dịch vụ sử dụng hóa đơn điện tử.
+   c) Cơ quan thuế cấp hóa đơn điện tử có mã của cơ quan thuế là hóa đơn điện tử bán, chuyển nhượng tài sản công theo từng lần phát sinh cho cơ quan được giao nhiệm vụ tổ chức xử lý tài sản công.
+   d) Việc lập, điều chỉnh, hủy bỏ, báo cáo tình hình quản lý, sử dụng hóa đơn điện tử bán tài sản công được thực hiện theo Nghị định của Chính phủ về hóa đơn, chứng từ.
+3. Tiền bán tài sản ghi trên hóa đơn bán tài sản công không bao gồm thuế giá trị gia tăng.

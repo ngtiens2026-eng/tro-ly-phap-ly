@@ -1,0 +1,26 @@
+MÃ: ND212/D4
+VĂN BẢN: Quản lý năng lực hoạt động xây dựng; hệ thống thông tin, cơ sở dữ liệu — Nghị định 212/2026/NĐ-CP; ban hành 17/06/2026; hiệu lực từ 01/07/2026
+Điều 4. Xây dựng Hệ thống thông tin, Cơ sở dữ liệu quốc gia về hoạt động xây dựng
+1. Hệ thống thông tin, Cơ sở dữ liệu quốc gia về hoạt động xây dựng được xây dựng tập trung, thống nhất trong phạm vi toàn quốc bảo đảm:
+   a) Hoạt động liên tục, ổn định, thông suốt, cung cấp thông tin đầy đủ, chính xác, kịp thời, phục vụ quản lý nhà nước;
+   b) Đáp ứng điều kiện thực hiện thủ tục trực tuyến toàn trình hoặc trực tuyến một phần theo quy định của pháp luật có liên quan để tự động thu thập, cập nhật dữ liệu theo lộ trình quy định tại khoản 2 Điều 50 Nghị định này.
+   c) Đáp ứng yêu cầu theo dõi, giám sát, kiểm tra, thanh tra về hoạt động đầu tư xây dựng theo yêu cầu quản lý ngành, lĩnh vực và phát triển kinh tế - xã hội;
+   d) Bảo đảm việc tạo lập, cập nhật, duy trì, khai thác, sử dụng, quản lý, chia sẻ, kết nối phù hợp theo quy định của pháp luật về dữ liệu, giao dịch điện tử, cơ sở dữ liệu quốc gia, kết nối và chia sẻ dữ liệu, an ninh mạng và các quy định pháp luật khác phục vụ hoạt động của cơ quan nhà nước, tổ chức, cá nhân.
+2. Bộ Xây dựng là cơ quan chủ quản Hệ thống thông tin về hoạt động xây dựng theo quy định của pháp luật.
+3. Hệ thống thông tin về hoạt động xây dựng được vận hành tại địa chỉ https://csdlhdxd.gov.vn, bao gồm các cấu phần sau:
+   a) Cơ sở dữ liệu quốc gia về hoạt động xây dựng và dữ liệu, thông tin khác về hoạt động xây dựng;
+   b) Hạ tầng kỹ thuật công nghệ thông tin phục vụ lưu trữ, xử lý, kết nối, chia sẻ dữ liệu;
+   c) Hệ thống phần mềm ứng dụng, dịch vụ phần mềm, nền tảng điện toán đám mây phục vụ quản lý, vận hành, khai thác thông tin về hoạt động xây dựng.
+4. Hệ thống thông tin, dữ liệu về định mức xây dựng, giá xây dựng, chỉ số giá xây dựng được xây dựng, khai thác, vận hành độc lập tại địa chỉ https://cemia.gov.vn bao gồm các thành phần dữ liệu sau:
+   a) Dữ liệu quy định tại điểm o khoản 7 Điều 3 Nghị định này được trích, chọn và đồng bộ vào Cơ sở dữ liệu quốc gia về hoạt động xây dựng theo quy định tại khoản 3 Điều 6 Nghị định này;
+   b) Dữ liệu, thông tin về định mức xây dựng, giá xây dựng, giá các yếu tố chi phí trực tiếp cấu thành giá công tác xây dựng, chỉ số giá xây dựng do tổ chức cung cấp không thuộc quy định tại điểm a khoản này.
+5. Hệ thống thông tin về hoạt động xây dựng làm cơ sở tạo lập các nền tảng ứng dụng sau đây:
+   a) Các nền tảng ứng dụng về báo cáo, chỉ đạo, điều hành của các cơ quan, tổ chức có liên quan trích xuất báo cáo theo yêu cầu đột xuất, hàng tháng, hàng quý, hàng năm để đáp ứng yêu cầu quản lý, điều hành, xây dựng cơ chế, chính sách, quy phạm pháp luật của các cấp có thẩm quyền và các yêu cầu khác có liên quan;
+   b) Các nền tảng, ứng dụng về quản lý, phân tích, khai thác dữ liệu và hỗ trợ các nghiệp vụ có liên quan;
+   c) Các nền tảng phân tích dữ liệu, trí tuệ nhân tạo, cảnh báo sớm, hỗ trợ ra quyết định và kiểm soát rủi ro phục vụ quản lý nhà nước trong lĩnh vực xây dựng trên cơ sở dữ liệu được chuẩn hóa, liên thông và cập nhật theo thời gian thực hoặc gần thời gian thực;
+   d) Ứng dụng công khai, chia sẻ dữ liệu mở theo quy định;
+   đ) Các nền tảng ứng dụng khác có liên quan để đáp ứng yêu cầu quản lý và phát triển kinh tế - xã hội trong lĩnh vực đầu tư xây dựng.
+6. Dữ liệu trong Cơ sở dữ liệu quốc gia về hoạt động xây dựng được tạo lập, cập nhật, xác thực đúng thẩm quyền, trình tự, thủ tục thì có giá trị khai thác, sử dụng theo quy định của pháp luật về dữ liệu, giao dịch điện tử, xây dựng và pháp luật có liên quan.
+7. Dữ liệu chủ trong Cơ sở dữ liệu quốc gia về hoạt động xây dựng là dữ liệu do cơ quan có thẩm quyền xác lập và cập nhật, điều chỉnh theo quy định tại Nghị định này.
+8. Trường hợp dữ liệu, thông tin trong Cơ sở dữ liệu quốc gia về hoạt động xây dựng hiển thị trên Hệ thống thông tin về hoạt động xây dựng chưa đầy đủ, chính xác so với kết quả giải quyết thủ tục theo quy định tại Điều 6 Nghị định này, cơ quan có thẩm quyền ban hành kết quả thủ tục có trách nhiệm rà soát, kiểm tra và cập nhật dữ liệu, thông tin vào Cơ sở dữ liệu quốc gia về hoạt động xây dựng bảo đảm phù hợp theo quy định của pháp luật có liên quan.
+9. Bộ trưởng Bộ Xây dựng quy định chi tiết khoản 7, khoản 8 Điều này về cơ quan nhà nước có thẩm quyền rà soát, kiểm tra và cập nhật dữ liệu, thông tin bảo đảm đầy đủ, chính xác vào hệ thống.

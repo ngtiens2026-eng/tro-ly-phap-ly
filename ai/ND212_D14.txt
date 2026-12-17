@@ -1,0 +1,5 @@
+MÃ: ND212/D14
+VĂN BẢN: Quản lý năng lực hoạt động xây dựng; hệ thống thông tin, cơ sở dữ liệu — Nghị định 212/2026/NĐ-CP; ban hành 17/06/2026; hiệu lực từ 01/07/2026
+Điều 14. Mã định danh dự án đầu tư xây dựng, công trình xây dựng
+1. Mỗi dự án đầu tư xây dựng, công trình xây dựng phải gắn với một mã định danh dự án đầu tư xây dựng, mã định danh công trình xây dựng được khởi tạo khi Bộ phận một cửa hoặc bộ phận tiếp nhận thủ tục và tổ chức, cá nhân đề nghị thực hiện thủ tục nhập dữ liệu chung, dữ liệu chi tiết về dự án đầu tư xây dựng, công trình xây dựng trên Hệ thống thông tin về hoạt động xây dựng theo mẫu đề nghị thực hiện thủ tục và mẫu kết quả thực hiện thủ tục tại các quy định pháp luật có liên quan.
+2. Mã định danh dự án đầu tư xây dựng, mã định danh công trình xây dựng là dãy các ký tự.

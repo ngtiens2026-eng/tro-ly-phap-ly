@@ -1,0 +1,9 @@
+MÃ: TT79/D7
+VĂN BẢN: Hướng dẫn cung cấp, đăng tải thông tin và lựa chọn nhà thầu trên Hệ thống mạng đấu thầu quốc gia — Thông tư 79/2025/TT-BTC; ban hành 04/08/2025; hiệu lực từ 04/08/2025
+Điều 7. Quản lý tài khoản và sử dụng chứng thư số
+1. Tạo lập tài khoản nghiệp vụ: Tài khoản tham gia Hệ thống tạo, phân quyền cho Tài khoản nghiệp vụ tương ứng với các vai trò của Tổ chức tham gia Hệ thống được quy định tại khoản 8 Điều 3 của Thông tư này; khóa, mở khóa; thiết lập lại mật khẩu, hình thức xác thực, thiết bị xác thực đăng nhập cho Tài khoản nghiệp vụ.
+2. Sử dụng chứng thư số trên Hệ thống:
+   a) Tổ chức, cá nhân được cấp chứng thư số khi tham gia Hệ thống phải đăng ký sử dụng chứng thư số theo Hướng dẫn sử dụng. Chứng thư số sử dụng trên Hệ thống là chứng thư số được cấp cho tổ chức, cá nhân quy định tại khoản 8 Điều 3 của Thông tư này;
+   b) Chứng thư số được sử dụng để tạo chữ ký số và xác thực tổ chức, cá nhân;
+   c) Việc đăng ký sử dụng, thay đổi, hủy thông tin chứng thư số của Tổ chức, cá nhân tham gia Hệ thống thực hiện trên Hệ thống theo Hướng dẫn sử dụng;
+   d) Tổ chức, cá nhân tham gia Hệ thống có trách nhiệm đảm bảo tính chính xác của chứng thư số sử dụng trên Hệ thống.

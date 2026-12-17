@@ -1,0 +1,4 @@
+MÃ: TT79/D10
+VĂN BẢN: Hướng dẫn cung cấp, đăng tải thông tin và lựa chọn nhà thầu trên Hệ thống mạng đấu thầu quốc gia — Thông tư 79/2025/TT-BTC; ban hành 04/08/2025; hiệu lực từ 04/08/2025
+Điều 10. Kết nối Hệ thống với Hệ thống thông tin về quản lý ngân sách và kho bạc
+Việc gửi hồ sơ thanh quyết toán đến Kho bạc Nhà nước được thực hiện trên Hệ thống theo Hướng dẫn sử dụng thông qua việc kết nối với Hệ thống thông tin về quản lý ngân sách và kho bạc. Nhà thầu không phải cung cấp thông tin, tài liệu cho Kho bạc Nhà nước đối với các thông tin, tài liệu được lưu trữ trên Hệ thống, bao gồm cả văn bản điện tử quy định tại khoản 4 Điều 3 của Thông tư này.

@@ -1,0 +1,6 @@
+MÃ: TT134/D3
+VĂN BẢN: Thay TT 80/2025, sửa mẫu TT 79/2025 — Thông tư 134/2026/TT-BTC; ban hành 09/09/2026; hiệu lực từ 09/09/2026
+Điều 3. Quy định về định dạng của tệp tin (file) đính kèm và xử lý kỹ thuật trong trường hợp Hệ thống gặp sự cố ngoài khả năng kiểm soát
+1. Quy định về định dạng tệp tin (file) đính kèm; xử lý kỹ thuật trong trường hợp Hệ thống gặp sự cố ngoài khả năng kiểm soát thực hiện theo quy định tương ứng tại Điều 5 và Điều 6 của Thông tư số 79/2025/TT-BTC.
+2. Trường hợp hồ sơ yêu cầu đính kèm trên Hệ thống không đáp ứng quy định tại khoản 1 Điều này hoặc vì lý do khác dẫn đến không thể mở hoặc không đọc được thì chủ đầu tư phải đăng tải và phát hành lại toàn bộ hồ sơ yêu cầu.
+3. Trường hợp hồ sơ đề xuất không đáp ứng quy định tại khoản 1 Điều này hoặc vì lý do khác dẫn đến không thể mở hoặc không đọc được thì chủ đầu tư yêu cầu nhà thầu bổ sung, làm rõ.

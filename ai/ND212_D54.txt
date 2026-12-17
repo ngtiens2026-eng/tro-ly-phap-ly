@@ -1,0 +1,10 @@
+MÃ: ND212/D54
+VĂN BẢN: Quản lý năng lực hoạt động xây dựng; hệ thống thông tin, cơ sở dữ liệu — Nghị định 212/2026/NĐ-CP; ban hành 17/06/2026; hiệu lực từ 01/07/2026
+Điều 54. Trách nhiệm của các bộ, cơ quan ngang bộ, Ủy ban nhân dân cấp tỉnh, cấp xã
+1. Các bộ, cơ quan ngang bộ, Ủy ban nhân dân cấp tỉnh, cấp xã có trách nhiệm chỉ đạo các cơ quan, đơn vị trực thuộc thực hiện việc nhập, cập nhật dữ liệu thuộc thẩm quyền vào Hệ thống thông tin về hoạt động xây dựng theo quy định của Nghị định này; xây dựng quy chế nhập, cập nhật dữ liệu bảo đảm phù hợp quy định tại Nghị định này và hướng dẫn của Bộ Xây dựng.
+2. Các bộ, cơ quan ngang bộ, Ủy ban nhân dân cấp tỉnh, cấp xã có trách nhiệm chia sẻ, kết nối cơ sở dữ liệu quốc gia, cơ sở dữ liệu chuyên ngành, hệ thống thông tin đang quản lý với Hệ thống thông tin về hoạt động xây dựng theo quy định của pháp luật về tiếp cận thông tin, giao dịch điện tử, dữ liệu và các quy định của Chính phủ về quản lý, kết nối và chia sẻ dữ liệu số của cơ quan nhà nước, phù hợp với các quy định về bảo mật và an toàn thông tin, bảo đảm quốc phòng, an ninh.
+3. Đối với dữ liệu từ hồ sơ quản lý của cơ quan nhà nước chưa được số hóa, chuẩn hóa, cập nhật trên hệ thống thì Bộ quản lý công trình xây dựng chuyên ngành có trách nhiệm quy định lộ trình cập nhật bảo đảm phục vụ cho công tác quản lý.
+4. Thủ trưởng các cơ quan, đơn vị ban hành các thủ tục theo quy định tại khoản 7 Điều 3 Nghị định này chịu trách nhiệm:
+   a) Bảo đảm độ chính xác, tính pháp lý và tiến độ nhập, cập nhật dữ liệu;
+   b) Ban hành quy định nội bộ về quyền hạn và trách nhiệm của tổ chức, cá nhân được giao quản lý, sử dụng tài khoản để nhập, cập nhật dữ liệu vào Hệ thống thông tin về hoạt động xây dựng bảo đảm thi hành hiệu lực, hiệu quả phù hợp với quy định của Nghị định này, các quy định pháp luật khác có quy định về thủ tục và quy định của Bộ trưởng Bộ Xây dựng;
+   c) Căn cứ báo cáo số liệu trên hệ thống thông tin về hoạt động xây dựng để xem xét, đánh giá, xử lý tổ chức, cá nhân theo quy định của pháp luật hiện hành.

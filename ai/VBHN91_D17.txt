@@ -1,0 +1,20 @@
+MÃ: VBHN91/D17
+VĂN BẢN: Nghị định 217/2026/NĐ-CP (hợp nhất NĐ 347/2026) — Văn bản hợp nhất 91/VBHN-BXD; ban hành 25/09/2026; hiệu lực từ ; là văn bản hợp nhất của Nghị định 217/2026/NĐ-CP
+Điều 17. Nhiệm vụ thiết kế xây dựng
+1. Chủ đầu tư hoặc cơ quan chuẩn bị dự án lập hoặc thuê tổ chức, cá nhân có kinh nghiệm về thiết kế xây dựng để lập nhiệm vụ thiết kế xây dựng.
+2. Nhiệm vụ thiết kế xây dựng phải phù hợp với chủ trương đầu tư (nếu có) và là căn cứ để lập dự án đầu tư xây dựng, lập thiết kế xây dựng. Chủ đầu tư được thuê tổ chức tư vấn, chuyên gia để góp ý hoặc thẩm tra nhiệm vụ thiết kế.
+3. Nội dung chính của nhiệm vụ thiết kế xây dựng bao gồm:
+   a) Căn cứ để lập nhiệm vụ thiết kế xây dựng;
+   b) Mục tiêu xây dựng công trình;
+   c) Địa điểm xây dựng công trình;
+   d) Các yêu cầu về quy hoạch sử dụng làm căn cứ lập dự án, cảnh quan và kiến trúc của công trình (nếu có) đối với thiết kế xây dựng tại Báo cáo nghiên cứu khả thi hoặc Báo cáo kinh tế - kỹ thuật;
+   đ) Các yêu cầu về quy mô và thời hạn sử dụng công trình, công năng sử dụng, tiêu chuẩn, công nghệ (nếu có) và các yêu cầu kỹ thuật khác đối với công trình;
+   e) Các yêu cầu đối với chỉ dẫn kỹ thuật;
+   g) Các yêu cầu về mức độ, nhu cầu thông tin trong mô hình BIM của dự án.
+4. Nội dung chính của nhiệm vụ thiết kế FEED bao gồm:
+   a) Các nội dung quy định tại a, b, c, d, đ và g khoản 3 Điều này;
+   b) Các yêu cầu về kỹ thuật đối với phương án công nghệ, thiết bị công nghệ và các yêu cầu kỹ thuật khác;
+   c) Yêu cầu về chi phí, định hướng biện pháp, kế hoạch thi công tổng thể và quản lý rủi ro của dự án;
+   d) Yêu cầu, chỉ dẫn về lập thiết kế xây dựng triển khai sau thiết kế FEED và các chỉ dẫn về thi công, giám sát và nghiệm thu (sau đây gọi chung là chỉ dẫn kỹ thuật thiết kế FEED).
+5. Nhiệm vụ thiết kế xây dựng được sửa đổi, bổ sung nhằm đáp ứng điều kiện thực tế để đảm bảo hiệu quả và yêu cầu sử dụng dự án đầu tư xây dựng công trình.
+6. Chủ đầu tư hoặc cơ quan được giao nhiệm vụ chuẩn bị dự án chấp thuận bằng văn bản hoặc phê duyệt trực tiếp tại nhiệm vụ thiết kế.

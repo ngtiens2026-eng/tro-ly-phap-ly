@@ -2159,3 +2159,319 @@ if (document.readyState === "loading") {
         }
       });
     })();
+
+    /* === HỎI ĐÁP AI (17/12/2026) — trang tự chọn điều liên quan, chỉ gửi MÃ lên máy chủ; máy chủ tự tải nguyên văn === */
+    (() => {
+      const AI_URL = (localStorage.getItem("tlpl_ai_url") || "https://tro-ly-phap-ly.chanhkien.workers.dev").replace(/\/+$/, "");
+      const KEY = "tlpl_ai_chat";
+      const fab = document.getElementById("ai-fab"), panel = document.getElementById("ai-panel");
+      const log = document.getElementById("ai-log"), form = document.getElementById("ai-form");
+      const input = document.getElementById("ai-q"), send = document.getElementById("ai-send");
+      if (!fab || !panel || !DU_LIEU) return;
+      let hist = [];
+      try { hist = JSON.parse(localStorage.getItem(KEY) || "[]"); if (!Array.isArray(hist)) hist = []; } catch (e) { hist = []; }
+      let busy = false;
+      const GOI_Y = [
+        ["Đấu thầu", "Gói thầu xây lắp thuộc dự án có giá bao nhiêu thì được áp dụng chỉ định thầu?"],
+        ["Xây dựng", "Công trình chỉ cần lập báo cáo kinh tế - kỹ thuật đầu tư xây dựng trong trường hợp nào?"],
+        ["Hợp đồng", "Mức tạm ứng hợp đồng thi công xây dựng tối thiểu và tối đa là bao nhiêu?"],
+        ["Quyết toán", "Thời hạn lập hồ sơ quyết toán dự án hoàn thành là bao lâu?"],
+        ["Chất lượng", "Nhật ký thi công xây dựng công trình phải ghi những nội dung gì?"],
+        ["Thủy lợi", "Phạm vi bảo vệ cống thủy lợi được quy định như thế nào?"]
+      ];
+
+      /* ---------- chọn điều liên quan (BM25 trên từ đơn + thưởng cụm 2 từ) ---------- */
+      /* so khớp CÓ DẤU (cống ≠ công, bảo ≠ bao); câu gõ không dấu thì dùng bộ chỉ mục không dấu */
+      const STOP_DAU = new Set("và của là có cho các những được trong khi thì này đó để theo tại với về từ đến một hai ba bốn năm cũng nếu hoặc không đã sẽ đang bị bởi như ra vào lên xuống lại còn chỉ mới nào gì sao tôi anh chị em bạn ơi à hả nhé vậy ai hay phải cần muốn hỏi xin cảm ơn thế".split(" "));
+      const STOP_KD = new Set([...STOP_DAU].map(w => fold(w)));
+      const BO_CUM = /quy định (như )?thế nào|như thế nào|thế nào|bao nhiêu|là gì|ra sao|được không|có được|quy dinh (nhu )?the nao|nhu the nao|the nao|bao nhieu|la gi|ra sao|duoc khong/g;
+      const coDau = s => /[à-ỹđ]/i.test(String(s).normalize("NFC"));
+      const tachDau = s => String(s || "").toLowerCase().normalize("NFC").replace(/[^\p{L}\p{N}]+/gu, " ").split(" ").filter(x => x && !STOP_DAU.has(x));
+      const tachKd = s => fold(s).replace(/[^a-z0-9]+/g, " ").split(" ").filter(x => x && !STOP_KD.has(x));
+      const IXS = {};
+      let IX = null, toks = tachDau;
+      function buildIx(tk) {
+        const goc = new Map();                 // văn bản gốc -> văn bản hợp nhất
+        for (const d of documents) if (d.hop_nhat_cua) goc.set(d.hop_nhat_cua, d.id);
+        const arts = [], inv = new Map(), byCode = new Map();
+        for (const [code, u] of units) {
+          if ((u.cap !== "dieu" && u.cap !== "phu_luc") || code.split("/").length !== 2) continue;
+          const doc = docs.get(u.id_vb);
+          if (!doc) continue;
+          const parts = [u.tieu_de, u.tieu_de, u.tieu_de, u.noi_dung];
+          const walk = c => { const x = units.get(c); if (!x) return; parts.push(x.noi_dung || x.tieu_de || ""); (x.con || []).forEach(walk); };
+          (u.con || []).forEach(walk);
+          const t = tk(parts.join(" "));
+          const tf = new Map();
+          for (const w of t) if (w.length > 1 || /\d/.test(w)) tf.set(w, (tf.get(w) || 0) + 1);
+          const i = arts.length;
+          arts.push({ code, doc, len: t.length || 1, text: " " + t.join(" ") + " ", tde: " " + tk(u.tieu_de).join(" ") + " ", goc: goc.has(doc.id), pl: u.cap === "phu_luc" });
+          byCode.set(code, i);
+          for (const [w, n] of tf) { let p = inv.get(w); if (!p) inv.set(w, p = []); p.push(i, n); }
+        }
+        const avg = arts.reduce((a, x) => a + x.len, 0) / Math.max(1, arts.length);
+        const den = new Map();                 // điều đích -> cạnh đến (bỏ dẫn chiếu)
+        for (const e of edges) {
+          if (e.loai === "dan_chieu" || String(e.nguon_ma).startsWith("NGOAI:")) continue;
+          const k = String(e.dich_ma).split("/").slice(0, 2).join("/");
+          if (!den.has(k)) den.set(k, []);
+          den.get(k).push(e);
+        }
+        const faq = questions.map(q => ({ id: q.id, set: new Set(tk(q.cau_hoi)) }));
+        return { arts, inv, avg, N: arts.length, goc, den, byCode, faq };
+      }
+      const idf = w => { const p = IX.inv.get(w); const df = p ? p.length / 2 : 0; return Math.log(1 + (IX.N - df + .5) / (df + .5)); };
+
+      function chon(q) {
+        const dau = coDau(q);
+        toks = dau ? tachDau : tachKd;
+        IX = IXS[dau ? "d" : "k"] || (IXS[dau ? "d" : "k"] = buildIx(toks));
+        const qf = fold(q);
+        q = String(q).toLowerCase().normalize("NFC").replace(BO_CUM, " ");
+        const cu = /chuyen tiep|het hieu luc|truoc day|van ban cu|nam 20(1\d|2[0-4])/.test(qf);
+        /* văn bản được nhắc: số hiệu "214/2025", "nghị định 214", "luật 90/2025" ; tên văn bản */
+        const nhac = new Set();
+        const nums = new Set();
+        for (const m of qf.matchAll(/(\d{1,4})\s*\/\s*(\d{4})/g)) nums.add(m[1] + "/" + m[2]);
+        for (const m of qf.matchAll(/(?:nghi dinh|nd|thong tu|tt|luat|quyet dinh|qd|vbhn|van ban hop nhat)\s*(?:so\s*)?(\d{1,4})(?!\s*\/\s*\d{4})\b/g)) nums.add(m[1]);
+        for (const d of documents) {
+          const sh = fold(d.so_hieu || "");
+          for (const n of nums) if (n.includes("/") ? sh.startsWith(n) : sh.split("/")[0] === n) nhac.add(d.id);
+          const ten = fold(d.ten || "");
+          if (ten.length >= 12 && qf.includes(ten)) nhac.add(d.id);
+        }
+        for (const id of [...nhac]) if (IX.goc.has(id)) nhac.add(IX.goc.get(id));
+        const qt = toks(q), qset = [...new Set(qt.filter(w => w.length > 1 || /\d/.test(w)))];
+        const sc = new Map();
+        for (const w of qset) {
+          const p = IX.inv.get(w); if (!p) continue;
+          const f = idf(w);
+          for (let j = 0; j < p.length; j += 2) {
+            const a = IX.arts[p[j]], tf = p[j + 1];
+            const v = f * tf * 2.2 / (tf + 1.2 * (.25 + .75 * a.len / IX.avg));
+            sc.set(p[j], (sc.get(p[j]) || 0) + v);
+          }
+        }
+        const pairs = [];
+        for (let i = 0; i + 1 < qt.length; i++) pairs.push([" " + qt[i] + " " + qt[i + 1] + " ", idf(qt[i]) + idf(qt[i + 1])]);
+        let ds = [...sc].map(([i, v]) => [i, v]).filter(([i]) => { const a = IX.arts[i]; return !a.goc && (cu || !expired(a.doc)); });
+        ds = ds.map(([i, v]) => [i, nhac.has(IX.arts[i].doc.id) ? v * 2.4 : v]);
+        ds.sort((x, y) => y[1] - x[1]);
+        ds = ds.slice(0, 150).map(([i, v]) => {
+          const a = IX.arts[i];
+          let s = v;
+          for (const [ph, w] of pairs) { if (a.text.includes(ph)) s += w * .9; if (a.tde.includes(ph)) s += w * .8; }
+          if (a.pl) s *= .55;
+          if (a.doc.vai === "sua_doi") s *= .8;
+          return [i, s];
+        }).sort((x, y) => y[1] - x[1]);
+        const out = [], dem = new Map();
+        /* "Điều N" + văn bản được nhắc -> lấy đúng điều đó trước */
+        const dn = /(?:^|\s)dieu\s*(\d+[a-z]?)\b/.exec(qf)?.[1];
+        if (dn) for (const id of nhac) {
+          const c = id + "/D" + dn;
+          const a = IX.arts[IX.byCode.get(c)];
+          if (a && !a.goc && (cu || !expired(a.doc)) && out.length < 4) out.push(c);
+        }
+        const top = ds.length ? ds[0][1] : 0;
+        for (const [i, s] of ds) {
+          if (out.length >= 9 || s < top * .33) break;
+          const a = IX.arts[i];
+          if ((dem.get(a.doc.id) || 0) >= 4 || out.includes(a.code)) continue;
+          dem.set(a.doc.id, (dem.get(a.doc.id) || 0) + 1);
+          out.push(a.code);
+        }
+        /* kéo theo điều sửa đổi / bổ sung / bãi bỏ / hướng dẫn điều đã chọn (đang có hiệu lực) */
+        const them = [];
+        const UU = { sua_doi: 0, bo_sung: 0, bai_bo: 0, thay_cum_tu: 1, thay_the_van_ban: 1, thay_phu_luc: 1, huong_dan: 2 };
+        for (const c of out.slice(0, 6)) {
+          const d = docs.get(c.split("/")[0]);
+          const ks = [c];
+          if (d?.hop_nhat_cua) ks.push(d.hop_nhat_cua + "/" + c.split("/")[1]);
+          for (const k of ks) for (const e of IX.den.get(k) || []) {
+            const n = String(e.nguon_ma).split("/").slice(0, 2).join("/");
+            const nd = docs.get(n.split("/")[0]);
+            if (!nd || !IX.byCode.has(n) || out.includes(n) || them.some(x => x[0] === n)) continue;
+            if (expired(nd) && !cu) continue;
+            them.push([n, UU[e.loai] ?? 3]);
+          }
+        }
+        them.sort((x, y) => x[1] - y[1]);
+        let soHd = 0, soThem = 0;
+        for (const [n, uu] of them) { if (out.length >= 14 || soThem >= 5) break; if (uu === 2 && ++soHd > 3) continue; out.push(n); soThem++; }
+        /* câu hỏi thường gặp đã kiểm gần giống */
+        const wq = qset.reduce((a, w) => a + idf(w), 0) || 1;
+        const hd = IX.faq.map(f => [f.id, qset.reduce((a, w) => a + (f.set.has(w) ? idf(w) : 0), 0) / wq])
+          .filter(x => x[1] >= .5).sort((x, y) => y[1] - x[1]).slice(0, 2).map(x => x[0]);
+        return { ma: out, hd };
+      }
+
+      /* ---------- hiển thị ---------- */
+      const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;" }[c]));
+      const LOAI = [["luat", "Luật"], ["nghi dinh", "Nghị định"], ["thong tu", "Thông tư"], ["van ban hop nhat", "Văn bản hợp nhất"], ["quyet dinh", "Quyết định"]];
+      function timVb(loai, so) {
+        const f = fold(so).replace(/[.,;:)]+$/, "");
+        const ds = documents.filter(d => { const sh = fold(d.so_hieu || ""); return sh === f || (f.length >= 3 && sh.startsWith(f)); });
+        const l = LOAI.find(x => x[0] === fold(loai))?.[1];
+        return ds.find(d => d.loai === l && !expired(d)) || ds.find(d => d.loai === l) || ds.find(d => !expired(d)) || ds[0];
+      }
+      function maDan(doc, dieu, khoan, diem) {
+        let id = doc.id;
+        const hn = documents.find(d => d.hop_nhat_cua === id && !expired(d));
+        const thu = base => [base + "/D" + dieu + (khoan ? "/K" + khoan + (diem ? "/" + diem : "") : ""), base + "/D" + dieu + (khoan ? "/K" + khoan : ""), base + "/D" + dieu];
+        for (const b of hn ? [hn.id, id] : [id]) for (const c of thu(b)) if (units.has(c)) return c;
+        return "";
+      }
+      /* "điểm a khoản 2 Điều 78 Nghị định 214/2025/NĐ-CP" -> liên kết tới đúng chỗ trong trang */
+      const RE_DAN = /((?:điểm\s+([a-zđ])\s+)?(?:khoản\s+(\d+[a-z]?)\s+)?Điều\s+(\d+[a-z]?)\s+(?:của\s+)?(Luật|Nghị định|Thông tư|Văn bản hợp nhất|Quyết định)(?:\s+[^\d\n,;.()]{1,45}?)?\s+(?:số\s+)?([0-9]+\/[0-9A-Za-zĐđ\/\-]+))/gu;
+      function inline(s) {
+        let h = esc(s);
+        h = h.replace(/\*\*(.+?)\*\*/g, "<b>$1</b>");
+        h = h.replace(/(https?:\/\/[^\s<)]+)/g, '<a href="$1" target="_blank" rel="noopener">$1</a>');
+        h = h.replace(RE_DAN, (all, _x, diem, khoan, dieu, loai, so) => {
+          const doc = timVb(loai, so);
+          const c = doc && maDan(doc, dieu, khoan, diem);
+          return c ? `<a class="ai-ref" href="#${c.split("/").map(encodeURIComponent).join("/")}" data-code="${esc(c)}">${all}</a>` : all;
+        });
+        return h;
+      }
+      function md(text) {
+        const out = [];
+        let ul = false;
+        for (const raw of String(text).split("\n")) {
+          const line = raw.trimEnd();
+          const li = /^\s*[-•*]\s+(.*)$/.exec(line);
+          if (li) { if (!ul) { out.push("<ul>"); ul = true; } out.push("<li>" + inline(li[1]) + "</li>"); continue; }
+          if (ul) { out.push("</ul>"); ul = false; }
+          if (line.trim()) out.push("<p>" + inline(line.replace(/^#+\s*/, "")) + "</p>");
+        }
+        if (ul) out.push("</ul>");
+        return out.join("");
+      }
+      function luu() { try { localStorage.setItem(KEY, JSON.stringify(hist.slice(-30))); } catch (e) {} }
+      function bubble(m) {
+        const box = el("div", null, "ai-msg " + (m.role === "user" ? "u" : "a"));
+        const b = el("div", null, "ai-b");
+        if (m.role === "user") b.textContent = m.content;
+        else b.innerHTML = m.content ? md(m.content) : '<span class="ai-wait ai-dots">Đang tra kho văn bản và soạn câu trả lời</span>';
+        box.append(b);
+        if (m.role !== "user") {
+          if (m.ma && m.ma.length) {
+            const det = el("details", null, "ai-src");
+            det.append(el("summary", `📚 ${m.ma.length} điều đã tra trong kho`));
+            for (const c of m.ma) { const a = routeLink(c); a.title = refName(c); det.append(a); }
+            box.append(det);
+          }
+          if (m.content && m.done) {
+            const tools = el("div", null, "ai-tools");
+            const cp = el("button", "📋 Chép"); cp.type = "button";
+            cp.onclick = async () => { try { await navigator.clipboard.writeText(m.content.replace(/\*\*/g, "")); cp.textContent = "✓ Đã chép"; } catch (e) { cp.textContent = "Không chép được"; } setTimeout(() => cp.textContent = "📋 Chép", 1600); };
+            tools.append(cp);
+            box.append(tools);
+          }
+        }
+        return box;
+      }
+      function ve() {
+        log.replaceChildren();
+        if (!hist.length) {
+          const hi = el("div", null, "ai-hello");
+          hi.innerHTML = "<h3>Anh/chị cần tra quy định gì?</h3>Trợ lý đọc nguyên văn các điều liên quan trong kho " + documents.length + " văn bản của trang (đã tính sửa đổi, hướng dẫn, hiệu lực) rồi trả lời kèm điều khoản. Bấm vào điều khoản được dẫn để mở đúng chỗ trong văn bản.<ul><li>Hỏi càng cụ thể càng đúng: loại công trình, nguồn vốn, giá trị gói thầu…</li><li>Hỏi tiếp được theo mạch câu trước.</li></ul>";
+          log.append(hi);
+          const sg = el("div", null, "ai-sugg");
+          sg.append(el("div", "Câu hỏi gợi ý", "ai-sg-t"));
+          for (const [nhom, q] of GOI_Y) { const b = el("button", null); b.type = "button"; b.innerHTML = `<b>${esc(nhom)}:</b> ${esc(q)}`; b.onclick = () => hoi(q); sg.append(b); }
+          log.append(sg);
+          return;
+        }
+        for (const m of hist) log.append(bubble(m));
+        log.scrollTop = log.scrollHeight;
+      }
+
+      /* ---------- mở / đóng + nút Trở lại ---------- */
+      function hien(push) {
+        panel.hidden = false; document.body.classList.add("ai-open"); fab.setAttribute("aria-expanded", "true");
+        if (push) history.pushState({ tlplAi: 1 }, "", location.href);
+        ve();
+        setTimeout(() => input.focus(), 60);
+      }
+      function an() { panel.hidden = true; document.body.classList.remove("ai-open"); fab.setAttribute("aria-expanded", "false"); }
+      fab.addEventListener("click", () => { if (panel.hidden) hien(!(history.state && history.state.tlplAi)); });
+      document.getElementById("ai-close").addEventListener("click", () => { if (history.state && history.state.tlplAi) history.back(); else an(); });
+      document.getElementById("ai-clear").addEventListener("click", () => { if (busy) return; if (hist.length && !confirm("Xóa toàn bộ cuộc hỏi đáp trên máy này?")) return; hist = []; luu(); ve(); });
+      addEventListener("popstate", ev => { const want = !!(ev.state && ev.state.tlplAi); if (want && panel.hidden) hien(false); else if (!want && !panel.hidden) an(); });
+      panel.addEventListener("keydown", ev => { if (ev.key === "Escape") document.getElementById("ai-close").click(); });
+      log.addEventListener("click", ev => {
+        const a = ev.target.closest("a[data-code]");
+        if (!a) return;
+        ev.preventDefault();
+        an();                                   /* giữ bước lịch sử của khung: bấm Trở lại là quay về cuộc hỏi đáp */
+        location.hash = a.getAttribute("href").slice(1);
+      });
+
+      /* ---------- hỏi ---------- */
+      input.addEventListener("input", () => { input.style.height = "auto"; input.style.height = Math.min(140, input.scrollHeight) + "px"; });
+      input.addEventListener("keydown", ev => { if (ev.key === "Enter" && !ev.shiftKey && !ev.isComposing) { ev.preventDefault(); form.requestSubmit(); } });
+      form.addEventListener("submit", ev => { ev.preventDefault(); const q = input.value.trim(); if (q) hoi(q); });
+
+      async function hoi(q) {
+        if (busy) return;
+        busy = true; send.disabled = true;
+        input.value = ""; input.style.height = "";
+        const truoc = hist.filter(m => m.role === "user").slice(-1)[0]?.content || "";
+        let sel = { ma: [], hd: [] };
+        const tiep = truoc && (q.length < 45 || /^(còn|vậy|thế|nếu|trường hợp|còn nếu|điều này|khoản này|văn bản này|ý trên|như trên|con|vay|neu)\b/i.test(q.trim()));
+        try { sel = chon(tiep ? q + " " + truoc : q); } catch (e) { console.warn("ai_chon", e); }
+        if (/(dieu|khoan|diem|van ban) nay/.test(fold(q)) && activeCode && owner(activeCode)) {
+          const c = activeCode.split("/").slice(0, 2).join("/");
+          if (units.has(c) && !sel.ma.includes(c)) sel.ma.unshift(c);
+          sel.ma = sel.ma.slice(0, 14);
+        }
+        const turns = hist.filter((m, i) => m.content && m.done !== false && !m.loi && !(m.role === "user" && hist[i + 1]?.loi)).slice(-6).map(m => ({ role: m.role, content: m.content }));
+        hist.push({ role: "user", content: q });
+        const m = { role: "assistant", content: "", ma: sel.ma, done: false };
+        hist.push(m);
+        ve();
+        const nut = log.lastElementChild;
+        const capNhat = () => { const n = bubble(m); cur.replaceWith(n); cur = n; return n; };
+        let cur = nut, hen = 0;
+        try {
+          const r = await fetch(AI_URL + "/api/ask", { method: "POST", headers: { "content-type": "application/json" },
+            body: JSON.stringify({ q, ma: sel.ma, hd: sel.hd, turns }) });
+          if (!r.ok) {
+            let j = {}; try { j = await r.json(); } catch (e) {}
+            m.loi = true;
+            m.content = j.error === "het_luot" ? (j.msg || "Đã hết lượt hỏi hôm nay.") : j.error === "chua_cai_khoa" ? "Máy chủ hỏi đáp chưa được cài khóa API. Báo người quản trị trang giúp."
+              : j.error === "ai_tam_nghi" ? "Dịch vụ AI đang tạm nghỉ (mã " + (j.status || r.status) + "). Anh/chị thử lại sau ít phút."
+              : "Máy chủ hỏi đáp báo lỗi (" + r.status + "). Anh/chị thử lại sau.";
+          } else {
+            const rd = r.body.getReader(), dec = new TextDecoder();
+            for (;;) {
+              const { done, value } = await rd.read();
+              if (done) break;
+              m.content += dec.decode(value, { stream: true });
+              if (!hen) hen = requestAnimationFrame(() => { hen = 0; const dinh = log.scrollHeight - log.scrollTop - log.clientHeight < 80; capNhat(); if (dinh) log.scrollTop = log.scrollHeight; });
+            }
+          }
+        } catch (e) {
+          m.loi = !m.content;
+          m.content = (m.content ? m.content + "\n\n" : "") + "Không kết nối được máy chủ hỏi đáp. Anh/chị kiểm tra mạng rồi hỏi lại.";
+        }
+        if (hen) cancelAnimationFrame(hen);
+        m.done = true;
+        if (!m.content.trim()) m.content = "Máy chủ không trả lời. Anh/chị hỏi lại giúp.";
+        luu();
+        ve();
+        busy = false; send.disabled = false;
+      }
+      window.__tlplAiChon = chon;   /* để kiểm thử */
+      /* nút chỉ hiện khi máy chủ sẵn sàng (đã cài khóa) — chưa dựng Worker thì trang vẫn như cũ */
+      (async () => {
+        try {
+          const ac = new AbortController(); setTimeout(() => ac.abort(), 8000);
+          const j = await (await fetch(AI_URL + "/api/ping", { signal: ac.signal })).json();
+          if (j && j.key) fab.hidden = false;
+        } catch (e) {}
+        if (history.state && history.state.tlplAi && !fab.hidden) hien(false);
+      })();
+    })();

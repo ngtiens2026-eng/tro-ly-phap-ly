@@ -1,0 +1,8 @@
+MÃ: ND212/D52
+VĂN BẢN: Quản lý năng lực hoạt động xây dựng; hệ thống thông tin, cơ sở dữ liệu — Nghị định 212/2026/NĐ-CP; ban hành 17/06/2026; hiệu lực từ 01/07/2026
+Điều 52. Trách nhiệm của Bộ Công an
+1. Phối hợp với Bộ Xây dựng để xác định danh mục dữ liệu chủ trong Cơ sở dữ liệu quốc gia về hoạt động xây dựng để đồng bộ về Trung tâm dữ liệu quốc gia.
+2. Phối hợp với Bộ Xây dựng bảo đảm an ninh, an toàn dữ liệu, phòng ngừa, phát hiện và xử lý các hành vi vi phạm pháp luật liên quan đến dữ liệu thuộc Cơ sở dữ liệu quốc gia về hoạt động xây dựng theo chức năng, nhiệm vụ được giao.
+3. Phối hợp với Bộ Xây dựng trong việc kết nối, chia sẻ dữ liệu giữa Cơ sở dữ liệu quốc gia về hoạt động xây dựng với Trung tâm dữ liệu quốc gia và các cơ sở dữ liệu quốc gia, cơ sở dữ liệu chuyên ngành khác theo quy định của pháp luật về dữ liệu.
+4. Phối hợp với Bộ Xây dựng bảo đảm kết nối, chia sẻ dữ liệu giữa Cơ sở dữ liệu quốc gia về hoạt động xây dựng với cổng Dịch vụ công quốc gia, phục vụ giải quyết thủ tục hành chính và cung cấp dịch vụ công trực tuyến theo quy định.
+5. Phối hợp với Bộ Xây dựng trong việc kết nối, chia sẻ dữ liệu hồ sơ thủ tục hành chính thuộc các lĩnh vực quy hoạch, hoạt động xây dựng trên cổng Dịch vụ công quốc gia với Hệ thống thông tin về hoạt động xây dựng nhằm phục vụ giải quyết thủ tục hành chính, cung cấp dịch vụ công và công tác quản lý nhà nước.

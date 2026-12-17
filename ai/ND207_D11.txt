@@ -1,0 +1,7 @@
+MÃ: ND207/D11
+VĂN BẢN: Quản lý chất lượng, thi công xây dựng và bảo trì công trình xây dựng — Nghị định 207/2026/NĐ-CP; ban hành 15/06/2026; hiệu lực từ 01/07/2026
+Điều 11. Ứng dụng công nghệ thông tin trong quản lý thi công xây dựng công trình
+1. Chủ đầu tư và các nhà thầu được quyền thỏa thuận thực hiện các nội dung sau:
+   a) Lựa chọn ứng dụng giải pháp công nghệ thông tin, mô hình thông tin công trình (BIM) để quản lý thi công xây dựng, quản lý chất lượng, nghiệm thu và bàn giao công trình xây dựng;
+   b) Lập hồ sơ, tài liệu thuộc danh mục hồ sơ hoàn thành công trình quy định tại Phụ lục VII Nghị định này theo quy định của pháp luật về giao dịch điện tử và chịu trách nhiệm về nội dung, tính chính xác, trung thực, tuân thủ các quy định về bảo mật và lưu trữ an toàn của các hồ sơ, tài liệu điện tử đối với phần việc do mình thực hiện.
+2. Khi có yêu cầu của cơ quan nhà nước có thẩm quyền, các hồ sơ dưới định dạng tập tin điện tử quy định tại khoản 1 Điều này phải được trích xuất, in thành bản giấy và được chủ đầu tư xác nhận.

@@ -1,0 +1,17 @@
+MÃ: ND212/D6
+VĂN BẢN: Quản lý năng lực hoạt động xây dựng; hệ thống thông tin, cơ sở dữ liệu — Nghị định 212/2026/NĐ-CP; ban hành 17/06/2026; hiệu lực từ 01/07/2026
+Điều 6. Nguyên tắc thu thập, cập nhật dữ liệu để tạo lập Cơ sở dữ liệu quốc gia về hoạt động xây dựng
+Cơ sở dữ liệu quốc gia về hoạt động xây dựng được thu thập, tạo lập, cập nhật theo các kết quả giải quyết thủ tục do cơ quan nhà nước có thẩm quyền, cơ quan chuyên môn về xây dựng thực hiện, ban hành, chuẩn hóa dữ liệu và các nguồn khác vào Hệ thống thông tin về hoạt động xây dựng. Cụ thể như sau:
+1. Cơ sở dữ liệu quy hoạch đô thị và nông thôn thực hiện tại bước thủ tục quy định tại các điểm a, b khoản 7 Điều 3 Nghị định này.
+2. Cơ sở dữ liệu dự án đầu tư xây dựng, công trình xây dựng thực hiện tại bước thủ tục quy định tại các điểm c, g, h, i, k và l khoản 7 Điều 3 Nghị định này (riêng dữ liệu thu thập qua thủ tục tại điểm i khoản 7 Điều 3 được liên thông, kết nối chia sẻ từ cơ sở dữ liệu, hệ thống thông tin khác có liên quan).
+3. Cơ sở dữ liệu định mức xây dựng, giá xây dựng, chỉ số giá xây dựng thực hiện tại bước thủ tục quy định tại điểm o khoản 7 Điều 3 Nghị định này được trích, chọn và đồng bộ hóa dữ liệu từ Hệ thống thông tin, dữ liệu về định mức xây dựng, giá xây dựng, chỉ số giá xây dựng đã được xây dựng, vận hành khai thác.
+4. Cơ sở dữ liệu tiêu chuẩn, quy chuẩn kỹ thuật thuộc phạm vi quản lý của Bộ Xây dựng được kết nối, chia sẻ và khai thác từ Cơ sở dữ liệu quốc gia về tiêu chuẩn, đo lường, chất lượng.
+5. Cơ sở dữ liệu năng lực hoạt động xây dựng của tổ chức, cá nhân tham gia hoạt động xây dựng thực hiện tại bước thủ tục quy định tại các điểm b, c, g, k và n khoản 7 Điều 3 Nghị định này.
+6. Dữ liệu, thông tin được trích, chọn và đồng bộ hóa dữ liệu liên quan từ các cơ sở dữ liệu quốc gia, cơ sở dữ liệu chuyên ngành khác, cơ sở dữ liệu dùng chung của bộ, ngành, địa phương.
+7. Đề xuất sửa đổi, bổ sung của cơ quan, tổ chức, cá nhân khi thay đổi hoặc phát hiện các thông tin trong Cơ sở dữ liệu quốc gia về hoạt động xây dựng chưa đầy đủ, chính xác.
+8. Số hóa, chuẩn hóa thông tin, dữ liệu từ hồ sơ quản lý của cơ quan nhà nước.
+9. Các nguồn thông tin, dữ liệu khác theo quy định của pháp luật về dữ liệu và pháp luật khác có liên quan.
+10. Việc thu thập dữ liệu qua các kết quả giải quyết thủ tục để tạo lập Cơ sở dữ liệu quốc gia về hoạt động xây dựng theo quy định tại Điều này thực hiện theo lộ trình tại khoản 2 Điều 50 Nghị định này, nguyên tắc như sau:
+   a) Việc thu thập, tạo lập dữ liệu trong Cơ sở dữ liệu quốc gia về hoạt động xây dựng tại Điều này phải được thực hiện toàn bộ qua các biểu mẫu điện tử tương tác tại các hệ thống thông tin có liên quan hoặc được tự động thu thập qua kết nối, chia sẻ với các cơ sở dữ liệu quốc gia khác, các cơ sở dữ liệu chuyên ngành và các hệ thống thông tin có liên quan;
+   b) Việc xây dựng các biểu mẫu điện tử tương tác, thực hiện trên cơ sở các biểu mẫu được ban hành theo quy định của pháp luật chuyên ngành có liên quan;
+   c) Việc kết nối, chia sẻ dữ liệu giữa Hệ thống thông tin về hoạt động xây dựng và các cơ sở dữ liệu quốc gia khác, các cơ sở dữ liệu chuyên ngành và các hệ thống thông tin có liên quan thực hiện theo quy định tại Điều 23 Nghị định này.

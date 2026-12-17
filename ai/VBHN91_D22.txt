@@ -1,0 +1,18 @@
+MÃ: VBHN91/D22
+VĂN BẢN: Nghị định 217/2026/NĐ-CP (hợp nhất NĐ 347/2026) — Văn bản hợp nhất 91/VBHN-BXD; ban hành 25/09/2026; hiệu lực từ ; là văn bản hợp nhất của Nghị định 217/2026/NĐ-CP
+Điều 22. Nội dung thiết kế kỹ thuật
+1. Thiết kế kỹ thuật phải thể hiện đầy đủ các giải pháp về kiến trúc, kết cấu, công nghệ (nếu có), nội thất (nếu có), hệ thống kỹ thuật trong và ngoài công trình kèm theo các thông số kỹ thuật, vật liệu sử dụng đáp ứng được quy chuẩn kỹ thuật, tiêu chuẩn áp dụng. Thiết kế kỹ thuật bao gồm thuyết minh thiết kế, các bản vẽ thiết kế, chỉ dẫn kỹ thuật.
+2. Nội dung về thuyết minh tính toán kết cấu công trình và nền (nếu có) được quy định như sau:
+   a) Danh mục quy chuẩn kỹ thuật, tiêu chuẩn áp dụng, loại, cấp công trình sử dụng trong việc tính toán;
+   b) Tải trọng và tác động, kết quả tính toán chi tiết, đầy đủ các cấu kiện chịu lực, bộ phận của công trình, đảm bảo về an toàn chịu lực, an toàn trong sử dụng và có bảng tính kèm theo;
+   c) Bảng tổng hợp kết quả tính toán thể hiện tiêu chí đánh giá an toàn kết cấu công trình gồm: ổn định (nếu có), chuyển vị, biến dạng giới hạn của nền móng; khả năng chịu lực, biến dạng, ổn định cục bộ (nếu có) của các cấu kiện chịu lực; một số tiêu chí khác trong trường hợp cần thiết và có đối chiếu, so sánh với các thông số tương ứng nêu tại quy chuẩn kỹ thuật, tiêu chuẩn áp dụng làm cơ sở để nhà thầu tư vấn thẩm tra xem xét, kiểm tính và kết luận về an toàn chịu lực, an toàn trong sử dụng.
+3. Bản vẽ thiết kế phải thể hiện đầy đủ các giải pháp, kích thước chi tiết, thông số kỹ thuật và vật liệu sử dụng phù hợp với quy chuẩn kỹ thuật và tiêu chuẩn áp dụng đảm bảo đủ điều kiện để lập thiết kế bản vẽ thi công, cụ thể: các bản vẽ về mặt bằng, mặt cắt, mặt đứng, chi tiết các cấu kiện, bộ phận của công trình hoặc bản vẽ theo yêu cầu chuyên ngành; mặt bằng kết cấu và chi tiết các cấu kiện tham gia chịu lực của công trình; mặt bằng và chi tiết sơ đồ hệ thống cơ điện, hệ thống kỹ thuật trong và ngoài công trình (nếu có); mặt bằng và bố trí nội thất công trình (nếu có); bản vẽ dây chuyền công nghệ và vị trí hệ thống thiết bị chính (nếu có) và các bản vẽ khác có liên quan.
+4. Thuyết minh và bản vẽ thiết kế phải thể hiện đầy đủ các thông tin, số liệu tương ứng theo quy định tại quy chuẩn kỹ thuật và quy định của pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ (nếu có).
+5. Chỉ dẫn kỹ thuật thực hiện theo quy định tại Điều 24 Nghị định này.
+6. Trường hợp người quyết định đầu tư lựa chọn thiết kế kỹ thuật là thiết kế xây dựng tại Báo cáo nghiên cứu khả thi, nội dung thiết kế kỹ thuật bao gồm các nội dung quy định tại khoản 1, 2, 3 và 5 Điều này và các nội dung sau:
+   a) Vị trí xây dựng, hướng tuyến công trình (đối với công trình theo tuyến), danh mục và quy mô, loại, cấp công trình;
+   b) Kết quả khảo sát xây dựng để lập thiết kế kỹ thuật;
+   c) Phương án công nghệ, kỹ thuật và thiết bị được lựa chọn (nếu có);
+   d) Phương án vật liệu chủ yếu được sử dụng, ước tính chi phí xây dựng cho từng công trình;
+   đ) Thuyết minh và bản vẽ thiết kế xây dựng phải thể hiện đầy đủ các thông tin, số liệu đáp ứng yêu cầu về phòng cháy và chữa cháy tương ứng trong Báo cáo nghiên cứu khả thi theo quy định của pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ (nếu có);
+   e) Các nội dung thiết kế cần thiết khác theo yêu cầu của dự án (nếu có).

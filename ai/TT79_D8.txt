@@ -1,0 +1,8 @@
+MÃ: TT79/D8
+VĂN BẢN: Hướng dẫn cung cấp, đăng tải thông tin và lựa chọn nhà thầu trên Hệ thống mạng đấu thầu quốc gia — Thông tư 79/2025/TT-BTC; ban hành 04/08/2025; hiệu lực từ 04/08/2025
+Điều 8. Gửi, nhận văn bản điện tử trên Hệ thống
+1. Văn bản điện tử quy định tại khoản 4 Điều 3 của Thông tư này có giá trị pháp lý, làm cơ sở đối chiếu, so sánh, xác thực thông tin phục vụ công tác đánh giá, thẩm định, thanh tra, kiểm tra, kiểm toán và giải ngân theo quy định của pháp luật.
+2. Thời điểm gửi, nhận văn bản điện tử được xác định căn cứ theo thời gian thực ghi lại trên Hệ thống. Văn bản điện tử đã gửi thành công được lưu trữ trên Hệ thống.
+3. Khi người sử dụng gửi văn bản điện tử trên Hệ thống, Hệ thống phải phản hồi cho người sử dụng về việc gửi thành công hoặc không thành công.
+4. Tổ chức tham gia Hệ thống đăng ký thành công trên Hệ thống được quyền truy xuất tình trạng văn bản điện tử của mình và các thông tin khác trên Hệ thống. Thông tin về lịch sử giao dịch được sử dụng để giải quyết tranh chấp (nếu có) về việc gửi, nhận văn bản điện tử trên Hệ thống.
+5. Tổ chức, cá nhân thực hiện việc thanh tra, kiểm tra, kiểm toán và giải ngân không được yêu cầu cung cấp văn bản giấy khi việc tra cứu, truy xuất văn bản điện tử tương ứng có thể thực hiện được trên Hệ thống, trừ trường hợp cần kiểm tra, xác nhận bằng văn bản gốc.

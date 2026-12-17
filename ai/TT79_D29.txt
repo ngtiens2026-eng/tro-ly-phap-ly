@@ -1,0 +1,8 @@
+MÃ: TT79/D29
+VĂN BẢN: Hướng dẫn cung cấp, đăng tải thông tin và lựa chọn nhà thầu trên Hệ thống mạng đấu thầu quốc gia — Thông tư 79/2025/TT-BTC; ban hành 04/08/2025; hiệu lực từ 04/08/2025
+Điều 29. Mở thầu đối với lựa chọn nhà thầu qua mạng
+1. Đối với gói thầu áp dụng phương thức một giai đoạn một túi hồ sơ: Chủ đầu tư phải tiến hành mở thầu và công khai biên bản mở thầu trên Hệ thống trong thời hạn 02 giờ kể từ thời điểm đóng thầu.
+2. Đối với gói thầu áp dụng phương thức một giai đoạn hai túi hồ sơ:
+   a) Chủ đầu tư phải tiến hành mở E-HSĐXKT và công khai biên bản mở E-HSĐXKT trên Hệ thống trong thời hạn 02 giờ kể từ thời điểm đóng thầu;
+   b) Sau khi có quyết định phê duyệt danh sách nhà thầu đáp ứng yêu cầu về kỹ thuật, chủ đầu tư đăng tải danh sách này trên Hệ thống và đính kèm bản chụp (scan) văn bản phê duyệt danh sách nhà thầu đáp ứng yêu cầu về kỹ thuật trên Hệ thống. Sau khi đăng tải thành công, Hệ thống gửi thông báo đến các nhà thầu tham dự gói thầu;
+   c) Sau khi đăng tải danh sách nhà thầu đáp ứng yêu cầu về kỹ thuật, chủ đầu tư mở E-HSĐXTC của các nhà thầu có tên trong danh sách nhà thầu đáp ứng yêu cầu về kỹ thuật và công khai biên bản mở E-HSĐXTC trên Hệ thống.

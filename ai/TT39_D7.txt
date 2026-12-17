@@ -1,0 +1,17 @@
+MÃ: TT39/D7
+VĂN BẢN: Hệ thống thông tin, cơ sở dữ liệu về hoạt động xây dựng — Thông tư 39/2026/TT-BXD; ban hành 26/06/2026; hiệu lực từ 01/07/2026
+Điều 7. Thu thập, tạo lập, cập nhật dữ liệu dự án đầu tư xây dựng, công trình xây dựng để tạo lập Cơ sở dữ liệu chuyên ngành về xây dựng
+1. Nội dung chi tiết các trường dữ liệu dự án đầu tư xây dựng, công trình xây dựng; trình tự, trách nhiệm của các tổ chức có liên quan khi thu thập, tạo lập, cập nhật dữ liệu vào Hệ thống thông tin về hoạt động xây dựng thực hiện theo quy định tại Phụ lục II ban hành kèm theo Thông tư này.
+2. Riêng trường dữ liệu về quy mô đầu tư xây dựng thực hiện theo quy định tại khoản 2 Điều 5 Thông tư này được thu thập theo các kết quả thủ tục do tổ chức, cá nhân không thuộc trường hợp quy định tại khoản 3 Điều 5 Thông tư này thực hiện, ban hành, cập nhật. Cụ thể gồm các thủ tục sau:
+   a) Thẩm định, thẩm định điều chỉnh Báo cáo nghiên cứu khả thi đầu tư xây dựng;
+   b) Phê duyệt, phê duyệt điều chỉnh Dự án đầu tư xây dựng, Báo cáo kinh tế - kỹ thuật đầu tư xây dựng;
+   c) Thẩm định, thẩm định điều chỉnh thiết kế xây dựng triển khai sau khi dự án được phê duyệt;
+   d) Phê duyệt, phê duyệt điều chỉnh thiết kế xây dựng triển khai sau khi dự án được phê duyệt;
+   đ) Báo cáo thông tin sự cố công trình xây dựng trong quá trình thi công và khai thác, vận hành;
+   e) Nghiệm thu hoàn thành hạng mục công trình, công trình xây dựng của chủ đầu tư.
+3. Việc nhập, cập nhật, xác thực dữ liệu năng lực hoạt động xây dựng vào Hệ thống thông tin về hoạt động xây dựng để tạo lập Cơ sở dữ liệu chuyên ngành về xây dựng được quy định như sau:
+   a) Cá nhân tham gia hoạt động xây dựng tại từng dự án đầu tư xây dựng, công trình xây dựng phải có trách nhiệm nhập, cập nhật dữ liệu về công việc thực hiện trên Hệ thống thông tin về hoạt động xây dựng;
+   b) Nhà thầu tham gia hoạt động xây dựng có trách nhiệm xác nhận về nhân sự và công việc do cá nhân hành nghề hoạt động xây dựng tự kê khai dữ liệu tại điểm a khoản này;
+   c) Chủ đầu tư có trách nhiệm xác nhận các nhà thầu tham gia hoạt động xây dựng cho từng dự án, công trình xây dựng thuộc thẩm quyền quản lý;
+   d) Bộ Xây dựng hướng dẫn chi tiết về trình tự, biểu mẫu và cách thức xác thực dữ liệu do tổ chức, cá nhân tự thực hiện theo quy định tại khoản này.
+4. Trường dữ liệu về quy mô đầu tư xây dựng của dự án đầu tư xây dựng, công trình xây dựng tại khoản 1 và khoản 2 Điều này thực hiện theo quy định tại khoản 4 Điều 5 Thông tư này.

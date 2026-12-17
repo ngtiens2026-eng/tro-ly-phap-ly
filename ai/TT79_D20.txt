@@ -1,0 +1,22 @@
+MÃ: TT79/D20
+VĂN BẢN: Hướng dẫn cung cấp, đăng tải thông tin và lựa chọn nhà thầu trên Hệ thống mạng đấu thầu quốc gia — Thông tư 79/2025/TT-BTC; ban hành 04/08/2025; hiệu lực từ 04/08/2025
+Điều 20. Kết quả lựa chọn nhà thầu
+1. Đối với đấu thầu qua mạng:
+   a) Chủ đầu tư phê duyệt và đăng tải kết quả lựa chọn nhà thầu trên Hệ thống;
+   b) Tài liệu đính kèm bao gồm: báo cáo đánh giá E-HSDT (đăng tải báo cáo đánh giá tổng hợp, không cần kèm theo các phiếu chấm của thành viên trong tổ chuyên gia).
+2. Đối với đấu thầu không qua mạng:
+   a) Chủ đầu tư đăng tải kết quả lựa chọn nhà thầu trên Hệ thống chậm nhất là 05 ngày làm việc kể từ ngày phê duyệt kết quả lựa chọn nhà thầu;
+   b) Tài liệu đính kèm bao gồm: Quyết định phê duyệt kết quả lựa chọn nhà thầu; Báo cáo đánh giá hồ sơ dự thầu (đăng tải báo cáo đánh giá tổng hợp, không kèm theo các phiếu chấm của thành viên trong tổ chuyên gia).
+3. Trường hợp giá gói thầu trong kế hoạch lựa chọn nhà thầu được phê duyệt điều chỉnh theo quy định tại điểm b khoản 8 Điều 140 của Nghị định số 214/2025/NĐ-CP thì chủ đầu tư phải đăng tải quyết định điều chỉnh giá gói thầu trên Hệ thống trước thời điểm hết hạn chào lại giá dự thầu.
+4. Đối với gói thầu mua sắm hàng hóa phải công khai chi tiết thông tin về các hạng mục hàng hóa trúng thầu bao gồm các nội dung sau:
+   a) Danh mục hàng hóa;
+   b) Ký mã hiệu;
+   c) Nhãn hiệu;
+   d) Năm sản xuất;
+   đ) Xuất xứ (quốc gia, vùng lãnh thổ);
+   e) Hãng sản xuất;
+   g) Cấu hình, tính năng kỹ thuật cơ bản;
+   h) Đơn vị tính;
+   i) Khối lượng;
+   k) Mã Chương, mã Nhóm (tương ứng với 4 số đầu tiên của bộ mã) trong Hệ thống hài hòa mô tả và mã hóa hàng hóa theo Hệ thống phân loại hàng hóa do Tổ chức Hải quan thế giới WCO phát hành (gọi chung là mã HS) (nếu có);
+   l) Đơn giá trúng thầu.

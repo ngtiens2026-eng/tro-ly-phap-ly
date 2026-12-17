@@ -1,0 +1,9 @@
+MÃ: ND212/D17
+VĂN BẢN: Quản lý năng lực hoạt động xây dựng; hệ thống thông tin, cơ sở dữ liệu — Nghị định 212/2026/NĐ-CP; ban hành 17/06/2026; hiệu lực từ 01/07/2026
+Điều 17. Dữ liệu chủ, mã định danh, quy trình cập nhật dữ liệu và trách nhiệm quản lý việc cập nhật dữ liệu
+1. Dữ liệu chủ của Cơ sở dữ liệu về định mức xây dựng, giá xây dựng, chỉ số giá xây dựng là dữ liệu định mức xây dựng, giá xây dựng, chỉ số giá xây dựng được xác lập trên cơ sở văn bản công bố, ban hành và được gắn mã định danh.
+2. Mã định danh của dữ liệu quy định tại khoản 1 Điều này được khởi tạo khi cập nhật dữ liệu vào Hệ thống thông tin, dữ liệu về định mức xây dựng, giá xây dựng, chỉ số giá xây dựng. Mã định danh của dữ liệu định mức xây dựng, giá xây dựng, chỉ số giá xây dựng là chuỗi các ký tự.
+3. Dữ liệu của Cơ sở dữ liệu định mức xây dựng, giá xây dựng, chỉ số giá xây dựng được cập nhật như sau:
+   a) Cơ quan có thẩm quyền ban hành, công bố dữ liệu định mức xây dựng, giá xây dựng, chỉ số giá xây dựng theo quy định tại pháp luật về quản lý chi phí đầu tư xây dựng có trách nhiệm tổ chức việc cập nhật dữ liệu đã ban hành, công bố vào Hệ thống thông tin, dữ liệu về định mức xây dựng, giá xây dựng, chỉ số giá xây dựng đã được xây dựng, đang được khai thác, vận hành;
+   b) Trong thời hạn 05 ngày làm việc kể từ ngày ban hành, công bố, cơ quan có thẩm quyền nêu tại điểm a khoản này có trách nhiệm rà soát, chuẩn hóa, nhập, cập nhật dữ liệu đã ban hành, công bố theo quy định vào Hệ thống tại điểm a khoản này. Riêng đối với việc rà soát, chuẩn hóa, nhập dữ liệu về định mức kinh tế - kỹ thuật tại điểm a khoản 2 Điều 16 Nghị định này được thực hiện trong thời hạn 10 ngày làm việc.
+4. Bộ trưởng Bộ Xây dựng quy định chi tiết về quy trình và biểu mẫu để cập nhật dữ liệu; trách nhiệm quản lý việc cập nhật dữ liệu vào Cơ sở dữ liệu về định mức xây dựng, giá xây dựng, chỉ số giá xây dựng.

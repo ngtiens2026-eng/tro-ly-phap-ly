@@ -1,0 +1,5 @@
+MÃ: ND212/D51
+VĂN BẢN: Quản lý năng lực hoạt động xây dựng; hệ thống thông tin, cơ sở dữ liệu — Nghị định 212/2026/NĐ-CP; ban hành 17/06/2026; hiệu lực từ 01/07/2026
+Điều 51. Trách nhiệm của Bộ Khoa học và Công nghệ
+1. Phối hợp với Bộ Xây dựng kết nối Hệ thống thông tin về hoạt động xây dựng với Nền tảng tích hợp, chia sẻ dữ liệu quốc gia để cung cấp các dịch vụ dữ liệu cho các hệ thống thông tin trong cơ quan nhà nước.
+2. Phối hợp với Bộ Xây dựng để kết nối, chia sẻ và khai thác dữ liệu, thông tin từ Cơ sở dữ liệu quốc gia về tiêu chuẩn, đo lường, chất lượng với Hệ thống thông tin về hoạt động xây dựng.

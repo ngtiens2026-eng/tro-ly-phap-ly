@@ -1,0 +1,9 @@
+MÃ: TT39/D13
+VĂN BẢN: Hệ thống thông tin, cơ sở dữ liệu về hoạt động xây dựng — Thông tư 39/2026/TT-BXD; ban hành 26/06/2026; hiệu lực từ 01/07/2026
+Điều 13. Quy trình, biểu mẫu cung cấp thông tin, dữ liệu định mức xây dựng, giá xây dựng, chỉ số giá xây dựng
+1. Tổ chức cung cấp thông tin nêu tại khoản 2 Điều 7 Nghị định số 212/2026/NĐ-CP sử dụng tài khoản được cấp để cung cấp thông tin lên Hệ thống thông tin, dữ liệu về định mức xây dựng, giá xây dựng, chỉ số giá xây dựng. Việc cung cấp thông tin được thực hiện bằng hình thức tải lên hệ thống tệp tin theo các biểu mẫu quy định tại khoản 3 Điều 10 Thông tư này và bản chụp văn bản đề nghị đăng thông tin, dữ liệu của tổ chức hoặc văn bản điện tử được ký số hợp lệ. Mẫu văn bản đề nghị đăng thông tin, dữ liệu thực hiện theo Mẫu số 01 tại Phụ lục IV ban hành kèm theo Thông tư này.
+2. Cơ quan được giao quản lý, vận hành Hệ thống thông tin, dữ liệu về định mức xây dựng, giá xây dựng, chỉ số giá xây dựng kiểm tra, đối chiếu sự đầy đủ, chính xác giữa thông tin cung cấp lên Hệ thống với thông tin tại bản chụp văn bản xác nhận hoặc văn bản điện tử được ký số hợp lệ kèm theo để duyệt đăng tải thông tin.
+   a) Trường hợp thông tin cung cấp lên Hệ thống không trùng khớp với thông tin tại bản chụp văn bản xác nhận hoặc văn bản điện tử được ký số hợp lệ, cơ quan được giao quản lý, vận hành Hệ thống nêu rõ lý do và thông báo cho chủ tài khoản để rà soát, cập nhật lại thông tin;
+   b) Trường hợp thông tin cung cấp lên Hệ thống trùng khớp với thông tin tại bản chụp văn bản xác nhận hoặc văn bản điện tử được ký số hợp lệ, cơ quan được giao quản lý, vận hành hệ thống duyệt đăng tải thông tin;
+3. Biểu mẫu để cung cấp thông tin, dữ liệu về định mức xây dựng, giá xây dựng, chỉ số giá xây dựng theo biểu mẫu quy định tại khoản 3 Điều 10 Thông tư này.
+4. Đăng ký, đăng ký thay đổi thông tin tài khoản nêu tại khoản 1 Điều này; trách nhiệm của tổ chức được cấp tài khoản thực hiện theo quy định tại Điều 11 Thông tư này.

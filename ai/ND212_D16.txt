@@ -1,0 +1,22 @@
+MÃ: ND212/D16
+VĂN BẢN: Quản lý năng lực hoạt động xây dựng; hệ thống thông tin, cơ sở dữ liệu — Nghị định 212/2026/NĐ-CP; ban hành 17/06/2026; hiệu lực từ 01/07/2026
+Điều 16. Cơ sở dữ liệu về định mức xây dựng, giá xây dựng, chỉ số giá xây dựng
+1. Cơ sở dữ liệu định mức xây dựng, giá xây dựng, chỉ số giá xây dựng bao gồm dữ liệu định mức xây dựng, dữ liệu giá xây dựng, dữ liệu giá các yếu tố chi phí trực tiếp cấu thành giá công tác xây dựng và dữ liệu chỉ số giá xây dựng.
+2. Dữ liệu định mức xây dựng gồm:
+   a) Dữ liệu về định mức kinh tế - kỹ thuật (gồm định mức cơ sở và định mức dự toán);
+   b) Dữ liệu về định mức chi phí.
+3. Dữ liệu giá xây dựng gồm:
+   a) Dữ liệu về giá công tác xây dựng;
+   b) Dữ liệu về giá nhóm công tác xây dựng;
+   c) Dữ liệu về giá bộ phận, đơn vị kết cấu công trình;
+   d) Dữ liệu về suất chi phí, suất vốn đầu tư xây dựng.
+4. Dữ liệu giá các yếu tố chi phí trực tiếp cấu thành giá công tác xây dựng gồm:
+   a) Dữ liệu về giá vật liệu;
+   b) Dữ liệu về giá nhân công;
+   c) Dữ liệu về giá ca máy và thiết bị thi công;
+   d) Dữ liệu về giá thuê máy.
+5. Dữ liệu chỉ số giá xây dựng gồm:
+   a) Dữ liệu về chỉ số giá xây dựng theo loại công trình;
+   b) Dữ liệu về chỉ số giá xây dựng theo cơ cấu chi phí của công trình (gồm: chỉ số giá phần xây dựng, chỉ số giá phần thiết bị, chỉ số giá phần chi phí khác);
+   c) Dữ liệu về chỉ số giá xây dựng theo yếu tố chi phí của công trình (gồm: chỉ số giá vật liệu xây dựng, chỉ số giá nhân công xây dựng, chỉ số giá máy và thiết bị thi công xây dựng);
+   d) Dữ liệu về chỉ số giá của một số vật liệu chủ yếu.

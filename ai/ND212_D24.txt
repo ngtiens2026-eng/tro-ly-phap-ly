@@ -1,0 +1,4 @@
+MÃ: ND212/D24
+VĂN BẢN: Quản lý năng lực hoạt động xây dựng; hệ thống thông tin, cơ sở dữ liệu — Nghị định 212/2026/NĐ-CP; ban hành 17/06/2026; hiệu lực từ 01/07/2026
+Điều 24. Việc kết nối, chia sẻ dữ liệu với Cơ sở dữ liệu quốc gia về đất đai
+Việc kết nối Hệ thống thông tin về hoạt động xây dựng với Cơ sở dữ liệu quốc gia về đất đai để chia sẻ dữ liệu đất đai phục vụ quản lý hoạt động đầu tư xây dựng thực hiện theo quy định của pháp luật về dữ liệu, giao dịch điện tử và pháp luật khác có liên quan.

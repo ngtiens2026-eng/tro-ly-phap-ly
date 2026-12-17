@@ -1,0 +1,5 @@
+MÃ: TT39/D8
+VĂN BẢN: Hệ thống thông tin, cơ sở dữ liệu về hoạt động xây dựng — Thông tư 39/2026/TT-BXD; ban hành 26/06/2026; hiệu lực từ 01/07/2026
+Điều 8. Cập nhật, chuẩn hóa dữ liệu, thông tin của Cơ sở dữ liệu chuyên ngành về xây dựng
+1. Khi dữ liệu, thông tin của Cơ sở dữ liệu chuyên ngành về xây dựng hiển thị trên Hệ thống thông tin về hoạt động xây dựng có sai khác so với nội dung kết quả giải quyết thủ tục có liên quan, tổ chức có thẩm quyền ban hành kết quả thủ tục được cập nhật điều chỉnh dữ liệu, thông tin thông qua tài khoản định danh điện tử trên Hệ thống này bảo đảm tuân thủ quy định của pháp luật về dữ liệu, giao dịch điện tử, an ninh mạng, pháp luật khác có liên quan.
+2. Việc cập nhật, điều chỉnh dữ liệu, thông tin của Cơ sở dữ liệu chuyên ngành về xây dựng trong Hệ thống thông tin về hoạt động xây dựng thực hiện theo quy định tại khoản 3 Điều 3 Thông tư này.

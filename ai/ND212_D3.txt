@@ -1,0 +1,28 @@
+MÃ: ND212/D3
+VĂN BẢN: Quản lý năng lực hoạt động xây dựng; hệ thống thông tin, cơ sở dữ liệu — Nghị định 212/2026/NĐ-CP; ban hành 17/06/2026; hiệu lực từ 01/07/2026
+Điều 3. Giải thích từ ngữ
+Trong Nghị định này, các từ ngữ dưới đây được hiểu như sau:
+1. Chứng chỉ hành nghề hoạt động xây dựng là bản xác nhận năng lực hành nghề cấp cho cá nhân quy định tại khoản 1 Điều 88 Luật Xây dựng năm 2025 có đủ trình độ chuyên môn và kinh nghiệm nghề nghiệp về lĩnh vực hành nghề.
+2. Chủ nhiệm là chức danh của cá nhân được tổ chức giao nhiệm vụ quản lý, điều phối thực hiện toàn bộ công việc tư vấn có nhiều chuyên môn khác nhau, gồm: Chủ nhiệm lập quy hoạch đô thị và nông thôn; chủ nhiệm khảo sát xây dựng; chủ nhiệm thiết kế, thẩm tra thiết kế xây dựng.
+3. Chủ trì là chức danh của cá nhân được tổ chức giao nhiệm vụ phụ trách thực hiện công việc theo lĩnh vực chuyên môn, gồm: chủ trì lập quy hoạch đô thị và nông thôn; chủ trì thiết kế, thẩm tra thiết kế xây dựng; chủ trì kiểm định xây dựng; chủ trì xác định, thẩm tra và quản lý chi phí đầu tư xây dựng.
+4. Chỉ huy trưởng hoặc giám đốc dự án của nhà thầu (sau đây gọi chung là chỉ huy trưởng) là chức danh của cá nhân được tổ chức thi công xây dựng giao nhiệm vụ quản lý, điều hành hoạt động thi công xây dựng đối với một hoặc một số công trình hoặc gói thầu cụ thể.
+5. Giám sát trưởng là chức danh của cá nhân được tổ chức giám sát thi công xây dựng công trình giao nhiệm vụ quản lý, điều hành hoạt động giám sát thi công xây dựng đối với công trình hoặc gói thầu cụ thể.
+6. Giám đốc quản lý dự án là chức danh của cá nhân được Giám đốc Ban quản lý dự án đầu tư xây dựng, người đại diện theo pháp luật của tổ chức tư vấn quản lý dự án, người đại diện theo pháp luật của chủ đầu tư giao nhiệm vụ quản lý, điều phối thực hiện quản lý dự án đối với dự án đầu tư xây dựng cụ thể.
+7. Thủ tục là một trong các thủ tục hành chính, thủ tục nội bộ, các nghiệp vụ do cơ quan nhà nước có thẩm quyền, tổ chức, cá nhân thực hiện theo quy định của pháp luật về xây dựng và pháp luật khác có liên quan. Tùy theo yêu cầu quản lý, thủ tục bao gồm các loại sau:
+   a) Thẩm định, phê duyệt nhiệm vụ quy hoạch đô thị và nông thôn; thẩm định, phê duyệt nhiệm vụ điều chỉnh quy hoạch đô thị và nông thôn;
+   b) Thẩm định, phê duyệt quy hoạch đô thị và nông thôn; thẩm định, phê duyệt điều chỉnh quy hoạch đô thị và nông thôn;
+   c) Thẩm định, thẩm định điều chỉnh Báo cáo nghiên cứu khả thi đầu tư xây dựng;
+   d) Phê duyệt, phê duyệt điều chỉnh Dự án đầu tư xây dựng, Báo cáo kinh tế - kỹ thuật đầu tư xây dựng;
+   đ) Thẩm định, thẩm định điều chỉnh thiết kế xây dựng triển khai sau khi dự án được phê duyệt;
+   e) Phê duyệt, phê duyệt điều chỉnh thiết kế xây dựng triển khai sau khi dự án được phê duyệt;
+   g) Cấp giấy phép xây dựng;
+   h) Thông báo khởi công xây dựng;
+   i) Quyết định xử phạt vi phạm hành chính đối với vi phạm có liên quan đến dự án đầu tư xây dựng, công trình xây dựng;
+   k) Kiểm tra công tác nghiệm thu hoàn thành công trình xây dựng của cơ quan chuyên môn về xây dựng hoặc Hội đồng kiểm tra nhà nước về công tác nghiệm thu công trình xây dựng;
+   l) Cho ý kiến về việc kéo dài thời hạn sử dụng của công trình hết thời hạn sử dụng theo thiết kế nhưng có nhu cầu sử dụng tiếp (trừ trường hợp nhà ở riêng lẻ);
+   m) Báo cáo thông tin sự cố công trình xây dựng trong quá trình thi công và khai thác, vận hành;
+   n) Cấp chứng chỉ hành nghề hoạt động xây dựng;
+   o) Văn bản công bố, ban hành định mức xây dựng, giá xây dựng, giá các yếu tố chi phí trực tiếp cấu thành giá công tác xây dựng, chỉ số giá xây dựng;
+   p) Dữ liệu, thông tin về định mức xây dựng, giá xây dựng, giá các yếu tố chi phí trực tiếp cấu thành giá công tác xây dựng, chỉ số giá xây dựng do tổ chức cung cấp.
+8. Nhà thầu nước ngoài quy định tại Nghị định này là tổ chức được thành lập theo pháp luật nước ngoài hoặc cá nhân có quốc tịch nước ngoài, đã được lựa chọn; ký kết, thực hiện hợp đồng xây dựng trên lãnh thổ Việt Nam. Nhà thầu nước ngoài có thể là tổng thầu hoặc nhà thầu liên danh hoặc nhà thầu chính hoặc nhà thầu phụ.
+9. Hệ thống thông tin, dữ liệu về định mức xây dựng, giá xây dựng, chỉ số giá xây dựng là một hợp phần của Hệ thống thông tin, Cơ sở dữ liệu quốc gia về hoạt động xây dựng.

@@ -1,0 +1,13 @@
+MÃ: TT39/D5
+VĂN BẢN: Hệ thống thông tin, cơ sở dữ liệu về hoạt động xây dựng — Thông tư 39/2026/TT-BXD; ban hành 26/06/2026; hiệu lực từ 01/07/2026
+Điều 5. Thu thập, tạo lập, cập nhật dữ liệu dự án đầu tư xây dựng, công trình xây dựng
+1. Nội dung chi tiết về các trường dữ liệu dự án đầu tư xây dựng, công trình xây dựng; trình tự, trách nhiệm của các tổ chức có liên quan khi thu thập, tạo lập, cập nhật dữ liệu vào Hệ thống thông tin về hoạt động xây dựng thực hiện theo quy định tại Phụ lục II ban hành kèm theo Thông tư này.
+2. Riêng trường dữ liệu về quy mô đầu tư xây dựng của dự án đầu tư xây dựng, công trình xây dựng được thu thập vào Hệ thống thông tin về hoạt động xây dựng gồm một số chỉ tiêu, thông số chính để đáp ứng yêu cầu quản lý nhà nước và chuyển đổi số về hoạt động đầu tư xây dựng.
+3. Trường dữ liệu về quy mô đầu tư xây dựng của dự án đầu tư xây dựng, công trình xây dựng tại khoản 2 Điều này được thu thập theo các kết quả giải quyết thủ tục do cơ quan nhà nước có thẩm quyền, cơ quan chuyên môn về xây dựng thực hiện, ban hành, chuẩn hóa. Cụ thể bao gồm:
+   a) Thẩm định, thẩm định điều chỉnh Báo cáo nghiên cứu khả thi đầu tư xây dựng;
+   b) Cấp giấy phép xây dựng;
+   c) Thông báo khởi công xây dựng;
+   d) Kiểm tra công tác nghiệm thu hoàn thành công trình xây dựng của cơ quan chuyên môn về xây dựng hoặc Hội đồng kiểm tra nhà nước về công tác nghiệm thu công trình xây dựng;
+   e) Cho ý kiến về việc kéo dài thời hạn sử dụng của công trình hết thời hạn sử dụng theo thiết kế nhưng có nhu cầu sử dụng tiếp (trừ trường hợp nhà ở riêng lẻ).
+4. Trường dữ liệu về quy mô đầu tư xây dựng của dự án đầu tư xây dựng, công trình xây dựng tại khoản 2 và khoản 3 Điều này được quy định chi tiết tại Phụ lục III ban hành kèm theo Thông tư này.
+5. Mã định danh dự án đầu tư xây dựng, mã định danh công trình xây dựng được sử dụng để quản lý, liên kết, kế thừa và cập nhật dữ liệu trong quá trình thực hiện, ban hành các thủ tục.

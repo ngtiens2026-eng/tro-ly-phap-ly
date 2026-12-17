@@ -1,0 +1,28 @@
+MÃ: ND212/D22
+VĂN BẢN: Quản lý năng lực hoạt động xây dựng; hệ thống thông tin, cơ sở dữ liệu — Nghị định 212/2026/NĐ-CP; ban hành 17/06/2026; hiệu lực từ 01/07/2026
+Điều 22. Khai thác, sử dụng Hệ thống thông tin về hoạt động xây dựng
+1. Việc khai thác, sử dụng Hệ thống thông tin về hoạt động xây dựng thực hiện theo quy định của pháp luật về dữ liệu, giao dịch điện tử, tiếp cận thông tin, an toàn thông tin mạng, an ninh mạng và các quy định khác của pháp luật có liên quan; bảo đảm đúng mục đích, phạm vi, thẩm quyền và yêu cầu quản lý nhà nước trong lĩnh vực hoạt động xây dựng.
+2. Phạm vi khai thác cơ sở dữ liệu
+   a) Cơ quan quản lý nhà nước được khai thác, sử dụng dữ liệu trong hệ thống thông tin về hoạt động xây dựng theo chức năng, nhiệm vụ, thẩm quyền, phạm vi được phân quyền và mục đích khai thác được xác định; việc khai thác dữ liệu cá nhân, dữ liệu hạn chế tiếp cận, bí mật nhà nước, bí mật kinh doanh thực hiện theo quy định của pháp luật có liên quan;
+   b) Cá nhân, tổ chức được quyền khai thác, sử dụng dữ liệu mở được công bố và được khai thác theo văn bản yêu cầu đối với các dữ liệu còn lại trong Hệ thống thông tin về hoạt động xây dựng theo quy định của pháp luật về chuyển đổi số, giao dịch điện tử, an ninh mạng, tiếp cận thông tin và phù hợp với nhu cầu sử dụng của cá nhân, tổ chức.
+3. Hình thức khai thác cơ sở dữ liệu
+   a) Thông qua nền tảng tích hợp, chia sẻ dữ liệu quốc gia và các hệ thống kết nối, chia sẻ dữ liệu theo quy định của pháp luật có liên quan;
+   b) Thông qua cổng thông tin thuộc Hệ thống thông tin về hoạt động xây dựng;
+   c) Bằng văn bản theo quy định của pháp luật về tiếp cận thông tin đối với các thông tin, dữ liệu không thuộc dữ liệu mở theo quy định của Nghị định này.
+4. Cơ quan quản lý nhà nước không được yêu cầu tổ chức, cá nhân cung cấp các giấy tờ, thông tin đã có trên Cơ sở dữ liệu quốc gia về hoạt động xây dựng.
+5. Tổ chức, cá nhân khai thác, sử dụng hệ thống thông tin về hoạt động xây dựng tại địa chỉ https://csdlhdxd.gov.vn có trách nhiệm:
+   a) Truy cập đúng địa chỉ tên miền, đúng tài khoản được cấp; không được làm lộ mật khẩu hệ thống;
+   b) Chỉ được khai thác, sử dụng thông tin, dữ liệu trong phạm vi được phân quyền, không xâm nhập trái phép vào hệ thống cơ sở dữ liệu; sử dụng thông tin, dữ liệu đúng mục đích;
+   c) Không được thay đổi, xóa, hủy, sao chép, tiết lộ, hiển thị, di chuyển trái phép một phần hoặc toàn bộ dữ liệu; không được tạo ra hoặc phát tán chương trình phần mềm làm ảnh hưởng, sai lệch cơ sở dữ liệu về định mức xây dựng, giá xây dựng, giá các yếu tố chi phí trực tiếp cấu thành giá công tác xây dựng, chỉ số giá xây dựng; thông báo kịp thời cho cơ quan quản lý hệ thống cơ sở dữ liệu về những sai sót của thông tin, dữ liệu trên hệ thống cơ sở dữ liệu về định mức xây dựng, giá xây dựng, chỉ số giá xây dựng;
+   d) Tuân thủ các quy định của pháp luật về bảo vệ bí mật nhà nước; pháp luật về an ninh mạng; chịu trách nhiệm về sai phạm trong khai thác, sử dụng thông tin, dữ liệu.
+6. Tổ chức, cá nhân đăng ký tài khoản và đủ điều kiện kích hoạt được cấp quyền khai thác, sử dụng thông tin, dữ liệu và phần mềm dùng chung từ Hệ thống thông tin, dữ liệu về định mức xây dựng, giá xây dựng, chỉ số giá xây dựng tại địa chỉ https://cemia.gov.vn, cụ thể gồm:
+   a) Khai thác, sử dụng danh mục thông tin, dữ liệu về định mức xây dựng, giá xây dựng, giá các yếu tố chi phí trực tiếp cấu thành giá công tác xây dựng, chỉ số giá xây dựng;
+   b) Khai thác, sử dụng thông tin, dữ liệu về định mức xây dựng, giá xây dựng, giá các yếu tố chi phí trực tiếp cấu thành giá công tác xây dựng, chỉ số giá xây dựng theo quy định của pháp luật được công khai, phổ biến rộng rãi;
+   c) Sử dụng các chức năng và các phần mềm dùng chung có trên hệ thống cơ sở dữ liệu để phục vụ công tác chuyên môn.
+7. Việc khai thác và sử dụng dữ liệu, thông tin không phải dữ liệu mở quy định tại Nghị định này được đơn vị vận hành, khai thác sử dụng Hệ thống thông tin về hoạt động xây dựng cung cấp dịch vụ tiện ích trực tuyến qua cổng thông tin thuộc Hệ thống thông tin về hoạt động xây dựng thực hiện theo lộ trình tại khoản 2 Điều 50 Nghị định này. Cụ thể như sau:
+   a) Tổ chức, cá nhân gửi văn bản điện tử yêu cầu cung cấp, khai thác thông tin trong Hệ thống thông tin về hoạt động xây dựng;
+   b) Văn bản điện tử yêu cầu cung cấp thông tin trong Hệ thống thông tin về hoạt động xây dựng phải nêu rõ mục đích, phạm vi thông tin cần cung cấp, khai thác và cam đoan chịu trách nhiệm trong việc sử dụng thông tin đúng mục đích và quy định của pháp luật khi được cung cấp;
+   c) Trường hợp đồng ý cung cấp thông tin, trong thời hạn 03 ngày làm việc, kể từ ngày nhận được văn bản điện tử yêu cầu, đơn vị vận hành, khai thác sử dụng Hệ thống thông tin về hoạt động xây dựng hoặc đơn vị được phân cấp, ủy quyền có văn bản điện tử đồng ý theo nội dung đề nghị;
+   d) Trường hợp không đồng ý cung cấp thông tin thì phải có văn bản điện tử trả lời và nêu rõ lý do;
+   đ) Mẫu văn bản điện tử đề nghị cung cấp, khai thác thông tin và mẫu văn bản điện tử cung cấp thông tin trong Hệ thống thông tin về hoạt động xây dựng thực hiện theo quy định của Bộ trưởng Bộ Xây dựng.
+8. Bộ Xây dựng công bố dữ liệu mở; công bố dịch vụ tiện ích cung cấp, khai thác dữ liệu, thông tin trong Hệ thống thông tin về hoạt động xây dựng theo quy định của pháp luật về dữ liệu và pháp luật khác có liên quan.

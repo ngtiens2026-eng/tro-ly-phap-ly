@@ -1,0 +1,15 @@
+MÃ: VBHN36/D97
+VĂN BẢN: Nghị định 214/2025/NĐ-CP (hợp nhất NĐ 165, 170, 349/2026) — Văn bản hợp nhất 36/VBHN-BTC; ban hành 23/09/2026; hiệu lực từ ; là văn bản hợp nhất của Nghị định 214/2025/NĐ-CP
+Điều 97. Kết nối Hệ thống mạng đấu thầu quốc gia với các hệ thống khác
+1. Kết nối với Hệ thống thông tin quốc gia về đăng ký doanh nghiệp, đăng ký hợp tác xã, đăng ký hộ kinh doanh:
+   a) Hệ thống mạng đấu thầu quốc gia tiếp nhận thông tin về đăng ký doanh nghiệp, đăng ký hợp tác xã, đăng ký hộ kinh doanh để phục vụ cho việc đăng ký tham gia, hoạt động của nhà thầu trên Hệ thống mạng đấu thầu quốc gia;
+   b) Hệ thống mạng đấu thầu quốc gia sử dụng thông tin về tình trạng pháp lý, báo cáo tài chính và các thông tin khác của doanh nghiệp, hợp tác xã, hộ kinh doanh lưu giữ tại Hệ thống thông tin quốc gia về đăng ký doanh nghiệp, đăng ký hợp tác xã, đăng ký hộ kinh doanh để đánh giá hồ sơ dự sơ tuyển, hồ sơ quan tâm, hồ sơ dự thầu và xét duyệt trúng thầu. Dữ liệu chia sẻ giữa Hệ thống thông tin quốc gia về đăng ký doanh nghiệp, đăng ký hợp tác xã, đăng ký hộ kinh doanh với Hệ thống mạng đấu thầu quốc gia được cập nhật thường xuyên, liên tục;
+   c) Bộ Tài chính xây dựng, quản lý, hướng dẫn thực hiện kết nối giữa các Hệ thống quy định tại điểm a và điểm b khoản này.
+2. Kết nối với Hệ thống thông tin quản lý thuế:
+   a) Hệ thống mạng đấu thầu quốc gia sử dụng thông tin về thực hiện nghĩa vụ nộp thuế và thông tin báo cáo tài chính của tổ chức, doanh nghiệp, hộ kinh doanh trên Hệ thống thông tin quốc gia về đăng ký doanh nghiệp, đăng ký hợp tác xã, đăng ký hộ kinh doanh để phục vụ cho việc đánh giá hồ sơ quan tâm, hồ sơ dự sơ tuyển, hồ sơ dự thầu và xét duyệt trúng thầu;
+   b) Thông tin về nghĩa vụ nộp thuế và thông tin báo cáo tài chính của tổ chức, doanh nghiệp, hộ kinh doanh được cập nhật thường xuyên, liên tục;
+   c) Bộ Tài chính tổ chức thực hiện kết nối Hệ thống thông tin quản lý thuế với Hệ thống mạng đấu thầu quốc gia thông qua Hệ thống thông tin quốc gia về đăng ký doanh nghiệp, đăng ký hợp tác xã, đăng ký hộ kinh doanh; quản lý thông tin tiếp nhận theo quy định của pháp luật về quản lý, kết nối và chia sẻ dữ liệu số của cơ quan nhà nước.
+3. Kết nối với Hệ thống thông tin về quản lý ngân sách và kho bạc:
+   a) Hệ thống mạng đấu thầu quốc gia chia sẻ các thông tin về hợp đồng, tiến độ thực hiện, bảng xác định giá trị khối lượng công việc hoàn thành, tiến độ thanh toán của hợp đồng phục vụ quản lý thực hiện hợp đồng, thanh toán hợp đồng và quản lý năng lực kinh nghiệm, kết quả thực hiện hợp đồng của nhà thầu;
+   b) Bộ Tài chính tổ chức thực hiện kết nối Hệ thống thông tin quản lý ngân sách và kho bạc với Hệ thống mạng đấu thầu quốc gia; quản lý thông tin tiếp nhận theo đúng quy định của pháp luật về quản lý, kết nối và chia sẻ dữ liệu số của cơ quan nhà nước.
+4. Hệ thống mạng đấu thầu quốc gia được kết nối với Hệ thống thông tin của Bảo hiểm xã hội Việt Nam, Cổng thông tin và các Hệ thống khác để đơn giản hoá quy trình đấu thầu, quản lý hợp đồng, thanh toán hợp đồng.

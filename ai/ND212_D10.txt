@@ -1,0 +1,5 @@
+MÃ: ND212/D10
+VĂN BẢN: Quản lý năng lực hoạt động xây dựng; hệ thống thông tin, cơ sở dữ liệu — Nghị định 212/2026/NĐ-CP; ban hành 17/06/2026; hiệu lực từ 01/07/2026
+Điều 10. Mã định danh quy hoạch đô thị và nông thôn
+1. Mỗi quy hoạch đô thị và nông thôn gắn với một mã định danh quy hoạch đô thị và nông thôn, được khởi tạo tại thời điểm thông tin được cập nhật lần đầu trên Hệ thống thông tin về hoạt động xây dựng.
+2. Mã định danh quy hoạch đô thị và nông thôn là dãy các ký tự.

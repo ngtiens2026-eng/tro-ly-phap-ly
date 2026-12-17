@@ -1,0 +1,9 @@
+MÃ: ND212/D19
+VĂN BẢN: Quản lý năng lực hoạt động xây dựng; hệ thống thông tin, cơ sở dữ liệu — Nghị định 212/2026/NĐ-CP; ban hành 17/06/2026; hiệu lực từ 01/07/2026
+Điều 19. Mã định danh năng lực hoạt động xây dựng
+1. Mỗi tổ chức, cá nhân tham gia hoạt động xây dựng có phát sinh dữ liệu về năng lực hoạt động xây dựng phải gắn với một mã định danh năng lực hoạt động xây dựng duy nhất để làm cơ sở quản lý theo quy định.
+2. Mã định danh năng lực hoạt động xây dựng gồm mã định danh năng lực hoạt động xây dựng của tổ chức và mã định danh năng lực hoạt động xây dựng của cá nhân.
+3. Mã định danh năng lực hoạt động xây dựng của cá nhân quy định như sau:
+   a) Đối với cá nhân là công dân Việt Nam, mã định danh được xác lập trên cơ sở số định danh cá nhân trong Cơ sở dữ liệu quốc gia về dân cư;
+   b) Đối với cá nhân khác có hoạt động xây dựng trên lãnh thổ Việt Nam, mã định danh được xác lập trên cơ sở số hộ chiếu được cấp.
+4. Mã định danh năng lực hoạt động xây dựng của tổ chức là mã số doanh nghiệp theo quy định của pháp luật về đăng ký doanh nghiệp.

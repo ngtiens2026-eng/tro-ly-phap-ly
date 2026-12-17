@@ -1,0 +1,5 @@
+MÃ: TT39/D6
+VĂN BẢN: Hệ thống thông tin, cơ sở dữ liệu về hoạt động xây dựng — Thông tư 39/2026/TT-BXD; ban hành 26/06/2026; hiệu lực từ 01/07/2026
+Điều 6. Thu thập, tạo lập, cập nhật dữ liệu năng lực hoạt động xây dựng
+1. Nội dung chi tiết các trường dữ liệu năng lực hoạt động xây dựng; trình tự, trách nhiệm của các tổ chức có liên quan trong việc thu thập, tạo lập, cập nhật dữ liệu vào Hệ thống thông tin về hoạt động xây dựng thực hiện theo quy định tại Phụ lục I, Bảng 1 và Bảng 2 Phụ lục II ban hành kèm theo Thông tư này.
+2. Mã định danh năng lực hoạt động được sử dụng để quản lý, liên kết, kế thừa và cập nhật dữ liệu trong quá trình thực hiện, ban hành các thủ tục.

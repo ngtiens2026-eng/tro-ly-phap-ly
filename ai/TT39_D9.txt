@@ -1,0 +1,4 @@
+MÃ: TT39/D9
+VĂN BẢN: Hệ thống thông tin, cơ sở dữ liệu về hoạt động xây dựng — Thông tư 39/2026/TT-BXD; ban hành 26/06/2026; hiệu lực từ 01/07/2026
+Điều 9. Mã định danh của dữ liệu định mức xây dựng, giá xây dựng, chỉ số giá xây dựng
+Mã định danh của dữ liệu định mức xây dựng, giá xây dựng, chỉ số giá xây dựng được sử dụng để quản lý, liên kết và cập nhật dữ liệu.

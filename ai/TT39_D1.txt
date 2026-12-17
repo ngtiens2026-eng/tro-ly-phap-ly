@@ -1,0 +1,14 @@
+MÃ: TT39/D1
+VĂN BẢN: Hệ thống thông tin, cơ sở dữ liệu về hoạt động xây dựng — Thông tư 39/2026/TT-BXD; ban hành 26/06/2026; hiệu lực từ 01/07/2026
+Điều 1. Phạm vi điều chỉnh
+1. Thông tư này hướng dẫn một số nội dung quy định tại Nghị định số 212/2026/NĐ-CP ngày 17 tháng 6 năm 2026 của Chính phủ quy định về điều kiện năng lực hoạt động xây dựng, Hệ thống thông tin, Cơ sở dữ liệu quốc gia về hoạt động xây dựng (sau đây gọi chung là Nghị định số 212/2026/NĐ-CP), bao gồm:
+   a) Khoản 9 Điều 4 quy định về cơ quan nhà nước có thẩm quyền rà soát, kiểm tra và cập nhật dữ liệu, thông tin bảo đảm đầy đủ, chính xác vào hệ thống;
+   b) Khoản 4 Điều 7 quy định chi tiết các trường dữ liệu, biểu mẫu, trình tự nhập, cập nhật, đăng tải dữ liệu, thông tin dự án đầu tư xây dựng, công trình xây dựng, năng lực hoạt động xây dựng theo các kết quả thủ tục vào Hệ thống thông tin về hoạt động xây dựng;
+   c) Khoản 6 Điều 7 quy định chi tiết về quy trình, biểu mẫu cung cấp thông tin, dữ liệu, trách nhiệm quản lý việc cung cấp thông tin, dữ liệu về định mức xây dựng, giá xây dựng và chỉ số giá xây dựng vào Hệ thống thông tin, dữ liệu về định mức xây dựng, giá xây dựng, chỉ số giá xây dựng;
+   d) Khoản 4 Điều 8 quy định hồ sơ kèm theo kết quả giải quyết thủ tục để cập nhật vào Hệ thống thông tin về hoạt động xây dựng;
+   đ) Khoản 4 Điều 12 quy định chi tiết về các trường dữ liệu nhiệm vụ quy hoạch, quy hoạch đô thị và nông thôn được thu thập, cập nhật để tạo lập Cơ sở dữ liệu quốc gia về hoạt động xây dựng; quy trình thu thập, cập nhật cơ sở dữ liệu quy hoạch đô thị và nông thôn trong hoạt động lập, thẩm định, phê duyệt nhiệm vụ quy hoạch, quy hoạch đô thị và nông thôn thông qua Hệ thống thông tin về hoạt động xây dựng;
+   e) Khoản 3 Điều 15 quy định chi tiết về các trường dữ liệu, biểu mẫu, trình tự, trách nhiệm nhập, cập nhật dữ liệu dự án đầu tư xây dựng, công trình xây dựng vào Cơ sở dữ liệu quốc gia về hoạt động xây dựng;
+   g) Khoản 4 Điều 17 quy định chi tiết về quy trình và biểu mẫu để cập nhật dữ liệu; trách nhiệm quản lý việc cập nhật dữ liệu vào Cơ sở dữ liệu về định mức xây dựng, giá xây dựng, chỉ số giá xây dựng;
+   h) Khoản 7 Điều 21 quy định chi tiết về các trường dữ liệu năng lực hoạt động xây dựng của tổ chức, cá nhân; quy trình tạo lập, cập nhật dữ liệu năng lực hoạt động xây dựng của cá nhân;
+   i) Khoản 7 Điều 22 quy định về mẫu văn bản điện tử đề nghị cung cấp, khai thác thông tin và mẫu văn bản điện tử cung cấp thông tin trong Hệ thống thông tin về hoạt động xây dựng.
+2. Thông tư này không áp dụng đối với thông tin, dữ liệu quy hoạch và dự án đầu tư xây dựng, công trình xây dựng có liên quan đến quốc phòng, an ninh, cơ yếu và bí mật nhà nước.

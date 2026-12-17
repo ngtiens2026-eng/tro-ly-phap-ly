@@ -1,0 +1,10 @@
+MÃ: ND212/D18
+VĂN BẢN: Quản lý năng lực hoạt động xây dựng; hệ thống thông tin, cơ sở dữ liệu — Nghị định 212/2026/NĐ-CP; ban hành 17/06/2026; hiệu lực từ 01/07/2026
+Điều 18. Dữ liệu năng lực hoạt động xây dựng của tổ chức, cá nhân tham gia hoạt động xây dựng
+1. Dữ liệu năng lực hoạt động xây dựng của tổ chức, cá nhân tham gia hoạt động xây dựng được thu thập vào Cơ sở dữ liệu quốc gia về hoạt động xây dựng theo quy định tại khoản 5 Điều 6 Nghị định này.
+2. Đối với cá nhân tham gia hoạt động xây dựng:
+   a) Dữ liệu chung gồm: Lĩnh vực hành nghề; hạng chứng chỉ; thời hạn chứng chỉ;
+   b) Dữ liệu chi tiết gồm: Cơ sở đào tạo; trình độ chuyên môn; số chứng chỉ hành nghề hoạt động xây dựng; quyết định cấp mới, cấp lại; cơ quan cấp.
+3. Đối với tổ chức tham gia hoạt động xây dựng:
+   a) Dữ liệu chung gồm tên nhà thầu;
+   b) Dữ liệu chi tiết gồm thông tin năng lực hoạt động xây dựng được thu thập qua thủ tục.

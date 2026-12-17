@@ -1,0 +1,9 @@
+MÃ: TT79/D5
+VĂN BẢN: Hướng dẫn cung cấp, đăng tải thông tin và lựa chọn nhà thầu trên Hệ thống mạng đấu thầu quốc gia — Thông tư 79/2025/TT-BTC; ban hành 04/08/2025; hiệu lực từ 04/08/2025
+Điều 5. Quy định về định dạng của tệp tin (file) đính kèm
+1. Tệp tin (file) đăng tải trên Hệ thống phải bảo đảm:
+   a) Các file mở, đọc được bằng các phần mềm thông dụng như: các phần mềm đọc, soạn thảo văn bản MS Office hoặc Open Office; các phần mềm đọc file PDF; các phần mềm thiết kế thông dụng như AutoCad, Photoshop; phần mềm đọc file ảnh tích hợp sẵn trên Hệ điều hành Windows. Các file sử dụng phông chữ thuộc bảng mã Unicode;
+   b) Các file nén mở được bằng các phần mềm giải nén thông dụng như phần mềm giải nén ZIP tích hợp sẵn trên hệ điều hành Windows hoặc phần mềm giải nén Rar hoặc 7Zip. Trường hợp sử dụng file nén, các file sau khi giải nén phải có định dạng quy định tại điểm a khoản này;
+   c) Không bị nhiễm virus, không bị lỗi, hỏng và không thiết lập mật khẩu.
+2. Trường hợp file đính kèm trong hồ sơ mời quan tâm, E-HSMQT, hồ sơ mời sơ tuyển, E-HSMST, hồ sơ mời thầu, E-HSMT, điều khoản tham chiếu, mời chào giá trực tuyến, mua sắm trực tuyến không đáp ứng quy định tại khoản 1 Điều này hoặc vì lý do khác dẫn đến không thể mở hoặc không đọc được thì chủ đầu tư phải đăng tải và phát hành lại toàn bộ hồ sơ mời quan tâm, E-HSMQT, hồ sơ mời sơ tuyển, E-HSMST, hồ sơ mời thầu, E-HSMT, điều khoản tham chiếu, mời chào giá trực tuyến, mua sắm trực tuyến.
+3. Trường hợp file đính kèm trong E-HSDT, E-HSQT, E-HSDST, hồ sơ lý lịch khoa học không đáp ứng quy định tại khoản 1 Điều này dẫn đến không thể mở hoặc không đọc được thì các file này không được xem xét, đánh giá.

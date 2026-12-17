@@ -1,0 +1,11 @@
+MÃ: TT79/D32
+VĂN BẢN: Hướng dẫn cung cấp, đăng tải thông tin và lựa chọn nhà thầu trên Hệ thống mạng đấu thầu quốc gia — Thông tư 79/2025/TT-BTC; ban hành 04/08/2025; hiệu lực từ 04/08/2025
+Điều 32. Hợp đồng điện tử
+1. Hợp đồng của gói thầu áp dụng đấu thầu rộng rãi, đấu thầu hạn chế, chào hàng cạnh tranh, chào giá trực tuyến, mua sắm trực tuyến quy định tại khoản 2 Điều 1 của Thông tư này mà việc thanh toán hợp đồng được thực hiện qua Kho bạc nhà nước phải được ký kết trên Hệ thống theo quy định tại điểm i khoản 2 Điều 50 của Luật Đấu thầu. Khuyến khích áp dụng hợp đồng điện tử đối với gói thầu áp dụng hình thức đặt hàng, chỉ định thầu, mua sắm trực tiếp, đàm phán giá, lựa chọn nhà thầu trong trường hợp đặc biệt, gói thầu có sự tham gia của cộng đồng, lựa chọn tư vấn cá nhân theo quy trình rút gọn và gói thầu mà việc thanh toán hợp đồng không được thực hiện qua Kho bạc nhà nước.
+2. Tài liệu hợp đồng điện tử là một phần của hồ sơ hợp đồng quy định tại Điều 65 của Luật Đấu thầu và được các bên ký số bao gồm:
+   a) Văn bản hợp đồng;
+   b) Điều kiện cụ thể của hợp đồng được điền đầy đủ toàn bộ nội dung và bao gồm cả các nội dung hiệu chỉnh, bổ sung, làm rõ trong quá trình lựa chọn nhà thầu, thương thảo hợp đồng, hoàn thiện hợp đồng (nếu có);
+   c) Phụ lục hợp đồng gồm danh mục chi tiết về phạm vi công việc, biểu giá, tiến độ thực hiện (nếu có);
+   d) Tài liệu khác (nếu có).
+3. Trừ trường hợp đấu thầu rộng rãi, đấu thầu hạn chế, chào hàng cạnh tranh, chào giá trực tuyến theo quy trình thông thường, tài liệu hợp đồng điện tử có thể chỉ bao gồm một hoặc một số tài liệu quy định tại khoản 2 Điều này.
+4. Văn bản hợp đồng được lập theo Mẫu hợp đồng điện tử trong E-HSMT quy định tại Thông tư này hoặc quy định pháp luật có liên quan. Chủ đầu tư được chỉnh sửa, bổ sung các nội dung trong các mẫu hợp đồng điện tử trong E-HSMT để phù hợp với quy mô, tính chất của gói thầu. Trường hợp E-ĐKCT đã được điền đầy đủ toàn bộ nội dung và bao gồm cả các nội dung hiệu chỉnh, bổ sung, làm rõ trong quá trình lựa chọn nhà thầu, thương thảo hợp đồng, hoàn thiện hợp đồng (nếu có) thì các nội dung này không phải đưa vào văn bản hợp đồng để tránh trùng lặp.

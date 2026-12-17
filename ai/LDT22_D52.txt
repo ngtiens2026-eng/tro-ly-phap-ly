@@ -1,0 +1,11 @@
+MÃ: LDT22/D52
+VĂN BẢN: Luật Đấu thầu — Luật 22/2023/QH15; ban hành 23/06/2023; hiệu lực từ 01/01/2024; HẾT HIỆU LỰC từ 01/03/2027
+Điều 52. Trách nhiệm của tổ chức vận hành Hệ thống mạng đấu thầu quốc gia
+1. Bảo đảm an toàn thông tin, an ninh mạng, bảo mật cơ sở dữ liệu của Hệ thống mạng đấu thầu quốc gia.
+2. Bảo đảm tính toàn vẹn của các hồ sơ trên Hệ thống mạng đấu thầu quốc gia, ngăn chặn hành vi truy cập trái phép, thay thế hồ sơ bất hợp pháp.
+3. Bảo đảm an toàn, an ninh, bảo mật cho người dùng và quản lý hồ sơ người dùng; có cơ chế ghi lại thông tin và truy xuất nguồn gốc thông tin theo thời gian, hành động trên Hệ thống mạng đấu thầu quốc gia.
+4. Xây dựng Hệ thống mạng đấu thầu quốc gia bảo đảm tương thích với các hệ thống khác; giao diện thân thiện, đáp ứng tiêu chuẩn trong lĩnh vực công nghệ thông tin.
+5. Quản trị rủi ro an toàn thông tin, an ninh mạng của Hệ thống mạng đấu thầu quốc gia.
+6. Không được sử dụng các thông tin về dự án, dự án đầu tư kinh doanh, gói thầu, chủ đầu tư, bên mời thầu, nhà thầu, nhà đầu tư và thông tin khác trên Hệ thống mạng đấu thầu quốc gia để phục vụ cho các mục đích không thuộc chức năng, nhiệm vụ của tổ chức vận hành Hệ thống.
+7. Bảo đảm hệ thống phần cứng đáp ứng yêu cầu triển khai hoạt động đấu thầu.
+8. Thực hiện trách nhiệm khác theo quy định của Luật này và quy định khác của pháp luật có liên quan.
