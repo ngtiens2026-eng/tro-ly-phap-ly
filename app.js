@@ -1476,7 +1476,7 @@ function mmRenderTags(container, tags) {
 function mmRender(model) {
   const sheet = document.getElementById("mm-sheet");
   const shown = model.rows.slice(0, 60);
-  const board = mmNode("div", "mm-board");
+  const board = mmNode("div", "mm-board" + (shown.length > 8 ? " mm-long" : ""));
   const wires = document.createElementNS("http://www.w3.org/2000/svg", "svg");
   wires.classList.add("mm-wires");
   wires.setAttribute("aria-hidden", "true");
@@ -1517,7 +1517,12 @@ function mmRender(model) {
     }
 
     const basis = mmNode("p", "mm-basis");
-    basis.append(mmNode("strong", "", "Căn cứ: "), document.createTextNode(item.basis));
+    basis.append(mmNode("strong", "", "Căn cứ: "));
+    if (units.has(item.code)) {  /* 17/12/2026: bấm căn cứ → đóng sơ đồ, nhảy tới đúng Điều/khoản trong văn bản */
+      const go = mmButton(item.basis, "mm-basis-link", () => mmGo(item.code));
+      go.title = "Mở " + item.basis + " trong văn bản";
+      basis.append(go);
+    } else basis.append(document.createTextNode(item.basis));
     card.append(basis);
     if (!item.ai) mmRenderTags(card, item.tags);
     row.append(branch, card);
@@ -1687,6 +1692,80 @@ function mmDraw() {
   svg.replaceChildren(paths);
 }
 
+/* 17/12/2026: Tải PDF màu — chụp sơ đồ thành ảnh rồi ghép trang A4 dọc, giữ nguyên màu, không phụ thuộc hộp thoại in */
+function mmLoadJs(src) {
+  return new Promise((ok, fail) => {
+    if (document.querySelector(`script[src="${src}"]`)) return ok();
+    const s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = () => fail(new Error("không tải được thư viện"));
+    document.head.append(s);
+  });
+}
+async function mmPdf() {
+  const btn = document.getElementById("mm-pdf");
+  const sheet = document.getElementById("mm-sheet");
+  const label = btn.textContent;
+  btn.disabled = true; btn.textContent = "Đang tạo PDF…";
+  const box = document.createElement("div");
+  try {
+    await mmLoadJs("https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js");
+    await mmLoadJs("https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js");
+    /* bản sao cố định khổ rộng 1000px để điện thoại và máy tính ra cùng một bố cục */
+    box.style.cssText = "position:fixed;left:-10000px;top:0;width:1000px;background:#fff;padding:28px 32px;box-sizing:border-box";
+    box.className = "mm-sheet mm-capture";
+    box.innerHTML = sheet.innerHTML;
+    box.querySelectorAll(".mm-ai button, .mm-limit button").forEach(b => b.remove());
+    const brd = box.querySelector(".mm-board");
+    const flat = brd && brd.classList.contains("mm-long");
+    if (flat) brd.classList.add("mm-flat");
+    document.body.append(box);
+    if (brd && !flat) {   /* sơ đồ ít nhánh: vẽ lại dây nối trên bản sao */
+      const svg = brd.querySelector(".mm-wires"), o = brd.getBoundingClientRect(), h = brd.querySelector(".mm-hub").getBoundingClientRect();
+      svg.setAttribute("viewBox", `0 0 ${o.width} ${o.height}`);
+      svg.innerHTML = "";
+      for (const b of brd.querySelectorAll(".mm-branch")) {
+        const r = b.getBoundingClientRect(), x1 = h.right - o.left, y1 = h.top + h.height / 2 - o.top, x2 = r.left - o.left, y2 = r.top + r.height / 2 - o.top, dx = (x2 - x1) * .55;
+        const p = document.createElementNS("http://www.w3.org/2000/svg", "path");
+        p.setAttribute("d", `M ${x1} ${y1} C ${x1 + dx} ${y1}, ${x2 - dx} ${y2}, ${x2} ${y2}`);
+        p.setAttribute("fill", "none"); p.setAttribute("stroke", b.style.getPropertyValue("--mm-accent")); p.setAttribute("stroke-width", "1.6");
+        svg.append(p);
+      }
+    }
+    /* điểm cắt trang an toàn: giữa các hàng nhánh, không cắt ngang chữ */
+    const top0 = box.getBoundingClientRect().top;
+    const cuts = [...box.querySelectorAll(".mm-row > .mm-card, .mm-intro, .mm-hub, .mm-footer, .mm-ai, .mm-subtitle")]
+      .map(e => e.getBoundingClientRect().bottom - top0 + 6);
+    const canvas = await window.html2canvas(box, { scale: 2, backgroundColor: "#ffffff", useCORS: true, logging: false });
+    const { jsPDF } = window.jspdf;
+    const pdf = new jsPDF({ orientation: "portrait", unit: "mm", format: "a4" });
+    const pw = 210, ph = 297, m = 8, iw = pw - 2 * m, ih = ph - 2 * m;
+    const pxPerMm = canvas.width / iw, pageH = ih * pxPerMm, k = canvas.width / box.offsetWidth;
+    const safe = cuts.map(c => c * k).sort((a, b) => a - b);
+    let y = 0, first = true;
+    while (y < canvas.height - 2) {
+      let end = Math.min(y + pageH, canvas.height);
+      if (end < canvas.height) {
+        const c = safe.filter(v => v > y + pageH * .35 && v <= end).pop();
+        if (c) end = c;
+      }
+      const part = document.createElement("canvas");
+      part.width = canvas.width; part.height = Math.ceil(end - y);
+      const g = part.getContext("2d"); g.fillStyle = "#fff"; g.fillRect(0, 0, part.width, part.height);
+      g.drawImage(canvas, 0, y, canvas.width, part.height, 0, 0, canvas.width, part.height);
+      if (!first) pdf.addPage();
+      pdf.addImage(part.toDataURL("image/jpeg", .92), "JPEG", m, m, iw, part.height / pxPerMm);
+      first = false; y = end;
+    }
+    const ten = (sheet.querySelector(".mm-sheet-title")?.textContent || "So do tu duy").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d").replace(/Đ/g, "D").replace(/[^\w\- ]+/g, " ").replace(/\s+/g, " ").trim();
+    pdf.save(`So do - ${ten}.pdf`);
+    btn.textContent = "✔ Đã tải PDF";
+  } catch (e) {
+    btn.textContent = "Lỗi: " + (e?.message || "không tạo được PDF") + " — dùng nút In";
+  } finally {
+    box.remove();
+    setTimeout(() => { btn.disabled = false; btn.textContent = label; }, 2500);
+  }
+}
+
 function mmScheduleDraw() {
   cancelAnimationFrame(mmFrame);
   mmFrame = requestAnimationFrame(mmDraw);
@@ -1841,6 +1920,7 @@ function mmInit() {
   document.getElementById("mm-peek-close").addEventListener("click", mmPeekHide);
   document.getElementById("mm-peek-open").addEventListener("click", () => mmGo(mmPeekCode));
   document.getElementById("mm-peek").addEventListener("click", ev => { if (ev.target.id === "mm-peek") mmPeekHide(); });
+  document.getElementById("mm-pdf").addEventListener("click", mmPdf);
   document.getElementById("mm-print").addEventListener("click", () => {
     mmDraw();
     window.print();

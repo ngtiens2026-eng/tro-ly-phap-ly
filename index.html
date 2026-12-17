@@ -588,6 +588,22 @@ button.mm-tag { cursor: pointer; }
   .mm-card .mm-pill { white-space: normal; }
 }
 
+.mm-basis-link {
+  padding: 0; border: 0; background: none; font: inherit; color: #1f5f9e; text-align: left;
+  text-decoration: underline; text-decoration-style: dotted; text-underline-offset: 3px; cursor: pointer;
+}
+.mm-basis-link:hover { color: #0f3f70; text-decoration-style: solid; }
+.mm-control.mm-pdf { background: #8a3ea8; border-color: #8a3ea8; color: #fff; font-weight: 700; }
+.mm-control.mm-pdf:disabled { opacity: .7; cursor: progress; }
+/* Bản dựng để chụp PDF / in: sơ đồ nhiều nhánh xếp dọc (vòng tròn trên, nhánh – thẻ hai cột) để cắt trang được */
+.mm-capture .mm-board.mm-long, .mm-capture .mm-board { width: 100%; }
+.mm-flat.mm-board { display: block; }
+.mm-flat .mm-wires { display: none !important; }
+.mm-flat .mm-hub { position: relative !important; top: auto !important; margin: 0 auto 1.1rem; width: 12rem; max-width: 12rem; height: 12rem; padding: 1.5rem; aspect-ratio: auto; }
+.mm-flat .mm-row { display: grid; grid-template-columns: minmax(0, 30%) minmax(0, 1fr); gap: .5rem; margin-bottom: .55rem; align-items: stretch; }
+.mm-flat .mm-branch { grid-column: 1; display: flex; flex-direction: column; justify-content: center; }
+.mm-flat .mm-card { grid-column: 2; }
+
 @page mm-sheet { size: 297mm 420mm; margin: 9mm; }
 
 @media print {
@@ -605,6 +621,13 @@ button.mm-tag { cursor: pointer; }
   .mm-toolbar { display: none !important; }
   .mm-sheet { max-width: none; padding: 0; }
   .mm-row { break-inside: avoid; }
+  /* 17/12/2026: lưới có vòng tròn trải hết các hàng không cắt trang được → in ra trang trắng. Nhiều nhánh: in dọc */
+  .mm-board.mm-long { display: block; }
+  .mm-board.mm-long .mm-wires { display: none !important; }
+  .mm-board.mm-long .mm-hub { position: relative; margin: 0 auto 1.1rem; width: 12rem; height: 12rem; padding: 1.5rem; aspect-ratio: auto; }
+  .mm-board.mm-long .mm-row { display: grid; grid-template-columns: minmax(0, 30%) minmax(0, 1fr); gap: .5rem; margin-bottom: .55rem; align-items: stretch; }
+  .mm-board.mm-long .mm-branch { grid-column: 1; display: flex; flex-direction: column; justify-content: center; }
+  .mm-board.mm-long .mm-card { grid-column: 2; }
   .mm-branch, .mm-card, .mm-intro, .mm-hub, .mm-footer { break-inside: avoid; }
 }
 
@@ -671,7 +694,8 @@ button.mm-tag { cursor: pointer; }
   <header class="mm-toolbar">
     <strong id="mm-dialog-title">Sơ đồ tư duy</strong>
     <div class="mm-tools">
-      <button type="button" class="mm-control" id="mm-print">🖨 In / Lưu PDF</button>
+      <button type="button" class="mm-control mm-pdf" id="mm-pdf">⬇ Tải PDF màu</button>
+      <button type="button" class="mm-control" id="mm-print">🖨 In</button>
       <button type="button" class="mm-control" id="mm-close">Đóng</button>
     </div>
   </header>
