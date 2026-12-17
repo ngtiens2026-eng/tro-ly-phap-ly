@@ -1,0 +1,39 @@
+MÃ: ND85_2024/D25
+VĂN BẢN: Quy định chi tiết một số điều của Luật Giá — Nghị định 85/2024/NĐ-CP; ban hành 10/07/2024; hiệu lực từ 10/07/2024
+Điều 25. Cập nhật thông tin, dữ liệu vào cơ sở dữ liệu về giá
+1. Thông tin, dữ liệu được cập nhật vào Cơ sở dữ liệu quốc gia về giá được quy định như sau:.a) Giá hàng hóa dịch vụ do Nhà nước định giá được cơ quan có thẩm quyền định giá ban hành;
+   b) Danh sách các tổ chức kinh doanh hàng hóa, dịch vụ thực hiện kê khai giá; giá hàng hóa dịch vụ được thực hiện kê khai tại các bộ, cơ quan ngang bộ, Ủy ban nhân dân cấp tỉnh được kết nối từ cơ sở dữ liệu về giá tại địa phương hoặc phần mềm dịch vụ công;
+   c) Báo cáo giá thị trường tổng hợp của các địa phương định kỳ theo quy định của Bộ Tài chính;
+   d) Trị giá hải quan đối với hàng hóa xuất khẩu, nhập khẩu do Tổng cục Hải quan quản lý theo Danh mục được Bộ Tài chính phê duyệt nội dung thu thập, đồng bộ và chuyển đổi dữ liệu sang Cơ sở dữ liệu quốc gia về giá;
+   đ) Các thông tin về doanh nghiệp thẩm định giá (tên, địa chỉ trụ sở chính, chi nhánh, giấy chứng nhận đăng ký doanh nghiệp, giấy chứng nhận đủ điều kiện kinh doanh dịch vụ thẩm định giá, người đại diện pháp luật); thông tin của thẩm định viên về giá (họ tên, số thẻ thẩm định viên về giá, thông tin hành nghề); thông tin tước thẻ, thu hồi thẻ thẩm định viên về giá; thông tin về đình chỉ, thu hồi giấy chứng nhận đủ điều kiện kinh doanh thẩm định giá; thông tin về các cơ sở bồi dưỡng, cập nhật nghiệp vụ thẩm định giá (tên, địa chỉ); thông tin tình hình thanh tra, kiểm tra và xử lý vi phạm pháp luật về thẩm định giá (số quyết định, ngày ban hành, cơ quan ban hành, đối tượng, hình thức kiểm tra, thời gian thực hiện);
+   e) Báo cáo tình hình doanh nghiệp thẩm định giá định kỳ theo quy định của Bộ Tài chính;
+   g) Chứng thư thẩm định giá theo quy định tại khoản 5 Điều 55 Luật Giá;
+   h) Thông báo kết quả thẩm định giá của Hội đồng thẩm định giá được thành lập theo thẩm quyền của cơ quan nhà nước ở trung ương và địa phương; 1) Thông tin về giá hàng hóa, dịch vụ khác do cơ quan được giao chủ trì vận hành Cơ sở dữ liệu quốc gia về giá tổ chức thu thập, mua theo quy định của Bộ Tài chính.
+2. Thông tin, dữ liệu được cập nhật vào cơ sở dữ liệu về giá tại địa phương:
+   a) Báo cáo giá thị trường của Ủy ban nhân dân cấp tỉnh theo quy định của Bộ Tài chính;
+   b) Giá tính lệ phí trước bạ do Ủy ban nhân dân cấp tỉnh ban hành theo quy định của pháp luật;
+   c) Giá hàng hóa, dịch vụ thuộc thẩm quyền định giá của Ủy ban nhân dân cấp tỉnh;
+   d) Danh sách các tổ chức kinh doanh hàng hóa, dịch vụ thực hiện kê khai giá, giá hàng hóa dịch vụ được thực hiện kê khai trên địa bàn tỉnh;
+   đ) Thông báo kết quả thẩm định giá của Hội đồng thẩm định giá được thành lập tại địa phương;
+   e) Giá hàng hóa dịch vụ khác theo quy định của Ủy ban nhân dân cấp tỉnh.
+3. Trách nhiệm cập nhật thông tin vào cơ sở dữ liệu về giá:
+   a) Bộ Tài chính chịu trách nhiệm cập nhật các thông tin, dữ liệu vào Cơ sở dữ liệu quốc gia về giá gồm: điểm a, b, c, d, đ, h, ¡ khoản 1 Điều này theo thẩm quyền phân công quản lý hàng hóa, dịch vụ;
+   b) Các bộ, cơ quan ngang bộ chịu trách nhiệm cập nhật các thông tin, dữ . liệu vào Cơ sở dữ liệu quốc gia về giá gồm: điểm a, b, h khoản 1 Điều này theo . thẩm quyền phân công quản lý hàng hóa, dịch vụ;
+   c) Ủy ban nhân dân cấp tỉnh có trách nhiệm tổ chức thực hiện việc cập nhật các thông tin, dữ liệu theo quy định tại khoản 2 Điều này vào cơ sở dữ liệu về giá tại địa phương đồng thời cập nhật vào Cơ sở dữ liệu quốc gia về giá theo hình thức kết nối, chia sẻ dữ liệu từ cơ sở dữ liệu về giá tại địa phương đến Cơ sở dữ liệu quốc gia về giá hoặc cập nhật thông tin, dữ liệu trực tiếp qua hệ thống tài khoản vào hệ thống Cơ sở dữ liệu quốc gia về giá; |
+   d) Doanh nghiệp thẩm định giá chịu trách nhiệm cập nhật thông tin, dữ liệu thuộc điểm e, g khoản 1 Điều này vào Cơ sở dữ liệu quốc gia về giá.
+4. Căn cứ tình hình thực tế, khả năng triển khai, việc cập nhật dữ liệu lên . hệ thống cơ sở dữ liệu về giá được thực hiện bằng một trong các cách thức sau:
+   a) Nhập thông tin, dữ liệu trực tiếp trên giao diện phần mềm cơ sở dữ liệu về giá;
+   b) Nhập thông tin, dữ liệu thông qua bảng excel theo mẫu được kết xuất từ cơ sở dữ liệu về giá;
+   c) Nhập thông tin, dữ liệu thông qua bảng MDB (tệp cơ sở dữ liệu chứa cấu trúc dạng bảng và trường dữ liệu) theo mẫu được kết xuất từ cơ sở dữ liệu về giá;
+   d) Cập nhật thông tin, dữ liệu về giá hàng hóa, dịch vụ tự động thông qua . kết nối, chia sẻ dữ liệu điện tử từ các cơ sở dữ liệu, hệ thống thông tin của các bộ, ngành, địa phương với hệ thống Cơ sở dữ liệu quốc gia về giá.
+5. Thời điểm cập nhật thông tin, dữ liệu lên Cơ sở dữ liệu quốc gia về giá.
+   a) Thực hiện cập nhật thông tin, dữ liệu định kỳ 01 lần/tháng (chậm nhất ngày 05 hằng tháng) đối với thông tin, dữ liệu được quy định tại điểm a, b, d, h, ! khoản 1, điểm a, e khoản 2 Điều này;
+   b) Thực hiện cập nhật thông tin, dữ liệu định kỳ 01 lần/quý đối với thông tin, dữ liệu được quy định tại điểm c khoản 1 Điều này;
+   c) Thực hiện cập nhật thông tin, dữ liệu thường xuyên (tối đa sau 07 ngày kể | từ khi văn bản, quyết định về thông tin, dữ liệu có hiệu lực) đối với các thông tin, dữ liệu được quy định tại điểm đ, e, g khoản 1, điểm b, c, d, đ khoản 2 Điều này.
+6. Việc cập nhật dữ liệu theo quy định tại khoản 1 và khoản 2 Điều này không áp dụng đối với các thông tin thuộc danh mục bí mật nhà nước. Các cơ quan, đơn vị theo quy định tại khoản 3 Điều này chịu trách nhiệm về tính đầy đủ, kịp thời, chính xác của thông tin, dữ liệu đã cập nhật lên cơ sở dữ liệu về giá theo quy định của pháp luật.
+7. Cơ quan được giao quản lý cơ sở dữ liệu về giá tổ chức thu thập, mua dữ liệu về giá một số hàng hóa, dịch vụ được quy định tại điểm ¡ khoản 1 và điểm e khoản 2 Điều này để cập nhật vào cơ sở dữ liệu về giá trong trường hợp cần thiết để phục vụ công tác quản lý nhà nước.
+LIÊN KẾT (đã ghi trong hệ thống):
+- Điều 25 Nghị định 85/2024/NĐ-CP được sửa đổi bởi Điều 6 Nghị định 128/2026/NĐ-CP (từ 06/04/2026) [Máy bắt]
+- điểm g khoản 1 Điều 25 Nghị định 85/2024/NĐ-CP được sửa đổi bởi khoản 1 Điều 6 Nghị định 128/2026/NĐ-CP (từ 06/04/2026) [Máy bắt]
+- điểm k khoản 1 Điều 25 Nghị định 85/2024/NĐ-CP được bổ sung bởi khoản 2 Điều 6 Nghị định 128/2026/NĐ-CP (từ 06/04/2026) [Máy bắt]
+- điểm đ khoản 2 Điều 25 Nghị định 85/2024/NĐ-CP được bổ sung bởi khoản 3 Điều 6 Nghị định 128/2026/NĐ-CP (từ 06/04/2026) [Máy bắt]

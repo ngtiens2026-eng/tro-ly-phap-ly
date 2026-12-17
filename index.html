@@ -212,7 +212,7 @@
     }
 
     /* ===== Màu sắc, đầu trang (16/12/2026) ===== */
-    :root { --bar: 106px; --xd: #1b7f3a; --dt: #1a5fb4; --hq: #8a3ea8; --tl: #0b7285; --hh: #7a7a7a; --hd: #c0560a; }
+    :root { --bar: 106px; --xd: #1b7f3a; --dt: #1a5fb4; --hq: #8a3ea8; --tl: #0b7285; --gt: #9a6a00; --hh: #7a7a7a; --hd: #c0560a; }
     body { background: #eef3f0; }
     .top { background: linear-gradient(115deg, #0d3527 0%, #145a3a 55%, #1b7f3a 100%); border-bottom: 0; box-shadow: 0 2px 10px #0b2a1e40; }
     .top::before { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .09;
@@ -237,8 +237,9 @@
     .chip.dt { color: #fff; background: var(--dt); border-color: var(--dt); }
     .chip.hq { color: #fff; background: var(--hq); border-color: var(--hq); }
     .chip.tl { color: #fff; background: var(--tl); border-color: var(--tl); }
+    .chip.gt { color: #fff; background: var(--gt); border-color: var(--gt); }
     .chip.hd { color: #fff; background: var(--hd); border-color: var(--hd); }
-    .chip.xd:hover, .chip.dt:hover, .chip.hq:hover, .chip.tl:hover, .chip.hd:hover { filter: brightness(1.1); }
+    .chip.xd:hover, .chip.dt:hover, .chip.hq:hover, .chip.tl:hover, .chip.gt:hover, .chip.hd:hover { filter: brightness(1.1); }
     .legend-mini { flex: none; margin-left: auto; font-size: 13px; color: #5b5030; display: flex; align-items: center; gap: 6px; }
     .legend-mini i { width: 22px; height: 12px; background: var(--yellow); border: 1px solid #e0c64a; }
     .stats { flex: none; font-size: 13px; color: var(--muted); padding-left: 12px; border-left: 1px solid var(--line); }
@@ -253,6 +254,8 @@
     .catalog > nav > details[data-key="hop_dong_quyet_toan"] > summary { color: var(--hq); }
     .catalog > nav > details[data-key="thuy_loi"] { border-left-color: var(--tl); }
     .catalog > nav > details[data-key="thuy_loi"] > summary { color: var(--tl); }
+    .catalog > nav > details[data-key="gia_tai_chinh"] { border-left-color: var(--gt); }
+    .catalog > nav > details[data-key="gia_tai_chinh"] > summary { color: var(--gt); }
     .catalog > nav > details[data-key="het_hieu_luc"] { border-left-color: var(--hh); }
     .catalog > nav > details[data-key="het_hieu_luc"] > summary { color: var(--hh); }
     .catalog > nav > details > summary { color: var(--xd); font-weight: 700; }
@@ -282,6 +285,8 @@
     .home-section.bo-hop_dong_quyet_toan a { color: var(--hq); }
     .home-section.bo-thuy_loi h2 { background: var(--tl); }
     .home-section.bo-thuy_loi a { color: var(--tl); }
+    .home-section.bo-gia_tai_chinh h2 { background: var(--gt); }
+    .home-section.bo-gia_tai_chinh a { color: var(--gt); }
     .home-section.bo-het_hieu_luc h2 { background: var(--hh); }
     .home-section.bo-het_hieu_luc a { color: #555; }
     .home-section h3 { color: #173e32; border-bottom: 1px dashed #cfdcd3; padding-bottom: 3px; }
@@ -732,6 +737,7 @@ body.ai-open .ai-fab, body.mm-open .ai-fab { display: none; }
       <a class="chip dt" href="#" data-go="dau_thau">Văn bản đấu thầu</a>
       <a class="chip hq" href="#" data-go="hop_dong_quyet_toan">Hợp đồng – Quyết toán</a>
       <a class="chip tl" href="#" data-go="thuy_loi">Thủy lợi</a>
+      <a class="chip gt" href="#" data-go="gia_tai_chinh">Giá – Tài chính</a>
 <span class="mm-shortcut-wrap">
   <button type="button" class="mm-control" data-mm-shortcut>Sơ đồ tư duy</button>
   <span class="mm-shortcut-status" role="status"></span>
@@ -812,7 +818,7 @@ body.ai-open .ai-fab, body.mm-open .ai-fab { display: none; }
 (async () => {
   const bao = document.getElementById("nap-du-lieu");
   try {
-    const r = await fetch("du_lieu.json?v=20261218053813");
+    const r = await fetch("du_lieu.json?v=20261218063935");
     if (!r.ok) throw new Error("HTTP " + r.status);
     const doc = r.body.getReader(), phan = [];
     let n = 0;
@@ -825,13 +831,13 @@ body.ai-open .ai-fab, body.mm-open .ai-fab { display: none; }
     bao.textContent = "Đang dựng trang…";
     await new Promise(ok => setTimeout(ok, 30));
     window.__DU_LIEU__ = JSON.parse(await new Blob(phan).text());
-    try { const t = await fetch("tom_tat.json?v=20261218053813"); if (t.ok) window.__TOM_TAT__ = await t.json(); } catch (e) {}
+    try { const t = await fetch("tom_tat.json?v=20261218063935"); if (t.ok) window.__TOM_TAT__ = await t.json(); } catch (e) {}
   } catch (e) {
     bao.textContent = "Không tải được dữ liệu (" + e.message + "). Thoát ra mở lại trang.";
     return;
   }
   const sc = document.createElement("script");
-  sc.src = "app.js?v=20261218053813";
+  sc.src = "app.js?v=20261218063935";
   sc.onload = () => bao.remove();
   sc.onerror = () => { bao.textContent = "Không tải được app.js. Thoát ra mở lại trang."; };
   document.body.appendChild(sc);

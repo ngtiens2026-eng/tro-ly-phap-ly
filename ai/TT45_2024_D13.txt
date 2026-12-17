@@ -1,0 +1,17 @@
+MÃ: TT45_2024/D13
+VĂN BẢN: Phương pháp định giá chung đối với hàng hóa, dịch vụ do Nhà nước định giá — Thông tư 45/2024/TT-BTC; ban hành 01/07/2024; hiệu lực từ 01/07/2024
+Điều 13. Thu thập thông tin về giá
+I. Cơ quan, đơn vị, tổ chức, cá nhân lập phương án giá chịu trách nhiệm toàn diện về tính trung thực của quá trình thu thập thông tin về giá hàng hóa, dịch vụ; cơ quan, tổ chức thẩm định phương án giá có trách nhiệm kiểm tra sự phù hợp của việc sử dụng các thông tin thu thập trong phương án giá.
+2. Hàng hóa, dịch vụ so sánh
+   a) Hàng hóa, dịch vụ so sánh là hàng hóa, dịch vụ giống hệt về các đặc tính so với hàng hóa, dịch vụ cần định giá;
+   b) Trường hợp không thu thập được thông tin của hàng hóa, dịch vụ giống hệt quy định tại điểm a khoản này thì hàng hóa, dịch vụ so sánh là hàng hóa, dịch vụ có nhiều đặc tính gần giống nhất so với hàng hóa, dịch vụ cần định giá như: quy cách, chất lượng, tính năng, tác dụng, mục đích sử dụng, thời gian sản xuất, đặc điểm kinh tế, kỹ thuật, hình dáng, kích thước, nguyên lý cấu tạo, các thông số kỹ thuật chủ yếu, nguồn gốc xuất xứ, công nghệ sản xuất, đặc điểm pháp lý, vận chuyển, lưu thông, phân phối và một số yếu tố khác;
+   c) Hàng hóa, dịch vụ trong lĩnh vực quốc phòng, an ninh không áp dụng quy định tại điểm b khoản này.
+3. Thông tin về giá của hàng hóa, dịch vụ so sánh phải được thu thập tại thời điểm xác định giá hoặc thời điểm gần nhất trong phạm vi 24 tháng tính từ thời điểm xác định giá trở về trước theo nguyên tắc ưu tiên lựa chọn thông tin tại thời điểm gần nhất và địa điểm gần nhất (trong nước hoặc nước ngoài) với hàng hoá, dịch vụ cần xác định giá căn cứ vào ít nhất một trong các tài liệu sau:
+   a) Giá do cơ quan nhà nước có thẩm quyền quyết định, thẩm định, công bố, cung cấp;
+   b) Giá thực tế giao dịch thành công của các tổ chức, cá nhân ghi trên hóa đơn bán hàng theo quy định, giá ghi trên hợp đồng mua bán;
+   c) Giá trúng đấu thầu, đấu giá; giá nhập khẩu theo tờ khai hải quan hoặc do cơ quan hải quan cung cấp;
+   d) Giá trên báo giá, chào giá của đơn vị sản xuất, kinh doanh hàng hóa, dịch vụ có đầy đủ thông tin về tên, địa chỉ, mã số thuế (nếu có) và đóng dấu của đơn vị, thời điểm cung cấp thông tin, hiệu lực của báo giá, chào giá (nếu có);
+   đ) Giá thu thập được qua mạng Internet hoặc qua các phương tiện thông tin đại chúng hoặc báo cáo của các hội, hiệp hội hoặc qua cơ quan đại diện Việt Nam ở nước ngoài hoặc qua thư điện tử;
+   e) Giá do cá nhân, tổ chức khảo sát và thu thập trên thị trường được lập dưới dạng phiếu khảo sát thông tin bao gồm thông tin về tên, nhãn hiệu, địa điểm, giá thu thập được, các thông số kỹ thuật cơ bản và thông tin liên quan khác (nếu có) và phải có chữ ký của cá nhân, các thành viên của tổ chức thu thập thông tin. Cá nhân, tổ chức thực hiện khảo sát và thu thập thông tin chịu trách nhiệm toàn diện về tính trung thực của quá trình thu thập thông tin và kết quả thu thập thông tin;
+   g) Giá trong các cơ sở dữ liệu về giá; giá hàng hoá, dịch vụ thu thập từ thông tin khác theo quy định của pháp luật.
+4. Trường hợp giá thu thập được có đơn vị tính giá là ngoại tệ thì quy đổi thành Đồng Việt Nam theo tỷ giá ngoại tệ bán ra của Ngân hàng Thương mại cổ phần Ngoại thương Việt Nam công bố tại thời điểm xác định giá.

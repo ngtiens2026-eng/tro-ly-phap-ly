@@ -13,6 +13,7 @@
       ["dau_thau", "II. VĂN BẢN ĐẤU THẦU"],
       ["hop_dong_quyet_toan", "III. HỢP ĐỒNG – THANH TOÁN – QUYẾT TOÁN"],
       ["thuy_loi", "IV. THỦY LỢI"],
+      ["gia_tai_chinh", "V. GIÁ – ĐẶT HÀNG – TỰ CHỦ TÀI CHÍNH"],
       ["het_hieu_luc", "VĂN BẢN ĐÃ HẾT HIỆU LỰC (tra chuyển tiếp)"]
     ];
     /* 17/12/2026: văn bản tới ngày hết hiệu lực tự rời mảng chính, sang mục "đã hết hiệu lực" */
@@ -2153,7 +2154,7 @@ if (document.readyState === "loading") {
         if (go === "faq") { ev.preventDefault(); document.querySelector(".faq")?.scrollIntoView({ behavior: "smooth" }); return; }
         if (go) {
           const f = document.getElementById("field");
-          const ten = { xay_dung: "Xây dựng", dau_thau: "Đấu thầu", hop_dong_quyet_toan: "Hợp đồng – Quyết toán", thuy_loi: "Thủy lợi" }[go];
+          const ten = { xay_dung: "Xây dựng", dau_thau: "Đấu thầu", hop_dong_quyet_toan: "Hợp đồng – Quyết toán", thuy_loi: "Thủy lợi", gia_tai_chinh: "Giá – Tài chính" }[go];
           if (f && ten && [...f.options].some(o => o.value === ten)) { f.value = ten; f.dispatchEvent(new Event("change")); }
           setTimeout(() => document.getElementById("bo-" + go)?.scrollIntoView({ behavior: "smooth", block: "start" }), 250);
         }
