@@ -11,8 +11,13 @@
     const sectors = [
       ["xay_dung", "I. VĂN BẢN XÂY DỰNG"],
       ["dau_thau", "II. VĂN BẢN ĐẤU THẦU"],
-      ["hop_dong_quyet_toan", "III. HỢP ĐỒNG – THANH TOÁN – QUYẾT TOÁN"]
+      ["hop_dong_quyet_toan", "III. HỢP ĐỒNG – THANH TOÁN – QUYẾT TOÁN"],
+      ["thuy_loi", "IV. THỦY LỢI"],
+      ["het_hieu_luc", "VĂN BẢN ĐÃ HẾT HIỆU LỰC (tra chuyển tiếp)"]
     ];
+    /* 17/12/2026: văn bản tới ngày hết hiệu lực tự rời mảng chính, sang mục "đã hết hiệu lực" */
+    const today = new Date().toISOString().slice(0, 10);
+    const expired = doc => !!doc.het_hieu_luc && doc.het_hieu_luc <= today;
     const types = ["Luật", "Nghị định", "Thông tư", "Văn bản hợp nhất", "Văn bản khác"];
     const levels = new Map(Object.entries({
       chuong: "Chương", muc: "Mục", tieu_muc: "Tiểu mục", phan: "Phần",
@@ -20,7 +25,7 @@
     }));
     const groups = new Map([
       ["sua_doi", "Sửa đổi, bổ sung"], ["bo_sung", "Sửa đổi, bổ sung"],
-      ["bai_bo", "Bãi bỏ"], ["thay_cum_tu", "Thay cụm từ"],
+      ["bai_bo", "Bãi bỏ"], ["thay_cum_tu", "Thay, bỏ cụm từ"],
       ["dinh_chinh", "Đính chính"], ["thay_phu_luc", "Thay phụ lục"],
       ["huong_dan", "Hướng dẫn bởi"]
     ]);
@@ -65,7 +70,8 @@
       return types.slice(0, -1).includes(doc.loai) ? doc.loai : "Văn bản khác";
     }
     function inGroup(sector, type) {
-      return documents.filter(doc => (doc.bo || []).includes(sector) && typeOf(doc) === type);
+      return documents.filter(doc => typeOf(doc) === type &&
+        (sector === "het_hieu_luc" ? expired(doc) : !expired(doc) && (doc.bo || []).includes(sector)));
     }
     function referenceParts(code) {
       const parts = String(code).split("/").slice(1);
@@ -229,9 +235,10 @@
       const previous = new Map([...tree.querySelectorAll("details[data-key]")]
         .map(node => [node.dataset.key, node.open]));
       for (const [sector, title] of sectors) {
+        if (!types.some(type => inGroup(sector, type).length)) continue;
         const selected = docs.get(activeDoc);
-        const here = selected?.bo?.includes(sector);
-        const group = details(title, here || (previous.get(sector) ?? true));
+        const here = sector === "het_hieu_luc" ? !!selected && expired(selected) : !!selected && !expired(selected) && selected.bo?.includes(sector);
+        const group = details(title, here || (previous.get(sector) ?? sector !== "het_hieu_luc"));
         group.dataset.key = sector;
         for (const type of types) {
           const members = inGroup(sector, type);
@@ -262,7 +269,7 @@
       const head = el("header", undefined, "page-head");
       head.className = "page-head hero";
       head.append(el("p", "CƠ SỞ DỮ LIỆU LIÊN KẾT ĐIỀU KHOẢN", "kicker"), el("h1", "Trợ lý pháp lý"),
-        el("p", "Luật – Nghị định – Thông tư xây dựng, đấu thầu, hợp đồng – quyết toán: điều nào bị sửa, điều nào được hướng dẫn, bấm một lần là thấy.", "lede"));
+        el("p", "Luật – Nghị định – Thông tư xây dựng, đấu thầu, hợp đồng – quyết toán, thủy lợi: điều nào bị sửa, điều nào được hướng dẫn, bấm một lần là thấy.", "lede"));
       page.append(head);
       if (!DU_LIEU) {
         head.append(el("p", "Chưa nhúng dữ liệu tra cứu.", "meta"));
@@ -279,6 +286,7 @@
       }
       head.append(tiles, el("p", `Dữ liệu tạo lúc ${data.tao_luc || "chưa ghi"}`, "meta"));
       for (const [sector, title] of sectors) {
+        if (!types.some(type => inGroup(sector, type).length)) continue;
         const section = el("section", undefined, "home-section bo-" + sector);
         section.id = "bo-" + sector;
         section.append(el("h2", title));
@@ -533,7 +541,11 @@
         hitText(paragraph, prefix + (unit.tieu_de ? unit.tieu_de + " " : ""), code);
       }
       appendContent(paragraph, unit.noi_dung || "", code);
-      if (incoming.get(code)?.some(e => e.loai === "bai_bo")) hitText(paragraph, " (đã bị bãi bỏ)", code);
+      const boEdge = (incoming.get(code) || []).filter(e => e.loai === "bai_bo");   /* 17/12/2026: bãi bỏ chưa tới ngày hiệu lực thì ghi "bị bãi bỏ từ …" */
+      if (boEdge.length) {
+        const sau = boEdge.every(e => e.hieu_luc_tu && e.hieu_luc_tu > today);
+        hitText(paragraph, sau ? ` (bị bãi bỏ từ ${date(boEdge.map(e => e.hieu_luc_tu).sort()[0])})` : " (đã bị bãi bỏ)", code);
+      }
       if (paragraph.hasChildNodes()) wrapper.append(paragraph);
       return wrapper;
     }
@@ -798,7 +810,7 @@ const mmLevels = {
 const mmVerbs = {
   sua_doi: "Sửa đổi bởi", bo_sung: "Bổ sung bởi",
   huong_dan: "Hướng dẫn bởi", bai_bo: "Bãi bỏ bởi",
-  thay_cum_tu: "Thay cụm từ bởi"
+  thay_cum_tu: "Thay, bỏ cụm từ bởi"
 };
 const mmRoman = Array.from({ length: 30 }, (_, i) => {
   const n = i + 1;
@@ -2141,7 +2153,8 @@ if (document.readyState === "loading") {
         if (go === "faq") { ev.preventDefault(); document.querySelector(".faq")?.scrollIntoView({ behavior: "smooth" }); return; }
         if (go) {
           const f = document.getElementById("field");
-          if (f && go !== "hop_dong_quyet_toan") { f.value = go === "xay_dung" ? "Xây dựng" : "Đấu thầu"; f.dispatchEvent(new Event("change")); }
+          const ten = { xay_dung: "Xây dựng", dau_thau: "Đấu thầu", hop_dong_quyet_toan: "Hợp đồng – Quyết toán", thuy_loi: "Thủy lợi" }[go];
+          if (f && ten && [...f.options].some(o => o.value === ten)) { f.value = ten; f.dispatchEvent(new Event("change")); }
           setTimeout(() => document.getElementById("bo-" + go)?.scrollIntoView({ behavior: "smooth", block: "start" }), 250);
         }
       });
