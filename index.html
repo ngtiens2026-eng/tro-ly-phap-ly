@@ -166,6 +166,7 @@
     .edge { padding: 8px 0; }
     .edge .meta { margin-top: 4px; }
     .quote, .original { white-space: pre-wrap; }
+    .original.src { margin: 6px 0 2px; padding: 8px 10px; background: #f6f8f5; border-left: 3px solid #2e7d32; border-radius: 4px; font-size: .95em; line-height: 1.55; }
     .more { font-size: 13px; color: var(--blue); padding: 2px 6px; }
     .badge { display: inline-block; padding: 1px 6px; background: #ecefed; color: #46524a; font-size: 12px; }
     .verified { background: #e3f1e5; color: #215f34; }
@@ -561,6 +562,14 @@ button.mm-tag { cursor: pointer; }
 .mm-peek-body { padding: .8rem .95rem; overflow: auto; line-height: 1.6; }
 .mm-peek-body p { margin: 0 0 .55rem; white-space: pre-wrap; }
 .mm-peek-body h4 { margin: .7rem 0 .3rem; color: #8a3b22; font-size: .95rem; }
+/* 17/12/2026: ô nguyên văn bật ngay cạnh dòng Căn cứ (như hộp tô vàng), sơ đồ không bị che tối */
+.mm-peek.mm-anchored { display: block; background: transparent; pointer-events: none; padding: 0; }
+.mm-peek.mm-anchored .mm-peek-box { position: fixed; pointer-events: auto; width: min(34rem, calc(100vw - 20px)); max-height: min(60vh, 30rem);
+  border: 1px solid #c9d3de; box-shadow: 0 10px 30px rgba(0,0,0,.22); }
+.mm-peek.mm-anchored .mm-peek-box header { padding: .55rem .8rem; }
+.mm-peek.mm-anchored .mm-peek-box header strong { font-size: .95rem; }
+.mm-peek.mm-anchored .mm-peek-body { padding: .65rem .85rem; font-size: .93rem; }
+.mm-peek.mm-anchored .mm-peek-box footer { padding: .5rem .8rem; }
 @media print { .mm-peek { display: none !important; } html, body, .mm-overlay, .mm-sheet { background: #fff !important; } body.mm-open { min-height: 0 !important; } }
 .mm-pill {
   display: inline-block; margin: 0 .35rem .1rem 0; padding: .05rem .55rem;
@@ -724,7 +733,7 @@ button.mm-tag { cursor: pointer; }
 (async () => {
   const bao = document.getElementById("nap-du-lieu");
   try {
-    const r = await fetch("du_lieu.json?v=20261217131104");
+    const r = await fetch("du_lieu.json?v=20261217163618");
     if (!r.ok) throw new Error("HTTP " + r.status);
     const doc = r.body.getReader(), phan = [];
     let n = 0;
@@ -737,13 +746,13 @@ button.mm-tag { cursor: pointer; }
     bao.textContent = "Đang dựng trang…";
     await new Promise(ok => setTimeout(ok, 30));
     window.__DU_LIEU__ = JSON.parse(await new Blob(phan).text());
-    try { const t = await fetch("tom_tat.json?v=20261217131104"); if (t.ok) window.__TOM_TAT__ = await t.json(); } catch (e) {}
+    try { const t = await fetch("tom_tat.json?v=20261217163618"); if (t.ok) window.__TOM_TAT__ = await t.json(); } catch (e) {}
   } catch (e) {
     bao.textContent = "Không tải được dữ liệu (" + e.message + "). Thoát ra mở lại trang.";
     return;
   }
   const sc = document.createElement("script");
-  sc.src = "app.js?v=20261217131104";
+  sc.src = "app.js?v=20261217163618";
   sc.onload = () => bao.remove();
   sc.onerror = () => { bao.textContent = "Không tải được app.js. Thoát ra mở lại trang."; };
   document.body.appendChild(sc);

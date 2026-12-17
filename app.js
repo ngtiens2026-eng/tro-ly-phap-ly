@@ -370,11 +370,11 @@
       dialog.style.left = left + "px";
       dialog.style.top = top + "px";
     }
-    function addQuote(container, value) {
+    function addQuote(container, value, limit = 220, cls = "quote") {
       if (!value) return;
-      const chars = Array.from(value), long = chars.length > 220;
-      const short = long ? chars.slice(0, 219).join("") + "…" : value;
-      const quote = el("p", short, "quote");
+      const chars = Array.from(value), long = chars.length > limit;
+      const short = long ? chars.slice(0, limit - 1).join("") + "…" : value;
+      const quote = el("p", short, cls);
       container.append(quote);
       if (!long) return;
       const button = el("button", "Xem thêm", "more");
@@ -388,6 +388,36 @@
         positionDialog();
       };
       container.append(button);
+    }
+    // Nguyên văn đơn vị nguồn (kèm khoản, điểm con) để hiện ngay trong hộp chi tiết
+    function unitBody(code) {
+      const lines = [];
+      const walk = (c, d) => {
+        const u = units.get(c);
+        if (!u) return;
+        const lbl = d === 0 ? "" : u.cap === "khoan" ? u.so + ". " : u.cap === "diem" ? u.so + ") " : unitTitle(u, c) + ". ";
+        if (u.noi_dung) lines.push("  ".repeat(Math.max(0, d - 1)) + lbl + u.noi_dung);
+        for (const k of children.get(c) || []) walk(k, d + 1);
+      };
+      walk(code, 0);
+      return lines.join("\n").trim();
+    }
+    function sourcePart(code, trich) {
+      // Trích nằm trọn trong một khoản/điểm con → chỉ hiện phần đó cho gọn
+      const norm = t => String(t || "").normalize("NFC").replace(/\s+/g, " ").replace(/[.;:,…]+$/, "").trim().toLocaleLowerCase("vi");
+      const key = norm(trich);
+      if (key.length >= 12) {
+        let best = "";
+        const look = c => {
+          for (const k of children.get(c) || []) {
+            if (norm(units.get(k)?.noi_dung).includes(key)) best = k;
+            look(k);
+          }
+        };
+        look(code);
+        if (best) return best;
+      }
+      return code;
     }
     function showEdges(code, trigger) {
       prepareDialog("Nội dung này được sửa đổi / hướng dẫn bởi:", "edges");
@@ -406,7 +436,12 @@
           const meta = el("div", undefined, "meta");
           meta.append(edge.hieu_luc_tu ? `Hiệu lực từ ${date(edge.hieu_luc_tu)} · ` : "Chưa có ngày hiệu lực · ", badge(edge.nhan));
           item.append(meta);
-          addQuote(item, edge.trich);
+          const part = units.has(edge.nguon_ma) ? sourcePart(edge.nguon_ma, edge.trich) : "";
+          const text = part ? unitBody(part) : "";
+          if (text) {
+            if (part !== edge.nguon_ma) item.append(el("div", "Nội dung: " + refName(part), "muted"));
+            addQuote(item, text, 700, "original src");
+          } else addQuote(item, edge.trich);
           body.append(item);
         }
       }
@@ -1446,10 +1481,17 @@ function mmGo(code) {
   location.hash = code;
 }
 let mmPeekCode = "";
-function mmJump(code) {      /* bấm nhánh: hiện nguyên văn tại chỗ, không rời sơ đồ */
+function mmJump(code, trigger) {      /* bấm nhánh / căn cứ: hiện nguyên văn tại chỗ, không rời sơ đồ */
   const peek = document.getElementById("mm-peek");
   const unit = units.get(code);
-  if (!peek || !unit) return mmGo(code);
+  if (!peek) return;
+  if (!unit) {
+    mmPeekCode = "";
+    document.getElementById("mm-peek-title").textContent = mmUnitName(code, true) || code;
+    document.getElementById("mm-peek-body").replaceChildren(mmNode("p", "", "Chưa có nguyên văn đơn vị này trong dữ liệu."));
+    mmPeekShow(trigger);
+    return;
+  }
   mmPeekCode = code;
   const name = mmBasis(code);
   document.getElementById("mm-peek-title").textContent = name ? name.charAt(0).toUpperCase() + name.slice(1) : mmUnitName(code, true);
@@ -1462,9 +1504,24 @@ function mmJump(code) {      /* bấm nhánh: hiện nguyên văn tại chỗ, k
     body.append(mmNode("h4", "", "Sửa đổi, hướng dẫn, bãi bỏ"));
     for (const t of tags) body.append(mmNode("p", "", "• " + t.text));
   }
-  peek.hidden = false;
+  mmPeekShow(trigger);
   body.scrollTop = 0;
-  document.getElementById("mm-peek-close").focus();
+}
+function mmPeekShow(trigger) {
+  const peek = document.getElementById("mm-peek"), box = peek.querySelector(".mm-peek-box");
+  document.getElementById("mm-peek-open").hidden = !mmPeekCode;
+  const anchored = !!trigger && innerWidth >= 700;
+  peek.classList.toggle("mm-anchored", anchored);
+  box.style.left = box.style.top = "";
+  peek.hidden = false;
+  if (anchored) {
+    const r = trigger.getBoundingClientRect(), w = box.offsetWidth, h = box.offsetHeight;
+    const left = Math.max(10, Math.min(r.left, innerWidth - w - 10));
+    const below = r.bottom + 6;
+    const top = below + h <= innerHeight - 10 ? below : Math.max(10, r.top - h - 6);
+    box.style.left = left + "px"; box.style.top = top + "px";
+  }
+  document.getElementById("mm-peek-close").focus({ preventScroll: true });
 }
 function mmPeekHide() { const p = document.getElementById("mm-peek"); if (p) p.hidden = true; }
 
@@ -1473,7 +1530,7 @@ function mmRenderTags(container, tags) {
   const list = mmNode("div", "mm-tags");
   for (const item of tags) {
     const exists = units.has(item.code);
-    list.append(exists ? mmButton(item.text, "mm-tag", () => mmJump(item.code))
+    list.append(exists ? mmButton(item.text, "mm-tag", ev => mmJump(item.code, ev.currentTarget))
       : mmNode("span", "mm-tag", `${item.text} · Thiếu đơn vị nguồn để mở`));
   }
   container.append(list);
@@ -1495,7 +1552,7 @@ function mmRender(model) {
   for (const [i, item] of shown.entries()) {
     const color = mmInactive(item.code, model.today) ? "#646d76" : mmPalette[i % mmPalette.length];
     const row = mmNode("div", "mm-row");
-    const branch = mmButton(item.label, "mm-branch", () => mmJump(item.code));
+    const branch = mmButton(item.label, "mm-branch", ev => mmJump(item.code, ev.currentTarget));
     const card = mmNode("div", "mm-card");
     branch.style.setProperty("--mm-accent", color);
     card.style.setProperty("--mm-accent", color);
@@ -1525,7 +1582,7 @@ function mmRender(model) {
     const basis = mmNode("p", "mm-basis");
     basis.append(mmNode("strong", "", "Căn cứ: "));
     if (units.has(item.code)) {  /* 17/12/2026: bấm căn cứ → đóng sơ đồ, nhảy tới đúng Điều/khoản trong văn bản */
-      const go = mmButton(item.basis, "mm-basis-link", () => mmJump(item.code));  /* 17/12/2026: hiện ô nguyên văn ngay trong sơ đồ, không rời sơ đồ */
+      const go = mmButton(item.basis, "mm-basis-link", ev => mmJump(item.code, ev.currentTarget));  /* 17/12/2026: hiện ô nguyên văn ngay trong sơ đồ, không rời sơ đồ */
       go.title = "Xem nguyên văn " + item.basis;
       basis.append(go);
     } else basis.append(document.createTextNode(item.basis));
@@ -1926,6 +1983,17 @@ function mmInit() {
   document.getElementById("mm-peek-close").addEventListener("click", mmPeekHide);
   document.getElementById("mm-peek-open").addEventListener("click", () => mmGo(mmPeekCode));
   document.getElementById("mm-peek").addEventListener("click", ev => { if (ev.target.id === "mm-peek") mmPeekHide(); });
+  /* ô bật cạnh căn cứ: bấm ra ngoài hoặc cuộn sơ đồ thì đóng */
+  document.addEventListener("click", ev => {
+    const p = document.getElementById("mm-peek");
+    if (!p || p.hidden || !p.classList.contains("mm-anchored")) return;
+    if (ev.target.closest(".mm-peek-box, .mm-basis-link, .mm-branch, .mm-tag")) return;
+    mmPeekHide();
+  }, true);
+  document.getElementById("mm-overlay")?.addEventListener("scroll", () => {
+    const p = document.getElementById("mm-peek");
+    if (p && !p.hidden && p.classList.contains("mm-anchored")) mmPeekHide();
+  }, { passive: true });
   document.getElementById("mm-pdf").addEventListener("click", mmPdf);
   document.getElementById("mm-print").addEventListener("click", () => {
     mmDraw();
