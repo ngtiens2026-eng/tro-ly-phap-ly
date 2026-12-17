@@ -10,7 +10,8 @@
     const questions = data.hoi_dap || [];
     const sectors = [
       ["xay_dung", "I. VĂN BẢN XÂY DỰNG"],
-      ["dau_thau", "II. VĂN BẢN ĐẤU THẦU"]
+      ["dau_thau", "II. VĂN BẢN ĐẤU THẦU"],
+      ["hop_dong_quyet_toan", "III. HỢP ĐỒNG – THANH TOÁN – QUYẾT TOÁN"]
     ];
     const types = ["Luật", "Nghị định", "Thông tư", "Văn bản hợp nhất", "Văn bản khác"];
     const levels = new Map(Object.entries({
@@ -261,7 +262,7 @@
       const head = el("header", undefined, "page-head");
       head.className = "page-head hero";
       head.append(el("p", "CƠ SỞ DỮ LIỆU LIÊN KẾT ĐIỀU KHOẢN", "kicker"), el("h1", "Trợ lý pháp lý"),
-        el("p", "Luật – Nghị định – Thông tư xây dựng, đấu thầu: điều nào bị sửa, điều nào được hướng dẫn, bấm một lần là thấy.", "lede"));
+        el("p", "Luật – Nghị định – Thông tư xây dựng, đấu thầu, hợp đồng – quyết toán: điều nào bị sửa, điều nào được hướng dẫn, bấm một lần là thấy.", "lede"));
       page.append(head);
       if (!DU_LIEU) {
         head.append(el("p", "Chưa nhúng dữ liệu tra cứu.", "meta"));
@@ -1953,7 +1954,7 @@ if (document.readyState === "loading") {
         if (go === "faq") { ev.preventDefault(); document.querySelector(".faq")?.scrollIntoView({ behavior: "smooth" }); return; }
         if (go) {
           const f = document.getElementById("field");
-          if (f) { f.value = go === "xay_dung" ? "Xây dựng" : "Đấu thầu"; f.dispatchEvent(new Event("change")); }
+          if (f && go !== "hop_dong_quyet_toan") { f.value = go === "xay_dung" ? "Xây dựng" : "Đấu thầu"; f.dispatchEvent(new Event("change")); }
           setTimeout(() => document.getElementById("bo-" + go)?.scrollIntoView({ behavior: "smooth", block: "start" }), 250);
         }
       });

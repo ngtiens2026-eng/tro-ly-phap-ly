@@ -211,7 +211,7 @@
     }
 
     /* ===== Màu sắc, đầu trang (16/12/2026) ===== */
-    :root { --bar: 106px; --xd: #1b7f3a; --dt: #1a5fb4; --hd: #c0560a; }
+    :root { --bar: 106px; --xd: #1b7f3a; --dt: #1a5fb4; --hq: #8a3ea8; --hd: #c0560a; }
     body { background: #eef3f0; }
     .top { background: linear-gradient(115deg, #0d3527 0%, #145a3a 55%, #1b7f3a 100%); border-bottom: 0; box-shadow: 0 2px 10px #0b2a1e40; }
     .top::before { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .09;
@@ -234,8 +234,9 @@
     .chip:hover { background: #d6eadc; text-decoration: none; }
     .chip.xd { color: #fff; background: var(--xd); border-color: var(--xd); }
     .chip.dt { color: #fff; background: var(--dt); border-color: var(--dt); }
+    .chip.hq { color: #fff; background: var(--hq); border-color: var(--hq); }
     .chip.hd { color: #fff; background: var(--hd); border-color: var(--hd); }
-    .chip.xd:hover, .chip.dt:hover, .chip.hd:hover { filter: brightness(1.1); }
+    .chip.xd:hover, .chip.dt:hover, .chip.hq:hover, .chip.hd:hover { filter: brightness(1.1); }
     .legend-mini { flex: none; margin-left: auto; font-size: 13px; color: #5b5030; display: flex; align-items: center; gap: 6px; }
     .legend-mini i { width: 22px; height: 12px; background: var(--yellow); border: 1px solid #e0c64a; }
     .stats { flex: none; font-size: 13px; color: var(--muted); padding-left: 12px; border-left: 1px solid var(--line); }
@@ -246,6 +247,8 @@
     .catalog > nav > details { background: #fff; border: 1px solid #d5e5da; border-left: 4px solid var(--xd); padding: 6px 8px; border-radius: 3px; }
     .catalog > nav > details:nth-of-type(2) { border-left-color: var(--dt); }
     .catalog > nav > details:nth-of-type(2) > summary { color: var(--dt); }
+    .catalog > nav > details:nth-of-type(3) { border-left-color: var(--hq); }
+    .catalog > nav > details:nth-of-type(3) > summary { color: var(--hq); }
     .catalog > nav > details > summary { color: var(--xd); font-weight: 700; }
     /* Thanh bên phải */
     .faq { background: linear-gradient(180deg, #fffaf1 0%, #fdf1df 100%); border-left: 0; box-shadow: inset 1px 0 0 #f0d9b5; padding-top: 0; }
@@ -269,6 +272,8 @@
     .tile.t2 { border-top-color: #2f9e8f; } .tile.t3 { border-top-color: #e8710a; } .tile.t4 { border-top-color: var(--dt); } .tile.t5 { border-top-color: #a3324f; }
     .home-section h2 { padding: 8px 12px; color: #fff; background: var(--xd); border-radius: 3px; font-size: 16px; letter-spacing: .03em; }
     .home-section.bo-dau_thau h2 { background: var(--dt); }
+    .home-section.bo-hop_dong_quyet_toan h2 { background: var(--hq); }
+    .home-section.bo-hop_dong_quyet_toan a { color: var(--hq); }
     .home-section h3 { color: #173e32; border-bottom: 1px dashed #cfdcd3; padding-bottom: 3px; }
     .home-section.bo-dau_thau a { color: var(--dt); }
     .page-head:not(.hero) { border-top: 4px solid var(--xd); padding-top: 14px; }
@@ -623,6 +628,7 @@ button.mm-tag { cursor: pointer; }
       <a class="chip" href="#" data-go="">Trang chủ</a>
       <a class="chip xd" href="#" data-go="xay_dung">Văn bản xây dựng</a>
       <a class="chip dt" href="#" data-go="dau_thau">Văn bản đấu thầu</a>
+      <a class="chip hq" href="#" data-go="hop_dong_quyet_toan">Hợp đồng – Quyết toán</a>
 <span class="mm-shortcut-wrap">
   <button type="button" class="mm-control" data-mm-shortcut>Sơ đồ tư duy</button>
   <span class="mm-shortcut-status" role="status"></span>
