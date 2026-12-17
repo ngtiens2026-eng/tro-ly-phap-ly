@@ -406,6 +406,7 @@
       // Trích nằm trọn trong một khoản/điểm con → chỉ hiện phần đó cho gọn
       const norm = t => String(t || "").normalize("NFC").replace(/\s+/g, " ").replace(/[.;:,…]+$/, "").trim().toLocaleLowerCase("vi");
       const key = norm(trich);
+      if (key && key === norm(units.get(code)?.tieu_de)) return code;  // trích là tên Điều → hiện cả Điều
       if (key.length >= 12) {
         let best = "";
         const look = c => {
