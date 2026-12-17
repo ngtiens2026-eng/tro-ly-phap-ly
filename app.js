@@ -1476,10 +1476,27 @@ function mmButton(text, className, handler) {
   return button;
 }
 
+/* Nút Trở lại của trình duyệt / điện thoại: đóng ô xem nhanh, rồi đóng sơ đồ, về lại trang đang đọc */
+let mmHist = 0, mmPopping = false, mmAfterPop = null;
+function mmPush() { mmHist++; history.pushState({ mm: mmHist }, "", location.href); }
+function mmHistBack(depth) {
+  const n = mmHist - depth;
+  if (n <= 0) return false;
+  mmHist = depth; mmPopping = true; history.go(-n);
+  return true;
+}
+window.addEventListener("popstate", ev => {
+  if (mmPopping) { mmPopping = false; const f = mmAfterPop; mmAfterPop = null; if (f) f(); return; }
+  const depth = (ev.state && ev.state.mm) || 0;
+  mmHist = depth;
+  if (depth < 2) mmPeekHideRaw();
+  if (depth < 1) mmCloseRaw(true);
+});
 function mmGo(code) {
-  mmPeekHide();
-  mmClose(false);
-  location.hash = code;
+  mmPeekHideRaw();
+  mmCloseRaw(false);
+  if (mmHist > 0) { mmAfterPop = () => { location.hash = code; }; mmHistBack(0); }
+  else location.hash = code;
 }
 let mmPeekCode = "";
 function mmJump(code, trigger) {      /* bấm nhánh / căn cứ: hiện nguyên văn tại chỗ, không rời sơ đồ */
@@ -1514,6 +1531,7 @@ function mmPeekShow(trigger) {
   const anchored = !!trigger && innerWidth >= 700;
   peek.classList.toggle("mm-anchored", anchored);
   box.style.left = box.style.top = "";
+  if (peek.hidden && mmHist === 1) mmPush();
   peek.hidden = false;
   if (anchored) {
     const r = trigger.getBoundingClientRect(), w = box.offsetWidth, h = box.offsetHeight;
@@ -1524,7 +1542,13 @@ function mmPeekShow(trigger) {
   }
   document.getElementById("mm-peek-close").focus({ preventScroll: true });
 }
-function mmPeekHide() { const p = document.getElementById("mm-peek"); if (p) p.hidden = true; }
+function mmPeekHideRaw() { const p = document.getElementById("mm-peek"); if (p) p.hidden = true; }
+function mmPeekHide() {
+  const p = document.getElementById("mm-peek");
+  if (!p || p.hidden) return;
+  mmPeekHideRaw();
+  if (mmHist >= 2) mmHistBack(1);
+}
 
 function mmRenderTags(container, tags) {
   if (!tags?.length) return;
@@ -1883,6 +1907,7 @@ function mmOpen(request, trigger) {
   document.body.classList.add("mm-open");
   document.getElementById("mm-close").focus();
   if (!wasOpen) {
+    if (mmHist === 0) mmPush();
     mmInert = [...document.body.children].filter(node => node !== overlay && !node.hasAttribute("inert"));
     for (const node of mmInert) node.setAttribute("inert", "");
   }
@@ -1897,6 +1922,13 @@ function mmOpen(request, trigger) {
 }
 
 function mmClose(restoreFocus = true) {
+  const overlay = document.getElementById("mm-overlay");
+  if (overlay.hidden) return;
+  mmPeekHideRaw();
+  mmCloseRaw(restoreFocus);
+  mmHistBack(0);
+}
+function mmCloseRaw(restoreFocus = true) {
   const overlay = document.getElementById("mm-overlay");
   if (overlay.hidden) return;
   mmObserver?.disconnect();
@@ -1980,7 +2012,7 @@ function mmInit() {
   const overlay = document.getElementById("mm-overlay");
   if (!overlay) return;
 
-  document.getElementById("mm-close").addEventListener("click", () => { mmPeekHide(); mmClose(); });
+  document.getElementById("mm-close").addEventListener("click", () => mmClose());
   document.getElementById("mm-peek-close").addEventListener("click", mmPeekHide);
   document.getElementById("mm-peek-open").addEventListener("click", () => mmGo(mmPeekCode));
   document.getElementById("mm-peek").addEventListener("click", ev => { if (ev.target.id === "mm-peek") mmPeekHide(); });
