@@ -2162,6 +2162,7 @@ if (document.readyState === "loading") {
 
     /* === HỎI ĐÁP AI (17/12/2026) — trang tự chọn điều liên quan, chỉ gửi MÃ lên máy chủ; máy chủ tự tải nguyên văn === */
     (() => {
+      const XEM_THU = /[?&]xem-thu-ai\b/.test(location.search);   /* bản xem thử khi chưa dựng máy chủ */
       const AI_URL = (localStorage.getItem("tlpl_ai_url") || "https://tro-ly-phap-ly.chanhkien.workers.dev").replace(/\/+$/, "");
       const KEY = "tlpl_ai_chat";
       const fab = document.getElementById("ai-fab"), panel = document.getElementById("ai-panel");
@@ -2435,6 +2436,13 @@ if (document.readyState === "loading") {
         const nut = log.lastElementChild;
         const capNhat = () => { const n = bubble(m); cur.replaceWith(n); cur = n; return n; };
         let cur = nut, hen = 0;
+        if (XEM_THU) {
+          const ds = sel.ma.map(c => "- " + refName(c).replace(/^(.*?)(Điều|Phụ lục)/, "$1$2") + (units.get(c)?.tieu_de ? " — " + units.get(c).tieu_de : ""));
+          const loi = "**Bản xem thử — chưa nối máy chủ AI.** Khi chạy thật, trợ lý đọc nguyên văn các điều dưới đây (trang tự chọn từ kho, đã tính văn bản hợp nhất, sửa đổi, hướng dẫn, hiệu lực) rồi soạn câu trả lời có dẫn điều khoản, ví dụ: khoản 4 Điều 78 Nghị định 214/2025/NĐ-CP.\n\nCác điều trang chọn cho câu hỏi này (" + sel.ma.length + "):\n" + ds.join("\n") + (sel.hd.length ? "\n\nKèm câu hỏi thường gặp đã kiểm: " + sel.hd.join(", ") : "");
+          for (let i = 0; i < loi.length; i += 24) { m.content = loi.slice(0, i + 24); capNhat(); await new Promise(o => setTimeout(o, 12)); }
+          m.done = true; m.loi = true; luu(); ve(); busy = false; send.disabled = false;
+          return;
+        }
         try {
           const r = await fetch(AI_URL + "/api/ask", { method: "POST", headers: { "content-type": "application/json" },
             body: JSON.stringify({ q, ma: sel.ma, hd: sel.hd, turns }) });
@@ -2467,7 +2475,8 @@ if (document.readyState === "loading") {
       window.__tlplAiChon = chon;   /* để kiểm thử */
       /* nút chỉ hiện khi máy chủ sẵn sàng (đã cài khóa) — chưa dựng Worker thì trang vẫn như cũ */
       (async () => {
-        try {
+        if (XEM_THU) { fab.hidden = false; document.getElementById("ai-title").textContent = "Hỏi đáp AI (xem thử)"; }
+        else try {
           const ac = new AbortController(); setTimeout(() => ac.abort(), 8000);
           const j = await (await fetch(AI_URL + "/api/ping", { signal: ac.signal })).json();
           if (j && j.key) fab.hidden = false;
