@@ -306,7 +306,13 @@
     function family(id) {
       return docs.get(id)?.hop_nhat_cua || id;
     }
+    function fillFields() {   /* 17/12/2026: lĩnh vực lấy từ dữ liệu câu hỏi — thêm mảng mới là tự có trong ô chọn */
+      const sel = $("field"), have = new Set([...sel.options].map(o => o.value));
+      for (const f of [...new Set(questions.map(q => q.linh_vuc).filter(Boolean))])
+        if (!have.has(f)) { const o = document.createElement("option"); o.value = o.textContent = f; sel.append(o); }
+    }
     function renderQuestions() {
+      if (!renderQuestions.ok) { fillFields(); renderQuestions.ok = true; }
       const list = $("questions"), field = $("field").value;
       const matching = questions.filter(q => !field || q.linh_vuc === field);
       function relevant(q) {
@@ -1519,8 +1525,8 @@ function mmRender(model) {
     const basis = mmNode("p", "mm-basis");
     basis.append(mmNode("strong", "", "Căn cứ: "));
     if (units.has(item.code)) {  /* 17/12/2026: bấm căn cứ → đóng sơ đồ, nhảy tới đúng Điều/khoản trong văn bản */
-      const go = mmButton(item.basis, "mm-basis-link", () => mmGo(item.code));
-      go.title = "Mở " + item.basis + " trong văn bản";
+      const go = mmButton(item.basis, "mm-basis-link", () => mmJump(item.code));  /* 17/12/2026: hiện ô nguyên văn ngay trong sơ đồ, không rời sơ đồ */
+      go.title = "Xem nguyên văn " + item.basis;
       basis.append(go);
     } else basis.append(document.createTextNode(item.basis));
     card.append(basis);
