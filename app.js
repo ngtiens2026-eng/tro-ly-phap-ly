@@ -2389,6 +2389,7 @@ if (document.readyState === "loading") {
       function inline(s) {
         let h = esc(s);
         h = h.replace(/\*\*(.+?)\*\*/g, "<b>$1</b>");
+        h = h.replace(/\[(Đã xác minh|Suy luận|Chưa xác minh)\]/g, (_, n) => `<span class="ai-nhan ${n === "Đã xác minh" ? "xm" : n === "Suy luận" ? "sl" : "cx"}">${n}</span>`);
         h = h.replace(/(https?:\/\/[^\s<)]+)/g, '<a href="$1" target="_blank" rel="noopener">$1</a>');
         h = h.replace(RE_DAN, (all, _x, diem, khoan, dieu, loai, so) => {
           const doc = timVb(loai, so);
