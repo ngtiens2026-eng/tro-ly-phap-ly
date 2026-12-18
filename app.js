@@ -461,6 +461,24 @@
       positionDialog();
     }
 
+    function showRef(target, trigger) {
+      const nm = refName(target) || target;
+      prepareDialog(nm.charAt(0).toLocaleUpperCase("vi") + nm.slice(1), "edges");
+      anchor = trigger;
+      const text = unitBody(target);
+      if (text) body.append(el("p", text, "original src"));
+      else body.append(el("p", "Chưa có nội dung đơn vị này trong dữ liệu.", "muted"));
+      const current = units.get(target)?.ban_hien_hanh;
+      if (current) body.append(el("h3", "Nội dung hiện hành (sau sửa đổi)"), el("p", current, "original"));
+      if (incoming.has(target)) body.append(el("p", "Nội dung này có văn bản sửa đổi / hướng dẫn — mở trong văn bản để xem.", "muted"));
+      const go = routeLink(target, "Mở trong văn bản →");
+      go.classList.add("ref-open");
+      go.addEventListener("click", () => dialog.close());
+      body.append(go);
+      dialog.showModal();
+      positionDialog();
+    }
+
     function hitText(container, text, code) {
       if (!text) return;
       if (!incoming.has(code)) {
@@ -510,6 +528,12 @@
         const link = routeLink(target, match[0]);
         link.className = incoming.has(code) ? "reference hit" : "reference";
         if (incoming.has(code)) link.dataset.code = code;
+        // 18/12/2026 (anh Tiến): bấm dẫn chiếu → hiện nội dung nổi tại chỗ, không nhảy trang
+        if (link.tagName === "A" && units.has(target)) link.addEventListener("click", ev => {
+          if (ev.ctrlKey || ev.metaKey || ev.shiftKey || ev.altKey) return;
+          ev.preventDefault(); ev.stopPropagation();
+          showRef(target, link);
+        });
         container.append(link);
         end = match.index + match[0].length;
       }
