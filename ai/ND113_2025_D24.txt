@@ -1,9 +1,9 @@
 MÃ: ND113_2025/D24
 VĂN BẢN: Quy định chi tiết một số điều của Luật Lưu trữ — Nghị định 113/2025/NĐ-CP; ban hành 03/06/2025; hiệu lực từ 21/07/2025
-Điều 24. Bảo trì, báo dưỡng Kho lưu trữ số
-1. Đơn vị quản lý Kho lưu trữ số có trách nhiệm xây dụng kế hoạch bảo trì, bảo dưỡng phòng máy chủ hằng năm; trực tiếp thực hiện hoặc thuê dịch vụ bảo trì, bảo dưỡng các hệ thống.
+Điều 24. Bảo trì, bảo dưỡng Kho lưu trữ số
+1. Đơn vị quản lý Kho lưu trữ số có trách nhiệm xây dựng kế hoạch bảo trì, bảo dưỡng phòng máy chủ hằng năm; trực tiếp thực hiện hoặc thuê dịch vụ bảo trì, bảo dưỡng các hệ thống.
 2. Các cơ quan, đơn vị đặt trang thiết bị, hệ thống thông tin tại phòng máy chủ có trách nhiệm phối hợp với đơn vị quản lý Kho lưu trữ số xây dựng kế hoạch bảo trì, bảo dưỡng hằng năm đối với trang thiết bị và hệ thống thông tin của đơn vị mình.
-3. Các đơn vị thực hiện dịch vụ bảo trì, bảo dưỡng Kho lưu trữ số phải được thâm định bởi cơ quan có thâm quyền về an ninh, an toàn thông tn hoặc bảo vệ bí mật nhà nước trước khi thực hiện.
-4. Yêu câu vê bảo trì, bảo dưỡng
-   a) Việc thực hiện bảo trì, bảo dưỡng không được làm gián đoạn và ảnh hưởng đên tình hình cung cập dịch vụ của phòng máy chủ.
+3. Các đơn vị thực hiện dịch vụ bảo trì, bảo dưỡng Kho lưu trữ số phải được thẩm định bởi cơ quan có thẩm quyền về an ninh, an toàn thông tin hoặc bảo vệ bí mật nhà nước trước khi thực hiện.
+4. Yêu cầu về bảo trì, bảo dưỡng
+   a) Việc thực hiện bảo trì, bảo dưỡng không được làm gián đoạn và ảnh hưởng đến tình hình cung cấp dịch vụ của phòng máy chủ.
    b) Trong quá trình bảo trì, bảo dưỡng nếu phát hiện, phát sinh sự cố phải báo cáo cấp có thẩm quyền để xử lý theo quy định.

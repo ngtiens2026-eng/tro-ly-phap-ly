@@ -1,20 +1,20 @@
 MÃ: ND113_2025/D14
 VĂN BẢN: Quy định chi tiết một số điều của Luật Lưu trữ — Nghị định 113/2025/NĐ-CP; ban hành 03/06/2025; hiệu lực từ 21/07/2025
 Điều 14. Quy mô của Kho lưu trữ số
-1. Kho lưu trữ số được phân chia thành 04 mức độ căn cứ vào dung lượng dữ liệu cần lưu trữ, hệ thống phần mềm, hạ tầng lắp đặt thiết bị và hạ tầng công nghệ thông tín.
+1. Kho lưu trữ số được phân chia thành 04 mức độ căn cứ vào dung lượng dữ liệu cần lưu trữ, hệ thống phần mềm, hạ tầng lắp đặt thiết bị và hạ tầng công nghệ thông tin.
 2. Kho lưu trữ số mức độ 1
    a) Dung lượng dữ liệu cần lưu trữ khoảng dưới 18 Terabyte.
-   b) Hệ thông phân mêm xử lý nghiệp vụ và thông tin nội bộ của cơ quan, tô chức.
+   b) Hệ thống phần mềm xử lý nghiệp vụ và thông tin nội bộ của cơ quan, tổ chức.
    c) Hạ tầng lắp đặt thiết bị và hạ tầng công nghệ thông tin đáp ứng yêu cầu trung tâm dữ liệu cấp độ 1 theo quy định.
 3. Kho lưu trữ số mức độ-2 -
    a) Dung lượng dữ liệu cần lưu trữ từ 18 Terabyte đến dưới 30 Terabyte.
    b) Hệ thống phần mềm xử lý nghiệp vụ và thông tin nội bộ của cơ quan, tổ chức và bên ngoài, phục vụ dịch vụ công trực tuyến một phần.
-   c) Hạ tầng lắp đặt thiết bị và hạ tằng công nghệ thông tin đáp ứng yêu cầu trung tâm dữ liệu cập độ 2 theo quy định.
+   c) Hạ tầng lắp đặt thiết bị và hạ tầng công nghệ thông tin đáp ứng yêu cầu trung tâm dữ liệu cấp độ 2 theo quy định.
 4. Kho lưu trữ số mức độ 3
    a) Dung lượng dữ liệu cần lưu trữ từ 30 Terabyte đến dưới 60 Terabyte.
-   b) Hệ thống phần mềm dạng nền tảng dùng chung, xử lý nghiệp vụ và phân tích dữ liệu lớn của ngành, lĩnh vực, địa phương; phục vụ dịch vụ công trực tuyên toàn trình.
-   c) Hạ tầng lắp đặt thiết bị và hạ tằng công nghệ thông tin đáp ứng yêu cầu trung tâm dữ liệu cấp độ 3, có phòng máy chủ cho DC và DR độc lập và hạ tầng công nghệ thông tin DC, DR và RR theo quy định. m
+   b) Hệ thống phần mềm dạng nền tảng dùng chung, xử lý nghiệp vụ và phân tích dữ liệu lớn của ngành, lĩnh vực, địa phương; phục vụ dịch vụ công trực tuyến toàn trình.
+   c) Hạ tầng lắp đặt thiết bị và hạ tầng công nghệ thông tin đáp ứng yêu cầu trung tâm dữ liệu cấp độ 3, có phòng máy chủ cho DC và DR độc lập và hạ tầng công nghệ thông tin DC, DR và RR theo quy định. m
 5. Kho lưu trữ số mức độ 4
    a) Dung lượng dữ liệu cần lưu trữ từ 60 Terabyte trở lên.
-   b) Hệ thống phần mềm dạng nền tảng dùng chung, xử lý nghiệp vụ và phân tích dữ liệu lớn cập quốc gia; cung cấp thông tin tông hợp; phục vụ dịch vụ công trực tuyến toàn trình.
-   c) Hạ tằng lắp đặt thiết bị và hạ tầng công nghệ thông tin đáp ứng yêu cầu trung tâm dữ liệu cấp độ 4; có tòa nhà Kho lưu trữ số độc lập; DC, DR và RR theo quy định.
+   b) Hệ thống phần mềm dạng nền tảng dùng chung, xử lý nghiệp vụ và phân tích dữ liệu lớn cấp quốc gia; cung cấp thông tin tổng hợp; phục vụ dịch vụ công trực tuyến toàn trình.
+   c) Hạ tầng lắp đặt thiết bị và hạ tầng công nghệ thông tin đáp ứng yêu cầu trung tâm dữ liệu cấp độ 4; có tòa nhà Kho lưu trữ số độc lập; DC, DR và RR theo quy định.

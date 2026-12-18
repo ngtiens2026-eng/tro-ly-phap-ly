@@ -1,8 +1,8 @@
 MÃ: ND113_2025/D12
 VĂN BẢN: Quy định chi tiết một số điều của Luật Lưu trữ — Nghị định 113/2025/NĐ-CP; ban hành 03/06/2025; hiệu lực từ 21/07/2025
 Điều 12. Yêu cầu về hệ thống điện, cấp thoát nước và phòng cháy, chữa cháy
-1. Hệ thống điện chiếu sáng trong và ngoài Kho tài liệu giấy và Kho tài liệu khác được lăp đặt riêng; có biện pháp đóng, ngặt điện chung cho toàn kho và riêng cho môi khu vực kho. Đường điện trong kho phải thực hiện theo yêu cầu của tiêu chuân kỹ thuật an toàn điện.
+1. Hệ thống điện chiếu sáng trong và ngoài Kho tài liệu giấy và Kho tài liệu khác được lắp đặt riêng; có biện pháp đóng, ngắt điện chung cho toàn kho và riêng cho mỗi khu vực kho. Đường điện trong kho phải thực hiện theo yêu cầu của tiêu chuẩn kỹ thuật an toàn điện.
 2. Hệ thống cấp và thoát nước được lắp đặt riêng; đường ống nước bảo đảm độ kín, không rò rỉ, không đi qua khu vực kho bảo quản tài liệu; không đặt thiết bị cấp nước ở tầng trên của khu vực kho bảo quản.
 3. Phòng cháy, chữa cháy
-   a) Kho tài liệu giầy và Kho tài liệu khác phải có thiết kế, giải pháp phù hợp với công năng, đặc điểm của công trình và bảo đảm các yêu cầu theo quy định của pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ.
+   a) Kho tài liệu giấy và Kho tài liệu khác phải có thiết kế, giải pháp phù hợp với công năng, đặc điểm của công trình và bảo đảm các yêu cầu theo quy định của pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ.
    b) Sử dụng hệ thống chữa cháy bảo đảm phù hợp với tính chất vật lý của từng loại tài liệu lưu trữ được bảo quản theo quy định của pháp luật.

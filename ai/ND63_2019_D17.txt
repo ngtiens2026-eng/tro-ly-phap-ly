@@ -1,20 +1,20 @@
 MÃ: ND63_2019/D17
 VĂN BẢN: Quy định xử phạt vi phạm hành chính trong lĩnh vực quản lý, sử dụng tài sản công; thực hành tiết kiệm, chống lãng phí; dự trữ quốc gia; kho bạc nhà nước — Nghị định 63/2019/NĐ-CP; ban hành 11/07/2019; hiệu lực từ 01/09/2019
-Điều 17. Hành vì vi phạm hành chính đôi với các quy định về việc đăng nhập và sử dụng số liệu vê tài sắn công
-Phạt tiên đôi với tô chức, cá nhân có hành vi vi phạm quy định về việc đăng nhập và sử dụng sô liệu về tài sản công như sau:
-1. Phạt tiền từ 500.000 đồng đến 1.000.000 đồng đối với một trong các hành vi sau: i a) Lập Báo cáo kê khai về tài sản đề đăng nhập dữ liệu vào Cơ sở dữ liệu quốc gia về tài sản công không đúng hồ sơ, giấy tờ pháp lý, không phù hợp với hiện trạng tài sản của đơn vị;
-   b) Thực hiện phân cấp nhập dữ liệu cho đơn vị cấp dưới khi không có sự thông nhât băng văn bản của Bộ Tài chính;
+Điều 17. Hành vi vi phạm hành chính đối với các quy định về việc đăng nhập và sử dụng số liệu về tài sản công
+Phạt tiền đối với tổ chức, cá nhân có hành vi vi phạm quy định về việc đăng nhập và sử dụng số liệu về tài sản công như sau:
+1. Phạt tiền từ 500.000 đồng đến 1.000.000 đồng đối với một trong các hành vi sau: i a) Lập Báo cáo kê khai về tài sản để đăng nhập dữ liệu vào Cơ sở dữ liệu quốc gia về tài sản công không đúng hồ sơ, giấy tờ pháp lý, không phù hợp với hiện trạng tài sản của đơn vị;
+   b) Thực hiện phân cấp nhập dữ liệu cho đơn vị cấp dưới khi không có sự thống nhất bằng văn bản của Bộ Tài chính;
    c) Nhập, duyệt dữ liệu về tài sản công không đúng so với báo cáo kê khai của tổ chức được giao quản lý, sử dụng tài sản.
-2. Phạt tiền từ 1.000.000 đồng đến 5.000.000 đồng đối với một trong các hành vĩ sau đây:
-   a) Tẩy, xóa, sửa chữa báo cáo kê khai tài sản làm sai lệch sô liệu về tài sản công so với hiện trạng của tài sản;
-   b) Truy cập, xâm nhập hoặc tìm cách xâm nhập, phá hoại, làm thay đổi số liệu trong Cơ sở dữ liệu quốc gia về tài sản công, câu trúc chương trình phần mềm;
+2. Phạt tiền từ 1.000.000 đồng đến 5.000.000 đồng đối với một trong các hành vi sau đây:
+   a) Tẩy, xóa, sửa chữa báo cáo kê khai tài sản làm sai lệch số liệu về tài sản công so với hiện trạng của tài sản;
+   b) Truy cập, xâm nhập hoặc tìm cách xâm nhập, phá hoại, làm thay đổi số liệu trong Cơ sở dữ liệu quốc gia về tài sản công, cấu trúc chương trình phần mềm;
    c) . Khai thác thông tin tài sản công trong Cơ sở dữ liệu quốc gia về tài sản công của các cơ quan, tổ chức, đơn vị không thuộc phạm vi quản lý;
-   d) Sử dụng số liệu về tài sản công trong Cơ sở dữ liệu quốc gia về tài sản công vào mục đích cá nhân mà không được cơ quan có thâm quyền quản lý cơ sở dữ liệu đó cho phép (sử dụng thông tin lưu giữ trong Cơ sở vào các mục đích khác ngoài các mục đích theo quy định pháp luật về quản lý, khai thác Phần mềm Quản lý đăng ký tài sản công mà không được cơ quan có thấm quyền quản lý cơ sở dữ liệu đó cho phép).
+   d) Sử dụng số liệu về tài sản công trong Cơ sở dữ liệu quốc gia về tài sản công vào mục đích cá nhân mà không được cơ quan có thẩm quyền quản lý cơ sở dữ liệu đó cho phép (sử dụng thông tin lưu giữ trong Cơ sở vào các mục đích khác ngoài các mục đích theo quy định pháp luật về quản lý, khai thác Phần mềm Quản lý đăng ký tài sản công mà không được cơ quan có thẩm quyền quản lý cơ sở dữ liệu đó cho phép).
 3. Biện pháp khắc phục hậu quả
    a) Buộc hủy các báo cáo kê khai bị khai man, giả mạo;
-   b) Buộc sửa chữa sô liệu cho khớp đúng với thực tê hiện trạng tài sản của đơn vị;
-   c) Buộc lập bổ sung báo cáo kê khai chưa được lập khi nghiệp vụ tài sản có biên động phát sinh;
+   b) Buộc sửa chữa số liệu cho khớp đúng với thực tế hiện trạng tài sản của đơn vị;
+   c) Buộc lập bổ sung báo cáo kê khai chưa được lập khi nghiệp vụ tài sản có biến động phát sinh;
    d) Buộc cải chính thông tin sai sự thật hoặc gây nhầm lẫn;
-   đ) Buộc nộp lại số lợi bất hợp pháp có được do thực hiện vi phạm hành chính. Mục2 VI PHẠM QUY ĐỊNH, MỨC XỬ PHẠT TRONG QUẢN LÝ, SỬ DỤNG TÀI SẲN CỦA CÁC DỰ ÁN SỬ DỤNG VỐN NHÀ NƯỚC
+   đ) Buộc nộp lại số lợi bất hợp pháp có được do thực hiện vi phạm hành chính. Mục2 VI PHẠM QUY ĐỊNH, MỨC XỬ PHẠT TRONG QUẢN LÝ, SỬ DỤNG TÀI SẢN CỦA CÁC DỰ ÁN SỬ DỤNG VỐN NHÀ NƯỚC
 LIÊN KẾT (đã ghi trong hệ thống):
 - điểm c khoản 3 Điều 17 Nghị định 63/2019/NĐ-CP được sửa đổi bởi khoản 13 Điều 1 Nghị định 55/2026/NĐ-CP (từ 09/02/2026) [Máy bắt]

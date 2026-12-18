@@ -1,7 +1,7 @@
 MÃ: TT45_2024/D9
 VĂN BẢN: Phương pháp định giá chung đối với hàng hóa, dịch vụ do Nhà nước định giá — Thông tư 45/2024/TT-BTC; ban hành 01/07/2024; hiệu lực từ 01/07/2024
-Điều 9. Giá thành sản xuất hàng hoá, dịch vụ sản xuất trong nước l. Chi phí vật tư trực tiếp bao gồm chi phí nguyên liệu, vật liệu, công cụ, thuốc, hóa chất, dụng cụ, nhiên liệu, năng lượng và các vật tư khác (sau đây gọi tắt là vật tư) sử dụng trực tiếp cho sản xuất hàng hoá, dịch vụ.
-Chi phí vật tư xác định như sau: Chiphívậttư = Mứctiêuhaovậttư x dGiá vật tư
+Điều 9. Giá thành sản xuất hàng hoá, dịch vụ sản xuất trong nước
+1. Chi phí vật tư trực tiếp bao gồm chi phí nguyên liệu, vật liệu, công cụ, thuốc, hóa chất, dụng cụ, nhiên liệu, năng lượng và các vật tư khác (sau đây gọi tắt là vật tư) sử dụng trực tiếp cho sản xuất hàng hoá, dịch vụ. Chi phí vật tư xác định như sau: Chiphívậttư = Mứctiêuhaovậttư x dGiá vật tư
 2. Chi phí nhân công trực tiếp
    a) Chi phí nhân công trực tiếp gồm các khoản tiền phải trả cho người lao động trực tiếp sản xuất như chi phí tiền lương, chi phí tiền công và các khoản phụ cấp có tính chất lương, trích bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp, kinh phí công đoàn của nhân công trực tiếp sản xuất theo quy định của Bộ luật Lao động, chế độ, chính sách của Nhà nước và pháp luật có liên quan;
    b) Chi phí tiền lương xác định như sau: Chi phí tiền _ thước ko động Đơn giá tiền lương = X lương Định mức lao động xác định trên cơ sở định mức kinh tế - kỹ thuật do cơ quan nhà nước có thẩm quyền ban hành. Đơn giá tiền lương thực hiện theo quy định pháp luật về tiền lương và pháp luật có liên quan;

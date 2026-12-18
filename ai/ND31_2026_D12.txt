@@ -1,21 +1,21 @@
 MÃ: ND31_2026/D12
 VĂN BẢN: Quy định xử phạt vi phạm hành chính trong lĩnh vực lưu trữ — Nghị định 31/2026/NĐ-CP; ban hành 21/01/2026; hiệu lực từ 
 Điều 12. Vi phạm quy định về số hóa tài liệu lưu trữ
-1. Phạt tiền từ 1.000.000 đồng đến 3.000.000 đồng đối với tổ chức có hành vi số hóa tài liệu không đáp ứng một trong các yêu câu sau: tài liệu lưu trữ số hóa không đúng định dạng, độ phân giải; đặt tên tệp tin không đúng quy ịnh; không kết nối dữ liệu chủ, chiêm tỷ lệ dưới 1% tổng số tài liệu của phôn liệu hoặc khối tài liệu đưa ra số hóa. 5 tài
-2. Phạt tiền từ 3.000.000 đồng đến 5.000.000 đồng đối với tổ chức có một trong các hành v] vi phạm sau đây:
-   a) Số hóa tài liệu không đáp ứng một trong các yêu cầu sau: tài liệu lưu trữ sô hóa không đúng định dạng, độ phân giải; đặt tên tệp tin không đúng quy định; không kết nối dữ liệu chủ, chiếm tỷ lệ từ 1% đến dưới 1,5% tổng số tài liệu của phông tài liệu hoặc khối tài liệu đưa ra số hóa; lãi
-   b) Không xây dựng quy trình xuất tài liệu và trả tài liệu lưu trữ khi thực hiện số hóa; thực hiện số hóa khi quy trình chưa được cơ quan, tổ chức, cá nhân quản ly tài liệu phê duyệt;
-   c) Tổ chức số hóa ở địa điểm không đáp ứng yêu cầu theo quy định về cơ Sở vật chất, bàn, ghế, ánh sáng, điều hòa không khí hoặc có nguy cơ ngập nước, ẩm móc, thiểu an toàn, gây hư hỏng tài liệu;
+1. Phạt tiền từ 1.000.000 đồng đến 3.000.000 đồng đối với tổ chức có hành vi số hóa tài liệu không đáp ứng một trong các yêu cầu sau: tài liệu lưu trữ số hóa không đúng định dạng, độ phân giải; đặt tên tệp tin không đúng quy định; không kết nối dữ liệu chủ, chiếm tỷ lệ dưới 1% tổng số tài liệu của phông liệu hoặc khối tài liệu đưa ra số hóa. 5 tài
+2. Phạt tiền từ 3.000.000 đồng đến 5.000.000 đồng đối với tổ chức có một trong các hành vi vi phạm sau đây:
+   a) Số hóa tài liệu không đáp ứng một trong các yêu cầu sau: tài liệu lưu trữ số hóa không đúng định dạng, độ phân giải; đặt tên tệp tin không đúng quy định; không kết nối dữ liệu chủ, chiếm tỷ lệ từ 1% đến dưới 1,5% tổng số tài liệu của phông tài liệu hoặc khối tài liệu đưa ra số hóa; lãi
+   b) Không xây dựng quy trình xuất tài liệu và trả tài liệu lưu trữ khi thực hiện số hóa; thực hiện số hóa khi quy trình chưa được cơ quan, tổ chức, cá nhân quản lý tài liệu phê duyệt;
+   c) Tổ chức số hóa ở địa điểm không đáp ứng yêu cầu theo quy định về cơ sở vật chất, bàn, ghế, ánh sáng, điều hòa không khí hoặc có nguy cơ ngập nước, ẩm mốc, thiếu an toàn, gây hư hỏng tài liệu;
    d) Không lắp đặt hệ thống giám sát 24/7 tại địa điểm số hóa.
 3. Phạt tiền từ 5.000.000 đồng đến 10.000.000 đồng đối với tổ chức có một trong các hành vi vi phạm sau đây:
-   a) Số hóa tài liệu không đáp ứng một trong các yêu cầu sau: tài liệu lưu trữ sô hóa không đúng định dạng, độ phân giải; đặt tên tệp tin không đúng quy định; không kết nối dữ liệu chủ, chiếm tỷ lệ từ 1,5% đến dưới 2% tổng số tài liệu của phông tài liệu hoặc khối tài liệu đưa ra số hóa;
+   a) Số hóa tài liệu không đáp ứng một trong các yêu cầu sau: tài liệu lưu trữ số hóa không đúng định dạng, độ phân giải; đặt tên tệp tin không đúng quy định; không kết nối dữ liệu chủ, chiếm tỷ lệ từ 1,5% đến dưới 2% tổng số tài liệu của phông tài liệu hoặc khối tài liệu đưa ra số hóa;
    b) Sử dụng thiết bị số hóa chưa được kiểm tra an ninh, an toàn thông tin;
-   c) Không ký số của cơ quan, tổ chức, cá nhân có thẩm quyền quản lý tài liệu lưu trữ gộc trên tài liệu sô hóa.
-4. Phạt tiền từ 5.000.000 đồng đền 10.000.000 đồng đối với hành vi mang thiết bị di động, thiệt bị lưu trữ, thiệt bị ghi chụp hình, phát sóng vào địa điểm sô hóa.
-5. Phạt tiền từ 10.000.000 đồng đến 12.000.000 đồng đối với hành vi tự ý mang tài liệu lưu trữ gôc, dữ liệu sô hóa, thiệt bị công nghệ thông tin, thiêt bị lưu trữ ra khỏi địa điệm sô hóa.
-6. Phạt tiền từ 20.000.000 đồng đến 25.000.000 đồng đối với tổ chức có hành vi không thực hiện hủy toàn bộ dữ liệu trên thiệt bị sô hóa trước khi vận chuyên ra khỏi khu vực sô hóa.
+   c) Không ký số của cơ quan, tổ chức, cá nhân có thẩm quyền quản lý tài liệu lưu trữ gốc trên tài liệu số hóa.
+4. Phạt tiền từ 5.000.000 đồng đến 10.000.000 đồng đối với hành vi mang thiết bị di động, thiết bị lưu trữ, thiết bị ghi chụp hình, phát sóng vào địa điểm số hóa.
+5. Phạt tiền từ 10.000.000 đồng đến 12.000.000 đồng đối với hành vi tự ý mang tài liệu lưu trữ gốc, dữ liệu số hóa, thiết bị công nghệ thông tin, thiết bị lưu trữ ra khỏi địa điểm số hóa.
+6. Phạt tiền từ 20.000.000 đồng đến 25.000.000 đồng đối với tổ chức có hành vi không thực hiện hủy toàn bộ dữ liệu trên thiết bị số hóa trước khi vận chuyển ra khỏi khu vực số hóa.
 7. Phạt tiền từ 25.000.000 đồng đến 40.000.000 đồng đối với tổ chức có một trong các hành vi vi phạm sau đây:
-   a) "Không có biện pháp bảo mật, bảo vệ dữ liệu đề đề phòng rủi ro mất mát, thất thoát thông tin;
+   a) Không có biện pháp bảo mật, bảo vệ dữ liệu để đề phòng rủi ro mất mát, thất thoát thông tin;
    b) Không sao lưu dự phòng dữ liệu số hóa.
 8. Biện pháp khắc phục hậu quả bao gồm:
    a) Buộc khắc phục các sai sót về kỹ thuật để bảo đảm tài liệu lưu trữ số hóa đúng yêu cầu theo quy định đối với hành vi quy định tại khoản 1, điểm a khoản 2 và điểm a khoản 3 Điều này;

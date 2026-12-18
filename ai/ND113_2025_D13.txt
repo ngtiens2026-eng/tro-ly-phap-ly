@@ -1,17 +1,17 @@
 MÃ: ND113_2025/D13
 VĂN BẢN: Quy định chi tiết một số điều của Luật Lưu trữ — Nghị định 113/2025/NĐ-CP; ban hành 03/06/2025; hiệu lực từ 21/07/2025
-Điều 13. Vêu câu của Kho lưu trữ sõ
-1. Bảo đảm quản lý và lưu trữ tài liệu lưu trữ số của cơ quan, tổ chức đúng quy định pháp luật về lưu trữ, giao dịch điện tử, công nghệ thông tin, an toàn thông tin, viên thông và pháp luật khác có liên quan.
+Điều 13. Yêu cầu của Kho lưu trữ số
+1. Bảo đảm quản lý và lưu trữ tài liệu lưu trữ số của cơ quan, tổ chức đúng quy định pháp luật về lưu trữ, giao dịch điện tử, công nghệ thông tin, an toàn thông tin, viễn thông và pháp luật khác có liên quan.
 2. Bảo đảm phù hợp với Khung kiến trúc tổng thể quốc gia số.
-3. Bảo đảm kiểm soát việc phân quyền cho từng đơn vị, cá nhân truy cập vào Kho lưu trữ sô.
-4. Bảo đảm năng lực của Kho lưu trữ số phù hợp với đặc trưng và quy mô lưu trữ tài liệu lưu trữ sô và cơ sở dữ liệu tài liệu lưu trữ của từng cơ quan, tô chức, ngành, lĩnh vực, địa phương, quôc gia.
-5. Bảo đảm thiết kế hạ tằng công nghệ, thiết bị lưu trữ, hệ thống đường truyền đáp ứng yêu câu gia tăng tài liệu lưu trữ sô, cơ sở dữ liệu tài liệu lưu trữ và lượt truy cập theo thời gian.
-6. Bảo đảm tính xác thực, tính toàn vẹn, độ tin cậy, an toàn bảo mật và khả năng sử dụng của hô sơ, tài liệu, dữ liệu theo thời hạn lưu trữ.
+3. Bảo đảm kiểm soát việc phân quyền cho từng đơn vị, cá nhân truy cập vào Kho lưu trữ số.
+4. Bảo đảm năng lực của Kho lưu trữ số phù hợp với đặc trưng và quy mô lưu trữ tài liệu lưu trữ số và cơ sở dữ liệu tài liệu lưu trữ của từng cơ quan, tổ chức, ngành, lĩnh vực, địa phương, quốc gia.
+5. Bảo đảm thiết kế hạ tầng công nghệ, thiết bị lưu trữ, hệ thống đường truyền đáp ứng yêu cầu gia tăng tài liệu lưu trữ số, cơ sở dữ liệu tài liệu lưu trữ và lượt truy cập theo thời gian.
+6. Bảo đảm tính xác thực, tính toàn vẹn, độ tin cậy, an toàn bảo mật và khả năng sử dụng của hồ sơ, tài liệu, dữ liệu theo thời hạn lưu trữ.
    a) Tính xác thực của tài liệu lưu trữ được xác định bằng việc nội dung tài liệu phản ánh chính xác sự việc, hiện tượng: được kiểm chứng bằng thời gian hình thành tài liệu, tác giả tài liệu, thời gian, địa điểm diễn ra công việc trong nội dung tài liệu và được xác thực của cơ quan, tổ chức có thẩm quyền quản lý tài liệu lưu trữ.
-   b) Tính toàn vẹn của tài liệu lưu trữ số được xác định bằng việc bảo đầm tài liệu lưu trữ số không bị thay đổi hay mất nội dung trong suốt quá trình lưu trữ, tính từ thời điểm tài liệu được tạo lập hoàn chỉnh, đưa vào Hệ thống quản lý tài liệu lưu trữ số đến thời điểm tài liệu được sử dụng.
+   b) Tính toàn vẹn của tài liệu lưu trữ số được xác định bằng việc bảo đảm tài liệu lưu trữ số không bị thay đổi hay mất nội dung trong suốt quá trình lưu trữ, tính từ thời điểm tài liệu được tạo lập hoàn chỉnh, đưa vào Hệ thống quản lý tài liệu lưu trữ số đến thời điểm tài liệu được sử dụng.
    c) Tính toàn vẹn của hồ sơ lưu trữ số được xác định bằng việc bảo đảm tài liệu, dữ liệu và thứ tự sắp xếp tài liệu, dữ liệu trong hồ sơ lưu trữ số không bị thay đổi trong suốt thời gian lưu trữ, từ khi hồ sơ lưu trữ số được hoàn thiện đưa vào Hệ thống quản lý tài liệu lưu trữ số đến khi hồ sơ lưu trữ số được sử dụng.
-   d) Độ tin cậy của tài liệu lưu trữ sô được tính băng việc xác định được tác giả tài liệu lưu trữ sô, nơi lưu trữ tài liệu lưu trữ sô và quá trình bảo đảm sự toàn vẹn của tài liệu lưu trữ sô.
+   d) Độ tin cậy của tài liệu lưu trữ số được tính bằng việc xác định được tác giả tài liệu lưu trữ số, nơi lưu trữ tài liệu lưu trữ số và quá trình bảo đảm sự toàn vẹn của tài liệu lưu trữ số.
 7. Bảo đảm lưu trữ tài liệu, dữ liệu, hồ sơ theo thời hạn lưu trữ.
-8. Đáp ứng các tiêu chuân quốc gia, tiêu chuần quốc tê về quản lý tài liệu lưu trữ sô và dữ liệu sô. 9, Đáp ứng yêu cầu về an toàn thông tin sau đây:
-   a) Các hệ thống thành phần của Kho lưu trữ số phải bảo đảm tuân thủ quy định của pháp luật vê bảo đảm an toàn hệ thông thông tin theo câp độ. lãi _..b) Các hệ thống thành phần của Kho lưu trữ số phải kết nối, tích hợp đông bộ bảo đảm đây đủ chức năng hô trợ thực hiện quản lý hành chính, quản lý sao lưu và quản lý an toàn thông tin.
+8. Đáp ứng các tiêu chuẩn quốc gia, tiêu chuẩn quốc tế về quản lý tài liệu lưu trữ số và dữ liệu số. 9, Đáp ứng yêu cầu về an toàn thông tin sau đây:
+   a) Các hệ thống thành phần của Kho lưu trữ số phải bảo đảm tuân thủ quy định của pháp luật về bảo đảm an toàn hệ thống thông tin theo cấp độ. lãi _..b) Các hệ thống thành phần của Kho lưu trữ số phải kết nối, tích hợp đồng bộ bảo đảm đầy đủ chức năng hỗ trợ thực hiện quản lý hành chính, quản lý sao lưu và quản lý an toàn thông tin.
    c) Có biện pháp bảo vệ, bảo đảm an toàn vật lý Kho lưu trữ số 24/7.

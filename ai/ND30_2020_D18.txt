@@ -1,10 +1,10 @@
 MÃ: ND30_2020/D18
 VĂN BẢN: Về công tác văn thư — Nghị định 30/2020/NĐ-CP; ban hành 05/03/2020; hiệu lực từ 05/03/2020
-Điều 18. Phát hành và theo dõi việc chuyên phát văn bản đi
+Điều 18. Phát hành và theo dõi việc chuyển phát văn bản đi
 1. Văn bản đi phải hoàn thành thủ tục tại Văn thư cơ quan và phát hành trong ngày văn bản đó được ký, chậm nhất là trong ngày làm việc tiếp theo. Văn bản khẩn phải được phát hành và gửi ngay sau khi ký văn bản.
 2. Việc phát hành văn bản mật đi phải bảo đảm bí mật nội dung của văn bản theo quy định của pháp luật về bảo vệ bí mật nhà nước, đúng số lượng, thời gian và nơi nhận.
 3. Văn bản đã phát hành nhưng có sai sót về nội dung phải được sửa đổi, thay thế bằng văn bản có hình thức tương đương. Văn bản đã phát hành nhưng có sai sót về thể thức, kỹ thuật trình bày, thủ tục ban hành phải được đính chính bằng công văn của cơ quan, tổ chức ban hành văn bản.
 4. Thu hồi văn bản
-   a) Đối với văn bản giấy, trường hợp nhận được văn bản thông báo thu hôi, bên nhận có trách nhiệm gửi lại văn bản đã nhận.
-   b) Đồi với văn bản điện tử, trường hợp nhận được văn bản thông báo thu hồi, bên nhận hủy bỏ văn bản điện tử bị thu hồi trên Hệ thống, đồng thời thông báo qua Hệ thống để bên gửi biết.. Phát hành văn bản giấy từ văn bản được ký số của người có thẩm quyền Văn thư cơ quan thực hiện in văn bản đã được ký sô của người có thẩm quyền ra giấy, đóng dấu của cơ quan, tổ chức để tạo bản chính văn bản giấy và phát hành văn bản.
-6. Trường hợp cần phát hành văn bản điện tử từ văn bản giấy: Văn thư cơ quan thực hiện theo quy định tại điểm c khoản 1 Điều 25 Nghị định này.
+   a) Đối với văn bản giấy, trường hợp nhận được văn bản thông báo thu hồi, bên nhận có trách nhiệm gửi lại văn bản đã nhận.
+   b) Đối với văn bản điện tử, trường hợp nhận được văn bản thông báo thu hồi, bên nhận hủy bỏ văn bản điện tử bị thu hồi trên Hệ thống, đồng thời thông báo qua Hệ thống để bên gửi biết.. Phát hành văn bản giấy từ văn bản được ký số của người có thẩm quyền Văn thư cơ quan thực hiện in văn bản đã được ký số của người có thẩm quyền ra giấy, đóng dấu của cơ quan, tổ chức để tạo bản chính văn bản giấy và phát hành văn bản.
+5. Trường hợp cần phát hành văn bản điện tử từ văn bản giấy: Văn thư cơ quan thực hiện theo quy định tại điểm c khoản 1 Điều 25 Nghị định này.

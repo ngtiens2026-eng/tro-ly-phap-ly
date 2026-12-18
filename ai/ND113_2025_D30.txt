@@ -7,6 +7,6 @@ VĂN BẢN: Quy định chi tiết một số điều của Luật Lưu trữ �
    c) Cơ quan quản lý tài liệu lưu trữ dự phòng thực hiện việc tạo lập tài liệu dự phòng theo công nghệ và thiết bị đã được lựa chọn.
 2. Đối với tài liệu lưu trữ vĩnh viễn
    a) Cơ quan quản lý tài liệu lưu trữ có trách nhiệm thống kê tài liệu lưu trữ phải lập bản dự phòng theo quy định, gửi cơ quan quản lý tài liệu lưu trữ dự phòng hằng năm.
-   b) Cơ quan quản lý tài liệu lưu trữ dự phòng xây dựng, trình cấp có thẳm quyền kế hoạch bảo đảm nguồn lực thực hiện lưu trữ dự phòng dài hạn, hằng năm trên cơ sở thực trạng tài liệu cần lưu trữ dự phòng và yêu cầu tạo lập bản dự phòng của các cơ quan quản lỷ tài liệu lưu trữ gốc.
-   c) Cơ quan quản lý tài liệu lưu trữ dự phòng thực hiện việc tạo lập tài liệu dự phòng theo công nghệ và thiệt bị đã được lựa chọn.
+   b) Cơ quan quản lý tài liệu lưu trữ dự phòng xây dựng, trình cấp có thẩm quyền kế hoạch bảo đảm nguồn lực thực hiện lưu trữ dự phòng dài hạn, hằng năm trên cơ sở thực trạng tài liệu cần lưu trữ dự phòng và yêu cầu tạo lập bản dự phòng của các cơ quan quản lý tài liệu lưu trữ gốc.
+   c) Cơ quan quản lý tài liệu lưu trữ dự phòng thực hiện việc tạo lập tài liệu dự phòng theo công nghệ và thiết bị đã được lựa chọn.
 3. Tài liệu lưu trữ dự phòng được tạo lập cơ sở dữ liệu đồng bộ với cơ sở dữ liệu của tài liệu lưu trữ gốc.
