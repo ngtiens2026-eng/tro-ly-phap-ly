@@ -1,5 +1,5 @@
 MÃ: VBHN36/D97
-VĂN BẢN: Nghị định 214/2025/NĐ-CP (hợp nhất NĐ 165, 170, 349/2026) — Văn bản hợp nhất 36/VBHN-BTC; ban hành 23/09/2026; hiệu lực từ ; là văn bản hợp nhất của Nghị định 214/2025/NĐ-CP
+VĂN BẢN: Nghị định 214/2025/NĐ-CP (hợp nhất NĐ 165, 170, 349/2026) — Văn bản hợp nhất 36/VBHN-BTC; ban hành 23/09/2026; hiệu lực từ 04/08/2025; là văn bản hợp nhất của Nghị định 214/2025/NĐ-CP
 Điều 97. Kết nối Hệ thống mạng đấu thầu quốc gia với các hệ thống khác
 1. Kết nối với Hệ thống thông tin quốc gia về đăng ký doanh nghiệp, đăng ký hợp tác xã, đăng ký hộ kinh doanh:
    a) Hệ thống mạng đấu thầu quốc gia tiếp nhận thông tin về đăng ký doanh nghiệp, đăng ký hợp tác xã, đăng ký hộ kinh doanh để phục vụ cho việc đăng ký tham gia, hoạt động của nhà thầu trên Hệ thống mạng đấu thầu quốc gia;

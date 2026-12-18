@@ -136,7 +136,8 @@
     }
     function validity(doc) {
       const node = el("span", undefined, "meta");
-      node.append(doc.hieu_luc ? `Hiệu lực từ ${date(doc.hieu_luc)}` : "Chưa có ngày hiệu lực trong dữ liệu");
+      node.append(doc.hieu_luc ? `Hiệu lực từ ${date(doc.hieu_luc)}${doc.hieu_luc_ghi_chu ? " (theo văn bản gốc)" : ""}` : "Chưa có ngày hiệu lực trong dữ liệu");
+      if (doc.hieu_luc_ghi_chu) node.title = doc.hieu_luc_ghi_chu;
       if (doc.het_hieu_luc) node.append(" · ", el("span", `Hết hiệu lực từ ${date(doc.het_hieu_luc)}`, "expired"));
       return node;
     }
@@ -610,6 +611,7 @@
         head.append(line);
       }
       if (doc.ghi_chu) head.append(el("p", doc.ghi_chu, "meta"));
+      if (doc.hieu_luc_ghi_chu) head.append(el("p", doc.hieu_luc_ghi_chu, "meta"));
       head.append(mmRequestBox(doc));
       return head;
     }
@@ -1356,7 +1358,7 @@ function mmChapterRow(code, articles, doc) {
 function mmOverviewIntro(doc, codes, chapters, articles) {
   const values = [
     doc.ngay_ban_hanh ? `Ban hành ${mmDate(doc.ngay_ban_hanh)}` : "Thiếu ngày ban hành",
-    doc.hieu_luc ? `Hiệu lực từ ${mmDate(doc.hieu_luc)}` : "Thiếu ngày hiệu lực",
+    doc.hieu_luc ? `Hiệu lực từ ${mmDate(doc.hieu_luc)}${doc.hieu_luc_ghi_chu ? " (theo văn bản gốc)" : ""}` : "Thiếu ngày hiệu lực",
     `${chapters.length} Chương, ${articles.length} Điều`
   ];
   if (doc.het_hieu_luc) values.push(`Mốc hết hiệu lực ${mmDate(doc.het_hieu_luc)}`);

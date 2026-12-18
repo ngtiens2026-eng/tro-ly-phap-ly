@@ -1,5 +1,5 @@
 MÃ: VBHN91/D21
-VĂN BẢN: Nghị định 217/2026/NĐ-CP (hợp nhất NĐ 347/2026) — Văn bản hợp nhất 91/VBHN-BXD; ban hành 25/09/2026; hiệu lực từ ; là văn bản hợp nhất của Nghị định 217/2026/NĐ-CP
+VĂN BẢN: Nghị định 217/2026/NĐ-CP (hợp nhất NĐ 347/2026) — Văn bản hợp nhất 91/VBHN-BXD; ban hành 25/09/2026; hiệu lực từ 01/07/2026; là văn bản hợp nhất của Nghị định 217/2026/NĐ-CP
 Điều 21. Nội dung thiết kế FEED
 1. Thiết kế FEED được lập đối với dự án có thiết kế công nghệ để cụ thể hóa các yêu cầu về phương án công nghệ, thông số kỹ thuật của các thiết bị, vật liệu sử dụng chủ yếu; các giải pháp về kiến trúc, nội thất (nếu có), kết cấu, hệ thống kỹ thuật trong và ngoài công trình đáp ứng các quy chuẩn kỹ thuật, tiêu chuẩn áp dụng. Thiết kế FEED bao gồm thuyết minh thiết kế, các bản vẽ thiết kế, chỉ dẫn kỹ thuật thiết kế FEED.
 2. Nội dung về thuyết minh tính toán kết cấu công trình và nền (nếu có) tại thiết kế FEED được quy định như sau:

@@ -1,5 +1,5 @@
 MÃ: VBHN91/D7
-VĂN BẢN: Nghị định 217/2026/NĐ-CP (hợp nhất NĐ 347/2026) — Văn bản hợp nhất 91/VBHN-BXD; ban hành 25/09/2026; hiệu lực từ ; là văn bản hợp nhất của Nghị định 217/2026/NĐ-CP
+VĂN BẢN: Nghị định 217/2026/NĐ-CP (hợp nhất NĐ 347/2026) — Văn bản hợp nhất 91/VBHN-BXD; ban hành 25/09/2026; hiệu lực từ 01/07/2026; là văn bản hợp nhất của Nghị định 217/2026/NĐ-CP
 Điều 7. Nguyên tắc thực hiện các thủ tục hành chính
 1. Tổ chức, cá nhân đề nghị giải quyết thủ tục hành chính cung cấp thông tin, dữ liệu về hồ sơ thực hiện thủ tục hành chính theo quy định và chịu trách nhiệm trước pháp luật về tính hợp pháp, chính xác, trung thực của nội dung hồ sơ và các văn bản gửi cơ quan có thẩm quyền.
 2. Hồ sơ điện tử trong thực hiện thủ tục hành chính phải sử dụng các định dạng dữ liệu có cấu trúc, đáp ứng yêu cầu về dữ liệu không gian, hệ tọa độ để bảo đảm khả năng đọc, khai thác, lưu trữ, chia sẻ, kết nối và liên thông dữ liệu phục vụ quản lý, giải quyết thủ tục hành chính và hoạt động trên môi trường số.
