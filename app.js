@@ -468,7 +468,7 @@
       const nm = refName(target) || target;
       prepareDialog(nm.charAt(0).toLocaleUpperCase("vi") + nm.slice(1), "edges");
       anchor = trigger;
-      const text = unitBody(target);
+      const text = withLead(target, unitBody(target));
       if (text) body.append(el("p", text, "original src"));
       else body.append(el("p", "Chưa có nội dung đơn vị này trong dữ liệu.", "muted"));
       const current = units.get(target)?.ban_hien_hanh;
@@ -1539,6 +1539,19 @@ function mmGo(code) {
   else location.hash = code;
 }
 let mmPeekCode = "";
+/* 18/12/2026 (anh Tiến): bấm "điểm a khoản 1" phải thấy cả câu dẫn của khoản (mức phạt, "các hành vi sau") */
+function leadOf(code) {
+  const u = units.get(code);
+  if (!u || u.cap !== "diem" || !u.cha) return "";
+  const k = units.get(u.cha);
+  if (!k || k.cap !== "khoan" || !k.noi_dung) return "";
+  return (k.so ? k.so + ". " : "") + k.noi_dung;
+}
+function withLead(code, text) {
+  const lead = leadOf(code), u = units.get(code);
+  if (!lead || !text) return text;
+  return lead + "\n   " + (u.so ? u.so + ") " : "") + text;
+}
 function mmJump(code, trigger) {      /* bấm nhánh / căn cứ: hiện nguyên văn tại chỗ, không rời sơ đồ */
   const peek = document.getElementById("mm-peek");
   const unit = units.get(code);
@@ -1555,12 +1568,12 @@ function mmJump(code, trigger) {      /* bấm nhánh / căn cứ: hiện nguyê
   document.getElementById("mm-peek-title").textContent = name ? name.charAt(0).toUpperCase() + name.slice(1) : mmUnitName(code, true);
   const body = document.getElementById("mm-peek-body");
   body.replaceChildren();
-  for (const line of mmFullText(code, 12000).split("\n")) body.append(mmNode("p", "", line));
+  for (const line of withLead(code, mmFullText(code, 12000)).split("\n")) body.append(mmNode("p", "", line));
   if (mmCurrent(code)) body.append(mmNode("h4", "", "Nội dung hiện hành (sau sửa đổi)"), mmNode("p", "", unit.ban_hien_hanh));
   // 18/12/2026 (anh Tiến): hiện luôn nguyên văn các điều, khoản mà đơn vị này dẫn tới
   for (const ref of mmRefs(code)) {
     body.append(mmNode("h4", "", "Nguyên văn " + (mmBasis(ref) || mmUnitName(ref, true))));
-    for (const line of mmFullText(ref, 4000).split("\n")) body.append(mmNode("p", "", line));
+    for (const line of withLead(ref, mmFullText(ref, 4000)).split("\n")) body.append(mmNode("p", "", line));
     if (mmCurrent(ref)) body.append(mmNode("h4", "", "Nội dung hiện hành (sau sửa đổi)"), mmNode("p", "", units.get(ref).ban_hien_hanh));
   }
   const tags = mmTags(mmEdges([code, ...mmAncestors(code)]));
