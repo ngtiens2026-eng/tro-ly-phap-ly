@@ -1554,6 +1554,12 @@ function mmJump(code, trigger) {      /* bấm nhánh / căn cứ: hiện nguyê
   body.replaceChildren();
   for (const line of mmFullText(code, 12000).split("\n")) body.append(mmNode("p", "", line));
   if (mmCurrent(code)) body.append(mmNode("h4", "", "Nội dung hiện hành (sau sửa đổi)"), mmNode("p", "", unit.ban_hien_hanh));
+  // 18/12/2026 (anh Tiến): hiện luôn nguyên văn các điều, khoản mà đơn vị này dẫn tới
+  for (const ref of mmRefs(code)) {
+    body.append(mmNode("h4", "", "Nguyên văn " + (mmBasis(ref) || mmUnitName(ref, true))));
+    for (const line of mmFullText(ref, 4000).split("\n")) body.append(mmNode("p", "", line));
+    if (mmCurrent(ref)) body.append(mmNode("h4", "", "Nội dung hiện hành (sau sửa đổi)"), mmNode("p", "", units.get(ref).ban_hien_hanh));
+  }
   const tags = mmTags(mmEdges([code, ...mmAncestors(code)]));
   if (tags.length) {
     body.append(mmNode("h4", "", "Sửa đổi, hướng dẫn, bãi bỏ"));
@@ -1687,6 +1693,36 @@ const mmSampleP = (window.claude && typeof window.claude.use === "function")
 const mmAiCache = new Map();
 let mmAiRun = 0;
 
+function mmRefs(code, max = 6) {
+  // Đơn vị được dẫn chiếu: (1) cạnh đi ra trong dữ liệu; (2) không có thì dò "khoản x Điều y" trong chữ,
+  // văn bản đích lấy theo số hiệu ghi ở chính đơn vị hoặc câu dẫn của đơn vị cha (vd "…Luật Xây dựng số 135/2025/QH15…, bao gồm:")
+  const out = [], seen = new Set([code]);
+  const put = c => { if (!seen.has(c) && units.has(c) && out.length < max) { seen.add(c); out.push(c); } };
+  const own = c => { const r = [c]; for (const k of children.get(c) || []) r.push(...own(k)); return r; };
+  for (const c of own(code)) for (const e of outgoing.get(c) || [])
+    if (e.loai !== "sua_doi" && e.loai !== "bo_sung" && e.loai !== "thay_cum_tu" && e.loai !== "bai_bo") put(e.dich_ma);
+  if (out.length) return out;
+  const u = units.get(code); if (!u) return out;
+  const text = [u.tieu_de, u.noi_dung].filter(Boolean).join(" ");
+  const findDoc = s => {
+    for (const d of docs.values()) for (const h of [d.so_hieu, ...(d.so_hieu_khac || [])])
+      if (h && s.includes(h) && d.id !== owner(code)) return d.id;
+    return "";
+  };
+  let doc = findDoc(text);
+  for (let c = parent.get(code); !doc && c; c = parent.get(c)) {
+    const p = units.get(c); if (p) doc = findDoc([p.tieu_de, p.noi_dung].filter(Boolean).join(" "));
+  }
+  if (!doc) return out;
+  const re = /(?<![\p{L}\p{N}_])(?:điểm\s+([a-zđ])\s+)?(?:khoản\s+(\d+[a-zđ]?)\s+)?điều\s+(\d+[a-zđ]?)(?![\p{L}\p{N}_])/giu;
+  for (const m of text.matchAll(re)) {
+    let c = `${doc}/D${m[3]}`;
+    if (m[2]) c += `/K${m[2]}`;
+    if (m[1] && m[2]) c += `/${m[1].toLowerCase()}`;
+    put(c);
+  }
+  return out;
+}
 function mmFullText(code, limit) {
   const out = [];
   const walk = (key, depth) => {
