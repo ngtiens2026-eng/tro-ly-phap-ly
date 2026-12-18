@@ -2,4 +2,6 @@ MÃ: ND41_2018/D52
 VĂN BẢN: Quy định xử phạt vi phạm hành chính trong lĩnh vực kế toán, kiểm toán độc lập — Nghị định 41/2018/NĐ-CP; ban hành 12/03/2018; hiệu lực từ 01/05/2018
 Điều 52. Xử phạt hành vi vi phạm quy định về tiêu hủy hồ sơ kiểm toán
 1. Phạt tiền từ 10.000.000 đồng đến 20.000.000 đồng đối với doanh nghiệp kiểm toán thực hiện một trong các hành vi sau:
+   a) Quyết định tiêu hủy hồ sơ kiểm toán không đúng thẩm quyền;
+   b) Tiêu hủy hồ sơ kiểm toán không thành lập hội đồng tiêu hủy, không thực hiện đúng phương pháp, thủ tục tiêu hủy và không lập danh mục hồ sơ kiểm toán tiêu hủy, không lập biên bản tiêu hủy hồ sơ kiểm toán hết thời hạn lưu trữ theo quy định.
 2. Phạt tiền từ 20.000.000 đồng đến 30.000.000 đồng đối với doanh nghiệp kiểm toán thực hiện việc hủy bỏ hồ sơ kiểm toán khi chưa hết thời hạn lưu trữ theo quy định hoặc cố ý làm hư hỏng hồ sơ kiểm toán. | \ Mục 5 ' HÀNH VI VI PHẠM QUY ĐỊNH VỀ ĐƠN VỊ ĐƯỢC KIỂM TOÁN

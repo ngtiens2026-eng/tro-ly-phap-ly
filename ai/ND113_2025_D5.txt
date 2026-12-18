@@ -4,7 +4,8 @@ VĂN BẢN: Quy định chi tiết một số điều của Luật Lưu trữ �
 1. Cơ sở dữ liệu tài liệu lưu trữ của bộ, ngành, địa phương được thiết kế kiến trúc dữ liệu bảo đảm tuân thủ kiến trúc dữ liệu trong Khung kiến trúc số cấp bộ, Khung kiến trúc số cấp tỉnh.
 2. Nguồn dữ liệu để xây dựng và cập nhật vào cơ sở dữ liệu tài liệu lưu trữ của bộ, ngành, địa phương
    a) Dữ liệu chủ của tài liệu lưu trữ từ Hệ thống quản lý tài liệu lưu trữ số của cơ quan, tổ chức thuộc phạm vi quản lý của bộ, ngành, địa phương.
-   b) Dữ liệu chủ của tài liệu lưu trữ được tạo lập từ tài liệu lưu trữ giấy và tài liệu lưu trữ trên vật mang tin khác tại lưu trữ lịch sử. 3, Nguồn dữ liệu để xây dựng và cập nhật vào cơ sở dữ liệu tài liệu lưu trữ của cơ quan, tổ chức thuộc bộ, ngành, địa phương
+   b) Dữ liệu chủ của tài liệu lưu trữ được tạo lập từ tài liệu lưu trữ giấy và tài liệu lưu trữ trên vật mang tin khác tại lưu trữ lịch sử.
+3. Nguồn dữ liệu để xây dựng và cập nhật vào cơ sở dữ liệu tài liệu lưu trữ của cơ quan, tổ chức thuộc bộ, ngành, địa phương
    a) Dữ liệu chủ của tài liệu lưu trữ từ Hệ thống quản lý văn bản và điều hành.
    b) Dữ liệu chủ của tài liệu lưu trữ từ Hệ thống xử lý chuyên môn, nghiệp vụ.
    c) Dữ liệu chủ của tài liệu lưu trữ được tạo lập từ tài liệu lưu trữ giấy và tài liệu lưu trữ trên vật mang tin khác tại lưu trữ hiện hành.

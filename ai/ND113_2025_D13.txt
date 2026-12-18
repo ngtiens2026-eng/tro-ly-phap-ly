@@ -12,6 +12,7 @@ VĂN BẢN: Quy định chi tiết một số điều của Luật Lưu trữ �
    c) Tính toàn vẹn của hồ sơ lưu trữ số được xác định bằng việc bảo đảm tài liệu, dữ liệu và thứ tự sắp xếp tài liệu, dữ liệu trong hồ sơ lưu trữ số không bị thay đổi trong suốt thời gian lưu trữ, từ khi hồ sơ lưu trữ số được hoàn thiện đưa vào Hệ thống quản lý tài liệu lưu trữ số đến khi hồ sơ lưu trữ số được sử dụng.
    d) Độ tin cậy của tài liệu lưu trữ số được tính bằng việc xác định được tác giả tài liệu lưu trữ số, nơi lưu trữ tài liệu lưu trữ số và quá trình bảo đảm sự toàn vẹn của tài liệu lưu trữ số.
 7. Bảo đảm lưu trữ tài liệu, dữ liệu, hồ sơ theo thời hạn lưu trữ.
-8. Đáp ứng các tiêu chuẩn quốc gia, tiêu chuẩn quốc tế về quản lý tài liệu lưu trữ số và dữ liệu số. 9, Đáp ứng yêu cầu về an toàn thông tin sau đây:
+8. Đáp ứng các tiêu chuẩn quốc gia, tiêu chuẩn quốc tế về quản lý tài liệu lưu trữ số và dữ liệu số.
+9. Đáp ứng yêu cầu về an toàn thông tin sau đây:
    a) Các hệ thống thành phần của Kho lưu trữ số phải bảo đảm tuân thủ quy định của pháp luật về bảo đảm an toàn hệ thống thông tin theo cấp độ. lãi _..b) Các hệ thống thành phần của Kho lưu trữ số phải kết nối, tích hợp đồng bộ bảo đảm đầy đủ chức năng hỗ trợ thực hiện quản lý hành chính, quản lý sao lưu và quản lý an toàn thông tin.
    c) Có biện pháp bảo vệ, bảo đảm an toàn vật lý Kho lưu trữ số 24/7.

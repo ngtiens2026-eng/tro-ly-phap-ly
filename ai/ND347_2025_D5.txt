@@ -21,6 +21,7 @@ VĂN BẢN: Thủ tục hành chính lĩnh vực Kho bạc Nhà nước (thay N�
    a) Trường hợp hoàn trả bằng tiền mặt tại ngân hàng: chậm nhất 30 phút,. kể từ khi ngân hàng nhận được hồ sơ hợp lệ của người nhận tiền hoàn trả và lệnh chuyển tiền từ Kho bạc Nhà nước.
    b) Trường hợp hoàn trả bằng dịch vụ thanh toán không dùng tiền mặt: chậm nhất 01 ngày làm việc, kể từ khi Kho bạc Nhà nước nhận được Lệnh hoàn trả từ cơ quan có thẩm quyền quyết định hoàn trả.
 7. Đối tượng thực hiện: Tổ chức, cá nhân được hoàn trả khoản thu ngân sách nhà nước.
-8. Cơ quan giải quyết: Kho bạc Nhà nước, ngân hàng. 9, Kết quả thực hiện:
+8. Cơ quan giải quyết: Kho bạc Nhà nước, ngân hàng.
+9. Kết quả thực hiện:
    a) Trường hợp hoàn trả bằng tiền mặt tại ngân hàng: Chứng từ hoàn trả khoản thu ngân sách nhà nước có xác nhận đã nhận đủ tiền của người nhận tiền hoàn trả.
    b) Trường hợp hoàn trả bằng dịch vụ thanh toán không dùng tiền mặt: Chứng từ báo Có của ngân hàng về số tiền hoàn trả đã được chuyển vào tài khoản của tổ chức/cá nhân được hoàn trả khoản thu ngân sách nhà nước.

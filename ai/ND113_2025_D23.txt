@@ -2,6 +2,9 @@ MÃ: ND113_2025/D23
 VĂN BẢN: Quy định chi tiết một số điều của Luật Lưu trữ — Nghị định 113/2025/NĐ-CP; ban hành 03/06/2025; hiệu lực từ 21/07/2025
 Điều 23. Dữ liệu của Kho Lưu trữ số
 1. Thành phần của dữ liệu '
+   a) Dữ liệu trong Kho.lưu trữ số gồm tài liệu lưu trữ số và:cơ sở dữ liệu tài liệu lưu trữ.
+   b) Tài liệu lưu trữ số gồm tài liệu lưu trữ hình thành dạng số và bản số hóa tài liệu lưu trữ giấy, tài liệu lưu trữ trên vật mang tin khác, tài liệu lưu trữ điện tử khác. kỊ ^~ .^ `. .A ^~. M ._O L + › `# .^ mm mm
+   c) Cơ sở dữ liệu tài liệu lưu trữ gồm: dữ liệu chủ của tài liệu lưu trữ số: dữ liệu chủ của tài liệu lưu trữ điện tử không ở định dạng số; dữ liệu chủ của tài liệu lưu trữ giấy; dữ liệu chủ của tài liệu lưu trữ trên vật mang tin khác.
 2. Quản lý dữ liệu
    a) Bảo đảm cơ sở dữ liệu tập trung; đầy đủ thông tin cơ bản về hồ sơ, tài liệu và dữ liệu chủ của hồ sơ, tài liệu; đầy đủ thông tin về các đối tượng tham gia trong Hệ thống: phù hợp với yêu cầu nghiệp vụ của cơ quan, tổ chức, ngành, lĩnh vực.
    b) Bảo đảm tính liên kết, trao đổi thông tin giữa dữ liệu trong Kho lưu trữ số với dữ liệu của các hệ thống có liên quan.
