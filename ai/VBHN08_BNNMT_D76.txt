@@ -1,0 +1,16 @@
+MÃ: VBHN08_BNNMT/D76
+VĂN BẢN: Nghị định quy định chi tiết thi hành một số điều của Luật Tài nguyên nước (NĐ 53/2024 hợp nhất NĐ 23/2026) — Văn bản hợp nhất 08/VBHN-BNNMT; ban hành 02/02/2026; hiệu lực từ 01/07/2024
+Điều 76. Hệ thống thông tin, cơ sở dữ liệu tài nguyên nước quốc gia
+1. Hệ thống thông tin, cơ sở dữ liệu tài nguyên nước quốc gia được xây dựng thành một hệ thống tập trung, thống nhất để quản lý, vận hành, cập nhật, khai thác thông tin tài nguyên nước trên phạm vi toàn quốc. Hệ thống thông tin, cơ sở dữ liệu tài nguyên nước quốc gia phải phù hợp với Khung kiến trúc Chính phủ số Việt Nam , Kiến trúc Chính phủ điện tử ngành nông nghiệp và môi trường , đáp ứng về tiêu chuẩn, quy chuẩn kỹ thuật của cơ sở dữ liệu tài nguyên nước quốc gia.
+2. Hệ thống thông tin, cơ sở dữ liệu tài nguyên nước quốc gia bao gồm các thành phần cơ bản sau đây:
+   a) Hạ tầng kỹ thuật công nghệ thông tin;
+   b) Cơ sở dữ liệu tài nguyên nước quốc gia;
+   c) Phần mềm của Hệ thống thông tin, cơ sở dữ liệu tài nguyên nước quốc gia.
+3. Cơ sở dữ liệu tài nguyên nước quốc gia bao gồm tập hợp các thông tin, dữ liệu quy định tại khoản 1 Điều 7 Luật Tài nguyên nước, được sắp xếp thành các nhóm thông tin, dữ liệu sau đây:
+   a) Thông tin, dữ liệu về nguồn nước, lưu vực sông;
+   b) Thông tin, dữ liệu về số lượng, chất lượng nước;
+   c) Thông tin, số liệu về khai thác, sử dụng tài nguyên nước và xả nước thải vào nguồn nước; thông tin về kê khai, đăng ký, cấp phép thăm dò, khai thác, sử dụng nước, tiền cấp quyền khai thác tài nguyên nước và cấp phép hành nghề khoan nước dưới đất;
+   d) Dữ liệu kiểm kê, điều tra, đánh giá tài nguyên nước, quy hoạch về tài nguyên nước;
+   đ) Thông tin, số liệu quan trắc về tài nguyên nước và số liệu quan trắc khí tượng, thủy văn, chất lượng môi trường nước.
+LIÊN KẾT (đã ghi trong hệ thống):
+- khoản 1 Điều 76 Văn bản hợp nhất 08/VBHN-BNNMT bị thay / bỏ cụm từ bởi điểm n khoản 30~2 Điều 1 Nghị định 23/2026/NĐ-CP (từ 17/01/2026) [Máy bắt]

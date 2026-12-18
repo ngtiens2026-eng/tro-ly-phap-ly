@@ -1,0 +1,20 @@
+MÃ: VBHN150/D7
+VĂN BẢN: Luật Tài nguyên nước (hợp nhất đến Luật 21/2026/QH16) — Văn bản hợp nhất 150/VBHN-VPQH; ban hành 30/09/2026; hiệu lực từ 01/07/2024
+Điều 7. Hệ thống thông tin, cơ sở dữ liệu tài nguyên nước quốc gia
+1. Thông tin, dữ liệu về tài nguyên nước bao gồm:
+   a) Số lượng, chất lượng nước;
+   b) Số liệu về khai thác, sử dụng tài nguyên nước và xả nước thải vào nguồn nước;
+   c) Dữ liệu kiểm kê, điều tra, đánh giá tài nguyên nước, quy hoạch về tài nguyên nước;
+   d) Thông tin, số liệu về kê khai, đăng ký, cấp phép thăm dò, khai thác, sử dụng tài nguyên nước;
+   đ) Danh mục lưu vực sông; danh mục nguồn nước; danh mục hồ, ao, đầm, phá không được san lấp; hành lang bảo vệ nguồn nước; chức năng nguồn nước; dòng chảy tối thiểu; ngưỡng khai thác nước dưới đất; mặt cắt sông, suối; bản đồ phân vùng nguy cơ hạn hán, thiếu nước; danh mục, bản đồ phân vùng cấm, vùng hạn chế khai thác nước dưới đất và các thông tin khác về tài nguyên nước;
+   e) Thông tin, số liệu quan trắc về tài nguyên nước theo quy định tại Điều 51 của Luật này và số liệu quan trắc khí tượng thủy văn, chất lượng môi trường nước.
+2. Nhà nước bố trí ngân sách đầu tư xây dựng, quản lý, vận hành và duy trì Hệ thống thông tin, cơ sở dữ liệu tài nguyên nước quốc gia.
+3. Hệ thống thông tin, cơ sở dữ liệu tài nguyên nước quốc gia phải bảo đảm các yêu cầu sau đây:
+   a) Tích hợp, kết nối, liên thông, chia sẻ dữ liệu tài nguyên nước với cơ sở dữ liệu liên quan đến điều tra cơ bản, khai thác, sử dụng tài nguyên nước của cơ quan, tổ chức, cá nhân; bảo đảm an ninh mạng ;
+   b) Thuận tiện cho việc cung cấp dịch vụ công về tài nguyên nước; truy cập, tiếp cận, sử dụng thông tin, dữ liệu và cập nhật thông tin vào Hệ thống thông tin, cơ sở dữ liệu tài nguyên nước quốc gia theo quy định của pháp luật.
+4. Khuyến khích tổ chức, cá nhân tài trợ, hỗ trợ, ứng dụng công nghệ mới trong xây dựng, quản lý, vận hành, duy trì Hệ thống thông tin, cơ sở dữ liệu tài nguyên nước quốc gia.
+5. Bộ Nông nghiệp và Môi trường tổ chức xây dựng, quản lý, vận hành, duy trì Hệ thống thông tin, cơ sở dữ liệu tài nguyên nước quốc gia; cập nhật thông tin, dữ liệu về tài nguyên nước quy định tại khoản 1 Điều này thuộc phạm vi quản lý vào Hệ thống thông tin, cơ sở dữ liệu tài nguyên nước quốc gia.
+6. Bộ, cơ quan ngang Bộ chỉ đạo việc kết nối, liên thông dữ liệu liên quan đến tài nguyên nước quy định tại khoản 1 Điều này thuộc phạm vi quản lý với Hệ thống thông tin, cơ sở dữ liệu tài nguyên nước quốc gia.
+7. Ủy ban nhân dân cấp tỉnh chỉ đạo việc cung cấp, cập nhật thông tin, dữ liệu về tài nguyên nước quy định tại khoản 1 Điều này thuộc phạm vi quản lý vào Hệ thống thông tin, cơ sở dữ liệu tài nguyên nước quốc gia.
+8. Khuyến khích tổ chức, cá nhân chia sẻ, cập nhật thông tin, dữ liệu về tài nguyên nước do mình thực hiện vào Hệ thống thông tin, cơ sở dữ liệu tài nguyên nước quốc gia và ưu tiên các tổ chức, cá nhân đó trong khai thác, sử dụng thông tin, dữ liệu của Hệ thống thông tin, cơ sở dữ liệu tài nguyên nước quốc gia.
+9. Chính phủ quy định chi tiết Điều này.

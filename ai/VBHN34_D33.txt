@@ -1,0 +1,9 @@
+MÃ: VBHN34/D33
+VĂN BẢN: Luật Lưu trữ (hợp nhất đến Luật 116/2025/QH15) — Văn bản hợp nhất 34/VBHN-VPQH; ban hành 01/03/2026; hiệu lực từ 01/07/2025
+Điều 33. Tài liệu lưu trữ tạo lập dạng số
+1. Tài liệu lưu trữ tạo lập dạng số là tài liệu được tạo ra, gửi, nhận, lưu trữ và sử dụng ở định dạng số.
+2. Tài liệu lưu trữ tạo lập dạng số phải đáp ứng các yêu cầu sau đây:
+   a) Được xác thực số bởi cơ quan, tổ chức, cá nhân tạo ra tài liệu hoặc có yếu tố xác định được nguồn gốc của tài liệu;
+   b) Bảo đảm toàn vẹn từ lúc khởi tạo hoàn chỉnh đến trước khi đưa ra sử dụng. Tài liệu được bảo đảm toàn vẹn khi thông tin chưa bị thay đổi, trừ những thay đổi về hình thức phát sinh trong quá trình gửi, nhận, lưu trữ hoặc hiển thị;
+   c) Được lưu trữ đồng thời với dữ liệu chủ của tài liệu lưu trữ số;
+   d) Truy cập và sử dụng được dưới dạng hoàn chỉnh.

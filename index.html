@@ -212,7 +212,7 @@
     }
 
     /* ===== Màu sắc, đầu trang (16/12/2026) ===== */
-    :root { --bar: 106px; --xd: #1b7f3a; --dt: #1a5fb4; --hq: #8a3ea8; --tl: #0b7285; --gt: #9a6a00; --hh: #7a7a7a; --hd: #c0560a; }
+    :root { --bar: 106px; --xd: #1b7f3a; --dt: #1a5fb4; --hq: #8a3ea8; --tl: #0b7285; --gt: #9a6a00; --tn: #1971c2; --xp: #c92a2a; --vt: #5c6b2e; --hh: #7a7a7a; --hd: #c0560a; }
     body { background: #eef3f0; }
     .top { background: linear-gradient(115deg, #0d3527 0%, #145a3a 55%, #1b7f3a 100%); border-bottom: 0; box-shadow: 0 2px 10px #0b2a1e40; }
     .top::before { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .09;
@@ -238,8 +238,11 @@
     .chip.hq { color: #fff; background: var(--hq); border-color: var(--hq); }
     .chip.tl { color: #fff; background: var(--tl); border-color: var(--tl); }
     .chip.gt { color: #fff; background: var(--gt); border-color: var(--gt); }
+    .chip.tn { color: #fff; background: var(--tn); border-color: var(--tn); }
+    .chip.xp { color: #fff; background: var(--xp); border-color: var(--xp); }
+    .chip.vt { color: #fff; background: var(--vt); border-color: var(--vt); }
     .chip.hd { color: #fff; background: var(--hd); border-color: var(--hd); }
-    .chip.xd:hover, .chip.dt:hover, .chip.hq:hover, .chip.tl:hover, .chip.gt:hover, .chip.hd:hover { filter: brightness(1.1); }
+    .chip.xd:hover, .chip.dt:hover, .chip.hq:hover, .chip.tl:hover, .chip.gt:hover, .chip.tn:hover, .chip.xp:hover, .chip.vt:hover, .chip.hd:hover { filter: brightness(1.1); }
     .legend-mini { flex: none; margin-left: auto; font-size: 13px; color: #5b5030; display: flex; align-items: center; gap: 6px; }
     .legend-mini i { width: 22px; height: 12px; background: var(--yellow); border: 1px solid #e0c64a; }
     .stats { flex: none; font-size: 13px; color: var(--muted); padding-left: 12px; border-left: 1px solid var(--line); }
@@ -256,6 +259,12 @@
     .catalog > nav > details[data-key="thuy_loi"] > summary { color: var(--tl); }
     .catalog > nav > details[data-key="gia_tai_chinh"] { border-left-color: var(--gt); }
     .catalog > nav > details[data-key="gia_tai_chinh"] > summary { color: var(--gt); }
+    .catalog > nav > details[data-key="tai_nguyen_nuoc"] { border-left-color: var(--tn); }
+    .catalog > nav > details[data-key="tai_nguyen_nuoc"] > summary { color: var(--tn); }
+    .catalog > nav > details[data-key="xu_phat"] { border-left-color: var(--xp); }
+    .catalog > nav > details[data-key="xu_phat"] > summary { color: var(--xp); }
+    .catalog > nav > details[data-key="van_thu_luu_tru"] { border-left-color: var(--vt); }
+    .catalog > nav > details[data-key="van_thu_luu_tru"] > summary { color: var(--vt); }
     .catalog > nav > details[data-key="het_hieu_luc"] { border-left-color: var(--hh); }
     .catalog > nav > details[data-key="het_hieu_luc"] > summary { color: var(--hh); }
     .catalog > nav > details > summary { color: var(--xd); font-weight: 700; }
@@ -287,6 +296,12 @@
     .home-section.bo-thuy_loi a { color: var(--tl); }
     .home-section.bo-gia_tai_chinh h2 { background: var(--gt); }
     .home-section.bo-gia_tai_chinh a { color: var(--gt); }
+    .home-section.bo-tai_nguyen_nuoc h2 { background: var(--tn); }
+    .home-section.bo-tai_nguyen_nuoc a { color: var(--tn); }
+    .home-section.bo-xu_phat h2 { background: var(--xp); }
+    .home-section.bo-xu_phat a { color: var(--xp); }
+    .home-section.bo-van_thu_luu_tru h2 { background: var(--vt); }
+    .home-section.bo-van_thu_luu_tru a { color: var(--vt); }
     .home-section.bo-het_hieu_luc h2 { background: var(--hh); }
     .home-section.bo-het_hieu_luc a { color: #555; }
     .home-section h3 { color: #173e32; border-bottom: 1px dashed #cfdcd3; padding-bottom: 3px; }
@@ -726,7 +741,7 @@ body.ai-open .ai-fab, body.mm-open .ai-fab { display: none; }
       <button type="button" class="menu" id="menu" aria-controls="catalog" aria-expanded="false">☰ Danh mục</button>
       <a class="brand" id="home" href="#">
         <span class="logo" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M7 21h10M5 7h14M12 5.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/><path d="M5 7l-3 6a3 3 0 0 0 6 0zM19 7l-3 6a3 3 0 0 0 6 0z"/></svg></span>
-        <span class="brand-text"><b>TRỢ LÝ PHÁP LÝ</b><small>Xây dựng · Đấu thầu — điều nào sửa, điều nào hướng dẫn</small></span>
+        <span class="brand-text"><b>TRỢ LÝ PHÁP LÝ</b><small>Xây dựng · Đấu thầu · Thủy lợi · Xử phạt — điều nào sửa, điều nào hướng dẫn</small></span>
       </a>
       <form class="search" id="search" role="search" autocomplete="off">
         <input type="search" id="query" aria-label="Tìm văn bản hoặc điều khoản"
@@ -741,6 +756,9 @@ body.ai-open .ai-fab, body.mm-open .ai-fab { display: none; }
       <a class="chip hq" href="#" data-go="hop_dong_quyet_toan">Hợp đồng – Quyết toán</a>
       <a class="chip tl" href="#" data-go="thuy_loi">Thủy lợi</a>
       <a class="chip gt" href="#" data-go="gia_tai_chinh">Giá – Tài chính</a>
+      <a class="chip tn" href="#" data-go="tai_nguyen_nuoc">Tài nguyên nước</a>
+      <a class="chip xp" href="#" data-go="xu_phat">Xử phạt</a>
+      <a class="chip vt" href="#" data-go="van_thu_luu_tru">Văn thư – Lưu trữ</a>
 <span class="mm-shortcut-wrap">
   <button type="button" class="mm-control" data-mm-shortcut>Sơ đồ tư duy</button>
   <span class="mm-shortcut-status" role="status"></span>
@@ -821,7 +839,7 @@ body.ai-open .ai-fab, body.mm-open .ai-fab { display: none; }
 (async () => {
   const bao = document.getElementById("nap-du-lieu");
   try {
-    const r = await fetch("du_lieu.json?v=20261218081408");
+    const r = await fetch("du_lieu.json?v=20261218094915");
     if (!r.ok) throw new Error("HTTP " + r.status);
     const doc = r.body.getReader(), phan = [];
     let n = 0;
@@ -834,13 +852,13 @@ body.ai-open .ai-fab, body.mm-open .ai-fab { display: none; }
     bao.textContent = "Đang dựng trang…";
     await new Promise(ok => setTimeout(ok, 30));
     window.__DU_LIEU__ = JSON.parse(await new Blob(phan).text());
-    try { const t = await fetch("tom_tat.json?v=20261218081408"); if (t.ok) window.__TOM_TAT__ = await t.json(); } catch (e) {}
+    try { const t = await fetch("tom_tat.json?v=20261218094915"); if (t.ok) window.__TOM_TAT__ = await t.json(); } catch (e) {}
   } catch (e) {
     bao.textContent = "Không tải được dữ liệu (" + e.message + "). Thoát ra mở lại trang.";
     return;
   }
   const sc = document.createElement("script");
-  sc.src = "app.js?v=20261218081408";
+  sc.src = "app.js?v=20261218094915";
   sc.onload = () => bao.remove();
   sc.onerror = () => { bao.textContent = "Không tải được app.js. Thoát ra mở lại trang."; };
   document.body.appendChild(sc);

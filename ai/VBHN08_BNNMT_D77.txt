@@ -1,0 +1,34 @@
+MÃ: VBHN08_BNNMT/D77
+VĂN BẢN: Nghị định quy định chi tiết thi hành một số điều của Luật Tài nguyên nước (NĐ 53/2024 hợp nhất NĐ 23/2026) — Văn bản hợp nhất 08/VBHN-BNNMT; ban hành 02/02/2026; hiệu lực từ 01/07/2024
+Điều 77. Thông tin, dữ liệu về tài nguyên nước
+1. Thông tin, dữ liệu về số lượng, chất lượng nước là các giá trị tính toán của các đặc trưng để đánh giá biến động số lượng, chất lượng của nguồn nước như sau:
+   a) Thông tin, dữ liệu về số lượng, chất lượng nguồn nước mặt: đặc trưng mực nước, lượng dòng chảy tại các vị trí trên sông suối, kênh, mương, rạch theo thời đoạn tính toán; dung tích, diện tích hồ, ao, đầm, phá; kết quả đo đạc, phân tích thông số chất lượng nước; chỉ số đánh giá chất lượng nước;
+   b) Thông tin, dữ liệu về số lượng, chất lượng nguồn nước dưới đất: trữ lượng động, trữ lượng tĩnh của các tầng chứa nước; trữ lượng có thể khai thác của các tầng chứa nước; kết quả đo đạc, phân tích thông số chất lượng nước; chỉ số đánh giá chất lượng nước.
+2. Thông tin, số liệu về kê khai, đăng ký, cấp phép khai thác, sử dụng tài nguyên nước, hành nghề khoan nước dưới đất và xả nước thải vào nguồn nước, bao gồm:
+   a) Thông tin, dữ liệu đối với công trình khai thác nước dưới đất thuộc đối tượng kê khai theo nội dung thông tin chính trong bản kê khai;
+   b) Thông tin, dữ liệu đối với công trình khai thác, sử dụng nước mặt, nước dưới đất, nước biển thuộc đối tượng đăng ký theo nội dung thông tin chính trong giấy xác nhận đăng ký;
+   c) Thông tin, dữ liệu đối với công trình khai thác nước mặt, nước dưới đất, nước biển thuộc đối tượng cấp phép theo nội dung thông tin giấy phép được cấp và thông tin về tiền cấp quyền khai thác tài nguyên nước;
+   d) Thông tin của giấy phép thăm dò nước dưới đất;
+   đ) Thông tin của giấy phép hành nghề khoan nước dưới đất;
+   e) Thông tin, dữ liệu về công trình xả nước thải vào nguồn nước theo giấy phép môi trường.
+3. Dữ liệu kiểm kê, điều tra, đánh giá tài nguyên nước, quy hoạch về tài nguyên nước, bao gồm: dữ liệu, sản phẩm của đề án kiểm kê tài nguyên nước quốc gia; dữ liệu, sản phẩm của các dự án điều tra, đánh giá tài nguyên nước; dữ liệu quy hoạch tài nguyên nước, thủy lợi và phòng, chống thiên tai ; dữ liệu quy hoạch tổng hợp tài nguyên nước và hạ tầng thủy lợi lưu vực sông liên tỉnh ; thông tin, dữ liệu của báo cáo tài nguyên nước quốc gia.
+4. Thông tin, dữ liệu về danh mục lưu vực sông, danh mục nguồn nước theo danh mục lưu vực sông, nguồn nước; hành lang bảo vệ nguồn nước; hồ, ao, đầm, phá không được san lấp; vùng bảo hộ vệ sinh khu vực lấy nước sinh hoạt; dòng chảy tối thiểu trên sông, suối, kênh, mương, rạch; chức năng nguồn nước đã được cấp có thẩm quyền phê duyệt;
+5. Thông tin, dữ liệu về mặt cắt sông, suối của các dự án, đề án đã được nghiệm thu; bản đồ phân vùng nguy cơ hạn hán, thiếu nước do Bộ Nông nghiệp và Môi trường xây dựng; danh mục, bản đồ về vùng cấm, vùng hạn chế khai thác nước dưới đất, kế hoạch bảo vệ nước dưới đất do Ủy ban nhân dân cấp tỉnh ban hành; ngưỡng khai thác nước dưới đất trong quy hoạch tổng hợp tài nguyên nước và hạ tầng thủy lợi lưu vực sông liên tỉnh ; kịch bản nguồn nước hằng năm do Bộ Nông nghiệp và Môi trường công bố.
+6. Thông tin, số liệu quan trắc về tài nguyên nước và số liệu quan trắc khí tượng, thủy văn, chất lượng môi trường nước:
+   a) Thông tin, dữ liệu quan trắc lượng bốc hơi tại trạm khí tượng; lượng mưa tại trạm đo mưa, trạm khí tượng, trạm thủy văn, tại công trình đập, hồ chứa có quan trắc khí tượng thủy văn theo quy định;
+   b) Thông tin, dữ liệu quan trắc lưu lượng, mực nước, chất lượng nước và các yếu tố khác tại trạm quan trắc tài nguyên nước mặt, nước dưới đất;
+   c) Thông tin, dữ liệu quan trắc lưu lượng, mực nước, chất lượng nước, độ mặn và các yếu tố khác tại trạm thủy văn và trạm đo mặn;
+   d) Thông tin, dữ liệu quan trắc mực nước biển tại một số trạm hải văn;
+   đ) Thông tin, dữ liệu quan trắc chất lượng nước tại trạm quan trắc môi trường nước;
+   e) Thông tin, dữ liệu quan trắc về khai thác nước tại công trình phục vụ giám sát khai thác tài nguyên nước.
+7. Số liệu về khai thác, sử dụng tài nguyên nước tại các công trình khai thác nước và xả nước thải tại các công trình xả nước thải vào nguồn nước.
+8. Các thông tin, dữ liệu khác về tài nguyên nước, bao gồm:
+   a) Văn bản pháp luật về tài nguyên nước và các tiêu chuẩn, quy chuẩn kỹ thuật, định mức kinh tế - kỹ thuật về tài nguyên nước; quy trình kỹ thuật, hướng dẫn kỹ thuật về tài nguyên nước;
+   b) Danh mục và sản phẩm các chương trình, đề tài nghiên cứu khoa học liên quan đến tài nguyên nước;
+   c) Nội dung phương án khai thác, sử dụng, bảo vệ tài nguyên nước, phòng, chống và khắc phục tác hại do nước gây ra trong quy hoạch tỉnh;
+   d) Báo cáo định kỳ về hoạt động khai thác, sử dụng tài nguyên nước, kết quả thanh tra, kiểm tra của các tổ chức, cá nhân được cấp phép hoặc đăng ký và các dữ liệu khác có liên quan;
+   đ) Báo cáo khai thác, sử dụng tài nguyên nước của các bộ và của Ủy ban nhân dân cấp tỉnh;
+   e) Kết quả thăm dò, đánh giá trữ lượng nước dưới đất của tổ chức, cá nhân được cấp giấy phép thăm dò nước dưới đất; thông tin, số liệu về cấu trúc địa chất, địa tầng tại các vị trí khoan khảo sát, thăm dò địa chất, địa chất thủy văn, thăm dò nước dưới đất, địa chất công trình của các tổ chức, cá nhân hành nghề khoan nước dưới đất và hành nghề khoan khảo sát khác;
+   g) Thông tin, dữ liệu về địa tầng tại vị trí các công trình khoan khảo sát địa chất công trình, xử lý nền móng công trình xây dựng, xây dựng công trình ngầm, khoan thăm dò địa chất, thăm dò khai thác khoáng sản, dầu khí và các dự án khác;
+   h) Kết quả hạch toán tài nguyên nước.
+9. Bộ Nông nghiệp và Môi trường ban hành quy định kỹ thuật về cấu trúc, chuẩn dữ liệu đối với các thông tin, dữ liệu về tài nguyên nước quy định tại Điều này.

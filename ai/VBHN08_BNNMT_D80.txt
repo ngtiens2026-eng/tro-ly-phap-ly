@@ -1,0 +1,8 @@
+MÃ: VBHN08_BNNMT/D80
+VĂN BẢN: Nghị định quy định chi tiết thi hành một số điều của Luật Tài nguyên nước (NĐ 53/2024 hợp nhất NĐ 23/2026) — Văn bản hợp nhất 08/VBHN-BNNMT; ban hành 02/02/2026; hiệu lực từ 01/07/2024
+Điều 80. Kết nối liên thông, chia sẻ cơ sở dữ liệu tài nguyên nước quốc gia
+1. Bộ Nông nghiệp và Môi trường kết nối liên thông cơ sở dữ liệu tài nguyên nước quốc gia với các cơ sở dữ liệu quốc gia, cơ sở dữ liệu của các bộ, địa phương, các cơ quan có liên quan để chia sẻ thông tin dữ liệu tài nguyên nước phục vụ quản lý nhà nước và giải quyết thủ tục hành chính theo quy định của Chính phủ về quản lý, kết nối và chia sẻ dữ liệu số của cơ quan nhà nước.
+2. Việc chia sẻ thông tin, dữ liệu tài nguyên nước thực hiện theo mô hình được quy định tại Khung kiến trúc Chính phủ số Việt Nam , thông qua các dịch vụ trên nền tảng chia sẻ, tích hợp dữ liệu, trục liên thông văn bản quốc gia và nền tảng chia sẻ, tích hợp dữ liệu quốc gia. Các tiêu chuẩn kỹ thuật dịch vụ chia sẻ thông tin, dữ liệu tài nguyên nước thực hiện theo quy định về kết nối của cơ sở dữ liệu quốc gia với các hệ thống thông tin cơ sở dữ liệu khác.
+3. Nội dung thông tin, dữ liệu tài nguyên nước được kết nối liên thông, chia sẻ phải có sự thống nhất giữa các bên có liên quan và theo quy định của pháp luật.
+LIÊN KẾT (đã ghi trong hệ thống):
+- khoản 2 Điều 80 Văn bản hợp nhất 08/VBHN-BNNMT bị thay / bỏ cụm từ bởi điểm n khoản 30~2 Điều 1 Nghị định 23/2026/NĐ-CP (từ 17/01/2026) [Máy bắt]

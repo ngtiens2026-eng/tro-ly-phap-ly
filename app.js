@@ -14,6 +14,9 @@
       ["hop_dong_quyet_toan", "III. HỢP ĐỒNG – THANH TOÁN – QUYẾT TOÁN"],
       ["thuy_loi", "IV. THỦY LỢI"],
       ["gia_tai_chinh", "V. GIÁ – ĐẶT HÀNG – TỰ CHỦ TÀI CHÍNH"],
+      ["tai_nguyen_nuoc", "VI. TÀI NGUYÊN NƯỚC"],
+      ["xu_phat", "VII. XỬ PHẠT VI PHẠM HÀNH CHÍNH"],
+      ["van_thu_luu_tru", "VIII. VĂN THƯ – LƯU TRỮ"],
       ["het_hieu_luc", "VĂN BẢN ĐÃ HẾT HIỆU LỰC (tra chuyển tiếp)"]
     ];
     /* 17/12/2026: văn bản tới ngày hết hiệu lực tự rời mảng chính, sang mục "đã hết hiệu lực" */
@@ -2214,7 +2217,7 @@ if (document.readyState === "loading") {
         if (go === "faq") { ev.preventDefault(); document.querySelector(".faq")?.scrollIntoView({ behavior: "smooth" }); return; }
         if (go) {
           const f = document.getElementById("field");
-          const ten = { xay_dung: "Xây dựng", dau_thau: "Đấu thầu", hop_dong_quyet_toan: "Hợp đồng – Quyết toán", thuy_loi: "Thủy lợi", gia_tai_chinh: "Giá – Tài chính" }[go];
+          const ten = { xay_dung: "Xây dựng", dau_thau: "Đấu thầu", hop_dong_quyet_toan: "Hợp đồng – Quyết toán", thuy_loi: "Thủy lợi", gia_tai_chinh: "Giá – Tài chính", tai_nguyen_nuoc: "Tài nguyên nước", xu_phat: "Xử phạt", van_thu_luu_tru: "Văn thư – Lưu trữ" }[go];
           if (f && ten && [...f.options].some(o => o.value === ten)) { f.value = ten; f.dispatchEvent(new Event("change")); }
           setTimeout(() => document.getElementById("bo-" + go)?.scrollIntoView({ behavior: "smooth", block: "start" }), 250);
         }
@@ -2239,7 +2242,10 @@ if (document.readyState === "loading") {
         ["Hợp đồng", "Mức tạm ứng hợp đồng thi công xây dựng tối thiểu và tối đa là bao nhiêu?"],
         ["Quyết toán", "Thời hạn lập hồ sơ quyết toán dự án hoàn thành là bao lâu?"],
         ["Chất lượng", "Nhật ký thi công xây dựng công trình phải ghi những nội dung gì?"],
-        ["Thủy lợi", "Phạm vi bảo vệ cống thủy lợi được quy định như thế nào?"]
+        ["Thủy lợi", "Phạm vi bảo vệ cống thủy lợi được quy định như thế nào?"],
+        ["Xử phạt", "Thời hiệu xử phạt vi phạm hành chính là bao lâu?"],
+        ["Tài nguyên nước", "Khai thác nước mặt cho công trình thủy lợi có phải xin giấy phép không?"],
+        ["Lưu trữ", "Thời hạn nộp hồ sơ, tài liệu vào lưu trữ cơ quan là bao lâu?"]
       ];
 
       /* ---------- chọn điều liên quan (BM25 trên từ đơn + thưởng cụm 2 từ) ---------- */

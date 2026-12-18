@@ -1,0 +1,11 @@
+MÃ: ND113_2025/D25
+VĂN BẢN: Quy định chi tiết một số điều của Luật Lưu trữ — Nghị định 113/2025/NĐ-CP; ban hành 03/06/2025; hiệu lực từ 21/07/2025
+Điều 25. Kiểm tra, báo cáo định kỳ
+1. Đơn vị quản lý Kho lưu trữ số thực hiện kiểm tra 6 tháng/lần việc tuân thủ các quy định về quản lý, sử dụng phòng máy chủ, tổng hợp báo cáo đưa vào hồ sơ quản lý.
+2. Các nội dung kiểm tra, báo cáo
+   a) Việc bảo đảm các điều kiện về môi trường cho hoạt động của phòng máy chủ.
+   b) Tình hình sử dụng thiết bị, sử dụng ứng dụng của hệ thống.
+   c) Hoạt động của hệ thống máy chủ, máy trạm, các dịch vụ (cập nhật các bản vá, bản sửa lỗi, dung lượng ô cứng, hiệu năng sử dụng).
+   d) Tình hình an ninh bảo mật hệ thống, đánh giá hiệu quả, khả năng phát hiện và ngăn chặn nguy cơ mất an toàn của hệ thống bảo mật. ở Kiểm tra công tác sao lưu, lưu trữ, phục hồi dữ liệu.
+   e) Ghi nhật ký kiểm tra.
+   g) Báo cáo quá trình kiểm tra. „ Chương V LƯU TRỮ DỰ PHÒNG

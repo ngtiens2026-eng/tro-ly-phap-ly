@@ -1,0 +1,14 @@
+MÃ: ND113_2025/D7
+VĂN BẢN: Quy định chi tiết một số điều của Luật Lưu trữ — Nghị định 113/2025/NĐ-CP; ban hành 03/06/2025; hiệu lực từ 21/07/2025
+Điều 7. Trách nhiệm xây dựng và cập nhật cơ sở dữ liệu tài liệu lưu trữ
+1. Chủ quản cơ sở dữ liệu tài liệu lưu trữ
+   a) Bộ Nội vụ là chủ quản cơ sở dữ liệu tài liệu lưu trữ Phông lưu trữ Nhà nước Việt Nam.
+   b) Bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ, Tòa án nhân dân tối cao, Viện kiểm sát nhân dân tối cao, Kiểm toán nhà nước, Văn phòng Chủ tịch nước, Văn phòng Quốc hội, cơ quan khác ở trung ương, Ủy ban nhân dân cấp tính là chủ quản cơ sở dữ liệu tài liệu lưu trữ thuộc phạm vị, thẩm quyền quản lý.
+2. Đơn vị quản lý, duy trì dữ liệu và vận hành Hệ thống quản lý tài liệu lưu trữ sô :
+   a) Thực hiện nhiệm vụ quản lý, quản trị dữ liệu và Hệ thống quản lý tài liệu lưu trữ sô.
+   b) Tham mưu, tổ chức thực thi, giám sát các chính sách, quy định, kiêm tra, giám sát dữ liệu.
+   c) Thực hiện quản trị dữ liệu, quản lý thiết kế và mô hình hóa dữ liệu; quản lý việc tích hợp và tương tác dữ liệu, quản lý chât lượng dữ liệu; an toàn dữ liệu; quản lý dữ liệu chủ của cơ sở dữ liệu.
+   d) Vận hành Hệ thống quản lý tài liệu lưu trữ số để bảo đảm phục vụ thu thập, cập nhật, duy trì, khai thác và sử dụng cơ sở dữ liệu tài liệu lưu trữ. Trường hợp đơn vị vận hành Hệ thống quản lý tài liệu lưu trữ số là tổ chức, doanh nghiệp được đơn vị chủ quản thuê thì không được quản lý tài khoản quản trị Hệ thống và tài khoản quản trị cơ sở dữ liệu.
+   đ) Kiểm tra thường xuyên để bảo đảm an toàn, khả năng truy cập, tính toàn vẹn của cơ sở dữ liệu tài liệu lưu trữ, thực hiện các biện pháp sao lưu thường xuyên, sao lưu định kỳ và sao lưu dự phòng.
+3. Chủ quản cơ sở dữ liệu tài liệu lưu trữ, đơn vị quản lý, duy trì dữ liệu và vận hành Hệ thống quản lý tài liệu lưu trữ số và các cơ quan, tổ chức liên quan có trách nhiệm bảo đảm sự liên kết giữa cơ sở dữ liệu tài liệu lưu trữ với địa chỉ lưu trữ tài liệu lưu trữ gác để tạo thuận lợi cho tổ chức, cá nhân khai thác toàn văn tài liệu lưu trữ gốc.
+4. Chủ quản cơ sở dữ liệu tài liệu lưu trữ có trách nhiệm đăng ký, cập nhật và báo cáo tình hình cập nhật cơ sở dữ liệu tài liệu lưu trữ thuộc phạm vi quản lý vào Cơ sở dữ liệu tài liệu lưu trữ Phông lưu trữ Nhà nước Việt Nam về Bộ Nội vụ trước ngày 15 tháng 12 hằng năm.

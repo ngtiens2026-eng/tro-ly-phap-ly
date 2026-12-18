@@ -1,0 +1,49 @@
+MÃ: ND113_2025/D22
+VĂN BẢN: Quy định chi tiết một số điều của Luật Lưu trữ — Nghị định 113/2025/NĐ-CP; ban hành 03/06/2025; hiệu lực từ 21/07/2025
+Điều 22. Chức năng hỗ trợ vận hành Kho lưu trữ số
+Hệ thống quản lý tài liệu lưu trữ số phải có đầy đủ các nhóm chức năng vận hành Kho lưu trữ sô sau đây:
+1. Quản trị chung đối với vận hành Kho lưu trữ số
+   a) Thông báo với bộ phận quản trị khi xảy ra sự cố.
+   b) Lưu lại thông báo sự cố và lịch sử xử lý sự cố.
+   c) Lưu lại nguyên nhân sự cố.
+   d) Lưu hồ sơ khắc phục sự cố.
+   đ) Hỗ trợ việc di chuyển hồ sơ, tài liệu, cơ sở dữ liệu tài liệu lưu trữ đến Kho lưu trữ khác.
+   e) Lưu lại lịch sử di chuyển của hồ sơ, tài liệu, cơ sở dữ liệu tài liệu lưu trữ đên Kho lưu trữ khác.
+   g) Trường hợp di chuyển thất bại, Hệ thống có chức năng lưu lại nguyên nhân thât bại.
+   h) Phục hồi các hồ sơ, tài liệu, cơ sở dữ liệu tài liệu lưu trữ đã được chuyên đên Kho lưu trữ khác trong ít nhât 03 tháng. 1) Lưu hồ sơ lịch sử truy hồi hồ sơ, tài liệu, cơ sở dữ liệu tài liệu lưu trữ.
+   k) Sắp xếp hồ sơ, tài liệu, dữ liệu theo yêu cầu.
+2. Quản trị đối với người dùng
+   a) Nhận diện và xác thực người dùng khi đăng ký, đăng nhập (nội bộ, bên ngoài, đơn vị thu nộp, đơn vị tích hợp, khách hàng dịch vụ, độc giả...).
+   b) Lưu hồ sơ người dùng (tên, ngày đăng ký, thông tin cá nhân đề xác thực, lịch sử truy cập và sử dụng...).
+   c) Phân quyền và trao quyền cho người dùng theo quy chế quản lý người dùng của Kho lưu trữ sô.
+   d) Kiểm soát quyền của người dùng.
+   đ) Xác định các loại hình tài liệu, hình thức sử dụng tài liệu và dịch vụ đối với từng người dùng.
+3. Kiêm soát vai trò và quyên của người quản trị
+   a) Xác định rố vai trò và thâm quyền của người quản trị.
+   b) Xác định rõ quyên truy cập vào hô sơ, tài liệu thuộc danh mục tài liệu tiệp cận có điêu kiện, danh mục tài liệu mật.
+   c) Cảnh báo ở mức hệ thống điều hành và ngăn chặn việc truy cập trái phép, vượt thâm quyên của người quản trị.
+   d) Ghi lại toàn bộ lịch sử hoạt động của từng quản trị viên trong Hệ thống, kê cả những truy cập bị cảnh báo và ngăn chặn.
+4. Quản lý thiết bị mạng và hệ thống bảo mật
+   a) Có hệ thống phát hiện và ngăn chặn sự xâm nhập.
+   b) Kết nối với các hệ thống nhận dạng khác.
+   c) Người truy cập vào hệ thống bảo mật được nhận dạng và xác thực băng các hình thức: mật khẩu, mã xác thực, sinh trăc học hoặc đăng nhập qua tài khoản định danh, xác thực điện tử.
+   d) Có khả năng kiểm soát việc truy cập vào hệ thống bảo mật, hệ thống điều khiên, hệ thông nhận diện sự xâm nhập và hệ thông giám sát.
+   đ) Ghi lại toàn bộ lịch sử truy cập vào hệ thống bảo mật.
+5. Quản lý việc giao, nhận tài liệu lưu trữ số
+   a) Xác nhận các nhân tố cơ bản của gói. tin: quy cách đóng gói, yêu cầu mã hóa, yêu cầu cấp chứng nhận, yêu cầu ký số, tính chất gốc (bản gốc, sao, phiên bản), tính chất mật, tính chất duy nhất.
+   b) Xác định đơn vị và tài khoản giao nhận: thẩm quyền của từng tài khoản khi truy cập vào gói tin, thâm quyên sử dụng thông tin trong gói tin.
+   c) Xác định mức độ bảo mật của gói tin trong quá trình gửi nhận và lưu trữ tại Kho Lưu trữ sô.
+   d) Xác định mức độ toàn vẹn của gói tin trong quá trình giao nhận.
+   đ) Có giải pháp bảo đảm sự toàn vẹn của gói tin trong thời gian lưu trữ tại Kho lưu trữ sô.
+   e) Xác định thỏa thuận giữa bên giao và bên nhận.
+   g) Lưu lịch sử giao, nhận.
+6. Quản lý.hoạt động giao .và. nhận tin -
+   a) Có quy trình giao, nhận tài liệu lưu trữ số.
+   b) Có khả năng cung cấp chứng nhận giao, nhận tài liệu lưu trữ số (biên bản giao, nhận tài liệu).
+   c) Có khả năng bảo mật quá trình giao, nhận tài liệu đôi với dữ liệu chứa thông tin bí mật nhà nước và khi có yêu câu.
+   d) Có chức năng chống chối bỏ quá trình giao, nhận tài liệu.
+7. Quản lý sự di chuyển và tiếp nhận tài liệu
+   a) Có quy trình quản lý và kiểm soát việc di chuyền, tiếp nhận tài liệu trực tiêp, trực tuyến. : „._b) Có tính năng lưu vết và chống chối bỏ lịch sử quá trình di chuyển và tiệp nhận tài liệu.
+   c) Bảo mật thông tin dữ liệu trong quá trình di chuyên và tiếp nhận tài liệu.
+   d) Bảo mật thông tin của quá trình di chuyển và tiếp nhận tài liệu.
+   đ) Có biện pháp bảo mật các tin nhắn ngoại tuyến của quá trình di chuyên và tiêp nhận tài liệu.

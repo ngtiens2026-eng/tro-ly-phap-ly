@@ -1,0 +1,12 @@
+MÃ: ND54_2024/D49
+VĂN BẢN: Quy định việc hành nghề khoan nước dưới đất, kê khai, đăng ký, cấp phép, dịch vụ tài nguyên nước và tiền cấp quyền khai thác tài nguyên nước — Nghị định 54/2024/NĐ-CP; ban hành 16/05/2024; hiệu lực từ 01/07/2024
+Điều 49. Hệ số điều chính (K)
+1. Hệ số điều chỉnh quy định tại Điều 46 của Nghị định này được xác định như sau: K=1+(K¡i+K›+K3) Trong đó: K1 - Hệ số chất lượng nguồn nước khai thác; K2 - Hệ số loại nguồn nước khai thác; K3 - Hệ số điều kiện khai thác.
+2. Hệ số chất lượng nguồn nước khai thác (K.1) được xác định theo chất lượng của nguồn nước mà tổ chức, cá nhân khai thác.
+3. Hệ sô loại nguôn nước khai thác (K2) được xác định theo loại nguôn nước bao gồm nước mặt, nước dưới đât do tô chức, cá nhân khai thác.
+4. Hệ sô điều kiện khai thác (K3) xác định căn cứ vào điều kiện khai thác cụ thê của nguồn nước mà tô chức, cá nhân khai thác.
+5. Giá trị của hệ số điều chính được quy định tại Phụ lục VI ban hành kèm theo Nghị định này.
+LIÊN KẾT (đã ghi trong hệ thống):
+- Điều 49 Nghị định 54/2024/NĐ-CP được sửa đổi bởi khoản 30 Điều 2 Nghị định 23/2026/NĐ-CP (từ 17/01/2026) [Máy bắt]
+- khoản 3 Điều 49 Nghị định 54/2024/NĐ-CP được sửa đổi bởi điểm a khoản 30 Điều 2 Nghị định 23/2026/NĐ-CP (từ 17/01/2026) [Máy bắt]
+- khoản 4 Điều 49 Nghị định 54/2024/NĐ-CP được sửa đổi bởi điểm b khoản 30 Điều 2 Nghị định 23/2026/NĐ-CP (từ 17/01/2026) [Máy bắt]

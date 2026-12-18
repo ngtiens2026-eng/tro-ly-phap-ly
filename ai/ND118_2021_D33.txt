@@ -1,0 +1,6 @@
+MÃ: ND118_2021/D33
+VĂN BẢN: Quy định chi tiết một số điều và biện pháp thi hành Luật Xử lý vi phạm hành chính — Nghị định 118/2021/NĐ-CP; ban hành 23/12/2021; hiệu lực từ 01/01/2022
+Điều 33. Cơ sở dữ liệu quốc gia về xử lý vi phạm hành chính
+1. Cơ sở dữ liệu quốc gia về xử lý vi phạm hành chính được xây dựng trên cơ sở tích hợp dữ liệu điện tử từ cơ sở dữ liệu về xử lý vi phạm hành chính của các bộ, cơ quan ngang bộ, Bảo hiểm xã hội Việt Nam, Kiểm toán nhà nước, Tòa án nhân dân tối cao và Ủy ban nhân dân các cấp và các cơ quan quản lý người có thẩm quyền xử lý vi phạm hành chính.
+2. Cơ sở dữ liệu quốc gia về xử lý vi phạm hành chính phải bảo đảm kết nối với Cơ sở dữ liệu quốc gia về dân cư và Cơ sở dữ liệu chuyên ngành khác theo quy định của pháp luật.
+3. Việc xây dựng, quản lý, khai thác, sử dụng cơ sở dữ liệu quốc gia được thực hiện theo quy định của Chính phủ và Bộ trưởng Bộ Tự pháp.

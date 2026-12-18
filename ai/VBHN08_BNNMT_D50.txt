@@ -1,0 +1,23 @@
+MÃ: VBHN08_BNNMT/D50
+VĂN BẢN: Nghị định quy định chi tiết thi hành một số điều của Luật Tài nguyên nước (NĐ 53/2024 hợp nhất NĐ 23/2026) — Văn bản hợp nhất 08/VBHN-BNNMT; ban hành 02/02/2026; hiệu lực từ 01/07/2024
+Điều 50. Điều kiện vận hành hồ chứa, liên hồ chứa theo thời gian thực
+1. Hạ tầng kỹ thuật phục vụ việc vận hành hồ chứa theo thời gian thực phải tuân thủ các tiêu chuẩn, quy chuẩn kỹ thuật của pháp luật có liên quan và bao gồm các thành phần chính như sau:
+   a) Mạng lưới trạm quan trắc khí tượng thuỷ văn tự động; thiết bị quan trắc để giám sát tự động, trực tuyến việc vận hành của hồ chứa và cơ sở dữ liệu có liên quan đến việc vận hành hồ chứa;
+   b) Hệ thống máy chủ, hạ tầng mạng và các thiết bị phụ trợ khác để thu nhận, truyền tin và lưu trữ thông tin, dữ liệu theo thời gian thực;
+   c) Phần mềm hỗ trợ xử lý, phân tích thông tin, tính toán, dự báo theo thời gian thực, bao gồm các loại mô hình chính: mô hình thống kê, mô hình thủy văn, mô hình thủy động lực, mô hình cân bằng nước, mô hình vận hành hồ chứa, mô hình chất lượng nước;
+   d) Hệ thống công cụ hỗ trợ ra quyết định vận hành hồ chứa để đề xuất các nguyên tắc, quy tắc, phương án vận hành hồ chứa theo thời gian thực;
+   đ) Các hạ tầng kỹ thuật khác có liên quan.
+2. Hạ tầng kỹ thuật phục vụ việc vận hành liên hồ chứa theo thời gian thực bao gồm thành phần chính như sau:
+   a) Hạ tầng kỹ thuật của các hồ chứa thuộc danh mục đập, hồ chứa vận hành theo quy trình vận hành liên hồ chứa bảo đảm theo quy định tại khoản 1 Điều này;
+   b) Thông tin, dữ liệu lưu vực sông phục vụ vận hành liên hồ chứa theo thời gian thực;
+   c) Hệ thống máy chủ, hạ tầng mạng và các thiết bị phụ trợ khác để thu nhận, kết nối thông tin, dữ liệu từ các hồ chứa, công trình khai thác sử dụng nước khác theo thời gian thực trên lưu vực sông;
+   d) Hệ thống công cụ hỗ trợ ra quyết định phục vụ vận hành liên hồ chứa để đề xuất các nguyên tắc, quy tắc, phương án vận hành liên hồ chứa theo thời gian thực;
+   đ) Các hạ tầng kỹ thuật khác có liên quan.
+3. Đối với các hồ chứa thuộc danh mục đập, hồ chứa phải vận hành theo quy trình vận hành liên hồ chứa phải bảo đảm hạ tầng kỹ thuật quy định tại khoản 1 Điều này, phải thông báo đến cơ quan chuyên môn về tài nguyên nước thuộc Bộ Nông nghiệp và Môi trường để được kiểm tra, kết nối vào hạ tầng kỹ thuật phục vụ vận hành liên hồ chứa theo thời gian thực. Khuyến khích các hồ chứa khác kết nối vào hạ tầng kỹ thuật phục vụ vận hành liên hồ chứa theo thời gian thực.
+4. Yêu cầu vận hành hồ chứa, liên hồ chứa theo thời gian thực
+   a) Thông tin, số liệu được cập nhật liên tục, tự động, bảo đảm độ tin cậy;
+   b) Có hạ tầng kỹ thuật bảo đảm đáp ứng các điều kiện, yêu cầu vận hành hồ chứa, liên hồ chứa quy định tại các khoản 1, 2 và 3 Điều này;
+   c) Mật độ trạm quan trắc khí tượng thuỷ văn trên lưu vực hồ chứa bảo đảm tối thiểu theo quy định của pháp luật về khí tượng thủy văn;
+   d) Hệ thống phần mềm hỗ trợ xử lý, phân tích thông tin, tính toán, dự báo theo thời gian thực phải được kiểm định, bảo đảm mức độ tin cậy.
+5. Tổ chức, cá nhân quản lý, vận hành hồ chứa có trách nhiệm đầu tư xây dựng hạ tầng kỹ thuật bảo đảm yêu cầu vận hành hồ chứa theo thời gian thực quy định tại khoản 1 và khoản 4 Điều này do mình quản lý hoặc thuê dịch vụ hỗ trợ ra quyết định vận hành hồ chứa để bảo đảm vận hành hồ chứa linh hoạt, an toàn và tối ưu hóa lợi ích về kinh tế - xã hội, môi trường nhưng phải bảo đảm quy định tại Điều 70 của Luật Tài nguyên nước.
+6. Bộ Nông nghiệp và Môi trường chủ trì, phối hợp với Bộ Công Thương, Bộ Xây dựng, Ủy ban nhân dân cấp tỉnh, tổ chức quản lý, vận hành hồ chứa và các cơ quan, tổ chức có liên quan trên lưu vực sông hoàn thiện hạ tầng kỹ thuật phục vụ vận hành liên hồ chứa theo thời gian thực khi các hồ chứa trên lưu vực sông đã có hạ tầng kỹ thuật đảm bảo quy định tại khoản 1 Điều này và có đủ điều kiện nguồn lực để hoàn thiện hạ tầng kỹ thuật liên hồ chứa theo quy định tại khoản 2 Điều này.

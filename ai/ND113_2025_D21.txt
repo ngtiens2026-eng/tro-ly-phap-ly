@@ -1,0 +1,20 @@
+MÃ: ND113_2025/D21
+VĂN BẢN: Quy định chi tiết một số điều của Luật Lưu trữ — Nghị định 113/2025/NĐ-CP; ban hành 03/06/2025; hiệu lực từ 21/07/2025
+Điều 21. Chức năng quản trị cơ sở dữ liệu và sao lưu phục hồi dữ liệu
+1. Hệ thống quản lý tài liệu lưu trữ số phải có đầy đủ chức năng thực hiện nghiệp vụ quản trị cơ sở dữ liệu tài liệu lưu trữ sau đây:..a) Kết nối, liên thông với hệ thống thông tin khác để tích hợp, chia sẻ, đông bộ dữ liệu tài liệu lưu trữ theo quy định.
+   b) Kêt nôi liên tục giữa hô sơ, tài liệu và dữ liệu chủ của hô sơ, tài liệu.
+   c) Xác định hồ sơ gốc và các hồ sơ liên quan đối với trường hợp một tệp tin tài liệu là thành phân của nhiêu hô sơ.
+   d) Quản lý cơ sở dữ liệu tài liệu lưu trữ độc lập.
+   đ) Cập nhật cơ sở dữ liệu tài liệu lưu trữ của cơ quan, tổ chức, bộ, ngành, địa phương, quốc gia theo thâm quyên và trách nhiệm.
+   e) Kết nôi, chia sẻ cơ sở dữ liệu tài liệu lưu trữ với các hệ thông khác trong và ngoài Kho lưu trữ sô.
+   g) Xuất được các báo cáo thống kê định kỳ hoặc đột xuất theo yêu cầu của người dùng.
+   h) Lưu vết đầy đủ trong Hệ thống quản lý tài liệu lưu trữ số các thông tin vê lịch sử giao dịch, bảo quản, truy cập và sử dụng, bảo vệ, chuyên đôi, giao nhận, xác thực của hô sơ, tài liệu, dữ liệu sô. ï) Xuất ra dạng văn bản đối với các thông tin quy định tại điểm h khoản này.
+2. Hệ thống quản lý tài liệu lưu trữ số phải có đầy đủ chức năng sao lưu và phục hôi dữ liệu sau đây:
+   a) Thực hiện quy trình sao lưu và phục bồi dữ liệu.
+   b) Kiểm soát quyên của quản trị viên phụ trách việc sao lưu và phục hôi dữ liệu.
+   c) Bảo đảm tính nguyên vẹn của dữ liệu, tài liệu gộc và dữ liệu, tài liệu được sao lưu trong quá trình sao lưu.
+   d) Không cho phép vô hiệu hóa, sửa, xóa dữ liệu trong quá trình sao lưu.
+   đ) Hỗ trợ thực hiện lệnh vô hiệu hóa, sửa, xóa dữ liệu trong Hệ thống.
+   e) Báo cáo sao lưu được thực hiện tự động theo định kỳ.
+   g) Báo cáo kiểm tra tính toàn vẹn của tài liệu được tự động thực hiện theo định kỳ.
+   h) Lưu lịch sử sao lưu và phục hồi dữ liệu.

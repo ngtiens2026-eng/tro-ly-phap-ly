@@ -1,0 +1,6 @@
+MÃ: VBHN08_BNNMT/D82
+VĂN BẢN: Nghị định quy định chi tiết thi hành một số điều của Luật Tài nguyên nước (NĐ 53/2024 hợp nhất NĐ 23/2026) — Văn bản hợp nhất 08/VBHN-BNNMT; ban hành 02/02/2026; hiệu lực từ 01/07/2024
+Điều 82. Bảo đảm an toàn và chế độ bảo mật thông tin, dữ liệu tài nguyên nước
+1. Hệ thống thông tin, cơ sở dữ liệu tài nguyên nước quốc gia phải được bảo đảm an toàn theo quy định của pháp luật về an toàn thông tin mạng theo cấp độ và quy định khác của pháp luật có liên quan.
+2. Việc in, sao, vận chuyển, giao nhận, truyền dữ liệu, lưu giữ, bảo quản, cung cấp thông tin, dữ liệu và hoạt động khác có liên quan đến dữ liệu thuộc phạm vi bí mật nhà nước phải tuân theo quy định của pháp luật về bảo vệ bí mật nhà nước.
+3. Danh mục bí mật nhà nước về tài nguyên nước được thực hiện theo quy định của pháp luật về bảo vệ bí mật nhà nước.

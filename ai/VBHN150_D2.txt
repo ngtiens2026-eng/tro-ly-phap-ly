@@ -1,0 +1,33 @@
+MÃ: VBHN150/D2
+VĂN BẢN: Luật Tài nguyên nước (hợp nhất đến Luật 21/2026/QH16) — Văn bản hợp nhất 150/VBHN-VPQH; ban hành 30/09/2026; hiệu lực từ 01/07/2024
+Điều 2. Giải thích từ ngữ
+Trong Luật này, các từ ngữ dưới đây được hiểu như sau:
+1. Tài nguyên nước bao gồm nước mặt, nước dưới đất, nước mưa và nước biển.
+2. Nguồn nước là các dạng tích tụ nước tự nhiên và nhân tạo. Các dạng tích tụ nước tự nhiên bao gồm sông, suối, kênh, mương, rạch, hồ, ao, đầm, phá, các tầng chứa nước dưới đất và các dạng tích tụ nước khác được hình thành tự nhiên. Các dạng tích tụ nước nhân tạo bao gồm hồ chứa thủy điện, thủy lợi, sông, kênh, mương, rạch, hồ, ao, đầm và các dạng tích tụ nước khác do con người tạo ra.
+3. Nước mặt là nước tồn tại trên mặt đất liền, hải đảo.
+4. Nước dưới đất là nước tồn tại trong các tầng chứa nước dưới đất ở đất liền, hải đảo, dưới đáy biển.
+5. Nguồn nước mặt liên quốc gia là nguồn nước mặt phân bố trên lãnh thổ Việt Nam và lãnh thổ quốc gia khác.
+6. Nguồn nước mặt liên tỉnh là nguồn nước mặt phân bố trên địa bàn từ hai tỉnh, thành phố trực thuộc trung ương trở lên.
+7. Nguồn nước mặt nội tỉnh là nguồn nước mặt phân bố trên địa bàn một tỉnh, thành phố trực thuộc trung ương.
+8. Lưu vực sông là vùng đất mà trong phạm vi đó nước mặt, nước dưới đất chảy tự nhiên vào sông và thoát ra một cửa chung hoặc thoát ra biển.
+9. Lưu vực sông liên quốc gia là lưu vực sông nằm trên lãnh thổ Việt Nam và lãnh thổ quốc gia khác.
+10. Lưu vực sông liên tỉnh là lưu vực sông nằm trên địa bàn từ hai tỉnh, thành phố trực thuộc trung ương trở lên.
+11. Lưu vực sông nội tỉnh là lưu vực sông nằm trên địa bàn một tỉnh, thành phố trực thuộc trung ương.
+12. Nguồnnước sinh hoạtlà nguồn nướccó chức năng cấp nước cho sinh hoạt.
+13. Ô nhiễm nguồn nước là sự biến đổi tính chất vật lý, tính chất hóa học, thành phần sinh học của nước không phù hợp với tiêu chuẩn, quy chuẩn kỹ thuật môi trường, gây ảnh hưởng xấu đến con người, sinh vật và tự nhiên.
+14. Suy thoái nguồn nước là sự suy giảm về lượng nước, chất lượng nguồn nước, gây ảnh hưởng xấu đến hoạt động khai thác, sử dụng nước và hệ sinh thái thủy sinh.
+15. Cạn kiệt nguồn nước là sự suy giảm nghiêm trọng về số lượng nước, làm cho nguồn nước không còn khả năng khai thác, sử dụng.
+16. Chức năng nguồn nước là khả năng cung cấp giá trị, lợi ích của nguồn nước cho các mục đích sử dụng nước.
+17. Khả năng chịutải của nguồn nướcmặt là giới hạn có thểtiếp nhận thêm một lượng chất ô nhiễm mà vẫn bảo đảm chất lượng nguồn nước cho mục đích sử dụng theo tiêu chuẩn, quy chuẩn kỹ thuật.
+18. Dòng chảy tối thiểu là dòng chảy ở mức thấp nhất cần thiết để duy trì dòng sông, suối hoặc đoạn sông, suối nhằm bảo đảm sự phát triển bình thường của hệ sinh thái thủy sinh và bảo đảm mức tối thiểu cho hoạt động khai thác, sử dụng nước.
+19. Ngưỡng khai thác nước dưới đất là giới hạn cho phép khai thác nước dưới đất nhằm bảo đảm không gây xâm nhập mặn, suy thoái nguồn nước, cạn kiệt nguồn nước, sụt, lún đất, tác động xấu đến nguồn nước và môi trường.
+20. Vùng bảo hộ vệ sinh khu vực lấy nước sinh hoạt là vùng phụ cận vị trí lấy nước sinh hoạt được quy định phải bảo vệ để phòng, chống ô nhiễm nguồn nước sinh hoạt.
+21. Hành lang bảo vệ nguồn nước là phần đất giới hạn dọc theo nguồn nước mặt hoặc bao quanh nguồn nước mặt để bảo vệ nguồn nước, duy trì chức năng nguồn nước.
+22. Phục hồi nguồn nước là biện pháp cải thiện số lượng, chất lượng nước nhằm khôi phục dòng chảy, chức năng nguồn nước, nâng cao giá trị về kinh tế, sinh thái, văn hoá, lịch sử gắn liền với nguồn nước.
+23. An ninh nguồn nước là việc bảo đảm số lượng, chất lượng nước phục vụ dân sinh trong mọi tình huống, đáp ứng nhu cầu sử dụng nước cho các hoạt động phát triển kinh tế - xã hội, quốc phòng, an ninh, môi trường và giảm thiểu rủi ro, tác hại từ các thảm họa do con người và thiên nhiên gây ra liên quan đến nước.
+24. Khai thác, sử dụng tài nguyên nước là hoạt động khai thác, sử dụng tiềm năng, giá trị của tài nguyên nước để phục vụ dân sinh, phát triển kinh tế - xã hội, môi trường, bảo tồn hoạt động tôn giáo, tín ngưỡng, giá trị văn hoá, đa dạng sinh học.
+25. Vận hành hồ chứa theo thời gian thực là quá trình vận hành điều tiết hồ chứa liên tục, tức thời trên cơ sở tuân thủ quy trình vận hành hồ chứa, cập nhật thông tin, số liệu và dự báo khí tượng thủy văn theo thời gian thực.
+26. Nước thải là nước đã bị thay đổi đặc điểm, tính chất được thải ra từ hoạt động sản xuất, kinh doanh, dịch vụ, sinh hoạt hoặc hoạt động khác.
+27. Tái sử dụng nước là hoạt động sử dụng lại nước thải đạt quy chuẩn kỹ thuật quốc gia phù hợp với mục đích sử dụng nước.
+28. Sử dụng nước tuần hoàn là quá trình sử dụng lại nước trong một chu trình hoạt động sản xuất.
+29. Phát triển nguồn nước là biện pháp nâng cao khả năng giữ nước, tích trữ nước, dẫn nước, chuyển nước, khai thác, sử dụng bền vững và nâng cao giá trị của tài nguyên nước.

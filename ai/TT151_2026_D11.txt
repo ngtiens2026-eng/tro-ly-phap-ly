@@ -6,7 +6,7 @@ VĂN BẢN: Chế độ quản lý, tính hao mòn, khấu hao tài sản kết 
    b) Đồi với tài sản kết cấu hạ tầng chỉ thực hiện trích khẩu hao thì thời gian sử dụng, mức khấu hao và việc trích khấu hao được thực hiện theo quy định về trích khấu hao tài sản cố định áp dụng cho doanh nghiệp.
    c) Đối với tài sản kết cấu hạ tầng vừa thực hiện tính hao mòn, vừa thực hiện trích khấu hao thì mức hao mòn hằng năm, khấu hao hằng tháng của từng tải sản kết cấu hạ tầng được tính như sau:
    c1) Mức khấu hao hằng tháng bằng (=) chi phí khấu hao được tính (kết cấu) vào giá sản phẩm, địch vụ hạ tầng trong tháng của tài sản kết cấu hạ tầng.
-   c2) Mức hao mòn được tính theo công thức sau: Mứchaomòn _ Mức hao mòn hằng năm tính Tổng số khấu hao đã trích :: - . _ - các tháng trong năm quy định hằng năm theo điểm a khoản này HH _ĂÐếH: tại điểm c] khoản này 2
+   c2) Mức hao mòn được tính theo công thức sau: Mứchaomòn _ Mức hao mòn hằng năm tính Tổng số khấu hao đã trích :: - . _ - các tháng trong năm quy định hằng năm theo điểm a khoản này HH _ĂĐếH: tại điểm c] khoản này 2
 2. Số hao mòn lũy kế, số khấu hao đã trích:
    a) Đối với tài sản kết cấu hạ tầng chỉ thực hiện tính hao mòn thì số hao mòn tài sản lũy kế được tính theo công thức sau: Số hao mòn tài Số hao mòn tài sản Số hao mòn tài Số hao mòn tài sảnlũykêđên = lũy kế đến năm (n-1) + sảntăngtrong - sản giảm trong năm (n) ỹ năm (n) năm (n)
    b) Đối với tài sản kết cấu hạ tầng chỉ thực hiện trích khấu hao thì số khấu hao đã trích được thực hiện theo quy định về trích khấu hao tài sản cố định áp dụng cho doanh nghiệp.

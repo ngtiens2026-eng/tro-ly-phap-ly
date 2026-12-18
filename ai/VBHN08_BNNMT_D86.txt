@@ -1,0 +1,12 @@
+MÃ: VBHN08_BNNMT/D86
+VĂN BẢN: Nghị định quy định chi tiết thi hành một số điều của Luật Tài nguyên nước (NĐ 53/2024 hợp nhất NĐ 23/2026) — Văn bản hợp nhất 08/VBHN-BNNMT; ban hành 02/02/2026; hiệu lực từ 01/07/2024
+Điều 86. Đối tượng, hình thức giám sát khai thác tài nguyên nước
+1. Đối tượng giám sát khai thác tài nguyên nước là các công trình khai thác nước mặt, nước dưới đất, nước biển thuộc trường hợp phải đăng ký, phải có giấy phép khai thác tài nguyên nước.
+2. Việc quan trắc để giám sát khai thác tài nguyên nước được thực hiện như sau:
+   a) Đối với công trình thuộc trường hợp phải có giấy phép khai thác tài nguyên nước, thực hiện việc quan trắc để giám sát theo quy định tại các Điều 88, Điều 89, Điều 90, Điều 91, Điều 92 và Điều 93 của Nghị định này và được cập nhật, kết nối, truyền dữ liệu vào Hệ thống thông tin, cơ sở dữ liệu tài nguyên nước quốc gia để giám sát hoạt động khai thác tài nguyên nước; Khuyến khích các tổ chức, cá nhân không thuộc trường hợp phải quan trắc, giám sát chất lượng nước thực hiện việc quan trắc, cập nhật số liệu chất lượng nước khai thác vào Hệ thống thông tin, cơ sở dữ liệu tài nguyên nước quốc gia.
+   b) Đối với công trình thuộc trường hợp phải đăng ký, thực hiện việc quan trắc để giám sát theo quy định tại Điều 94 của Nghị định này.
+3. Các hình thức giám sát khai thác tài nguyên nước:
+   a) Giám sát trực tuyến: theo dõi số liệu đo đạc, quan trắc tự động, liên tục được kết nối và truyền trực tiếp vào Hệ thống thông tin, cơ sở dữ liệu tài nguyên nước quốc gia;
+   b) Giám sát định kỳ: theo dõi số liệu đo đạc, quan trắc được cập nhật định kỳ vào Hệ thống thông tin, cơ sở dữ liệu tài nguyên nước quốc gia;
+   c) Giám sát bằng camera: theo dõi hình ảnh bằng camera được kết nối và truyền trực tiếp, liên tục vào Hệ thống thông tin, cơ sở dữ liệu tài nguyên nước quốc gia.
+4. Thông tin số liệu quan trắc khai thác tài nguyên nước do các tổ chức, cá nhân khai thác tài nguyên nước cung cấp vào Hệ thống thông tin, cơ sở dữ liệu tài nguyên nước quốc gia là một trong những căn cứ để xác định dấu hiệu vi phạm hành chính, hình sự trong việc tuân thủ quy định của giấy phép khai thác, sử dụng tài nguyên nước và các quy định của pháp luật về tài nguyên nước khi thực hiện hoạt động thanh tra, kiểm tra của cơ quan nhà nước có thẩm quyền.

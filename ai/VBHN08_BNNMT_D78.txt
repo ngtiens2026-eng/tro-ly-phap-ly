@@ -1,0 +1,6 @@
+MÃ: VBHN08_BNNMT/D78
+VĂN BẢN: Nghị định quy định chi tiết thi hành một số điều của Luật Tài nguyên nước (NĐ 53/2024 hợp nhất NĐ 23/2026) — Văn bản hợp nhất 08/VBHN-BNNMT; ban hành 02/02/2026; hiệu lực từ 01/07/2024
+Điều 78. Hạ tầng công nghệ thông tin và phần mềm của Hệ thống thông tin, cơ sở dữ liệu tài nguyên nước quốc gia
+1. Hạ tầng kỹ thuật công nghệ thông tin bao gồm tập hợp thiết bị máy chủ, máy trạm, thiết bị kết nối mạng, hệ thống đường truyền, thiết bị bảo đảm an ninh, an toàn, thiết bị lưu trữ, thiết bị ngoại vi và thiết bị khác.
+2. Phần mềm của Hệ thống thông tin, cơ sở dữ liệu tài nguyên nước quốc gia bao gồm các phần mềm hệ thống, phần mềm tiện ích và phần mềm ứng dụng phục vụ quản lý, vận hành, cập nhật, khai thác cơ sở dữ liệu tài nguyên nước quốc gia và Cổng thông tin của Hệ thống thông tin, cơ sở dữ liệu tài nguyên nước quốc gia.
+3. Hạ tầng kỹ thuật công nghệ thông tin và phần mềm của Hệ thống thông tin, cơ sở dữ liệu tài nguyên nước quốc gia bảo đảm các yêu cầu theo quy định kỹ thuật của Bộ trưởng Bộ Nông nghiệp và Môi trường .

@@ -1,0 +1,16 @@
+MÃ: VBHN08_BNNMT/D89
+VĂN BẢN: Nghị định quy định chi tiết thi hành một số điều của Luật Tài nguyên nước (NĐ 53/2024 hợp nhất NĐ 23/2026) — Văn bản hợp nhất 08/VBHN-BNNMT; ban hành 02/02/2026; hiệu lực từ 01/07/2024
+Điều 89. Thông số, chỉ tiêu và chế độ quan trắc để giám sát hoạt động khai thác nước đối với công trình hồ chứa để phát điện
+Việc giám sát hoạt động khai thác nước mặt đối với công trình hồ chứa để phát điện được thực hiện như sau:
+1. Thông số, chỉ tiêu quan trắc để giám sát:
+   a) Mực nước hồ;
+   b) Lưu lượng xả duy trì dòng chảy tối thiểu (nếu có);
+   c) Lưu lượng xả qua nhà máy;
+   d) Lưu lượng xả qua tràn;
+   đ) Lưu lượng đến hồ.
+2. Hình thức giám sát: thực hiện quan trắc tự động để giám sát trực tuyến đối với các thông số quy định tại điểm a, điểm b và điểm c khoản 1 Điều này; thực hiện quan trắc hoặc tính toán để giám sát định kỳ đối với thông số quy định tại điểm d và điểm đ khoản 1 Điều này và lắp đặt camera để giám sát việc xả nước quy định tại điểm b và điểm d khoản 1 Điều này.
+3. Chế độ quan trắc để giám sát:
+   a) Đối với thông số quan trắc để giám sát trực tuyến, không quá 15 phút 01 lần;
+   b) Đối với thông số quan trắc để giám sát định kỳ: cập nhật số liệu về Hệ thống thông tin cơ sở, dữ liệu tài nguyên nước quốc gia được thực hiện theo chế độ quan trắc và cung cấp thông tin theo quy định của pháp luật về an toàn đập, hồ chứa; trường hợp hồ chứa thuộc phạm vi điều chỉnh của quy trình vận hành liên hồ chứa quan trắc theo quy định của quy trình vận hành liên hồ chứa. Khi có dự báo, cảnh báo bão khẩn cấp, áp thấp nhiệt đới gần bờ hoặc các hình thế thời tiết khác gây mưa lũ thực hiện cung cấp số liệu vận hành theo yêu cầu của cơ quan quản lý nhà nước về tài nguyên nước.
+LIÊN KẾT (đã ghi trong hệ thống):
+- Điều 89 Văn bản hợp nhất 08/VBHN-BNNMT được sửa đổi bởi khoản 37 Điều 1 Nghị định 23/2026/NĐ-CP (từ 17/01/2026) [Máy bắt]

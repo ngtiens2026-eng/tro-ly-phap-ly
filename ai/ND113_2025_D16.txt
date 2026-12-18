@@ -1,0 +1,11 @@
+MÃ: ND113_2025/D16
+VĂN BẢN: Quy định chi tiết một số điều của Luật Lưu trữ — Nghị định 113/2025/NĐ-CP; ban hành 03/06/2025; hiệu lực từ 21/07/2025
+Điều 16. Yêu cầu đối với Hệ thống quản lý tài liệu lưu trữ số
+Hệ thống quản lý tài liệu lưu trữ số phải đáp ứng đầy đủ các quy định tại Điều 13 và Điều 14 Nghị định này và các yêu cầu sau đây: 1, Bảo đảm thực hiện đy đủ các quy trình nghiệp vụ và kỹ thuật về quản lý hồ sơ, tài liệu lưu trữ số; dữ liệu chủ của hồ sơ, tài liệu lưu trữ sỐ và cơ sở dữ liệu tài liệu lưu trữ; phát huy giá trị tài liệu lưu trữ số.
+2. Bảo đảm an ninh, an toàn thông tin mạng phù hợp với quy mô của Kho lưu trữ sô và tuân thủ quy định pháp luật liên quan khác.
+3. Hệ thống hóa tài liệu, hồ sơ; thống kê số lượt truy cập văn bản, hồ sơ, hệ thống.
+4. Cho phép tiếp cận, sử dụng và cấp quyền sử dụng hồ sơ, tài liệu, dữ liệu mọi lúc, mọi nơi thông qua nhiêu nên tảng khác nhau.
+5. Bảo đảm tính xác thực, tin cậy, toàn vẹn và khả năng sử dụng hồ sơ, tài liệu lưu trữ sô; dữ liệu chủ của hô sơ, tài liệu lưu trữ sô và cơ sở dữ liệu tài liệu lưu trữ.
+6. Cho phép ký số, kiểm tra chữ ký số, kiểm tra xác thực chữ ký ‹ số theo quy định.
+7. Có giải pháp hoặc tích hợp với giải pháp xác thực, bảo quản lâu dài tài liệu lưu trữ sô.
+8. Có đầy đủ chức năng hỗ trợ thực hiện nghiệp vụ lưu trữ tài liệu lưu trữ.số và quản lý cơ sở dữ liệu tài liệu lưu trữ tại Nghị định này và đáp ứng thực tiễn hoạt động nghiệp vụ của từng cơ quan, tổ chức.

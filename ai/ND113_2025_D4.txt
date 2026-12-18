@@ -1,0 +1,11 @@
+MÃ: ND113_2025/D4
+VĂN BẢN: Quy định chi tiết một số điều của Luật Lưu trữ — Nghị định 113/2025/NĐ-CP; ban hành 03/06/2025; hiệu lực từ 21/07/2025
+Điều 4. Xây dựng và cập nhật Cơ sở dữ liệu tài liệu lưu trữ Phông lưu trữ Nhà nước Việt Nam 1, Cơ sở dữ liệu tài liệu lưu trữ Phông lưu trữ Nhà nước Việt Nam được thiết kế kiến trúc dữ liệu bảo đảm tuân thủ Khung kiến trúc tổng thể quốc gia số.
+2. Nguồn dữ liệu để xây dựng và cập nhật vào Cơ sở dữ liệu tài liệu lưu trữ Phông lưu trữ Nhà nước Việt Nam
+   a) Dữ liệu chủ của tài liệu lưu trữ từ Hệ thông quản lý tài liệu lưu trữ sô của các cơ quan, tô chức thuộc trường hợp nộp tài liệu vào lưu trữ lịch sử của Nhà nước ở trung ương.
+   b) Dữ liệu chủ của tài liệu lưu trữ trong Hệ thống quản lý tài liệu lưu trữ số, dữ liệu được tạo lập từ tài liệu lưu trữ giây và tài liệu lưu trữ trên vật mang tin khác tại lưu trữ lịch sử của Nhà nước ở trung ương.
+   c) Dữ liệu của tài liệu lưu trữ từ cơ sở dữ liệu tài liệu lưu trữ của bộ, ngành, địa phương quy định tại khoản 2 Điều 11 Luật Lưu trữ.
+3. Cập nhật dữ liệu tài liệu lưu trữ vào Cơ sở dữ liệu tài liệu lưu trữ Phông lưu trữ Nhà nước Việt Nam
+   a) Dữ liệu chủ của tài liệu lưu trữ thuộc cơ sở dữ liệu tài liệu lưu trữ của bộ, ngành, địa phương được cập nhật vào Cơ sở dữ liệu tài liệu lưu trữ Phông lưu trữ Nhà nước Việt Nam thông qua Nền tảng Lưu trữ số quốc gia.
+   b) Định kỳ 12 tháng các bộ, ngành, địa phương phải thực hiện việc cập nhập Cơ sở dữ liệu tài liệu lưu trữ Phông lưu trữ Nhà nước Việt Nam.
+   c) Chủ quần cơ sở dữ liệu thiết lập công cụ, biện pháp để cập nhật, đồng bộ dữ liệu với Cơ sở dữ liệu tài liệu lưu trữ Phông lưu trữ Nhà nước Việt Nam bảo đảm an toàn, bảo mật.

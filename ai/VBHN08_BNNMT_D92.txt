@@ -1,0 +1,18 @@
+MÃ: VBHN08_BNNMT/D92
+VĂN BẢN: Nghị định quy định chi tiết thi hành một số điều của Luật Tài nguyên nước (NĐ 53/2024 hợp nhất NĐ 23/2026) — Văn bản hợp nhất 08/VBHN-BNNMT; ban hành 02/02/2026; hiệu lực từ 01/07/2024
+Điều 92. Thông số, chế độ và chỉ tiêu quan trắc để giám sát hoạt động khai thác nước dưới đất
+Việc giám sát hoạt động khai thác nước dưới đất được thực hiện như sau:
+1. Thông số, chỉ tiêu quan trắc để giám sát:
+   a) Lưu lượng khai thác của công trình (là tổng lưu lượng của từng giếng khoan, giếng đào, hố đào, hành lang, mạch lộ, hang động khai thác thuộc công trình khai thác nước dưới đất). Khuyến khích tổ chức, cá nhân lắp đặt thiết bị quan trắc lưu lượng cho từng giếng khoan, giếng đào, hố đào, hành lang, mạch lộ, hang động khai thác thuộc công trình khai thác nước dưới đất để điều chỉnh tối ưu việc khai thác nước dưới đất;
+   b) Mực nước trong từng giếng khai thác đối với giếng khoan, giếng đào;
+   c) Chất lượng nước trong quá trình khai thác (nếu có);
+   d) Đối với công trình có quy mô từ 3.000 m /ngày đêm trở lên phải có tối thiểu 01 giếng quan trắc. Ngoài việc thực hiện quan trắc để giám sát các thông số quy định tại điểm a, điểm b và điểm c khoản này còn phải quan trắc thông số mực nước trong các giếng quan trắc. Trường hợp công trình khai thác trong nhiều tầng chứa nước thì mỗi tầng chứa nước khai thác phải có tối thiểu 01 giếng quan trắc. Trường hợp công trình đã được cấp phép có nhiều hơn 01 giếng quan trắc đối với mỗi tầng chứa nước thì khuyến khích tổ chức, cá nhân thực hiện việc quan trắc mực nước tại các giếng quan trắc hoặc thực hiện quan trắc theo quy định của Nghị định này. Trường hợp cách vị trí giếng quan trắc không lớn hơn 1.000 m có công trình quan trắc trong cùng tầng chứa nước khai thác và có chế độ quan trắc phù hợp với quy định tại khoản 3 Điều này thì chủ giấy phép được phép thỏa thuận với đơn vị quản lý, vận hành công trình quan trắc đó để sử dụng số liệu quan trắc và truyền về hệ thống theo quy định.
+2. Hình thức giám sát:
+   a) Đối với công trình có quy mô từ 3.000 m /ngày đêm trở lên: thực hiện quan trắc để giám sát trực tuyến đối với các thông số quy định tại điểm a, điểm b và điểm d khoản 1 Điều này, quan trắc để giám sát định kỳ đối với thông số quy định tại điểm c khoản 1 Điều này;
+   b) Đối với công trình có quy mô từ 1.000 m /ngày đêm đến dưới 3.000 m /ngày đêm: thực hiện quan trắc để giám sát trực tuyến đối với các thông số quy định tại điểm a, điểm b khoản 1 Điều này, quan trắc để giám sát định kỳ đối với thông số quy định tại điểm c khoản 1 Điều này;
+   c) Đối với công trình có quy mô từ 10 m /ngày đêm đến dưới 1.000 m /ngày đêm: thực hiện quan trắc để giám sát định kỳ đối với thông số quy định tại điểm a, điểm b, điểm c khoản 1 Điều này.
+3. Chế độ quan trắc để giám sát:
+   a) Đối với thông số quan trắc để giám sát trực tuyến, không quá 01 giờ 01 lần;
+   b) Đối với các thông số quan trắc để giám sát định kỳ, không quá 24 giờ 01 lần và phải cập nhật số liệu vào Hệ thống thông tin, cơ sở dữ liệu tài nguyên nước quốc gia trước 10 giờ sáng ngày hôm sau đối với thông số lưu lượng, mực nước; đối với thông số chất lượng nước trong quá trình khai thác, thực hiện cập nhật số liệu vào Hệ thống thông tin, cơ sở dữ liệu tài nguyên nước quốc gia không quá 05 ngày làm việc kể từ ngày có kết quả phân tích. Vị trí, thông số, tần suất quan trắc chất lượng nước phục vụ giám sát thực hiện theo quy định của giấy phép khai thác, sử dụng nước dưới đất (nếu có).
+LIÊN KẾT (đã ghi trong hệ thống):
+- điểm d khoản 1 Điều 92 Văn bản hợp nhất 08/VBHN-BNNMT được sửa đổi bởi khoản 40 Điều 1 Nghị định 23/2026/NĐ-CP (từ 17/01/2026) [Máy bắt]
