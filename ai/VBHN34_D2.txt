@@ -4,7 +4,7 @@ VĂN BẢN: Luật Lưu trữ (hợp nhất đến Luật 116/2025/QH15) — Vă
 Trong Luật này, các từ ngữ dưới đây được hiểu như sau:
 1. Lưu trữ là hoạt động lưu giữ tài liệu nhằm gìn giữ và phát huy các giá trị của tài liệu lưu trữ, phục vụ sự nghiệp xây dựng và bảo vệ Tổ quốc, bảo đảm quyền tiếp cận thông tin của công dân.
 2. Tài liệu là thông tin gắn liền với vật mang tin có nội dung và hình thức thể hiện không thay đổi khi chuyển đổi vật mang tin. Tài liệu bao gồm tài liệu giấy, tài liệu trên vật mang tin khác và tài liệu điện tử.
-3. Tài liệu giấy,tài liệu trên vật mang tin khác là tài liệu tạo lập trên giấy, trên vật mang tin khác.
+3. Tài liệu giấy, tài liệu trên vật mang tin khác là tài liệu tạo lập trên giấy, trên vật mang tin khác.
 4. Tài liệu điện tử là tài liệu tạo lập ở dạng thông điệp dữ liệu.
 5. Tài liệu lưu trữ là tài liệu hình thành trong hoạt động của cơ quan, tổ chức, cá nhân, gia đình, dòng họ, cộng đồng thuộc các chế độ chính trị - xã hội được lưu trữ theo quy định của Luật này và pháp luật khác có liên quan.
 6. Bản sao tài liệu lưu trữ là bản chụp, in, số hóa, trích xuất nguyên văn toàn bộ hoặc một phần nội dung thông tin từ tài liệu lưu trữ.
@@ -12,7 +12,7 @@ Trong Luật này, các từ ngữ dưới đây được hiểu như sau:
 8. Lưu trữ hiện hành là đơn vị, bộ phận thực hiện lưu trữ đối với tài liệu lưu trữ của cơ quan, tổ chức.
 9. Lưu trữ lịch sử là cơ quan thực hiện lưu trữ đối với tài liệu lưu trữ vĩnh viễn được tiếp nhận từ cơ quan, tổ chức và tài liệu lưu trữ khác theo quy định của pháp luật.
 10. Nghiệp vụ lưu trữ là việc xác định giá trị, thu nộp, bảo quản, thống kê, số hóa, tạo lập cơ sở dữ liệu và tổ chức sử dụng tài liệu lưu trữ.
-11. Dữliệu chủcủa tài liệu lưu trữ là dữ liệu chứa thông tin cơ bản để mô tả về tài liệu lưu trữ và đặc tính của tài liệu lưu trữ, làm cơ sở để tham chiếu, đồng bộ giữa các cơ sở dữ liệu tài liệu lưu trữ hoặc các tập dữ liệu tài liệu lưu trữ khác nhau.
+11. Dữ liệu chủ của tài liệu lưu trữ là dữ liệu chứa thông tin cơ bản để mô tả về tài liệu lưu trữ và đặc tính của tài liệu lưu trữ, làm cơ sở để tham chiếu, đồng bộ giữa các cơ sở dữ liệu tài liệu lưu trữ hoặc các tập dữ liệu tài liệu lưu trữ khác nhau.
 12. Cơ sở dữ liệu tài liệu lưu trữ là tập hợp các dữ liệu chủ của tài liệu lưu trữ được sắp xếp, tổ chức để truy cập, khai thác, chia sẻ, quản lý và cập nhật thông qua phương tiện điện tử.
 13. Kho lưu trữ chuyên dụng là cơ sở vật chất, hạ tầng công nghệ, kỹ thuật để bảo quản, thực hiện nghiệp vụ lưu trữ khác và phát huy giá trị tài liệu lưu trữ.
 14. Lưu trữ tư là lưu trữ của cá nhân, gia đình, dòng họ, cộng đồng, tổ chức không phải là hội quần chúng do Đảng, Nhà nước giao nhiệm vụ.

@@ -14,5 +14,5 @@ VĂN BẢN: Luật Lưu trữ (hợp nhất đến Luật 116/2025/QH15) — Vă
    a) Tài liệu lưu trữ số hết giá trị khi tài liệu đó không có mối liên kết với tài liệu lưu trữ số khác có thời hạn lưu trữ dài hơn trong cùng hệ thống;
    b) Khi hủy tài liệu lưu trữ số hết giá trị phải đồng thời hủy toàn bộ dữ liệu chủ của tài liệu đó và tài liệu giấy đã được số hóa (nếu có).
 5. Căn cứ quy định của Luật này, Bộ trưởng Bộ Quốc phòng, Bộ trưởng Bộ Công an, Bộ trưởng Bộ Ngoại giao quy định nguyên tắc thu nộp, bảo quản, sử dụng, hủy tài liệu lưu trữ số của ngành quốc phòng, công an, Bộ Ngoại giao.
-6. Bộ trưởng Bộ Quốc phòng chủ trì, phối hợp với các Bộ có liên quan xây dựng, ban hành tiêu chuẩn, quy chuẩn và triển khai giải pháp về bảo mật, xác thực trong hoạt động nghiệp vụ lưu trữ của các cơ quan Đảng, Nhà nướcthuộc lĩnh vực quản lý nhà nước về cơ yếu, chữ ký số chuyên dùng công vụ.
+6. Bộ trưởng Bộ Quốc phòng chủ trì, phối hợp với các Bộ có liên quan xây dựng, ban hành tiêu chuẩn, quy chuẩn và triển khai giải pháp về bảo mật, xác thực trong hoạt động nghiệp vụ lưu trữ của các cơ quan Đảng, Nhà nước thuộc lĩnh vực quản lý nhà nước về cơ yếu, chữ ký số chuyên dùng công vụ.
 7. Bộ trưởng Bộ Nội vụ quy định chi tiết các khoản 1, 2, 3 và 4 Điều này.

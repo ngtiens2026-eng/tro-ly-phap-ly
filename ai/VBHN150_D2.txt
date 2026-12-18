@@ -13,12 +13,12 @@ Trong Luật này, các từ ngữ dưới đây được hiểu như sau:
 9. Lưu vực sông liên quốc gia là lưu vực sông nằm trên lãnh thổ Việt Nam và lãnh thổ quốc gia khác.
 10. Lưu vực sông liên tỉnh là lưu vực sông nằm trên địa bàn từ hai tỉnh, thành phố trực thuộc trung ương trở lên.
 11. Lưu vực sông nội tỉnh là lưu vực sông nằm trên địa bàn một tỉnh, thành phố trực thuộc trung ương.
-12. Nguồnnước sinh hoạtlà nguồn nướccó chức năng cấp nước cho sinh hoạt.
+12. Nguồn nước sinh hoạt là nguồn nước có chức năng cấp nước cho sinh hoạt.
 13. Ô nhiễm nguồn nước là sự biến đổi tính chất vật lý, tính chất hóa học, thành phần sinh học của nước không phù hợp với tiêu chuẩn, quy chuẩn kỹ thuật môi trường, gây ảnh hưởng xấu đến con người, sinh vật và tự nhiên.
 14. Suy thoái nguồn nước là sự suy giảm về lượng nước, chất lượng nguồn nước, gây ảnh hưởng xấu đến hoạt động khai thác, sử dụng nước và hệ sinh thái thủy sinh.
 15. Cạn kiệt nguồn nước là sự suy giảm nghiêm trọng về số lượng nước, làm cho nguồn nước không còn khả năng khai thác, sử dụng.
 16. Chức năng nguồn nước là khả năng cung cấp giá trị, lợi ích của nguồn nước cho các mục đích sử dụng nước.
-17. Khả năng chịutải của nguồn nướcmặt là giới hạn có thểtiếp nhận thêm một lượng chất ô nhiễm mà vẫn bảo đảm chất lượng nguồn nước cho mục đích sử dụng theo tiêu chuẩn, quy chuẩn kỹ thuật.
+17. Khả năng chịu tải của nguồn nước mặt là giới hạn có thể tiếp nhận thêm một lượng chất ô nhiễm mà vẫn bảo đảm chất lượng nguồn nước cho mục đích sử dụng theo tiêu chuẩn, quy chuẩn kỹ thuật.
 18. Dòng chảy tối thiểu là dòng chảy ở mức thấp nhất cần thiết để duy trì dòng sông, suối hoặc đoạn sông, suối nhằm bảo đảm sự phát triển bình thường của hệ sinh thái thủy sinh và bảo đảm mức tối thiểu cho hoạt động khai thác, sử dụng nước.
 19. Ngưỡng khai thác nước dưới đất là giới hạn cho phép khai thác nước dưới đất nhằm bảo đảm không gây xâm nhập mặn, suy thoái nguồn nước, cạn kiệt nguồn nước, sụt, lún đất, tác động xấu đến nguồn nước và môi trường.
 20. Vùng bảo hộ vệ sinh khu vực lấy nước sinh hoạt là vùng phụ cận vị trí lấy nước sinh hoạt được quy định phải bảo vệ để phòng, chống ô nhiễm nguồn nước sinh hoạt.

@@ -1,35 +1,35 @@
 MÃ: TT33/D8
 VĂN BẢN: Đánh giá an toàn công trình trong quá trình khai thác, sử dụng — Thông tư 33/2026/TT-BXD; ban hành 25/06/2026; hiệu lực từ 01/07/2026
 Điều 8. Đánh giá cấp độ 2 - giai đoạn đánh giá chi tiết
-1. Đánh giá chi tiết bao gồm: rà soát chi tiết hồ sơ, tài liệu phục vụđánh giá; khảo sát chi tiết đối với kết cấu; xác định đặc trưng vật liệu kết cấu; khảo sát địa chất công trình; xác định tải trọng và tác động; phân tích kết cấu; kiểm tra kết cấu; báo cáo kết quảđánh giá an toàn công trình; xác nhận báo cáo kết quảđánh giá an toàn công trình.
-2. Rà soát chi tiết hồ sơ, tài liệu: hồ sơ, tài liệu phục vụđánh giá trong giai đoạn này phải được nghiên cứu, xem xét kỹ lưỡng; trong đó phải chú ý đến sự khác biệt trong các phương pháp kiểm tra kết cấu, yêu cầu cấu tạo của kết cấu theo quy định của tiêu chuẩn thiết kếđã áp dụng khi thiết kế và tiêu chuẩn thiết kế áp dụng trong đánh giá.
+1. Đánh giá chi tiết bao gồm: rà soát chi tiết hồ sơ, tài liệu phục vụ đánh giá; khảo sát chi tiết đối với kết cấu; xác định đặc trưng vật liệu kết cấu; khảo sát địa chất công trình; xác định tải trọng và tác động; phân tích kết cấu; kiểm tra kết cấu; báo cáo kết quả đánh giá an toàn công trình; xác nhận báo cáo kết quả đánh giá an toàn công trình.
+2. Rà soát chi tiết hồ sơ, tài liệu: hồ sơ, tài liệu phục vụ đánh giá trong giai đoạn này phải được nghiên cứu, xem xét kỹ lưỡng; trong đó phải chú ý đến sự khác biệt trong các phương pháp kiểm tra kết cấu, yêu cầu cấu tạo của kết cấu theo quy định của tiêu chuẩn thiết kế đã áp dụng khi thiết kế và tiêu chuẩn thiết kế áp dụng trong đánh giá.
 3. Khảo sát chi tiết đối với kết cấu
    a) Kích thước và chi tiết cấu tạo của kết cấu được xác định từ hồ sơ thiết kế xây dựng, bản vẽ hoàn công công trình; trường hợp không xác định được từ hồ sơ, bản vẽ này thì xác định bằng cách khảo sát và đo đạc hiện trạng công trình;
    b) Các khiếm khuyết hình học của kết cấu (ví dụ: độ cong, độ nghiêng, độ lệch tâm ngẫu nhiên) phải được xác định trong quá trình khảo sát và đo đạc hiện trạng công trình. Trường hợp các giá trị khảo sát và đo đạc được nhỏ hơn sai số cho phép theo quy định của tiêu chuẩn áp dụng trong đánh giá thì các giá trị này được xác định theo quy định của tiêu chuẩn đó.
 4. Xác định đặc trưng vật liệu kết cấu
    a) Các đặc trưng vật liệu kết cấu được xác định từ hồ sơ thiết kế xây dựng, bản vẽ hoàn công công trình; trường hợp không xác định được từ hồ sơ, bản vẽ này thì phải được xác định bằng thí nghiệm phá hủy hoặc không phá hủy;
-   b) Khi xác định đặc trưng vật liệu kết cấu bằng thí nghiệm, ảnh hưởng của hình dạng và kích thước mẫu thí nghiệm, ảnh hưởng của nhiệt độ, độẩm, các hiệu ứng do thời gian chịu tải và ảnh hưởng của môi trường đến kết cấu phải được xét đến;
+   b) Khi xác định đặc trưng vật liệu kết cấu bằng thí nghiệm, ảnh hưởng của hình dạng và kích thước mẫu thí nghiệm, ảnh hưởng của nhiệt độ, độ ẩm, các hiệu ứng do thời gian chịu tải và ảnh hưởng của môi trường đến kết cấu phải được xét đến;
    c) Các phương pháp lấy mẫu và thí nghiệm để xác định đặc trưng vật liệu kết cấu phải phù hợp với quy định của các tiêu chuẩn áp dụng trong đánh giá có liên quan;
    d) Kết quả thí nghiệm phải được phân tích và xử lý thống kê.
 5. Khảo sát địa chất công trình: số liệu khảo sát địa chất công trình phục vụ cho việc đánh giá được xác định từ báo cáo kết quả khảo sát xây dựng công trình; trường hợp không xác định được thì tổ chức đánh giá phải khảo sát hiện trạng địa chất công trình.
 6. Xác định tải trọng và tác động
    a) Tải trọng và tác động phải được xác định phù hợp với quy định của quy chuẩn kỹ thuật, tiêu chuẩn áp dụng trong đánh giá. Việc thay đổi công năng sử dụng hoặc cải tạo, sửa chữa công trình ảnh hưởng đến kết cấu công trình phải được xét đến;
-   b) Các hệ sốđộ tin cậy về tải trọng đối với tải trọng thường xuyên và tải trọng tạm thời sử dụng trong phân tích kết cấu khi đánh giá phải được xác định phù hợp với quy định của tiêu chuẩn áp dụng trong đánh giá.
+   b) Các hệ số độ tin cậy về tải trọng đối với tải trọng thường xuyên và tải trọng tạm thời sử dụng trong phân tích kết cấu khi đánh giá phải được xác định phù hợp với quy định của tiêu chuẩn áp dụng trong đánh giá.
 7. Phân tích kết cấu
    a) Phương pháp phân tích kết cấu được lựa chọn phải căn cứ vào loại kết cấu và vật liệu kết cấu;
-   b) Mô hình tính toán kết cấu áp dụng trong phân tích kết cấu phải phản ánh sát nhất ứng xử của kết cấu và có thểđược áp dụng cho cả hệ kết cấu hoặc kết cấu riêng biệt;
+   b) Mô hình tính toán kết cấu áp dụng trong phân tích kết cấu phải phản ánh sát nhất ứng xử của kết cấu và có thể được áp dụng cho cả hệ kết cấu hoặc kết cấu riêng biệt;
    c) Ảnh hưởng của khuyết tật, hư hỏng, biến dạng của kết cấu, suy thoái của vật liệu kết cấu phải được xét đến trong mô hình tính toán kết cấu.
 8. Kiểm tra kết cấu
    a) Kiểm tra kết cấu bao gồm: kiểm tra khả năng chịu lực và kiểm tra điều kiện sử dụng bình thường của kết cấu;
-   b) Các hệ sốđộ tin cậy về vật liệu sử dụng trong kiểm tra kết cấu phải được xác định theo quy định của tiêu chuẩn áp dụng trong đánh giá;
+   b) Các hệ số độ tin cậy về vật liệu sử dụng trong kiểm tra kết cấu phải được xác định theo quy định của tiêu chuẩn áp dụng trong đánh giá;
    c) Kiểm tra khả năng chịu lực của kết cấu bao gồm: kiểm tra khả năng chịu lực của cấu kiện và liên kết trong kết cấu theo quy định của các tiêu chuẩn thiết kế kết cấu áp dụng trong đánh giá;
    d) Kiểm tra điều kiện sử dụng bình thường của kết cấu (ví dụ: biến dạng, chuyển vị, nứt) theo quy định của các tiêu chuẩn thiết kế kết cấu áp dụng trong đánh giá.
-9. Báo cáo kết quảđánh giá an toàn công trình bao gồm các nội dung chính như sau:
+9. Báo cáo kết quả đánh giá an toàn công trình bao gồm các nội dung chính như sau:
    a) Thông tin chung về công trình;
    b) Thông tin về tổ chức đánh giá;
    c) Đối tượng đánh giá, thời điểm đánh giá;
-   d) Danh mục các hồ sơ, tài liệu phục vụđánh giá;
+   d) Danh mục các hồ sơ, tài liệu phục vụ đánh giá;
    đ) Kết quả khảo sát, kiểm tra, đánh giá đã thực hiện;
    e) Kết quả phân tích, kiểm tra kết cấu (nếu có);
-   g) Kết luậnvàkiến nghị (nếu có).
-10. Chủ sở hữu hoặc chủ quản lý, sử dụng công trình có trách nhiệm xác nhận báo cáo kết quảđánh giá an toàn công trình theo quy định tại điểm đ khoản 1 Điều 41 Nghịđịnh số 207/2026/NĐ-CP.
+   g) Kết luận và kiến nghị (nếu có).
+10. Chủ sở hữu hoặc chủ quản lý, sử dụng công trình có trách nhiệm xác nhận báo cáo kết quả đánh giá an toàn công trình theo quy định tại điểm đ khoản 1 Điều 41 Nghị định số 207/2026/NĐ-CP.

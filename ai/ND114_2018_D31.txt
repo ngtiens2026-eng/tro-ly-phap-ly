@@ -23,9 +23,11 @@ VĂN BẢN: Quản lý an toàn đập, hồ chứa nước — Nghị định 1
 4. Bộ Tài chính chủ trì, phối hợp Bộ Nông nghiệp và Phát triển nông thôn cân đối, bố trí kinh phí sự nghiệp hàng năm thực hiện quản lý an toàn đập, hồ chứa nước thuộc nhiệm vụ chi của trung ương; kinh phí cứu hộ và xử lý khắc phục sự cố đập, hồ chứa thủy lợi; kinh phí thực hiện các quy định khác của pháp luật về quản lý an toàn đập, hồ chứa thủy lợi theo quy định tại Luật ngân sách nhà nước và pháp luật có liên quan.
 5. Bộ, cơ quan ngang bộ trong phạm vi nhiệm vụ, quyền hạn của mình có trách nhiệm phối hợp với Bộ Nông nghiệp và Phát triển nông thôn, Bộ Công Thương thực hiện quản lý nhà nước về an toàn đập, hồ chứa nước.
 LIÊN KẾT (đã ghi trong hệ thống):
+- khoản 1 Điều 31 Nghị định 114/2018/NĐ-CP bị thay / bỏ cụm từ bởi điểm a khoản 2 Điều 16 Nghị định 402/2026/NĐ-CP (từ 20/12/2026) [Đã xác minh]
 - điểm c khoản 1 Điều 31 Nghị định 114/2018/NĐ-CP được bổ sung bởi khoản 1 Điều 15 Nghị định 402/2026/NĐ-CP (từ 20/12/2026) [Đã xác minh]
 - điểm d khoản 1 Điều 31 Nghị định 114/2018/NĐ-CP bị thay / bỏ cụm từ bởi điểm e khoản 2 Điều 16 Nghị định 402/2026/NĐ-CP (từ 20/12/2026) [Đã xác minh]
 - điểm d khoản 1 Điều 31 Nghị định 114/2018/NĐ-CP bị thay / bỏ cụm từ bởi điểm k khoản 1 Điều 16 Nghị định 402/2026/NĐ-CP (từ 20/12/2026) [Đã xác minh]
+- điểm d khoản 1 Điều 31 Nghị định 114/2018/NĐ-CP bị thay / bỏ cụm từ bởi điểm đ khoản 2 Điều 16 Nghị định 402/2026/NĐ-CP (từ 20/12/2026) [Đã xác minh]
 - điểm h khoản 1 Điều 31 Nghị định 114/2018/NĐ-CP bị thay / bỏ cụm từ bởi điểm d khoản 1 Điều 16 Nghị định 402/2026/NĐ-CP (từ 20/12/2026) [Đã xác minh]
 - điểm i khoản 1 Điều 31 Nghị định 114/2018/NĐ-CP bị thay / bỏ cụm từ bởi điểm g khoản 2 Điều 16 Nghị định 402/2026/NĐ-CP (từ 20/12/2026) [Đã xác minh]
 - điểm k khoản 1 Điều 31 Nghị định 114/2018/NĐ-CP bị thay / bỏ cụm từ bởi điểm g khoản 2 Điều 16 Nghị định 402/2026/NĐ-CP (từ 20/12/2026) [Đã xác minh]
@@ -34,3 +36,4 @@ LIÊN KẾT (đã ghi trong hệ thống):
 - điểm d khoản 2 Điều 31 Nghị định 114/2018/NĐ-CP bị thay / bỏ cụm từ bởi điểm d khoản 1 Điều 16 Nghị định 402/2026/NĐ-CP (từ 20/12/2026) [Đã xác minh]
 - khoản 3 Điều 31 Nghị định 114/2018/NĐ-CP được sửa đổi bởi khoản 2 Điều 15 văn bản số 402/2026/NĐ (chưa có trong kho) (từ 20/12/2026) [Đã xác minh]
 - khoản 4 Điều 31 Nghị định 114/2018/NĐ-CP bị bãi bỏ bởi điểm a khoản 1 Điều 16 Nghị định 402/2026/NĐ-CP (từ 20/12/2026) [Đã xác minh]
+- khoản 5 Điều 31 Nghị định 114/2018/NĐ-CP bị thay / bỏ cụm từ bởi điểm a khoản 2 Điều 16 Nghị định 402/2026/NĐ-CP (từ 20/12/2026) [Đã xác minh]

@@ -13,4 +13,4 @@ Trong Nghị định này, các từ ngữ dưới đây được hiểu như sa
 9. Vùng hạ du đập là vùng bị ngập lụt khi hồ xả nước theo quy trình; xả lũ trong tình huống khẩn cấp hoặc vỡ đập.
 10. Tình huống khẩn cấp là trường hợp mưa, lũ vượt tần suất thiết kế; động đất vượt tiêu chuẩn thiết kế trên lưu vực hồ chứa nước hoặc tác động khác gây mất an toàn cho đập.
 11. Kiểm định an toàn đập là hoạt động kiểm tra, đánh giá chất lượng hoặc nguyên nhân hư hỏng, đánh giá an toàn của đập, hồ chứa thủy lợi và các công trình có liên quan đến hồ chứa thủy lợi thông qua đo đạc, quan trắc, thí nghiệm kết hợp với việc tính toán, phân tích.
-12. Hệ thống giám sát vận hành là hệ thống bao gồm thiết bị để kết nối số liệu quan trắc khí tượng thủy văn chuyên dùng, tình hình ngập lụt hạ du đập; camera giám sát vận hành công trìnhvà phần mềm hỗ trợ điều hành đập, hồ chứa thủy lợi theo diễn biến thực tế.
+12. Hệ thống giám sát vận hành là hệ thống bao gồm thiết bị để kết nối số liệu quan trắc khí tượng thủy văn chuyên dùng, tình hình ngập lụt hạ du đập; camera giám sát vận hành công trình và phần mềm hỗ trợ điều hành đập, hồ chứa thủy lợi theo diễn biến thực tế.

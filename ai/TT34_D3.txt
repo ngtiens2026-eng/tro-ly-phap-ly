@@ -14,7 +14,7 @@ VĂN BẢN: Phân cấp công trình xây dựng — Thông tư 34/2026/TT-BXD; 
    k) Xác định công trình xây dựng mới yêu cầu áp dụng mô hình thông tin công trình (BIM) trong hoạt động xây dựng và các giải pháp công nghệ số;
    l) Quản lý chi phí đầu tư xây dựng;
    m) Xác định thời hạn và mức tiền bảo hành công trình;
-   n) Xác định công trình có yêu cầu bắt buộc lập quy trình bảo trìriêng;
+   n) Xác định công trình có yêu cầu bắt buộc lập quy trình bảo trì riêng;
    o) Phục vụ việc xử lý đối với công trình hết thời hạn sử dụng theo thiết kế;
    p) Các hoạt động xây dựng khác theo quy định của pháp luật về xây dựng.
 2. Áp dụng cấp công trình để quản lý các hoạt động xây dựng được quy định tại điểm a và điểm b khoản 1 Điều này như sau:
@@ -22,7 +22,7 @@ VĂN BẢN: Phân cấp công trình xây dựng — Thông tư 34/2026/TT-BXD; 
    b) Trường hợp dự án đầu tư xây dựng gồm nhiều công trình chính độc lập hoặc được xây dựng theo tuyến (gồm nhiều công trình bố trí liên tiếp nhau thành tuyến): Áp dụng cấp của công trình chính có cấp cao nhất xác định được theo quy định tại khoản 2 Điều 2 Thông tư này;
    c) Trường hợp dự án đầu tư xây dựng có tổ hợp các công trình chính hoặc dây chuyền công nghệ chính gồm nhiều hạng mục: Áp dụng cấp công trình xác định theo quy định tại khoản 3 Điều 2 Thông tư này;
    d) Trường hợp dự án đầu tư xây dựng có nhiều tổ hợp các công trình chính, nhiều dây chuyền công nghệ chính hoặc hỗn hợp: Áp dụng cấp của tổ hợp các công trình chính hoặc dây chuyền công nghệ chính có cấp cao nhất xác định được theo quy định tại khoản 3 Điều 2 Thông tư này;
-   đ) Riêng đối với hoạt động xây dựng được quy định tại điểm b khoản 1 Điều này trong trường hợp dự án có nhiều công trình với loại và cấp công trình khác nhau thì áp dụng cấp công trình của công trình có cấp cao nhất thuộc dự án xác định theo quy định tại khoản 2 Điều 2Thông tư này.
+   đ) Riêng đối với hoạt động xây dựng được quy định tại điểm b khoản 1 Điều này trong trường hợp dự án có nhiều công trình với loại và cấp công trình khác nhau thì áp dụng cấp công trình của công trình có cấp cao nhất thuộc dự án xác định theo quy định tại khoản 2 Điều 2 Thông tư này.
 3. Nguyên tắc áp dụng cấp công trình để quản lý các hoạt động xây dựng được quy định từ điểm c đến điểm p khoản 1 Điều này như sau:
    a) Trường hợp phạm vi thực hiện cho một công trình độc lập thì áp dụng cấp công trình xác định theo khoản 2 Điều 2 Thông tư này đối với công trình đó;
    b) Trường hợp phạm vi thực hiện cho một số công trình thuộc dự án đầu tư xây dựng công trình thì áp dụng cấp công trình xác định theo khoản 2 Điều 2 Thông tư này đối với từng công trình được xét;
