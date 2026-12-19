@@ -838,8 +838,24 @@ body.ai-open .ai-fab, body.mm-open .ai-fab { display: none; }
 <script>
 (async () => {
   const bao = document.getElementById("nap-du-lieu");
+  // 19/12/2026: GitHub Pages cho trình duyệt giữ index.html ~10 phút -> hỏi phien_ban.txt (không qua bộ nhớ đệm);
+  // có bản mới hơn thì mở lại chính trang với ?v=<bản mới> (địa chỉ mới nên tải index.html mới), mỗi bản chỉ chuyển 1 lần.
+  let pb = "20261219223839";
   try {
-    const r = await fetch("du_lieu.json?v=20261219215419");
+    const t = await fetch("phien_ban.txt?t=" + Date.now(), { cache: "no-store" });
+    const s = t.ok ? (await t.text()).trim() : "";
+    if (/^\d{14}$/.test(s) && s > pb) {
+      const khoa = "pb-chuyen-" + s;
+      if (!sessionStorage.getItem(khoa)) {
+        sessionStorage.setItem(khoa, "1");
+        location.replace(location.pathname + "?v=" + s + location.hash);
+        return;
+      }
+      pb = s;
+    }
+  } catch (e) {}
+  try {
+    const r = await fetch("du_lieu.json?v=" + pb);
     if (!r.ok) throw new Error("HTTP " + r.status);
     const doc = r.body.getReader(), phan = [];
     let n = 0;
@@ -852,13 +868,13 @@ body.ai-open .ai-fab, body.mm-open .ai-fab { display: none; }
     bao.textContent = "Đang dựng trang…";
     await new Promise(ok => setTimeout(ok, 30));
     window.__DU_LIEU__ = JSON.parse(await new Blob(phan).text());
-    try { const t = await fetch("tom_tat.json?v=20261219215419"); if (t.ok) window.__TOM_TAT__ = await t.json(); } catch (e) {}
+    try { const t = await fetch("tom_tat.json?v=" + pb); if (t.ok) window.__TOM_TAT__ = await t.json(); } catch (e) {}
   } catch (e) {
     bao.textContent = "Không tải được dữ liệu (" + e.message + "). Thoát ra mở lại trang.";
     return;
   }
   const sc = document.createElement("script");
-  sc.src = "app.js?v=20261219215419";
+  sc.src = "app.js?v=" + pb;
   sc.onload = () => bao.remove();
   sc.onerror = () => { bao.textContent = "Không tải được app.js. Thoát ra mở lại trang."; };
   document.body.appendChild(sc);
