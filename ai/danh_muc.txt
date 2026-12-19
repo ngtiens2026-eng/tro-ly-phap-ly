@@ -14,8 +14,8 @@ TT37 | Thông tư 37/2026/TT-BXD | Hướng dẫn phương pháp xác định đ
 TT38 | Thông tư 38/2026/TT-BXD | Ban hành định mức xây dựng | hiệu lực 01/07/2026 | xây dựng
 CV9947 | Công văn 9947/BXD-VPB | Thay Phụ lục V TT 36/2026 và Phụ lục I–VIII TT 38/2026 | hiệu lực 29/06/2026 | văn bản sửa đổi | xây dựng
 TT85 | Thông tư 85/2026/TT-BXD | Sửa đổi, bổ sung một số định mức kèm Thông tư 38/2026/TT-BXD | hiệu lực 15/01/2027 | văn bản sửa đổi | xây dựng
-LDT22 | Luật 22/2023/QH15 | Luật Đấu thầu | hiệu lực 01/01/2024 | HẾT HIỆU LỰC 01/03/2027 | đấu thầu
-VBHN74 | Văn bản hợp nhất 74/VBHN-VPQH | Luật Đấu thầu (hợp nhất Luật 57/2024, 90/2025, 116/2025, 133/2025, 142/2025) | hiệu lực 01/01/2024 | HẾT HIỆU LỰC 01/03/2027 | hợp nhất của LDT22 (dùng bản này thay văn bản gốc) | đấu thầu
+LDT22 | Luật 22/2023/QH15 | Luật Đấu thầu | hiệu lực 01/01/2024 | hết hiệu lực từ 01/03/2027 | đấu thầu
+VBHN74 | Văn bản hợp nhất 74/VBHN-VPQH | Luật Đấu thầu (hợp nhất Luật 57/2024, 90/2025, 116/2025, 133/2025, 142/2025) | hiệu lực 01/01/2024 | hết hiệu lực từ 01/03/2027 | hợp nhất của LDT22 (dùng bản này thay văn bản gốc) | đấu thầu
 L57 | Luật 57/2024/QH15 | Luật sửa đổi Luật Quy hoạch, Luật Đầu tư, Luật Đầu tư PPP và Luật Đấu thầu | hiệu lực 15/01/2025 | văn bản sửa đổi | đấu thầu
 L90 | Luật 90/2025/QH15 | Luật sửa đổi Luật Đấu thầu, Luật PPP, Luật Hải quan, Luật Thuế GTGT, Luật Thuế XNK, Luật Đầu tư, Luật Đầu tư công, Luật Quản lý tài sản công | hiệu lực 01/07/2025 | văn bản sửa đổi | đấu thầu
 LDT60 | Luật 60/2026/QH16 | Luật Đấu thầu (thay Luật 22/2023/QH15) | hiệu lực 01/03/2027 | đấu thầu
