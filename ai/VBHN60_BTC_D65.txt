@@ -1,12 +1,12 @@
 MÃ: VBHN60_BTC/D65
 VĂN BẢN: Nghị định quy định xử phạt vi phạm hành chính trong lĩnh vực kế hoạch và đầu tư (NĐ 122/2021 hợp nhất đến NĐ 288) — Văn bản hợp nhất 60/2026/VBHN-NĐ-BTC; ban hành 27/10/2026; hiệu lực từ 01/01/2022
-Điều 65. Vi phạm về hoạt động của hợp tác xã, liên hiệp hợp tác xã 1.18 Phạt tiền từ 10.000.000 đồng đến 30.000.000 đồng đối với một trong các hành vi sau: 18 Đoạn đầu khoản này được sửa đổi, bổ sung theo quy định tại điểm a khoản
-1. Điều 6 Nghị định số 288/2026/NĐ-CP, có hiệu lực kể từ ngày 21 tháng 7 năm 2026. 4I
+Điều 65. Vi phạm về hoạt động của hợp tác xã, liên hiệp hợp tác xã
+1. Phạt tiền từ 20.000.000 đồng đến 30.000.000 đồng đối với một trong các hành vi sau:
    a) Không tổ chức Đại hội thành viên thường niên của hợp tác xã, liên hiệp hợp tác xã trong thời hạn 03 tháng, kể từ ngày kết thúc năm tài chính;
    b) Không lập sổ đăng ký thành viên sau khi được cấp Giấy chứng nhận đăng ký hợp tác xã, liên hiệp hợp tác xã hoặc sổ đăng ký thành viên không đầy đủ nội dung theo quy định;
-   c) Không cung cấp thông tin hoặc cung cấp thông tin không đầy đủ, không kịp thời, không chính xác về hoạt động sản xuất, kinh doanh, tài chính, phân phối thu nhập và những nội dung khác theo quy định;
+   c) Không cung cấp thông tin hoặc cung cấp thông tin không đầy đủ, không kịp, thời, không chính xác về hoạt động sản xuất, kinh doanh, tài chính, phân phối thu nhập và những nội dung khác theo quy định;
    d) Không lưu giữ các tài liệu của hợp tác xã, liên hiệp hợp tác xã theo quy định.
-   đ) '® Không lập, cập nhật và lưu trữ sổ đăng ký thành viên chính thức, thành viên liên kết góp vốn theo quy định.
+   đ) Không lập, cập nhật và lưu trữ sổ đăng ký thành viên chính thức, thành viên liên kết góp vốn theo quy định.
 2. Phạt tiền từ 30.000.000 đồng đến 50.000.000 đồng đối với một trong các hành vi sau:
    a) Hoạt động mang danh nghĩa hợp tác xã, liên hiệp hợp tác xã nhưng không có Giấy chứng nhận đăng ký hợp tác xã, liên hiệp hợp tác xã;
    b) Kinh doanh ngành, nghề không được ghi trong Giấy chứng nhận đăng ký hợp tác xã, liên hiệp hợp tác xã;
@@ -15,6 +15,7 @@ VĂN BẢN: Nghị định quy định xử phạt vi phạm hành chính trong 
    đ) Tiếp tục hoạt động khi đã bị thu hồi Giấy chứng nhận đăng ký hợp tác xã, liên hiệp hợp tác xã.
 3. Biện pháp khắc phục hậu quả:
    a) Buộc lập sổ đăng ký thành viên theo quy định hoặc bổ sung nội dung còn thiếu vào sổ đăng ký thành viên đối với hành vi vi phạm quy định tại điểm b khoản 1 Điều này;
-   b) Buộc cung cấp thông tin hoặc bổ sung thông tin đầy đủ, chính xác về hoạt động sản xuất, kinh doanh, tài chính, phân phối thu nhập và những nội dung khác theo quy định đối với hành vi vi phạm quy định tại điểm e khoản 1 Điều này;
-   c) Buộc lưu trữ các tài liệu của hợp tác xã, liên hiệp hợp tác xã theo quy định đối với hành vi vi phạm quy định tại điểm d khoản 1 Điều này; 1® Điểm này được bổ sung theo quy định tại điểm b khoản 1 Điều 6 Nghị định số 288/2026/NĐ-CP, có hiệu lực kể từ ngày 21 tháng 7 năm 2026.
-   d) Buộc đăng ký thành lập hợp tác xã, liên hiệp hợp tác xã đối với hành vi vi phạm quy định tại điểm a khoản 2 Điều này. đ??? Buộc lập, cập nhật và lưu trữ sổ đăng ký thành viên đối với hành vi vi phạm quy định tại điểm đ khoản 1 Điều này.
+   b) Buộc cung cấp thông tin hoặc bổ sung thông tin đầy đủ, chính xác về hoạt động sản xuất, kinh doanh, tài chính, phân phối thu nhập và những nội dung khác theo quy định đối với hành vi vi phạm quy định tại điểm c khoản 1 Điều này;
+   c) Buộc lưu trữ các tài liệu của hợp tác xã, liên hiệp hợp tác xã theo quy định đối với hành vi vi phạm quy định tại điểm d khoản 1 Điều này;
+   d) Buộc đăng ký thành lập hợp tác xã, liên hiệp hợp tác xã đối với hành vi vi phạm quy định tại điểm a khoản 2 Điều này.
+   đ) Buộc lập, cập nhật và lưu trữ sổ đăng ký thành viên đối với hành vi vi phạm quy định tại điểm đ khoản 1 Điều này.
