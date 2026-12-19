@@ -2493,23 +2493,30 @@ if (document.readyState === "loading") {
       }
 
       /* ---------- mở / đóng + nút Trở lại ---------- */
+      /* 19/12/2026 (anh Tiến): màn hình rộng — khung mở thì GIỮ NGUYÊN khi chuyển văn bản, bấm điều dẫn, tải lại trang;
+         chỉ ẩn khi bấm Đóng. Điện thoại (khung che kín màn hình) giữ cách cũ: nút Trở lại đóng khung. */
+      const rong = () => matchMedia("(min-width: 900px)").matches;
+      const KHOA_MO = "tlpl_ai_mo";
       function hien(push) {
         panel.hidden = false; document.body.classList.add("ai-open"); fab.setAttribute("aria-expanded", "true");
+        try { localStorage.setItem(KHOA_MO, "1"); } catch (e) {}
+        if (rong()) push = false;
         if (push) history.pushState({ tlplAi: 1 }, "", location.href);
         ve();
         setTimeout(() => input.focus(), 60);
       }
       function an() { panel.hidden = true; document.body.classList.remove("ai-open"); fab.setAttribute("aria-expanded", "false"); }
+      function dong() { try { localStorage.setItem(KHOA_MO, "0"); } catch (e) {} an(); }
       fab.addEventListener("click", () => { if (panel.hidden) hien(!(history.state && history.state.tlplAi)); });
-      document.getElementById("ai-close").addEventListener("click", () => { if (history.state && history.state.tlplAi) history.back(); else an(); });
+      document.getElementById("ai-close").addEventListener("click", () => { if (!rong() && history.state && history.state.tlplAi) { try { localStorage.setItem(KHOA_MO, "0"); } catch (e) {} history.back(); } else dong(); });
       document.getElementById("ai-clear").addEventListener("click", () => { if (busy) return; if (hist.length && !confirm("Xóa toàn bộ cuộc hỏi đáp trên máy này?")) return; hist = []; luu(); ve(); });
-      addEventListener("popstate", ev => { const want = !!(ev.state && ev.state.tlplAi); if (want && panel.hidden) hien(false); else if (!want && !panel.hidden) an(); });
+      addEventListener("popstate", ev => { if (rong()) return; const want = !!(ev.state && ev.state.tlplAi); if (want && panel.hidden) hien(false); else if (!want && !panel.hidden) an(); });
       panel.addEventListener("keydown", ev => { if (ev.key === "Escape") document.getElementById("ai-close").click(); });
       log.addEventListener("click", ev => {
         const a = ev.target.closest("a[data-code]");
         if (!a) return;
         ev.preventDefault();
-        an();                                   /* giữ bước lịch sử của khung: bấm Trở lại là quay về cuộc hỏi đáp */
+        if (!rong()) an();                      /* điện thoại: ẩn để xem điều; bấm Trở lại là quay về cuộc hỏi đáp. Màn hình rộng: giữ khung */
         location.hash = a.getAttribute("href").slice(1);
       });
 
@@ -2584,6 +2591,9 @@ if (document.readyState === "loading") {
           const j = await (await fetch(AI_URL + "/api/ping", { signal: ac.signal })).json();
           if (j && j.key) fab.hidden = false;
         } catch (e) {}
-        if (history.state && history.state.tlplAi && !fab.hidden) hien(false);
+        if (!fab.hidden) {
+          let moLai = false; try { moLai = localStorage.getItem(KHOA_MO) === "1"; } catch (e) {}
+          if ((history.state && history.state.tlplAi) || (rong() && moLai)) hien(false);   /* màn hình rộng: lần trước để mở thì mở lại */
+        }
       })();
     })();

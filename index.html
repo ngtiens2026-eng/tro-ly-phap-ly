@@ -685,6 +685,7 @@ button.mm-tag { cursor: pointer; }
 .ai-fab:hover { filter: brightness(1.08); }
 .ai-fab .ai-spark { font-size: 18px; line-height: 1; }
 body.ai-open .ai-fab, body.mm-open .ai-fab { display: none; }
+@media (min-width: 900px) { body.ai-open { padding-right: min(480px, 100vw); } }  /* 19/12/2026: khung hỏi đáp mở cố định bên phải, không che nội dung */
 .ai-panel { position: fixed; z-index: 20; top: 0; right: 0; bottom: 0; width: min(480px, 100vw); display: flex; flex-direction: column;
   background: #f4f7f5; border-left: 1px solid var(--line); box-shadow: -10px 0 30px #13241a2e; }
 .ai-head { display: flex; align-items: center; gap: 10px; padding: 12px 14px; background: var(--forest); color: #fff; }
@@ -840,7 +841,7 @@ body.ai-open .ai-fab, body.mm-open .ai-fab { display: none; }
   const bao = document.getElementById("nap-du-lieu");
   // 19/12/2026: GitHub Pages cho trình duyệt giữ index.html ~10 phút -> hỏi phien_ban.txt (không qua bộ nhớ đệm);
   // có bản mới hơn thì mở lại chính trang với ?v=<bản mới> (địa chỉ mới nên tải index.html mới), mỗi bản chỉ chuyển 1 lần.
-  let pb = "20261219223839";
+  let pb = "20261219230725";
   try {
     const t = await fetch("phien_ban.txt?t=" + Date.now(), { cache: "no-store" });
     const s = t.ok ? (await t.text()).trim() : "";

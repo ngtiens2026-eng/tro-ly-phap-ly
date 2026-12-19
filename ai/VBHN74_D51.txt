@@ -7,3 +7,5 @@ VĂN BẢN: Luật Đấu thầu (hợp nhất Luật 57/2024, 90/2025, 116/2025
 4. Thực hiện ghi lại thông tin và truy xuất được lịch sử các giao dịch trên Hệ thống mạng đấu thầu quốc gia.
 5. Bảo đảm nhà thầu, nhà đầu tư không thể gửi hồ sơ quan tâm, hồ sơ dự sơ tuyển, hồ sơ dự thầu, hồ sơ đề xuất đến chủ đầu tư, bên mời thầu sau thời điểm đóng thầu.
 6. Các thông tin về nhà thầu, nhà đầu tư được kết nối, chia sẻ từ Hệ thống thông tin quốc gia về đăng ký doanh nghiệp, Hệ thống thông tin quản lý thuế, Hệ thống thông tin quản lý ngân sách, kho bạc và các hệ thống khác. Hệ thống mạng đấu thầu quốc gia được kết nối với các Cổng thông tin điện tử, Hệ thống công nghệ thông tin khác để trao đổi, chia sẻ dữ liệu, thông tin phục vụ đấu thầu qua mạng và quản lý nhà nước về đấu thầu.
+LIÊN KẾT (đã ghi trong hệ thống):
+- khoản 5 Điều 51 Văn bản hợp nhất 74/VBHN-VPQH bị thay / bỏ cụm từ bởi khoản 51 Điều 1 Luật 90/2025/QH15 (từ 01/07/2025) [Đã xác minh]
