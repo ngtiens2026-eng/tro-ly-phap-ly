@@ -2439,10 +2439,35 @@ if (document.readyState === "loading") {
         });
         return h;
       }
+      /* 19/12/2026 (anh Tiến): AI đôi khi vẫn dẫn trơ "điểm c khoản 3 Điều 80". Trong CÙNG câu trả lời, nếu Điều đó
+         chỉ được ghi kèm đúng MỘT văn bản ở chỗ khác thì trang tự ghi thêm tên văn bản; Điều mơ hồ (nhiều văn bản) thì để nguyên. */
+      const TEN_VB = "(?:Luật (?:Đấu thầu|Xây dựng|Thủy lợi|Đầu tư công|Đầu tư|Tài nguyên nước|Xử lý vi phạm hành chính|Ngân sách nhà nước|Lưu trữ|Văn thư|Đất đai|Phòng, chống tham nhũng|Thanh tra|Kiểm toán nhà nước)(?: (?:số )?\\d+\\/\\d{4}\\/QH\\d+)?|Luật (?:số )?\\d+\\/\\d{4}\\/QH\\d+|Nghị định (?:số )?\\d+\\/\\d{4}\\/NĐ-CP|Thông tư (?:số )?\\d+\\/\\d{4}\\/[A-ZĐ\\-]+|Văn bản hợp nhất (?:số )?\\d+\\/(?:\\d{4}\\/)?VBHN-[A-ZĐ\\-]+|Quyết định (?:số )?\\d+\\/[0-9A-Za-zĐđ\\/\\-]+)";
+      const DAN = "(?:điểm [a-zđ](?:(?:,| và) [a-zđ])* )?(?:khoản \\d+[a-z]?(?:(?:,| và) \\d+[a-z]?)* )?Điều (\\d+[a-z]?)";
+      const NOI_VB = "(?:(?:[,;]|,? và| hoặc)\\s+(?:điểm [a-zđ](?:(?:,| và) [a-zđ])* )?(?:khoản \\d+[a-z]?(?:(?:,| và) \\d+[a-z]?)* )?Điều \\d+[a-z]?)*\\s*(?:\\(|của\\s+)?\\s*(?:Luật|Nghị định|Thông tư|Văn bản hợp nhất|Quyết định|Hiến pháp|NĐ|VBHN|TT|QĐ|Bộ luật|Pháp lệnh|này|đó|nêu trên|nói trên)";
+      function vaTenVb(text) {
+        const ban = new Map();
+        const ghi = (d, ten) => { if (!ban.has(d)) ban.set(d, new Set()); ban.get(d).add(ten.replace(/ số /, " ")); };
+        for (const m of text.matchAll(new RegExp("Điều (\\d+[a-z]?)\\s+(?:của\\s+)?(" + TEN_VB + ")", "g"))) ghi(m[1], m[2]);
+        for (const line of text.split("\n")) {          /* dòng căn cứ: "- Nghị định 214/2025/NĐ-CP (...): khoản 4 Điều 78; Điều 80" */
+          const m = new RegExp("^\\s*[-•*]?\\s*(?:\\*\\*)?(" + TEN_VB + ")[^:\\n]{0,120}:\\s(.*)$").exec(line);
+          if (m) for (const x of m[2].matchAll(/Điều (\d+[a-z]?)(?!\s+(?:của\s+)?(?:Luật|Nghị định|Thông tư|Văn bản|Quyết định))/g)) ghi(x[1], m[1]);
+        }
+        const chon = d => {
+          let ds = [...(ban.get(d) || [])];
+          ds = ds.filter(a => !ds.some(b => b !== a && b.startsWith(a)));          /* "Luật Đấu thầu" ⊂ "Luật Đấu thầu 22/2023/QH15" */
+          if (ds.length > 1 && ds.some(a => !a.startsWith("Văn bản hợp nhất"))) ds = ds.filter(a => !a.startsWith("Văn bản hợp nhất"));
+          return ds.length === 1 ? ds[0] : "";
+        };
+        const RE = new RegExp(DAN + "(?!\\d|[a-z]|" + NOI_VB + ")", "g");
+        return text.split("\n").map(line => {
+          if (new RegExp("^\\s*[-•*]?\\s*(?:\\*\\*)?(" + TEN_VB + ")[^:\\n]{0,120}:\\s").test(line)) return line;   /* dòng căn cứ đã có tên ở đầu */
+          return line.replace(RE, (all, d) => { const ten = chon(d); return ten ? all + " " + ten : all; });
+        }).join("\n");
+      }
       function md(text) {
         const out = [];
         let ul = false;
-        for (const raw of String(text).split("\n")) {
+        for (const raw of vaTenVb(String(text)).split("\n")) {
           const line = raw.trimEnd();
           const li = /^\s*[-•*]\s+(.*)$/.exec(line);
           if (li) { if (!ul) { out.push("<ul>"); ul = true; } out.push("<li>" + inline(li[1]) + "</li>"); continue; }
