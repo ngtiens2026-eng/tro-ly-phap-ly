@@ -636,6 +636,8 @@ button.mm-tag { cursor: pointer; }
 .mm-control.mm-pdf:disabled { opacity: .7; cursor: progress; }
 /* Bản dựng để chụp PDF / in: sơ đồ nhiều nhánh xếp dọc (vòng tròn trên, nhánh – thẻ hai cột) để cắt trang được */
 .mm-capture .mm-board.mm-long, .mm-capture .mm-board { width: 100%; }
+/* 19/12/2026 (anh Tiến): bản PDF — vòng tròn không ghim mép trên mà nằm giữa chiều cao các nhánh */
+.mm-capture .mm-board:not(.mm-flat) .mm-hub { position: relative !important; top: auto !important; align-self: center !important; }
 .mm-flat.mm-board { display: block; }
 .mm-flat .mm-wires { display: none !important; }
 .mm-flat .mm-hub { position: relative !important; top: auto !important; margin: 0 auto 1.1rem; width: 12rem; max-width: 12rem; height: 12rem; padding: 1.5rem; aspect-ratio: auto; }
@@ -841,7 +843,7 @@ body.ai-open .ai-fab, body.mm-open .ai-fab { display: none; }
   const bao = document.getElementById("nap-du-lieu");
   // 19/12/2026: GitHub Pages cho trình duyệt giữ index.html ~10 phút -> hỏi phien_ban.txt (không qua bộ nhớ đệm);
   // có bản mới hơn thì mở lại chính trang với ?v=<bản mới> (địa chỉ mới nên tải index.html mới), mỗi bản chỉ chuyển 1 lần.
-  let pb = "20261219232000";
+  let pb = "20261219232210";
   try {
     const t = await fetch("phien_ban.txt?t=" + Date.now(), { cache: "no-store" });
     const s = t.ok ? (await t.text()).trim() : "";

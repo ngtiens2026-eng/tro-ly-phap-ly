@@ -1911,8 +1911,10 @@ async function mmPdf() {
     }
     /* điểm cắt trang an toàn: giữa các hàng nhánh, không cắt ngang chữ */
     const top0 = box.getBoundingClientRect().top;
+    const hubR = box.querySelector(".mm-hub")?.getBoundingClientRect();
     const cuts = [...box.querySelectorAll(".mm-row > .mm-card, .mm-intro, .mm-hub, .mm-footer, .mm-ai, .mm-subtitle")]
-      .map(e => e.getBoundingClientRect().bottom - top0 + 6);
+      .map(e => e.getBoundingClientRect().bottom - top0 + 6)
+      .filter(c => !hubR || c <= hubR.top - top0 || c >= hubR.bottom - top0 + 4);   /* không cắt trang ngang qua vòng tròn */
     const canvas = await window.html2canvas(box, { scale: 2, backgroundColor: "#ffffff", useCORS: true, logging: false });
     const { jsPDF } = window.jspdf;
     const pdf = new jsPDF({ orientation: "portrait", unit: "mm", format: "a4" });
