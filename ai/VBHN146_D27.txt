@@ -2,7 +2,7 @@ MÃ: VBHN146/D27
 VĂN BẢN: Luật Xây dựng (hợp nhất đến Luật 24/2026/QH16) — Văn bản hợp nhất 146/VBHN-VPQH; ban hành 23/09/2026; hiệu lực từ 01/07/2026; là văn bản hợp nhất của Luật 135/2025/QH15
 Điều 27. Thẩm định Báo cáo nghiên cứu khả thi của cơ quan chuyên môn về xây dựng, Hội đồng thẩm định
 1. Các dự án sau đây phải được cơ quan chuyên môn về xây dựng thẩm định:
-   a) Dự án đầu tư công; ló
+   a) Dự án đầu tư công;
    b) Dự án PPP;
    c) Dự án đầu tư kinh doanh có quy mô lớn hoặc có công trình ảnh hưởng lớn đến an toàn, lợi ích cộng đồng theo quy định của Chính phủ.
 2. Trường hợp dự án chỉ cần lập Báo cáo kinh tế - kỹ thuật theo quy định tại khoản 2 Điều 23 của Luật này thì không yêu cầu thẩm định tại cơ quan chuyên môn về xây dựng.
@@ -10,5 +10,5 @@ VĂN BẢN: Luật Xây dựng (hợp nhất đến Luật 24/2026/QH16) — Vă
 4. Việc thẩm định báo cáo nghiên cứu khả thi gồm các nội dung chủ yếu sau đây:
    a) Sự phù hợp của thiết kế xây dựng với quy hoạch được sử dụng làm căn cứ lập dự án;
    b) Khả năng kết nối hạ tầng kỹ thuật khu vực;
-   c) Sự tuân thủ quy chuẩn kỹ thuật và việc áp dụng tiêu chuẩn theo quy định của pháp luật về tiêu chuẩn, quy chuẩn kỹ thuật; các yếu tố bảo đảm an toàn xây dựng của thiết kế xây dựng: đánh giá giải pháp thiết kế về phòng cháy và chữa cháy theo quy định của pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ;
+   c) Sự tuân thủ quy chuẩn kỹ thuật và việc áp dụng tiêu chuẩn theo quy định của pháp luật về tiêu chuẩn, quy chuẩn kỹ thuật; các yếu tố bảo đảm an toàn xây dựng của thiết kế xây dựng; đánh giá giải pháp thiết kế về phòng cháy và chữa cháy theo quy định của pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ;
    d) Sự tuân thủ các quy định của pháp luật về quản lý chi phí đầu tư xây dựng đối với dự án đầu tư công và dự án PPP.

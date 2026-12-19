@@ -2,14 +2,15 @@ MÃ: VBHN146/D82
 VĂN BẢN: Luật Xây dựng (hợp nhất đến Luật 24/2026/QH16) — Văn bản hợp nhất 146/VBHN-VPQH; ban hành 23/09/2026; hiệu lực từ 01/07/2026; là văn bản hợp nhất của Luật 135/2025/QH15
 Điều 82. Phân loại, nội dung và hồ sơ hợp đồng xây dựng
 1. Theo tính chất, nội dung công việc thực hiện, hợp đồng xây dựng bao gồm các loại sau đây:
-   a) Hợp đồng tư vấn xây dựng:
+   a) Hợp đồng tư vấn xây dựng;
    b) Hợp đồng thi công xây dựng công trình;
-   c) Hợp đồng cung cấp vật tư, thiết bị lắp đặt vào công trình xây dựng:
-   d) Hợp đồng thiết kế - cung cấp vật tư, thiết bị lắp đặt vào công trình xây dựng:
+   c) Hợp đồng cung cấp vật tư, thiết bị lắp đặt vào công trình xây dựng;
+   d) Hợp đồng thiết kế - cung cấp vật tư, thiết bị lắp đặt vào công trình xây dựng;
    đ) Hợp đồng thiết kế - thi công xây dựng công trình;
-   e) Hợp đồng cung cấp vật tư, thiết bị - thi công xây dựng công trình; ø) Hợp đồng thiết kế - cung cấp vật tư, thiết bị - thi công xây dựng công trình;
+   e) Hợp đồng cung cấp vật tư, thiết bị - thi công xây dựng công trình;
+   g) Hợp đồng thiết kế - cung cấp vật tư, thiết bị - thi công xây dựng công trình;
    h) Hợp đồng chìa khóa trao tay;
-   i) Hợp đồng xây dựng khác. 50
+   i) Hợp đồng xây dựng khác.
 2. Theo hình thức giá hợp đồng, hợp đồng xây dựng có các loại sau đây:
    a) Hợp đồng trọn gói;
    b) Hợp đồng theo đơn giá cố định;
@@ -26,25 +27,25 @@ VĂN BẢN: Luật Xây dựng (hợp nhất đến Luật 24/2026/QH16) — Vă
    b) Luật và ngôn ngữ áp dụng;
    c) Nội dung và khối lượng công việc;
    d) Yêu cầu về chất lượng, kỹ thuật, nghiệm thu và bàn giao;
-   đ) Thời gian và tiến độ thực hiện hợp đồng xây dựng:
-   e) Giá hợp đồng, tạm ứng, thanh toán, quyết toán, đồng tiền sử dụng trong thanh toán và thanh lý hợp đồng xây dựng:
+   đ) Thời gian và tiến độ thực hiện hợp đồng xây dựng;
+   e) Giá hợp đồng, tạm ứng, thanh toán, quyết toán, đồng tiền sử dụng trong thanh toán và thanh lý hợp đồng xây dựng;
    g) Bảo đảm thực hiện các nghĩa vụ trong hợp đồng xây dựng của các bên;
-   h) Sửa đổi hợp đồng xây dựng:
+   h) Sửa đổi hợp đồng xây dựng;
    i) Quyền và nghĩa vụ của các bên;
    k) Trách nhiệm do vi phạm hợp đồng xây dựng, thưởng và phạt vi phạm hợp đồng xây dựng;
-   l) Tạm dừng và chấm dứt hợp đồng xây dựng:
-   m) Giải quyết tranh chấp hợp đồng xây dựng:
+   l) Tạm dừng và chấm dứt hợp đồng xây dựng;
+   m) Giải quyết tranh chấp hợp đồng xây dựng;
    n) Rủi ro, sự kiện bất khả kháng và hoàn cảnh thay đổi cơ bản;
    o) Các nội dung khác.
-5. Hồ sơ hợp đồng xây dựng bao gồm hợp đồng xây dựng, phụ lục hợp đồng và các tài liệu kèm theo hợp đồng xây dựng. Thứ tự ưu tiên áp dụng các tài liệu trong hồ sơ hợp đồng xây dựng do các bên thỏa thuận; trường hợp các bên không thỏa thuận thì thứ tự ưu tiên được xác định như sau: 51
+5. Hồ sơ hợp đồng xây dựng bao gồm hợp đồng xây dựng, phụ lục hợp đồng và các tài liệu kèm theo hợp đồng xây dựng. Thứ tự ưu tiên áp dụng các tài liệu trong hồ sơ hợp đồng xây dựng do các bên thỏa thuận; trường hợp các bên không thỏa thuận thì thứ tự ưu tiên được xác định như sau:
    a) Thỏa thuận hợp đồng xây dựng (nếu có);
    b) Văn bản thông báo trúng thầu hoặc chỉ định thầu;
    c) Đơn dự thầu;
-   d) Điều kiện cụ thể của hợp đồng xây dựng hoặc điều khoản tham chiếu đối với hợp đồng tư vấn xây dựng:
+   d) Điều kiện cụ thể của hợp đồng xây dựng hoặc điều khoản tham chiếu đối với hợp đồng tư vấn xây dựng;
    đ) Điều kiện chung của hợp đồng xây dựng;
    e) Hồ sơ mời thầu hoặc hồ sơ yêu cầu của bên giao thầu;
    g) Các bản vẽ thiết kế và các chỉ dẫn kỹ thuật;
    h) Hồ sơ dự thầu hoặc hồ sơ đề xuất của bên nhận thầu;
-   i) Biên bản đàm phán hợp đồng, văn bản sửa đổi, bổ sung hợp đồng xây dựng:
+   i) Biên bản đàm phán hợp đồng, văn bản sửa đổi, bổ sung hợp đồng xây dựng;
    k) Các phụ lục của hợp đồng xây dựng;
    l) Các tài liệu khác có liên quan.

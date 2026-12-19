@@ -839,7 +839,7 @@ body.ai-open .ai-fab, body.mm-open .ai-fab { display: none; }
 (async () => {
   const bao = document.getElementById("nap-du-lieu");
   try {
-    const r = await fetch("du_lieu.json?v=20261219164311");
+    const r = await fetch("du_lieu.json?v=20261219174159");
     if (!r.ok) throw new Error("HTTP " + r.status);
     const doc = r.body.getReader(), phan = [];
     let n = 0;
@@ -852,13 +852,13 @@ body.ai-open .ai-fab, body.mm-open .ai-fab { display: none; }
     bao.textContent = "Đang dựng trang…";
     await new Promise(ok => setTimeout(ok, 30));
     window.__DU_LIEU__ = JSON.parse(await new Blob(phan).text());
-    try { const t = await fetch("tom_tat.json?v=20261219164311"); if (t.ok) window.__TOM_TAT__ = await t.json(); } catch (e) {}
+    try { const t = await fetch("tom_tat.json?v=20261219174159"); if (t.ok) window.__TOM_TAT__ = await t.json(); } catch (e) {}
   } catch (e) {
     bao.textContent = "Không tải được dữ liệu (" + e.message + "). Thoát ra mở lại trang.";
     return;
   }
   const sc = document.createElement("script");
-  sc.src = "app.js?v=20261219164311";
+  sc.src = "app.js?v=20261219174159";
   sc.onload = () => bao.remove();
   sc.onerror = () => { bao.textContent = "Không tải được app.js. Thoát ra mở lại trang."; };
   document.body.appendChild(sc);

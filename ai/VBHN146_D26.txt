@@ -6,14 +6,15 @@ VĂN BẢN: Luật Xây dựng (hợp nhất đến Luật 24/2026/QH16) — Vă
 3. Đối với dự án đầu tư công, người quyết định đầu tư giao cơ quan chuyên môn trực thuộc hoặc cơ quan, tổ chức trực thuộc có chuyên môn phù hợp thực hiện thẩm định các nội dung chủ yếu sau đây:
    a) Sự phù hợp của Báo cáo nghiên cứu khả thi, Báo cáo kinh tế - kỹ thuật với chủ trương đầu tư (nếu có);
    b) Các yếu tố bảo đảm tính khả thi, hiệu quả của dự án; xác định tổng mức đầu tư xây dựng;
-   c) Sự phù hợp của thiết kế xây dựng với nhiệm vụ thiết kế xây dựng:
+   c) Sự phù hợp của thiết kế xây dựng với nhiệm vụ thiết kế xây dựng;
    d) Sự phù hợp của thiết kế công nghệ với các yêu cầu của dự án (đối với dự án có thiết kế công nghệ);
-   đ) Việc thực hiện thủ tục về môi trường theo pháp luật về bảo vệ môi trường: 15
-   e) Hình thức quản lý dự án; ø) Các nội dung khác theo quy định của pháp luật có liên quan và yêu cầu của người quyết định đầu tư;
+   đ) Việc thực hiện thủ tục về môi trường theo pháp luật về bảo vệ môi trường;
+   e) Hình thức quản lý dự án;
+   g) Các nội dung khác theo quy định của pháp luật có liên quan và yêu cầu của người quyết định đầu tư;
    h) Riêng đối với Báo cáo kinh tế - kỹ thuật còn phải đánh giá sự đáp ứng yêu cầu của thiết kế bản vẽ thi công về bảo đảm an toàn công trình và biện pháp bảo đảm an toàn công trình lân cận; đánh giá giải pháp thiết kế về phòng cháy và chữa cháy theo quy định của pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ.
 4. Đối với dự án đầu tư kinh doanh, người quyết định đầu tư chịu trách nhiệm tổ chức thẩm định bảo đảm đáp ứng các nội dung theo quy định tại các điểm a, c và d khoản 3 Điều này, yêu cầu về đầu tư, kinh doanh và quy định khác của pháp luật có liên quan.
 5. Công trình thuộc dự án đầu tư xây dựng phải được thẩm tra thiết kế xây dựng làm cơ sở cho việc thẩm định bao gồm:
-   a) Công trình xây dựng ảnh hưởng lớn đến an toàn, lợi ích cộng đồng hoặc dự án có công trình có quy mô lớn, kỹ thuật phức tạp phải được thẩm tra thiết kế xây dựng về nội dung an toàn công trình, sự tuân thủ quy chuẩn kỹ thuật, tiêu chuẩn áp dụng và các nội dung khác theo thỏa thuận hợp đồng xây dựng:
+   a) Công trình xây dựng ảnh hưởng lớn đến an toàn, lợi ích cộng đồng hoặc dự án có công trình có quy mô lớn, kỹ thuật phức tạp phải được thẩm tra thiết kế xây dựng về nội dung an toàn công trình, sự tuân thủ quy chuẩn kỹ thuật, tiêu chuẩn áp dụng và các nội dung khác theo thỏa thuận hợp đồng xây dựng;
    b) Công trình thuộc diện thẩm định thiết kế về phòng cháy và chữa cháy theo quy định của pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ phải được thẩm tra thiết kế xây dựng bảo đảm các yêu cầu về thiết kế phòng cháy và chữa cháy.
 6. Đối với các dự án thuộc đối tượng phải thẩm định Báo cáo nghiên cứu khả thi tại cơ quan chuyên môn về xây dựng theo quy định tại Điều 27 của Luật này, kết quả thẩm định của cơ quan chuyên môn về xây dựng phải được tổng hợp làm cơ sở trình người quyết định đầu tư xem xét, quyết định khi phê duyệt dự án.
 7. Dự án đầu tư xây dựng sử dụng công nghệ hạn chế chuyển giao hoặc dự án đầu tư xây dựng có nguy cơ tác động xấu đến môi trường có sử dụng công nghệ phải được thẩm định hoặc có ý kiến về công nghệ theo quy định của pháp luật về chuyển giao công nghệ. Kết quả thẩm định hoặc ý kiến về công nghệ phải được tổng hợp làm cơ sở trình người quyết định đầu tư xem xét, quyết định khi phê duyệt dự án.
