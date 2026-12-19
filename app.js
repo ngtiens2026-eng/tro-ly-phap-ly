@@ -2305,13 +2305,30 @@ if (document.readyState === "loading") {
       }
       const idf = w => { const p = IX.inv.get(w); const df = p ? p.length / 2 : 0; return Math.log(1 + (IX.N - df + .5) / (df + .5)); };
 
+      /* 19/12/2026: chuẩn hóa tiền viết tắt ("100tr", "1,5 tỏi") và mở rộng ý câu hỏi để bắt đúng điều */
+      function chuanCau(q) {
+        q = String(q || "").normalize("NFC")
+          .replace(/(\d+(?:[.,]\d+)?)\s*(?:tr|triệu|trieu|củ|cu)(?=$|[^\p{L}])/giu, "$1 triệu")
+          .replace(/(\d+(?:[.,]\d+)?)\s*(?:tỷ|tỉ|ty|ti|tỏi|toi)(?=$|[^\p{L}])/giu, "$1 tỷ");
+        const f = fold(q), them = [];
+        const thau = /goi thau|nha thau|dau thau|chi dinh thau|chao hang|mua sam|lua chon nha thau/.test(f);
+        if (thau && /\d+(?:[.,]\d+)?\s*(trieu|ty)\b/.test(f)) them.push("hạn mức chỉ định thầu rút gọn giá gói thầu không quá");
+        if (thau && /trinh tu|thu tuc|quy trinh|cac buoc/.test(f)) them.push("quy trình lựa chọn nhà thầu");
+        return them.length ? q + " " + them.join(" ") : q;
+      }
+
       function chon(q) {
+        q = chuanCau(q);
         const dau = coDau(q);
         toks = dau ? tachDau : tachKd;
         IX = IXS[dau ? "d" : "k"] || (IXS[dau ? "d" : "k"] = buildIx(toks));
         const qf = fold(q);
         q = String(q).toLowerCase().normalize("NFC").replace(BO_CUM, " ");
         const cu = /chuyen tiep|het hieu luc|truoc day|van ban cu|nam 20(1\d|2[0-4])/.test(qf);
+        const moi = /sap co hieu luc|chua co hieu luc|luat moi|van ban moi|nam 2027|tu ngay 01\/03\/2027/.test(qf);
+        const linhVuc = /goi thau|nha thau|dau thau|chi dinh thau|chao hang|mua sam|lua chon nha thau/.test(qf) ? "dau_thau"
+          : /xu phat|phat tien|vi pham hanh chinh/.test(qf) ? "xu_phat"
+          : /thuy loi|kenh|cong thuy loi|de dieu/.test(qf) ? "thuy_loi" : "";
         /* văn bản được nhắc: số hiệu "214/2025", "nghị định 214", "luật 90/2025" ; tên văn bản */
         const nhac = new Set();
         const nums = new Set();
@@ -2346,6 +2363,8 @@ if (document.readyState === "loading") {
           for (const [ph, w] of pairs) { if (a.text.includes(ph)) s += w * .9; if (a.tde.includes(ph)) s += w * .8; }
           if (a.pl) s *= .55;
           if (a.doc.vai === "sua_doi") s *= .8;
+          if (a.doc.hieu_luc && a.doc.hieu_luc > today && !nhac.has(a.doc.id) && !moi) s *= .45;   // chưa có hiệu lực
+          if (linhVuc === "dau_thau" && (a.doc.bo || []).includes(linhVuc)) s *= 1.3;
           return [i, s];
         }).sort((x, y) => y[1] - x[1]);
         const out = [], dem = new Map();
@@ -2358,9 +2377,9 @@ if (document.readyState === "loading") {
         }
         const top = ds.length ? ds[0][1] : 0;
         for (const [i, s] of ds) {
-          if (out.length >= 9 || s < top * .33) break;
+          if (out.length >= 12 || s < top * .2) break;
           const a = IX.arts[i];
-          if ((dem.get(a.doc.id) || 0) >= 4 || out.includes(a.code)) continue;
+          if ((dem.get(a.doc.id) || 0) >= 5 || out.includes(a.code)) continue;
           dem.set(a.doc.id, (dem.get(a.doc.id) || 0) + 1);
           out.push(a.code);
         }
@@ -2372,7 +2391,8 @@ if (document.readyState === "loading") {
           const ks = [c];
           if (d?.hop_nhat_cua) ks.push(d.hop_nhat_cua + "/" + c.split("/")[1]);
           for (const k of ks) for (const e of IX.den.get(k) || []) {
-            const n = String(e.nguon_ma).split("/").slice(0, 2).join("/");
+            let n = String(e.nguon_ma).split("/").slice(0, 2).join("/");
+            if (IX.goc.has(n.split("/")[0])) n = IX.goc.get(n.split("/")[0]) + "/" + n.split("/")[1];
             const nd = docs.get(n.split("/")[0]);
             if (!nd || !IX.byCode.has(n) || out.includes(n) || them.some(x => x[0] === n)) continue;
             if (expired(nd) && !cu) continue;
@@ -2381,7 +2401,7 @@ if (document.readyState === "loading") {
         }
         them.sort((x, y) => x[1] - y[1]);
         let soHd = 0, soThem = 0;
-        for (const [n, uu] of them) { if (out.length >= 14 || soThem >= 5) break; if (uu === 2 && ++soHd > 3) continue; out.push(n); soThem++; }
+        for (const [n, uu] of them) { if (out.length >= 16 || soThem >= 5) break; if (uu === 2 && ++soHd > 3) continue; out.push(n); soThem++; }
         /* câu hỏi thường gặp đã kiểm gần giống */
         const wq = qset.reduce((a, w) => a + idf(w), 0) || 1;
         const hd = IX.faq.map(f => [f.id, qset.reduce((a, w) => a + (f.set.has(w) ? idf(w) : 0), 0) / wq])
@@ -2509,7 +2529,7 @@ if (document.readyState === "loading") {
         if (/(dieu|khoan|diem|van ban) nay/.test(fold(q)) && activeCode && owner(activeCode)) {
           const c = activeCode.split("/").slice(0, 2).join("/");
           if (units.has(c) && !sel.ma.includes(c)) sel.ma.unshift(c);
-          sel.ma = sel.ma.slice(0, 14);
+          sel.ma = sel.ma.slice(0, 16);
         }
         const turns = hist.filter((m, i) => m.content && m.done !== false && !m.loi && !(m.role === "user" && hist[i + 1]?.loi)).slice(-6).map(m => ({ role: m.role, content: m.content }));
         hist.push({ role: "user", content: q });

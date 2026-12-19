@@ -1,0 +1,95 @@
+LXD135 | Luật 135/2025/QH15 | Luật Xây dựng | hiệu lực 01/07/2026 | xây dựng
+VBHN146 | Văn bản hợp nhất 146/VBHN-VPQH | Luật Xây dựng (hợp nhất đến Luật 24/2026/QH16) | hiệu lực 01/07/2026 | hợp nhất của LXD135 (dùng bản này thay văn bản gốc) | xây dựng
+L24 | Luật 24/2026/QH16 | Luật sửa đổi, bổ sung một số điều của Luật Đầu tư (khoản 4 Điều 2 sửa khoản 1, 2 Điều 88 Luật Xây dựng) | hiệu lực 01/03/2027 | văn bản sửa đổi | xây dựng
+ND206 | Nghị định 206/2026/NĐ-CP | Quản lý chi phí đầu tư xây dựng | hiệu lực 01/07/2026 | xây dựng
+ND207 | Nghị định 207/2026/NĐ-CP | Quản lý chất lượng, thi công xây dựng và bảo trì công trình xây dựng | hiệu lực 01/07/2026 | xây dựng
+ND210 | Nghị định 210/2026/NĐ-CP | Hợp đồng xây dựng | hiệu lực 01/07/2026 | xây dựng, hợp đồng–quyết toán
+ND217 | Nghị định 217/2026/NĐ-CP | Quản lý hoạt động xây dựng | hiệu lực 01/07/2026 | xây dựng
+VBHN91 | Văn bản hợp nhất 91/VBHN-BXD | Nghị định 217/2026/NĐ-CP (hợp nhất NĐ 347/2026) | hiệu lực 01/07/2026 | hợp nhất của ND217 (dùng bản này thay văn bản gốc) | xây dựng
+ND347 | Nghị định 347/2026/NĐ-CP | Sửa đổi 04 Nghị định (169/2025, 105/2025, 106/2025, 282/2025); Điều 39 bãi bỏ Điều 74 NĐ 217/2026 | hiệu lực 15/09/2026 | văn bản sửa đổi | xây dựng
+TT36 | Thông tư 36/2026/TT-BXD | Hướng dẫn quản lý chi phí đầu tư xây dựng | hiệu lực 01/07/2026 | xây dựng
+VBHN89 | Văn bản hợp nhất 89/VBHN-BXD | Thông tư 36/2026/TT-BXD (hợp nhất QĐ 1538 đính chính) | hiệu lực 01/07/2026 | hợp nhất của TT36 (dùng bản này thay văn bản gốc) | xây dựng
+QD1538 | Quyết định 1538/QĐ-BXD | Đính chính Thông tư 36/2026/TT-BXD | hiệu lực 28/08/2026 | văn bản sửa đổi | xây dựng
+TT37 | Thông tư 37/2026/TT-BXD | Hướng dẫn phương pháp xác định định mức, giá xây dựng | hiệu lực 01/07/2026 | xây dựng
+TT38 | Thông tư 38/2026/TT-BXD | Ban hành định mức xây dựng | hiệu lực 01/07/2026 | xây dựng
+CV9947 | Công văn 9947/BXD-VPB | Thay Phụ lục V TT 36/2026 và Phụ lục I–VIII TT 38/2026 | hiệu lực 29/06/2026 | văn bản sửa đổi | xây dựng
+TT85 | Thông tư 85/2026/TT-BXD | Sửa đổi, bổ sung một số định mức kèm Thông tư 38/2026/TT-BXD | hiệu lực 15/01/2027 | văn bản sửa đổi | xây dựng
+LDT22 | Luật 22/2023/QH15 | Luật Đấu thầu | hiệu lực 01/01/2024 | HẾT HIỆU LỰC 01/03/2027 | đấu thầu
+VBHN74 | Văn bản hợp nhất 74/VBHN-VPQH | Luật Đấu thầu (hợp nhất Luật 57/2024, 90/2025, 116/2025, 133/2025, 142/2025) | hiệu lực 01/01/2024 | HẾT HIỆU LỰC 01/03/2027 | hợp nhất của LDT22 (dùng bản này thay văn bản gốc) | đấu thầu
+L57 | Luật 57/2024/QH15 | Luật sửa đổi Luật Quy hoạch, Luật Đầu tư, Luật Đầu tư PPP và Luật Đấu thầu | hiệu lực 15/01/2025 | văn bản sửa đổi | đấu thầu
+L90 | Luật 90/2025/QH15 | Luật sửa đổi Luật Đấu thầu, Luật PPP, Luật Hải quan, Luật Thuế GTGT, Luật Thuế XNK, Luật Đầu tư, Luật Đầu tư công, Luật Quản lý tài sản công | hiệu lực 01/07/2025 | văn bản sửa đổi | đấu thầu
+LDT60 | Luật 60/2026/QH16 | Luật Đấu thầu (thay Luật 22/2023/QH15) | hiệu lực 01/03/2027 | đấu thầu
+ND214 | Nghị định 214/2025/NĐ-CP | Quy định chi tiết Luật Đấu thầu về lựa chọn nhà thầu | hiệu lực 04/08/2025 | đấu thầu
+VBHN36 | Văn bản hợp nhất 36/VBHN-BTC | Nghị định 214/2025/NĐ-CP (hợp nhất NĐ 165, 170, 349/2026) | hiệu lực 04/08/2025 | hợp nhất của ND214 (dùng bản này thay văn bản gốc) | đấu thầu
+ND349 | Nghị định 349/2026/NĐ-CP | Sửa đổi, bổ sung một số điều của các Nghị định quy định chi tiết Luật Đấu thầu | hiệu lực 09/09/2026 | văn bản sửa đổi | đấu thầu
+TT79 | Thông tư 79/2025/TT-BTC | Hướng dẫn cung cấp, đăng tải thông tin và lựa chọn nhà thầu trên Hệ thống mạng đấu thầu quốc gia | hiệu lực 04/08/2025 | đấu thầu
+TT134 | Thông tư 134/2026/TT-BTC | Thay TT 80/2025, sửa mẫu TT 79/2025 | hiệu lực 09/09/2026 | văn bản sửa đổi | đấu thầu
+TT168 | Thông tư 168/2026/TT-BTC | Lập hồ sơ đấu thầu gói thầu thuộc Hiệp định CPTPP, EVFTA, UKVFTA; sửa mẫu bảo lãnh TT 79/2025 | hiệu lực 14/11/2026 | văn bản sửa đổi | đấu thầu
+ND209 | Nghị định 209/2026/NĐ-CP | Quản lý vật liệu xây dựng | hiệu lực 01/07/2026 | xây dựng
+ND212 | Nghị định 212/2026/NĐ-CP | Quản lý năng lực hoạt động xây dựng; hệ thống thông tin, cơ sở dữ liệu | hiệu lực 01/07/2026 | xây dựng
+ND339 | Nghị định 339/2026/NĐ-CP | Xử phạt vi phạm hành chính trong hoạt động xây dựng | hiệu lực 26/08/2026 | xây dựng, xử phạt
+TT32 | Thông tư 32/2026/TT-BXD | Quy định chi tiết một số nội dung Nghị định 207/2026/NĐ-CP về quản lý chất lượng | hiệu lực 01/07/2026 | xây dựng
+TT33 | Thông tư 33/2026/TT-BXD | Đánh giá an toàn công trình trong quá trình khai thác, sử dụng | hiệu lực 01/07/2026 | xây dựng
+TT34 | Thông tư 34/2026/TT-BXD | Phân cấp công trình xây dựng | hiệu lực 01/07/2026 | xây dựng
+TT39 | Thông tư 39/2026/TT-BXD | Hệ thống thông tin, cơ sở dữ liệu về hoạt động xây dựng | hiệu lực 01/07/2026 | xây dựng
+TT40 | Thông tư 40/2026/TT-BXD | Xác định và quản lý chi phí bảo trì công trình xây dựng | hiệu lực 01/07/2026 | xây dựng
+TT41 | Thông tư 41/2026/TT-BXD | Quản lý chất lượng vật liệu xây dựng | hiệu lực 01/07/2026 | xây dựng
+L59 | Luật 59/2026/QH16 | Ngân sách nhà nước (gộp đầu tư công; thay Luật NSNN 89/2025 và Luật Đầu tư công 58/2024) | hiệu lực 01/01/2027 | hợp đồng–quyết toán
+ND193 | Nghị định 193/2026/NĐ-CP | Quyết toán vốn đầu tư dự án | hiệu lực 01/07/2026 | hợp đồng–quyết toán
+TT79_2026 | Thông tư 79/2026/TT-BTC | Quản lý thu, chi của chủ đầu tư, ban quản lý dự án | hiệu lực 01/07/2026 | hợp đồng–quyết toán
+ND254 | Nghị định 254/2025/NĐ-CP | Quản lý, thanh toán, quyết toán vốn đầu tư công (phần quyết toán dự án đã bị NĐ 193/2026 bãi bỏ) | hiệu lực 26/09/2025 | hợp đồng–quyết toán
+TT73_2026 | Thông tư 73/2026/TT-BTC | Hệ thống mẫu biểu quyết toán vốn đầu tư dự án | hiệu lực 01/07/2026 | hợp đồng–quyết toán
+ND347_2025 | Nghị định 347/2025/NĐ-CP | Thủ tục hành chính lĩnh vực Kho bạc Nhà nước (thay NĐ 11/2020) | hiệu lực 01/01/2026 | hợp đồng–quyết toán
+LTL08 | Luật 08/2017/QH14 | Luật Thủy lợi | hiệu lực 01/07/2018 | thủy lợi
+VBHN155 | Văn bản hợp nhất 155/VBHN-VPQH | Luật Thủy lợi (hợp nhất đến Luật 21/2026/QH16) | hiệu lực 01/07/2018 | hợp nhất của LTL08 (dùng bản này thay văn bản gốc) | thủy lợi
+TT08_2026 | Thông tư 08/2026/TT-BNNMT | Quy định chi tiết một số điều của Luật Thủy lợi | hiệu lực 26/01/2026 | thủy lợi
+ND74_2026 | Nghị định 74/2026/NĐ-CP | Quản lý, sử dụng và khai thác tài sản kết cấu hạ tầng thủy lợi | hiệu lực 14/03/2026 | thủy lợi
+ND115_2026 | Nghị định 115/2026/NĐ-CP | Giá sản phẩm, dịch vụ thủy lợi và chính sách hỗ trợ của Nhà nước trong quản lý, khai thác công trình thủy lợi (thay NĐ 96/2018) | hiệu lực 02/04/2026 | thủy lợi
+ND77_2018 | Nghị định 77/2018/NĐ-CP | Hỗ trợ phát triển thủy lợi nhỏ, thủy lợi nội đồng và tưới tiên tiến, tiết kiệm nước | hiệu lực 01/07/2018 | thủy lợi
+TT73_2018 | Thông tư 73/2018/TT-BTC | Hướng dẫn sử dụng nguồn tài chính trong quản lý, khai thác công trình thủy lợi sử dụng vốn nhà nước | hiệu lực 01/10/2018 | thủy lợi
+ND114_2018 | Nghị định 114/2018/NĐ-CP | Quản lý an toàn đập, hồ chứa nước | hiệu lực 04/09/2018 | thủy lợi
+VBHN118 | Văn bản hợp nhất 118/VBHN-BNNMT | Nghị định 114/2018 an toàn đập, hồ chứa (hợp nhất NĐ 200/2025, 40/2026, 402/2026) | hiệu lực 04/09/2018 | hợp nhất của ND114_2018 (dùng bản này thay văn bản gốc) | thủy lợi
+ND402_2026 | Nghị định 402/2026/NĐ-CP | Sửa đổi, bổ sung Nghị định 114/2018 về quản lý an toàn đập, hồ chứa nước | hiệu lực 20/12/2026 | văn bản sửa đổi | thủy lợi
+ND03_2022 | Nghị định 03/2022/NĐ-CP | Xử phạt vi phạm hành chính lĩnh vực phòng, chống thiên tai; thủy lợi; đê điều | hiệu lực 06/01/2022 | thủy lợi, xử phạt
+VBHN68 | Văn bản hợp nhất 68/VBHN-BNNMT | Nghị định 03/2022 xử phạt (hợp nhất NĐ 183/2026) | hiệu lực 06/01/2022 | hợp nhất của ND03_2022 (dùng bản này thay văn bản gốc) | thủy lợi, xử phạt
+VBHN169 | Văn bản hợp nhất 169/VBHN-VPQH | Luật Đê điều (hợp nhất đến Luật 21/2026/QH16) | hiệu lực 01/07/2007 | thủy lợi
+ND40_2026 | Nghị định 40/2026/NĐ-CP | Quy định chi tiết một số điều của Luật Thủy lợi (thay NĐ 67/2018, NĐ 40/2023) | hiệu lực 25/01/2026 | thủy lợi
+L21_2026 | Luật 21/2026/QH16 | Luật sửa đổi, bổ sung một số điều của 10 luật lĩnh vực nông nghiệp và môi trường (Điều 8 sửa Luật Thủy lợi, Điều 10 sửa Luật Đê điều) | hiệu lực 01/01/2027 | văn bản sửa đổi | thủy lợi
+TT54_2026 | Thông tư 54/2026/TT-BTC | Chế độ quản lý, tính hao mòn, khấu hao tài sản kết cấu hạ tầng thủy lợi (thay TT 24/2025) | hiệu lực 15/05/2026 | thủy lợi
+ND186_2025 | Nghị định 186/2025/NĐ-CP | Quy định chi tiết một số điều của Luật Quản lý, sử dụng tài sản công | hiệu lực 01/07/2025 | thủy lợi
+ND286_2025 | Nghị định 286/2025/NĐ-CP | Sửa đổi, bổ sung các nghị định về tài sản công (Điều 6 sửa NĐ 186/2025) | hiệu lực 03/11/2025 | văn bản sửa đổi | thủy lợi
+ND53_2026 | Nghị định 53/2026/NĐ-CP | Sửa đổi, bổ sung các nghị định về đê điều và phòng, chống thiên tai (NĐ 113/2007, NĐ 66/2021, NĐ 78/2021…) | hiệu lực 05/02/2026 | văn bản sửa đổi | thủy lợi
+ND178_2026 | Nghị định 178/2026/NĐ-CP | Quản lý, sử dụng và khai thác tài sản kết cấu hạ tầng do Nhà nước đầu tư, quản lý (gồm kết cấu hạ tầng đê điều) | hiệu lực 06/07/2026 | thủy lợi
+TT151_2026 | Thông tư 151/2026/TT-BTC | Chế độ quản lý, tính hao mòn, khấu hao tài sản kết cấu hạ tầng (gồm kết cấu hạ tầng đê điều) | hiệu lực 24/11/2026 | thủy lợi
+TT37_2026 | Thông tư 37/2026/TT-BNNMT | Ban hành Định mức dự toán chuyên ngành xây dựng công trình thủy lợi và đê điều (thay TT 04/2025/TT-BNNMT) | hiệu lực 01/09/2026 | thủy lợi
+VBHN25 | Văn bản hợp nhất 25/VBHN-VPQH | Luật Giá (hợp nhất đến Luật 140/2025/QH15) | hiệu lực 01/07/2024 | giá–tài chính
+ND85_2024 | Nghị định 85/2024/NĐ-CP | Quy định chi tiết một số điều của Luật Giá | hiệu lực 10/07/2024 | giá–tài chính
+ND128_2026 | Nghị định 128/2026/NĐ-CP | Sửa đổi, bổ sung một số điều của Nghị định 85/2024/NĐ-CP quy định chi tiết Luật Giá | hiệu lực 06/04/2026 | văn bản sửa đổi | giá–tài chính
+TT45_2024 | Thông tư 45/2024/TT-BTC | Phương pháp định giá chung đối với hàng hóa, dịch vụ do Nhà nước định giá | hiệu lực 01/07/2024 | giá–tài chính
+ND32_2019 | Nghị định 32/2019/NĐ-CP | Giao nhiệm vụ, đặt hàng hoặc đấu thầu cung cấp sản phẩm, dịch vụ công sử dụng ngân sách nhà nước từ nguồn kinh phí chi thường xuyên | hiệu lực 01/06/2019 | giá–tài chính
+ND60_2021 | Nghị định 60/2021/NĐ-CP | Cơ chế tự chủ tài chính của đơn vị sự nghiệp công lập | hiệu lực 15/08/2021 | giá–tài chính
+ND111_2025 | Nghị định 111/2025/NĐ-CP | Sửa đổi, bổ sung Nghị định 60/2021/NĐ-CP về cơ chế tự chủ tài chính của đơn vị sự nghiệp công lập | hiệu lực 07/07/2025 | văn bản sửa đổi | giá–tài chính
+ND373_2026 | Nghị định 373/2026/NĐ-CP | Chuyển đơn vị sự nghiệp công lập thành doanh nghiệp (thay NĐ 150/2020) | hiệu lực 30/09/2026 | giá–tài chính
+VBHN97 | Văn bản hợp nhất 97/VBHN-VPQH | Luật Quản lý, sử dụng tài sản công (hợp nhất đến Luật 90/2025/QH15) | hiệu lực 01/01/2018 | giá–tài chính, thủy lợi
+VBHN85 | Văn bản hợp nhất 85/VBHN-VPQH | Luật Phòng, chống thiên tai (hợp nhất đến Luật 146/2025/QH15) | hiệu lực 01/05/2014 | thủy lợi
+VBHN150 | Văn bản hợp nhất 150/VBHN-VPQH | Luật Tài nguyên nước (hợp nhất đến Luật 21/2026/QH16) | hiệu lực 01/07/2024 | tài nguyên nước, thủy lợi
+VBHN08_BNNMT | Văn bản hợp nhất 08/VBHN-BNNMT | Nghị định quy định chi tiết thi hành một số điều của Luật Tài nguyên nước (NĐ 53/2024 hợp nhất NĐ 23/2026) | hiệu lực 01/07/2024 | tài nguyên nước
+ND54_2024 | Nghị định 54/2024/NĐ-CP | Quy định việc hành nghề khoan nước dưới đất, kê khai, đăng ký, cấp phép, dịch vụ tài nguyên nước và tiền cấp quyền khai thác tài nguyên nước | hiệu lực 01/07/2024 | tài nguyên nước
+ND23_2026 | Nghị định 23/2026/NĐ-CP | Sửa đổi, bổ sung một số điều của các nghị định trong lĩnh vực tài nguyên nước | hiệu lực 17/01/2026 | văn bản sửa đổi | tài nguyên nước
+ND290_2025 | Nghị định 290/2025/NĐ-CP | Quy định về xử phạt vi phạm hành chính trong lĩnh vực tài nguyên nước | hiệu lực 25/12/2025 | tài nguyên nước, xử phạt
+VBHN34 | Văn bản hợp nhất 34/VBHN-VPQH | Luật Lưu trữ (hợp nhất đến Luật 116/2025/QH15) | hiệu lực 01/07/2025 | văn thư–lưu trữ
+ND113_2025 | Nghị định 113/2025/NĐ-CP | Quy định chi tiết một số điều của Luật Lưu trữ | hiệu lực 21/07/2025 | văn thư–lưu trữ
+ND30_2020 | Nghị định 30/2020/NĐ-CP | Về công tác văn thư | hiệu lực 05/03/2020 | văn thư–lưu trữ
+ND31_2026 | Nghị định 31/2026/NĐ-CP | Quy định xử phạt vi phạm hành chính trong lĩnh vực lưu trữ | hiệu lực 08/03/2026 | văn thư–lưu trữ, xử phạt
+VBHN171 | Văn bản hợp nhất 171/2026/VBHN-LQ-VPQH | Luật Xử lý vi phạm hành chính (hợp nhất, áp dụng đến 31/12/2027) | hiệu lực 01/07/2013 | xử phạt
+LXL40 | Luật 40/2026/QH16 | Luật Xử lý vi phạm hành chính (thay Luật 15/2012/QH13, hiệu lực 01/01/2028) | hiệu lực 01/01/2028 | xử phạt
+VBHN02_BTP | Văn bản hợp nhất 02/2026/VBHN-NĐ-BTP | Nghị định quy định chi tiết Luật Xử lý vi phạm hành chính về thẩm quyền xử phạt (NĐ 189/2025 hợp nhất NĐ 311/2026) | hiệu lực 01/07/2025 | xử phạt
+ND118_2021 | Nghị định 118/2021/NĐ-CP | Quy định chi tiết một số điều và biện pháp thi hành Luật Xử lý vi phạm hành chính | hiệu lực 01/01/2022 | xử phạt
+ND68_2025 | Nghị định 68/2025/NĐ-CP | Sửa đổi, bổ sung một số điều của Nghị định số 118/2021/NĐ-CP | hiệu lực 02/05/2025 | văn bản sửa đổi | xử phạt
+ND190_2025 | Nghị định 190/2025/NĐ-CP | Sửa đổi, bổ sung một số điều của Nghị định số 118/2021/NĐ-CP | hiệu lực 01/07/2025 | văn bản sửa đổi | xử phạt
+ND63_2019 | Nghị định 63/2019/NĐ-CP | Quy định xử phạt vi phạm hành chính trong lĩnh vực quản lý, sử dụng tài sản công; thực hành tiết kiệm, chống lãng phí; dự trữ quốc gia; kho bạc nhà nước | hiệu lực 01/09/2019 | xử phạt
+ND55_2026 | Nghị định 55/2026/NĐ-CP | Sửa đổi, bổ sung một số điều của Nghị định số 63/2019/NĐ-CP | hiệu lực 09/02/2026 | văn bản sửa đổi | xử phạt
+ND412_2026 | Nghị định 412/2026/NĐ-CP | Quy định về xử phạt vi phạm hành chính trong lĩnh vực bảo vệ môi trường | hiệu lực 14/11/2026 | xử phạt
+ND41_2018 | Nghị định 41/2018/NĐ-CP | Quy định xử phạt vi phạm hành chính trong lĩnh vực kế toán, kiểm toán độc lập | hiệu lực 01/05/2018 | xử phạt
+ND132_2026 | Nghị định 132/2026/NĐ-CP | Sửa đổi, bổ sung một số điều của Nghị định số 41/2018/NĐ-CP | hiệu lực 21/05/2026 | văn bản sửa đổi | xử phạt
+VBHN60_BTC | Văn bản hợp nhất 60/2026/VBHN-NĐ-BTC | Nghị định quy định xử phạt vi phạm hành chính trong lĩnh vực kế hoạch và đầu tư (NĐ 122/2021 hợp nhất đến NĐ 288) | hiệu lực 01/01/2022 | xử phạt, đấu thầu
