@@ -1897,6 +1897,15 @@ async function mmPdf() {
     const flat = brd && brd.classList.contains("mm-long");
     if (flat) brd.classList.add("mm-flat");
     document.body.append(box);
+    if (brd && !flat) {   /* 19/12/2026: sơ đồ dài hơn 1 trang -> vòng tròn nằm giữa phần nhánh của trang 1 (không rơi xuống đáy trang) */
+      const hb = brd.querySelector(".mm-hub"), trangPx = (297 - 16) * box.offsetWidth / (210 - 16);
+      const dau = brd.getBoundingClientRect().top - box.getBoundingClientRect().top, cao = brd.offsetHeight;
+      if (dau + cao > trangPx) {
+        const giua = Math.min(cao, trangPx - dau - 20) / 2;
+        hb.style.setProperty("align-self", "start", "important");
+        hb.style.marginTop = Math.max(0, giua - hb.offsetHeight / 2) + "px";
+      }
+    }
     if (brd && !flat) {   /* sơ đồ ít nhánh: vẽ lại dây nối trên bản sao */
       const svg = brd.querySelector(".mm-wires"), o = brd.getBoundingClientRect(), h = brd.querySelector(".mm-hub").getBoundingClientRect();
       svg.setAttribute("viewBox", `0 0 ${o.width} ${o.height}`);
