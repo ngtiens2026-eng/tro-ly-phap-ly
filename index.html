@@ -843,7 +843,7 @@ body.ai-open .ai-fab, body.mm-open .ai-fab { display: none; }
   const bao = document.getElementById("nap-du-lieu");
   // 19/12/2026: GitHub Pages cho trình duyệt giữ index.html ~10 phút -> hỏi phien_ban.txt (không qua bộ nhớ đệm);
   // có bản mới hơn thì mở lại chính trang với ?v=<bản mới> (địa chỉ mới nên tải index.html mới), mỗi bản chỉ chuyển 1 lần.
-  let pb = "20261219232210";
+  let pb = "20261219232432";
   try {
     const t = await fetch("phien_ban.txt?t=" + Date.now(), { cache: "no-store" });
     const s = t.ok ? (await t.text()).trim() : "";
@@ -857,6 +857,26 @@ body.ai-open .ai-fab, body.mm-open .ai-fab { display: none; }
       pb = s;
     }
   } catch (e) {}
+  // 19/12/2026: tab để mở lâu -> cứ 5 phút và mỗi lần quay lại tab thì hỏi lại; có bản mới thì hiện thanh mời tải lại
+  // (không tự tải lại để khỏi mất câu đang gõ / đang đọc).
+  const pbMo = pb;
+  const hoiLai = async () => {
+    if (document.getElementById("ban-moi")) return;
+    try {
+      const s = (await (await fetch("phien_ban.txt?t=" + Date.now(), { cache: "no-store" })).text()).trim();
+      if (!/^\d{14}$/.test(s) || s <= pbMo) return;
+      const d = document.createElement("div");
+      d.id = "ban-moi";
+      d.style.cssText = "position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:9999;display:flex;gap:12px;align-items:center;padding:10px 14px;background:#14532d;color:#fff;border-radius:10px;box-shadow:0 6px 20px #0004;font:14px/1.4 system-ui,sans-serif";
+      d.innerHTML = '<span>Trang vừa được cập nhật.</span><button type="button" style="border:0;border-radius:6px;padding:6px 12px;background:#fff;color:#14532d;font-weight:700;cursor:pointer">Tải bản mới</button><button type="button" aria-label="Để sau" style="border:0;background:none;color:#fff;font-size:18px;cursor:pointer">×</button>';
+      const [nut, bo] = d.querySelectorAll("button");
+      nut.onclick = () => location.replace(location.pathname + "?v=" + s + location.hash);
+      bo.onclick = () => d.remove();
+      document.body.append(d);
+    } catch (e) {}
+  };
+  setInterval(hoiLai, 300000);
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) hoiLai(); });
   try {
     const r = await fetch("du_lieu.json?v=" + pb);
     if (!r.ok) throw new Error("HTTP " + r.status);
