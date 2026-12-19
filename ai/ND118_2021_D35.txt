@@ -17,6 +17,7 @@ VĂN BẢN: Quy định chi tiết một số điều và biện pháp thi hành
    đ) Nhận xét, đánh giá về tình hình tổ chức thi hành quyết định áp dụng biện pháp giáo dục tại xã, phường, thị trấn; số lượng quyết định tạm đình chỉ thi hành;
    e) Nhận xét, đánh giá về tình hình tổ chức thi hành quyết định đưa vào trường giáo dưỡng: đưa vào cơ sở giáo dục bắt buộc; số lượng quyết định hoãn, miễn chấp hành quyết định;
    g) Nhận xét, đánh giá về tình hình tổ chức thi hành quyết định đưa vào cơ sở cai nghiện bắt buộc; số lượng quyết định hoãn, miễn chấp hành quyết định;
+   g1) Số lượng đối tượng đang chấp hành biện pháp giáo dục tại xã, phường, thị trấn; tạm đình chỉ hoặc miễn chấp hành phần thời gian còn lại; (Bổ sung theo 68/2025/NĐ-CP, đơn vị ND68_2025/D1/K13/d; nội dung lấy từ đoạn trích trong văn bản sửa đổi — chưa có bản hợp nhất.)
    h) Số lượng đối tượng đang chấp hành quyết định áp dụng biện pháp xử lý hành chính tại cơ sở giáo dục bắt buộc, trường giáo dưỡng: giảm thời hạn; tạm đình chỉ hoặc miễn chấp hành phần thời gian còn lại;
    i) Số lượng đối tượng đang chấp hành quyết định áp dụng biện pháp xử lý hành chính tại cơ sở cai nghiện bắt buộc; giảm thời hạn; tạm đình chỉ hoặc miễn chấp hành phần thời gian còn lại;
    k) Khó khăn, vướng mắc; đề xuất, kiến nghị.
@@ -28,4 +29,4 @@ LIÊN KẾT (đã ghi trong hệ thống):
 - điểm a khoản 2 Điều 35 Nghị định 118/2021/NĐ-CP được sửa đổi bởi điểm a khoản 13 Điều 1 Nghị định 68/2025/NĐ-CP (từ 02/05/2025) [Máy bắt]
 - điểm b khoản 2 Điều 35 Nghị định 118/2021/NĐ-CP được sửa đổi bởi điểm b khoản 13 Điều 1 Nghị định 68/2025/NĐ-CP (từ 02/05/2025) [Máy bắt]
 - điểm c khoản 2 Điều 35 Nghị định 118/2021/NĐ-CP được sửa đổi bởi điểm c khoản 13 Điều 1 Nghị định 68/2025/NĐ-CP (từ 02/05/2025) [Máy bắt]
-- khoản 3 Điều 35 Nghị định 118/2021/NĐ-CP được bổ sung bởi điểm d khoản 13 Điều 1 Nghị định 68/2025/NĐ-CP (từ 02/05/2025) [Máy bắt · trỏ cấp trên]
+- điểm g1 khoản 3 Điều 35 Nghị định 118/2021/NĐ-CP được bổ sung bởi điểm d khoản 13 Điều 1 Nghị định 68/2025/NĐ-CP (từ 02/05/2025) [Máy bắt]

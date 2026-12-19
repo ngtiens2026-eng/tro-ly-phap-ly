@@ -1,0 +1,8 @@
+MÃ: ND118_2021/D28a
+VĂN BẢN: Quy định chi tiết một số điều và biện pháp thi hành Luật Xử lý vi phạm hành chính — Nghị định 118/2021/NĐ-CP; ban hành 23/12/2021; hiệu lực từ 01/01/2022
+Điều 28a. Điều kiện thực hiện xử lý vi phạm hành chính trên môi trường điện tử Việc áp dụng phương thức điện tử trong xử lý vi phạm hành chính được thực hiện khi đáp ứng các điều kiện sau:
+(Điều bổ sung theo 190/2025/NĐ-CP, đơn vị ND190_2025/D1/K8; nội dung lấy từ đoạn trích trong văn bản sửa đổi — chưa có bản hợp nhất.)
+1. Cơ quan có thẩm quyền xử lý vi phạm hành chính có phương tiện điện tử phù hợp, có hệ thống thông tin đáp ứng yêu cầu cơ bản đối với hệ thống thông tin, nền tảng số phục vụ hoạt động của cơ quan nhà nước trên môi trường điện tử.
+2. Cá nhân, tổ chức bị xử phạt có phương tiện điện tử phù hợp, có khả năng tiếp cận, tương tác và chấp nhận thực hiện toàn bộ hoặc một phần quy trình xử lý vi phạm hành chính thông qua phương thức điện tử.
+3. Các điều kiện về bảo mật, an toàn thông tin mạng, xác thực điện tử và lưu trữ dữ liệu được bảo đảm theo quy định của pháp luật.
+4. Hệ thống thông tin, phần mềm, cơ sở dữ liệu dùng trong xử lý vi phạm hành chính được kết nối, liên thông hoặc có khả năng kết nối, chia sẻ dữ liệu với Cơ sở dữ liệu quốc gia về xử lý vi phạm hành chính và các hệ thống quản lý nhà nước có liên quan.

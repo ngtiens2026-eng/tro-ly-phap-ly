@@ -2,6 +2,11 @@ MÃ: TT54_2026/D11
 VĂN BẢN: Chế độ quản lý, tính hao mòn, khấu hao tài sản kết cấu hạ tầng thủy lợi (thay TT 24/2025) — Thông tư 54/2026/TT-BTC; ban hành 15/05/2026; hiệu lực từ 15/05/2026
 Điều 11. Phương pháp tính hao mòn, khấu hao
 1. Mức hao mòn, khấu hao:
+   a) Đối với tài sản kết cấu hạ tầng thủy lợi chỉ tính hao mòn thì mức hao mòn hằng năm của từng tài sản kết cấu hạ tầng thủy lợi được tính theo công thức: Mức hao mòn hàng. Nguyên giá của tài năm của tài sản kết cấu _ sản kết cấu hạ tầng hạ tầng thủy lợi thủy lợi Tỷ lệ hao mòn X (%/năm) 18 Trong đó: - Nguyên giá của tài sản kết cấu hạ tầng thủy lợi được xác định theo quy định tại Điều 6 và Điều 8 Thông tư này; - Tỷ lệ hao mòn được xác định theo quy định tại Điều 10 Thông tư này.
+   b) Đối với tài sản kết cấu hạ tầng thủy lợi chỉ trích khấu hao thì mức khấu hao được thực hiện theo quy định về trích khấu hao tài sản cố định áp dụng cho doanh nghiệp.
+   c) Đối với tài sản kết cấu hạ tầng thủy lợi vừa thực hiện tính hao mòn, vừa thực hiện trích khấu hao thì mức hao mòn, khấu hao hằng tháng của từng tài sản kết cấu hạ tầng thủy lợi được tính như sau:
+   c1) Mức khấu hao bằng (=) chi phí khấu hao được tính (kết cấu) vào giá sản phẩm, dịch vụ thủy lợi trong thời gian trích khấu hao của tài sản kết cấu hạ tầng thủy lợi.
+   c2) Mức hao mòn được tính theo công thức như sau:, Mức hao mòn tính theo điểm a khoản này Mức khấu Mức hao _ :: = - _ hao quy định mòn ko 12 tháng tại điểm cl
 2. Số hao mòn lũy kế, số khấu hao đã trích:
    a) Đối với tài sản kết cấu hạ tầng thủy lợi chỉ tính hao mòn thì số hao mòn tài sản lũy kế được tính theo công thức: Số hao mòn tài Số hao mòn tài s xố AẾ 1 ke; LÁ 4Ã Số hao mòn tài Số hao mòn sảnlũykêđên sản lũy kế đến ^ —: ' = : P sảntăngtrong - - tài sản giảm ngày 31 tháng ngày 31 tháng 12 năm (B) trong am (9 12 năm (n) năm (n-1) -
    b) Đối với tài sản kết cấu hạ tầng thủy lợi chỉ trích khấu hao thì số khấu hao đã trích được thực hiện theo quy định về trích khấu hao tài sản cố định áp dụng cho doanh nghiệp.

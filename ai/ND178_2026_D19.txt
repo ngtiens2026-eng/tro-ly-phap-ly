@@ -6,8 +6,10 @@ VĂN BẢN: Quản lý, sử dụng và khai thác tài sản kết cấu hạ t
    a) Tài sản kết cấu hạ tầng có liên quan đến quốc phòng, an ninh quốc gia.
    b) Tài sản kết cấu hạ tầng phục vụ mục đích cộng cộng mà không phát sinh nguồn thu từ việc khai thác.
    c) Tài sản kết cấu hạ tầng thuộc trường hợp quy định tại khoản 1 Điều 20 Nghị định này.
-3. Thời hạn cho thuê quyền khai thác tài sản kết cấu hạ tầng được xác định phù hợp với từng tài sản hoặc một phần tài sản kết cấu hạ tầng và được cơ quan, người có thẩm quyền quy định tại khoản 4 Điều này phê duyệt tại Quyết định phê duyệt Đề án cho thuê quyền khai thác tài sản. 4 Thẩm quyền phê duyệt Đề án cho thuê quyền khai thác tài sản kết cấu hạ tầng:
-   a) Bộ trưởng, Thủ trưởng cơ quan trung ương phê duyệt hoặc phân cấp thầm quyền phê duyệt Đề án cho thuê quyền khai thác tài sản kết cấu hạ tầng do cơ quan, đơn vị thuộc phạm vi quản lý của bộ, cơ quan trung ương quản lý. _b) Chủ tịch Ủy ban nhân dân cấp tỉnh phê duyệt hoặc phân cấp thẩm quyền phê duyệt Đề án cho thuê quyền khai thác tài sản kết cấu hạ tầng do cơ quan, đơn vị thuộc phạm vi quản lý của địa phương quản lý.
+3. Thời hạn cho thuê quyền khai thác tài sản kết cấu hạ tầng được xác định phù hợp với từng tài sản hoặc một phần tài sản kết cấu hạ tầng và được cơ quan, người có thẩm quyền quy định tại khoản 4 Điều này phê duyệt tại Quyết định phê duyệt Đề án cho thuê quyền khai thác tài sản.
+4. Thẩm quyền phê duyệt Đề án cho thuê quyền khai thác tài sản kết cấu hạ tầng:
+   a) Bộ trưởng, Thủ trưởng cơ quan trung ương phê duyệt hoặc phân cấp thầm quyền phê duyệt Đề án cho thuê quyền khai thác tài sản kết cấu hạ tầng do cơ quan, đơn vị thuộc phạm vi quản lý của bộ, cơ quan trung ương quản lý.
+   b) Chủ tịch Ủy ban nhân dân cấp tỉnh phê duyệt hoặc phân cấp thẩm quyền phê duyệt Đề án cho thuê quyền khai thác tài sản kết cấu hạ tầng do cơ quan, đơn vị thuộc phạm vi quản lý của địa phương quản lý.
 5. Việc lập, phê duyệt Đề án cho thuê quyền khai thác tài sản kết cấu hạ tầng thuộc thẩm quyền phê duyệt của cơ quan, người có thẩm quyền quy định tại điểm a, điểm b khoản 4 Điều này được thực hiện tương tự quy định tại khoản 5, khoản 6 Điều 18 Nghị định này. Riêng Đề án cho thuê quyền khai thác tài sản kết cấu hạ tầng được lập theo Mẫu số 02B tại Phụ lục ban hành kèm theo Nghị định này.
 6. Nội dung chủ yếu của Quyết định phê duyệt Đề án cho thuê quyền khai thác tài sản gồm:
    a) Tên cơ quan, đơn vị quản lý tài sản.
@@ -17,8 +19,10 @@ VĂN BẢN: Quản lý, sử dụng và khai thác tài sản kết cấu hạ t
    đ) Điều kiện của tổ chức, cá nhân tham gia đấu giá thuê quyền khai thác tài sản.
    e) Hình thức thanh toán tiền cho thuê quyền khai thác tài sản (trả tiền hằng năm hoặc trả tiền một lần cho cả thời gian thuê).
    g) Thời hạn thanh toán tiền cho thuê quyền khai thác tài sản.
-   h) Quy định về việc ký quỹ hoặc bảo lãnh ngân hàng để bảo đảm thực hiện hợp đồng (ngoài giá trị tiền thuê quyền khai thác tài sản theo hợp đồng). ¡) Xử lý trường hợp doanh thu khai thác thực tế có biến động lớn so với doanh thu đối chiếu trong trường hợp cho thuê quyền khai thác tài sản theo hình thức trả tiền thuê một lần cho cả thời gian thuê.
-   k) Quản lý, sử dụng số tiền thu được từ cho thuê quyền khai thác tài sản. J) Quyền hạn, trách nhiệm của cơ quan quản lý chuyên ngành về hạ tầng hoặc cơ quan được giao nhiệm vụ.
+   h) Quy định về việc ký quỹ hoặc bảo lãnh ngân hàng để bảo đảm thực hiện hợp đồng (ngoài giá trị tiền thuê quyền khai thác tài sản theo hợp đồng).
+   i) Xử lý trường hợp doanh thu khai thác thực tế có biến động lớn so với doanh thu đối chiếu trong trường hợp cho thuê quyền khai thác tài sản theo hình thức trả tiền thuê một lần cho cả thời gian thuê.
+   k) Quản lý, sử dụng số tiền thu được từ cho thuê quyền khai thác tài sản.
+   l) Quyền hạn, trách nhiệm của cơ quan quản lý chuyên ngành về hạ tầng hoặc cơ quan được giao nhiệm vụ.
    m) Quyền, nghĩa vụ của cơ quan, đơn vị quản lý tài sản.
    n) Trách nhiệm tổ chức thực hiện. „7. Căn cứ Quyết định phê duyệt Đề án cho thuê quyền khai thác tài sản kết cấu hạ tầng của cơ quan, người có thẩm quyền: „. 8) Cơ quan, đơn vị quản lý tài sản tổ chức thực hiện xác định giá khởi điểm cho thuê quyền khai thác tài sản theo quy định tại Điều 21 Nghị định này. Giá khởi điểm để đấu giá cho thuê quyền khai thác tài sản là tổng số tiền thuê quyền khai thác tài sản theo quy định tại Điều 21 Nghị định này được tính cho toàn bộ thời hạn cho thuê quyền khai thác.
    b) Cơ quan, đơn vị quản lý tài sản tổ chức thực hiện việc đấu giá cho thuê quyền khai thác tài sản theo quy định của pháp luật về đấu giá tài sản; thực hiện đầy đủ việc giám sát quá trình tổ chức thực hiện việc đấu giá và các quyền, nghĩa vụ khác của người có tài sản đấu giá theo quy định của Luật Đấu giá tài sản.
@@ -42,7 +46,8 @@ VĂN BẢN: Quản lý, sử dụng và khai thác tài sản kết cấu hạ t
    a) Tổ chức thực hiện khai thác tài sản theo đúng quy định của pháp luật và hợp đồng ký kết.
    b) Quyết định phương thức, biện pháp khai thác tài sản bảo đảm phù hợp với quy định của pháp luật chuyên ngành về hạ tầng và hợp đồng ký kết.
    c) Được Nhà nước bảo vệ quyền và lợi ích hợp pháp; được khiếu nại, khởi kiện theo quy định của pháp luật nếu quyền và lợi ích hợp pháp bị xâm phạm.
-   d) Được thu tiền cung cấp dịch vụ sử dụng tài sản kết cấu hạ tầng và các khoản thu từ cung cấp dịch vụ khác liên quan đến tài sản kết cấu hạ tầng theo quy định của pháp luật và hợp đồng ký kết..đ) Được cải tạo, nâng cấp, bổ sung cộng năng cho tài sản nhận thuê quyền khai thác bằng nguồn kinh phí của Bên thuê để phục vụ mục đích quản lý, khai thác, nếu được cơ quan, người có thẩm quyền quy định tại khoản 4 Điều này chấp thuận. Sau khi kết thúc hợp đồng, Bên thuê quyền khai thác tài sản phải chuyển giao nguyên trạng tài sản bao gồm cả hạng mục cộng trình đã được cải tạo, nâng cấp, bổ sung cộng năng (nếu có) lại Bên cho thuê và không được bồi hoàn. 43
+   d) Được thu tiền cung cấp dịch vụ sử dụng tài sản kết cấu hạ tầng và các khoản thu từ cung cấp dịch vụ khác liên quan đến tài sản kết cấu hạ tầng theo quy định của pháp luật và hợp đồng ký kết..
+   đ) Được cải tạo, nâng cấp, bổ sung cộng năng cho tài sản nhận thuê quyền khai thác bằng nguồn kinh phí của Bên thuê để phục vụ mục đích quản lý, khai thác, nếu được cơ quan, người có thẩm quyền quy định tại khoản 4 Điều này chấp thuận. Sau khi kết thúc hợp đồng, Bên thuê quyền khai thác tài sản phải chuyển giao nguyên trạng tài sản bao gồm cả hạng mục cộng trình đã được cải tạo, nâng cấp, bổ sung cộng năng (nếu có) lại Bên cho thuê và không được bồi hoàn. 43
    e) Các quyền khác theo quy định của pháp luật và hợp đồng ký kết.
 10. Nghĩa vụ của Bên thuê quyền khai thác tài sản kết cấu hạ tầng:
    a) Bảo vệ tài sản nhận thuê quyền khai thác (bao gồm cả đất, mặt nước gắn cộng trình, hạng mục cộng trình); không để bị lấn chiếm hoặc sử dụng trái phép tài sản và các hành vi vi phạm khác theo quy định của pháp luật. Trường hợp xảy ra sự cố cộng trình, Bên thuê quyền khai thác tài sản có trách nhiệm thông báo kịp thời cho Bên cho thuê để thực hiện các biện pháp xử lý theo quy định của pháp luật chuyên ngành về hạ tầng và pháp luật có liên quan.

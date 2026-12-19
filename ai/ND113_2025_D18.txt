@@ -13,5 +13,7 @@ VĂN BẢN: Quy định chi tiết một số điều của Luật Lưu trữ �
    d) Di chuyển dữ liệu giữa các thiết bị trong Kho lưu trữ số bảo đảm không xâm phạm tính toàn vẹn của dữ liệu.
    đ) Bảo đảm tính xác thực của tài liệu lưu trữ số, dữ liệu số trong thời gian lưu trữ tại Kho lưu trữ số.
    e) Bảo đảm tính toàn vẹn của tài liệu lưu trữ số, hồ sơ số, dữ liệu số trong thời gian lưu trữ tại Kho lưu trữ số.
-   g) Bảo đảm khả năng truy cập, xem, đọc, tải, in ấn tài liệu lưu trữ số, dữ liệu số theo thời hạn lưu trữ. _.h) Tự động nhận biết và thông báo hồ sơ, tài liệu đến hạn thu nộp hoặc hết thời hạn lưu trữ. ¡) Đánh giá lại hồ sơ, tài liệu hết thời hạn lưu trữ.
+   g) Bảo đảm khả năng truy cập, xem, đọc, tải, in ấn tài liệu lưu trữ số, dữ liệu số theo thời hạn lưu trữ.
+   h) Tự động nhận biết và thông báo hồ sơ, tài liệu đến hạn thu nộp hoặc hết thời hạn lưu trữ.
+   i) Đánh giá lại hồ sơ, tài liệu hết thời hạn lưu trữ.
    k) Hỗ trợ thực hiện lệnh vô hiệu hóa, sửa, xóa, cập nhật dữ liệu, tài liệu trong quá trình bảo quản.

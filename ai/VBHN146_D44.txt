@@ -2,5 +2,8 @@ MÃ: VBHN146/D44
 VĂN BẢN: Luật Xây dựng (hợp nhất đến Luật 24/2026/QH16) — Văn bản hợp nhất 146/VBHN-VPQH; ban hành 23/09/2026; hiệu lực từ 01/07/2026; là văn bản hợp nhất của Luật 135/2025/QH15
 Điều 44. Cấp giấy phép xây dựng
 1. Điều kiện để cấp giấy phép xây dựng đối với các loại giấy phép quy định tại khoản 1 Điều 43 của Luật này, bao gồm:
+   a) Phù hợp với mục đích sử dụng đất theo quy định của pháp luật về đất đai;
+   b) Phù hợp với quy hoạch đô thị và nông thôn hoặc thiết kế đô thị riêng theo pháp luật về quy hoạch đô thị và nông thôn hoặc quy chế quản lý kiến trúc theo pháp luật về kiến trúc hoặc quy hoạch chi tiết ngành khác theo quy định của pháp luật về quy hoạch, trừ trường hợp cấp giấy phép xây dựng có thời hạn;
+   c) Thiết kế xây dựng bảo đảm an toàn cho công trình và công trình lân cận; thực hiện đầy đủ quy định về bảo vệ môi trường, phòng cháy và chữa cháy; bảo đảm khả năng kết nối hạ tầng kỹ thuật.
 2. Giấy phép xây dựng có thời hạn được cấp cho công trình thuộc khu vực có quy hoạch theo pháp luật về quy hoạch đô thị và nông thôn hoặc quy hoạch chi tiết ngành khác được cơ quan nhà nước có thẩm quyền phê duyệt, công bố nhưng chưa thực hiện và chưa có quyết định thu hồi đất của cơ quan nhà nước có thẩm quyền. 27
 3. Chính phủ quy định chi tiết về điều kiện, thẩm quyền, hồ sơ, trình tự, thủ tục cấp, điều chỉnh, gia hạn, cấp lại, thu hồi, huỷ và công khai giấy phép xây dựng.

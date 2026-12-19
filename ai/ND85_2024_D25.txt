@@ -9,6 +9,7 @@ VĂN BẢN: Quy định chi tiết một số điều của Luật Giá — Ngh�
    e) Báo cáo tình hình doanh nghiệp thẩm định giá định kỳ theo quy định của Bộ Tài chính;
    g) Chứng thư thẩm định giá theo quy định tại khoản 5 Điều 55 Luật Giá;
    h) Thông báo kết quả thẩm định giá của Hội đồng thẩm định giá được thành lập theo thẩm quyền của cơ quan nhà nước ở trung ương và địa phương; 1) Thông tin về giá hàng hóa, dịch vụ khác do cơ quan được giao chủ trì vận hành Cơ sở dữ liệu quốc gia về giá tổ chức thu thập, mua theo quy định của Bộ Tài chính.
+   k) Mức giá của hàng hóa, dịch vụ do cơ quan hiệp thương giá xác định. Việc áp dụng mức giá thực hiện theo quy định tại khoản 5 Điều 27 Luật Giá (Bổ sung theo 128/2026/NĐ-CP, đơn vị ND128_2026/D6/K2; nội dung lấy từ đoạn trích trong văn bản sửa đổi — chưa có bản hợp nhất.)
 2. Thông tin, dữ liệu được cập nhật vào cơ sở dữ liệu về giá tại địa phương:
    a) Báo cáo giá thị trường của Ủy ban nhân dân cấp tỉnh theo quy định của Bộ Tài chính;
    b) Giá tính lệ phí trước bạ do Ủy ban nhân dân cấp tỉnh ban hành theo quy định của pháp luật;
@@ -35,5 +36,5 @@ VĂN BẢN: Quy định chi tiết một số điều của Luật Giá — Ngh�
 LIÊN KẾT (đã ghi trong hệ thống):
 - Điều 25 Nghị định 85/2024/NĐ-CP được sửa đổi bởi Điều 6 Nghị định 128/2026/NĐ-CP (từ 06/04/2026) [Máy bắt]
 - điểm g khoản 1 Điều 25 Nghị định 85/2024/NĐ-CP được sửa đổi bởi khoản 1 Điều 6 Nghị định 128/2026/NĐ-CP (từ 06/04/2026) [Máy bắt]
-- khoản 1 Điều 25 Nghị định 85/2024/NĐ-CP được bổ sung bởi khoản 2 Điều 6 Nghị định 128/2026/NĐ-CP (từ 06/04/2026) [Máy bắt · trỏ cấp trên]
+- điểm k khoản 1 Điều 25 Nghị định 85/2024/NĐ-CP được bổ sung bởi khoản 2 Điều 6 Nghị định 128/2026/NĐ-CP (từ 06/04/2026) [Máy bắt]
 - điểm đ khoản 2 Điều 25 Nghị định 85/2024/NĐ-CP được bổ sung bởi khoản 3 Điều 6 Nghị định 128/2026/NĐ-CP (từ 06/04/2026) [Máy bắt]

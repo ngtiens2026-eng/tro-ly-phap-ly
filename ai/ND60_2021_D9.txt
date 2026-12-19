@@ -7,6 +7,7 @@ VĂN BẢN: Cơ chế tự chủ tài chính của đơn vị sự nghiệp côn
 2. Đơn vị sự nghiệp công tự bảo đảm chi thường xuyên (sau đây gọi là đơn vị nhóm 2) là đơn vị đáp ứng một trong các điều kiện sau:
    a) Đơn vị có mức tự bảo đảm kinh phí chi thường xuyên xác định theo phương án quy định tại Điều 10 Nghị định này bằng hoặc lớn hơn 100% và chưa tự bảo đảm chi đầu tư từ nguồn Quỹ phát triển hoạt động sự nghiệp, nguồn thu phí được để lại chi theo quy định của pháp luật về phí và lệ phí, các nguồn tài chính hợp pháp khác theo quy định của pháp luật;
    b) Đơn vị thực hiện cung cấp dịch vụ sự nghiệp công thuộc danh mục dịch vụ sự nghiệp công, sử dụng ngân sách nhà nước, được Nhà nước đặt hàng hoặc đấu thầu cung cấp dịch vụ sự nghiệp công theo giá tính đủ chi phí (không bao gồm khấu hao tài sản cố định). ;
+   c) Đơn vị cung cấp các dịch vụ sự nghiệp công không sử dụng ngân sách nhà nước, giá dịch vụ sự nghiệp công xác định theo quy định tại điểm b khoản 2 Điều ó Nghị định này tự đảm bảo chi thường xuyên của đơn vị nhưng chưa đảm bảo chi đầu tư. (Bổ sung theo 111/2025/NĐ-CP, đơn vị ND111_2025/D1/K5/b; nội dung lấy từ đoạn trích trong văn bản sửa đổi — chưa có bản hợp nhất.)
 3. Đơn vị sự nghiệp công tự bảo đảm một phần chi thường xuyên (sau đây gọi là đơn vị nhóm 3) là đơn vị có mức tự bảo đảm kinh phí chi thường xuyên xác định theo phương án quy định tại Điều 10 Nghị định này từ 10% đến dưới 100%, được Nhà nước đặt hàng hoặc đấu thầu cung cấp dịch vụ sự nghiệp công theo giá chưa tính đủ chi phí và được phân loại như sau:
    a) Đơn vị tự bảo đảm từ 70% đến dưới 100% chi thường xuyên;
    b) Đơn vị tự bảo đảm từ 30% đến dưới 70% chi thường xuyên;
@@ -14,4 +15,4 @@ VĂN BẢN: Cơ chế tự chủ tài chính của đơn vị sự nghiệp côn
 LIÊN KẾT (đã ghi trong hệ thống):
 - Điều 9 Nghị định 60/2021/NĐ-CP được sửa đổi bởi khoản 5 Điều 1 Nghị định 111/2025/NĐ-CP (từ 07/07/2025) [Máy bắt]
 - điểm b khoản 1 Điều 9 Nghị định 60/2021/NĐ-CP được sửa đổi bởi điểm a khoản 5 Điều 1 Nghị định 111/2025/NĐ-CP (từ 07/07/2025) [Máy bắt]
-- khoản 2 Điều 9 Nghị định 60/2021/NĐ-CP được bổ sung bởi điểm b khoản 5 Điều 1 Nghị định 111/2025/NĐ-CP (từ 07/07/2025) [Máy bắt · trỏ cấp trên]
+- điểm c khoản 2 Điều 9 Nghị định 60/2021/NĐ-CP được bổ sung bởi điểm b khoản 5 Điều 1 Nghị định 111/2025/NĐ-CP (từ 07/07/2025) [Máy bắt]

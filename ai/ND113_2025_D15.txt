@@ -2,7 +2,8 @@ MÃ: ND113_2025/D15
 VĂN BẢN: Quy định chi tiết một số điều của Luật Lưu trữ — Nghị định 113/2025/NĐ-CP; ban hành 03/06/2025; hiệu lực từ 21/07/2025
 Điều 15. Hạ tầng kỹ thuật của Kho lưu trữ số
 1. Hạ tầng lắp đặt thiết bị
-   a) Nhà trạm đặt Kho lưu trữ số phải đảm bảo xây dựng theo tiêu chuẩn thiết kế của trung tâm dữ liệu; khả năng tiếp cận và có ít nhất một lối vào dự phòng riêng biệt; bảo đảm phòng, chống thiên tai, an ninh, an toàn bảo mật của tài liệu lưu trữ số và cơ sở dữ liệu tài liệu lưu trữ. _b) Nguồn điện cung cấp cho DC và DR phải đảm bảo liên tục 24/7 và có hệ thống điện dự phòng.
+   a) Nhà trạm đặt Kho lưu trữ số phải đảm bảo xây dựng theo tiêu chuẩn thiết kế của trung tâm dữ liệu; khả năng tiếp cận và có ít nhất một lối vào dự phòng riêng biệt; bảo đảm phòng, chống thiên tai, an ninh, an toàn bảo mật của tài liệu lưu trữ số và cơ sở dữ liệu tài liệu lưu trữ.
+   b) Nguồn điện cung cấp cho DC và DR phải đảm bảo liên tục 24/7 và có hệ thống điện dự phòng.
    c) Các dịch vụ viễn thông cung cấp tới DC và DR phải có đường ống dẫn chuyên dụng và riêng biệt; cáp nội trong tòa nhà phải được đi trong các trục kỹ thuật trước khi vào phòng máy chứa thiết bị.
 2. Hạ tầng công nghệ thông tin
    a) Bảo đảm phù hợp với quy định vận hành dịch vụ trung tâm dữ liệu theo pháp luật về viễn thông.
@@ -20,9 +21,12 @@ VĂN BẢN: Quy định chi tiết một số điều của Luật Lưu trữ �
    b) Hệ thống mạng kết nối giữa DC và DR.
    c) Cho phép. thiết lập cơ chế nhân bản dữ liệu, quản lý và điều hành các phiên giao tiếp giữa DC và DR, lập lịch cho phép tự động nhân bản và phục hồi hệ thống sau thảm họa.
    d) Riêng biệt với DC.
-   đ) Kết nối kỹ thuật để đồng bộ dữ liệu với DC...e) Đủ năng lực công nghệ và năng lực lưu trữ dữ liệu sao lưu toàn bộ hệ điều hành và dữ liệu từ DC. _g) Thiết lập kết nối với DC và hoạt động thay thế DC trong trường hợp có sự cố.
+   đ) Kết nối kỹ thuật để đồng bộ dữ liệu với DC...
+   e) Đủ năng lực công nghệ và năng lực lưu trữ dữ liệu sao lưu toàn bộ hệ điều hành và dữ liệu từ DC.
+   g) Thiết lập kết nối với DC và hoạt động thay thế DC trong trường hợp có sự cố.
    h) Sao lưu toàn bộ tài liệu, dữ liệu của DC. 1) Bảo vệ an toàn, toàn vẹn tài liệu, dữ liệu sao lưu từ DC trong tình trạng ổn định, lâu dài và tiếp nhận, lưu trữ liên tục các bản sao dự phòng.
-   k) Sao lưu dự phòng đối với các hệ điều hành khác nhau. J) Sử dụng tài liệu và dữ liệu dự phòng.
+   k) Sao lưu dự phòng đối với các hệ điều hành khác nhau.
+   l) Sử dụng tài liệu và dữ liệu dự phòng.
    m) Ngăn chặn sự mất mát dữ liệu và hư hại hệ thống khi phát hiện ra sự cố.
    n) Cảnh báo và ngăn chặn sự xuất hiện bản sao giả mạo.
 6. Hệ thống lưu trữ dự phòng của Kho lưu trữ số

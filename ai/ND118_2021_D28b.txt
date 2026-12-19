@@ -1,0 +1,19 @@
+MÃ: ND118_2021/D28b
+VĂN BẢN: Quy định chi tiết một số điều và biện pháp thi hành Luật Xử lý vi phạm hành chính — Nghị định 118/2021/NĐ-CP; ban hành 23/12/2021; hiệu lực từ 01/01/2022
+Điều 28b. Xử lý vi phạm hành chính trên môi trường điện tử
+(Điều bổ sung theo 190/2025/NĐ-CP, đơn vị ND190_2025/D1/K9; nội dung lấy từ đoạn trích trong văn bản sửa đổi — chưa có bản hợp nhất.)
+1. Sử dụng chữ ký số và xác thực danh tính trong thủ tục xử lý vi phạm hành chính trên môi trường điện tử được thực hiện như sau:
+   a) Người vi phạm, đại diện tổ chức vi phạm sử dụng chữ ký số trong thủ tục xử phạt điện tử phải đáp ứng điều kiện về chữ ký số theo quy định của pháp luật về giao dịch điện tử;
+   b) Trường hợp tổ chức vi phạm thực hiện thủ tục xử phạt điện tử thông qua người đại diện theo pháp luật hoặc theo ủy quyền, thì phải sử dụng chữ ký số của người đại diện theo pháp luật hoặc theo ủy quyền;
+   c) Trường hợp người vi phạm, đại diện tổ chức vi phạm không sử dụng được chữ ký số trong thủ tục xử phạt điện tử, thì sử dụng phương tiện xác thực yếu tố về sinh trắc học bằng ảnh khuôn mặt hoặc vân tay để xác định danh tính theo quy định của pháp luật và thay thế cho chữ ký số của người vi phạm, đại diện tổ chức vi phạm;
+   d) Trường hợp lập biên bản vi phạm hành chính trên môi trường điện tử mà không xác định được chủ thể thực hiện hành vi vi phạm hoặc người vi phạm, đại diện tổ chức vi phạm không ký, thì biên bản chỉ cần chữ ký số của người lập biên bản. +
+2. Việc gửi các biên bản, quyết định và các tài liệu khác trong xử lý vi phạm hành chính trên môi trường điện tử được thực hiện thông qua một trong các phương thức sau:
+   a) Gửi đến địa chỉ thư điện tử của người vi phạm, đại diện tổ chức vi phạm. bị xử phạt đã thông báo với người có thẩm quyền; 1
+   b) Gửi qua ứng dụng định danh quốc gia/tài khoản định danh điện tử (có xác thực mức độ 2 trở lên) hoặc gửi qua ứng dụng được quy định trong các văn bản quy phạm pháp luật của ngành, lĩnh vực, địa phương;
+   c) Gửi tin nhắn SMS đến số điện thoại của người vi phạm, đại diện tổ chức „ vi phạm, bị xử phạt đã thông báo với người có thẩm quyền;
+   d) Gửi đến địa chỉ thư điện tử của cơ quan thu tiền phạt và cơ quan liên quan khác (nếu có) để thi hành.
+3. Thời điểm các biên bản, quyết định và các tài liệu khác trong xử lý vi phạm hành chính trên môi trường điện tử được coi là đã gửi, nhận hợp lệ khi hệ thống thông tin ghi nhận một trong các trường hợp sau:
+   a) Người vi phạm, đại diện tổ chức vi phạm đã xác nhận việc nhận được biên bản, quyết định trong xử lý vi phạm hành chính;
+   b) Người vi phạm, đại diện tổ chức vi phạm đã truy cập, tải về hoặc mở biên bản, quyết định trong xử lý vi phạm hành chính qua hệ thống thông tin.
+4. Trường hợp không thể gửi nhận biên bản, quyết định trong xử lý vi phạm hành chính trên môi trường điện tử do lỗi kỹ thuật, sai thông tin hoặc không xác minh được danh tính người vi phạm, đại diện tổ chức vi phạm thì chuyển sang hình thức gửi trực tiếp theo các quy định tương ứng tại khoản 9 Điều 12 và Điều 17a Nghị định này.
+5. Trong trường hợp những quy định khác về thủ tục xử lý vi phạm hành chính chưa quy định thực hiện theo thủ tục điện tử tại Nghị định này thì áp dụng quy định của Luật Giao dịch điện tử.

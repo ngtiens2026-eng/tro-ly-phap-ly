@@ -2,6 +2,9 @@ MÃ: TT54_2026/D4
 VĂN BẢN: Chế độ quản lý, tính hao mòn, khấu hao tài sản kết cấu hạ tầng thủy lợi (thay TT 24/2025) — Thông tư 54/2026/TT-BTC; ban hành 15/05/2026; hiệu lực từ 15/05/2026
 Điều 4. Tiêu chuẩn tài sản kết cấu hạ tầng thủy lợi xác định là tài sản cố định
 1. Xác định tài sản kết cấu hạ tầng thủy lợi quy định tại khoản 1 Điều 3 Thông tư này:
+   a) Tài sản kết cấu hạ tầng thủy lợi có kết cấu độc lập được xác định là một tài sản;
+   b) Một hệ thống tài sản kết cấu hạ tầng thủy lợi gồm nhiều bộ phận tài sản riêng lẻ liên kết với nhau để cùng thực hiện một hay một số chức năng nhất định, mà nếu thiếu bất kỳ một bộ phận nào trong đó thì cả hệ thống không thể hoạt động được thì hệ thống đó được xác định là một tài sản.
+   c) Trường hợp tài sản kết cấu hạ tầng thủy lợi là một hệ thống được giao cho nhiều cơ quan, đơn vị, doanh nghiệp quản lý, khai thác thì phần tài sản được giao cho từng cơ quan, đơn vị, doanh nghiệp là một tài sản.
 2. Tài sản kết cấu hạ tầng thủy lợi theo quy định tại khoản ] Điều này được xác định là tài sản cố định khi thỏa mãn đồng thời 02 tiêu chuẩn sau đây:
    a) Có thời gian sử dụng để tính hao mòn, trích khấu hao từ 01 (một) năm trở lên;
    b) Có nguyên giá từ 30.000.000 đồng (Ba mươi triệu đồng) trở lên.

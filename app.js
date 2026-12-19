@@ -38,7 +38,7 @@
     const page = $("page"), dialog = $("dialog"), body = $("dialog-body");
     const input = $("query"), results = $("results");
     const mobile = matchMedia("(max-width: 899.98px)");
-    const legend = "Đã xác minh = chú thích văn bản hợp nhất / bảng hiệu lực; Suy luận = công cụ AI ghép, đã kiểm mã và câu trích; Máy bắt = dò mẫu câu; Máy bắt · trỏ cấp trên = bản nguồn không tách riêng điểm/khoản được dẫn nên mở khoản hoặc Điều chứa nó — đối chiếu văn bản gốc trước khi trích dẫn";
+    const legend = "Đã xác minh = chú thích văn bản hợp nhất / bảng hiệu lực; Suy luận = công cụ AI ghép, đã kiểm mã và câu trích; Máy bắt = dò mẫu câu — đối chiếu văn bản gốc trước khi trích dẫn";
     const incoming = new Map(), outgoing = new Map(), changes = new Map();
     const byDoc = new Map(), children = new Map(), parent = new Map(), orderCache = new Map();
     let activeDoc = "", activeCode = "", mounted = null;

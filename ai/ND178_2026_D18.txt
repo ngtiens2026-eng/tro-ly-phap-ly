@@ -24,7 +24,8 @@ VĂN BẢN: Quản lý, sử dụng và khai thác tài sản kết cấu hạ t
    g) Quy định về việc ký quỹ hoặc bảo lãnh ngân hàng để bảo đảm thực hiện hợp đồng (ngoài giá trị chuyển nhượng quyền thu phí sử dụng tài sản theo hợp đồng).
    h) Xử lý trường hợp doanh thu khai thác thực tế có biến động lớn so với doanh thu đối chiếu.
    i) Quản lý, sử dụng số tiền thu được từ chuyển nhượng quyền thu phí sử dụng tài sản.
-   k) Quyền hạn, trách nhiệm của cơ quan quản lý chuyên ngành về hạ tầng hoặc cơ quan được giao nhiệm vụ. I) Quyền hạn, trách nhiệm của cơ quan, đơn vị quản lý tài sản.
+   k) Quyền hạn, trách nhiệm của cơ quan quản lý chuyên ngành về hạ tầng hoặc cơ quan được giao nhiệm vụ.
+   l) Quyền hạn, trách nhiệm của cơ quan, đơn vị quản lý tài sản.
    m) Trách nhiệm tổ chức thực hiện.
 8. Căn cứ Quyết định phê duyệt Đề án chuyển nhượng quyền thu phí sử dụng tài sản kết cấu hạ tầng của cơ quan, người có thẩm quyền:
    a) Cơ quan, đơn vị quản lý tài sản tổ chức thực hiện việc xác định giá khởi điểm để đấu giá chuyển nhượng quyền thu phí sử dụng tài sản theo quy định tại Điều 21 Nghị định này.
@@ -35,10 +36,12 @@ VĂN BẢN: Quản lý, sử dụng và khai thác tài sản kết cấu hạ t
    b) Thông tin của Bên nhận chuyển nhượng quyền thu phí sử dụng tài sản (tổ chức, cá nhân trúng đấu giá).
    c) Danh mục tài sản chuyển nhượng quyền thu phí theo Mẫu số 01B tại Phụ lục ban hành kèm theo Nghị định này. 34
    d) Thời hạn chuyển nhượng quyền thu phí sử dụng tài sản.
-   đ) Doanh thu khai thác tài sản từng năm trong thời hạn chuyển nhượng trong phương án giá khởi điểm để đấu giá (sau đây gọi là doanh thu đối chiếu). _..e) Số tiền chuyển nhượng quyền thu phí sử dụng tài sản (theo giá trúng đấu giá).
+   đ) Doanh thu khai thác tài sản từng năm trong thời hạn chuyển nhượng trong phương án giá khởi điểm để đấu giá (sau đây gọi là doanh thu đối chiếu).
+   e) Số tiền chuyển nhượng quyền thu phí sử dụng tài sản (theo giá trúng đấu giá).
    g) Thời hạn thanh toán tiền chuyển nhượng quyền thu phí sử dụng tài sản: Trường hợp pháp luật chuyên ngành về hạ tầng có quy định về thời hạn thanh toán thì thực hiện theo quy định của pháp luật chuyên ngành. Trường hợp pháp luật chuyên ngành về hạ tầng không có quy định về thời hạn thanh toán thì cơ quan, người có thẩm quyền quy định tại khoản 4 Điều này căn cứ đặc thù của tài sản, giá trị hợp đồng chuyển nhượng quyền thu phí tài sản để quyết định cụ thể thời hạn thanh toán nhưng tối đa là 12 tháng, số lần thanh toán tối đa là 03 lần tương ứng với giá trị cụ thể của từng lần thanh toán.
    h) Thực hiện ký quỹ hoặc bảo lãnh ngân hàng để bảo đảm thực hiện hợp đồng (ngoài giá trị chuyển nhượng quyền thu phí sử dụng tài sản theo hợp đồng): Cơ quan, người có thẩm quyền quy định tại khoản 4 Điều này căn cứ đặc thù việc khai thác của từng loại tài sản kết cấu hạ tầng để xem xét quyết định đối với từng trường hợp việc ký quỹ hoặc bảo lãnh theo quy định của pháp luật để đảm bảo trách nhiệm thực hiện hợp đồng và các nghĩa vụ phát sinh trong quá trình thực hiện hợp đồng của Bên nhận chuyển nhượng.
-   i) Trách nhiệm, yêu cầu kỹ thuật bảo trì cộng trình thuộc tài sản kết cấu hạ tầng và các nội dung cần thiết khác liên quan đến cộng tác bảo trì. _k) Thời hạn Bên chuyển nhượng quyền thu phí sử dụng tài sản bàn giao quyền khai thác cho Bên nhận chuyển nhượng; thời hạn Bên nhận chuyển nhượng bàn giao lại quyền khai thác tài sản cho Bên chuyển nhượng.
+   i) Trách nhiệm, yêu cầu kỹ thuật bảo trì cộng trình thuộc tài sản kết cấu hạ tầng và các nội dung cần thiết khác liên quan đến cộng tác bảo trì.
+   k) Thời hạn Bên chuyển nhượng quyền thu phí sử dụng tài sản bàn giao quyền khai thác cho Bên nhận chuyển nhượng; thời hạn Bên nhận chuyển nhượng bàn giao lại quyền khai thác tài sản cho Bên chuyển nhượng.
    l) Xử lý trường hợp doanh thu khai thác thực tế có biến động lớn so với doanh thu đối chiếu: Cơ quan, người có thẩm quyền quy định tại khoản 4 Điều này căn cứ đặc thù của từng loại hạ tầng, quy định của pháp luật chuyên ngành về hạ tầng để quy định cụ thể mức biến động tăng giữa doanh thu khai thác và doanh thu đối chiếu nhưng không vượt quá 125% doanh thu đối chiếu làm căn cứ để quy định mức nộp bổ sung của Bên nhận chuyển nhượng quyền thu phí sử dụng tài sản kết cấu hạ tầng. Mức nộp bổ sung không thấp hơn 50% phần doanh thu tăng thêm vượt quá tỷ lệ % nêu trên.
    m) Điều kiện chấm dứt hợp đồng. 35
    n) Quyền và nghĩa vụ của các bên.

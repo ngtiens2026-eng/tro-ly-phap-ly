@@ -43,7 +43,8 @@ Hệ thống quản lý tài liệu lưu trữ số phải có đầy đủ các
    c) Có khả năng bảo mật quá trình giao, nhận tài liệu đối với dữ liệu chứa thông tin bí mật nhà nước và khi có yêu cầu.
    d) Có chức năng chống chối bỏ quá trình giao, nhận tài liệu.
 7. Quản lý sự di chuyển và tiếp nhận tài liệu
-   a) Có quy trình quản lý và kiểm soát việc di chuyển, tiếp nhận tài liệu trực tiếp, trực tuyến. : „._b) Có tính năng lưu vết và chống chối bỏ lịch sử quá trình di chuyển và tiếp nhận tài liệu.
+   a) Có quy trình quản lý và kiểm soát việc di chuyển, tiếp nhận tài liệu trực tiếp, trực tuyến. : „.
+   b) Có tính năng lưu vết và chống chối bỏ lịch sử quá trình di chuyển và tiếp nhận tài liệu.
    c) Bảo mật thông tin dữ liệu trong quá trình di chuyển và tiếp nhận tài liệu.
    d) Bảo mật thông tin của quá trình di chuyển và tiếp nhận tài liệu.
    đ) Có biện pháp bảo mật các tin nhắn ngoại tuyến của quá trình di chuyển và tiếp nhận tài liệu.
