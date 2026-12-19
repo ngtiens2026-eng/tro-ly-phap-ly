@@ -1,9 +1,9 @@
 MÃ: ND31_2026/D12
 VĂN BẢN: Quy định xử phạt vi phạm hành chính trong lĩnh vực lưu trữ — Nghị định 31/2026/NĐ-CP; ban hành 21/01/2026; hiệu lực từ 08/03/2026
 Điều 12. Vi phạm quy định về số hóa tài liệu lưu trữ
-1. Phạt tiền từ 1.000.000 đồng đến 3.000.000 đồng đối với tổ chức có hành vi số hóa tài liệu không đáp ứng một trong các yêu cầu sau: tài liệu lưu trữ số hóa không đúng định dạng, độ phân giải; đặt tên tệp tin không đúng quy định; không kết nối dữ liệu chủ, chiếm tỷ lệ dưới 1% tổng số tài liệu của phông liệu hoặc khối tài liệu đưa ra số hóa. 5 tài
+1. Phạt tiền từ 1.000.000 đồng đến 3.000.000 đồng đối với tổ chức có hành vi số hóa tài liệu không đáp ứng một trong các yêu cầu sau: tài liệu lưu trữ số hóa không đúng định dạng, độ phân giải; đặt tên tệp tin không đúng quy định; không kết nối dữ liệu chủ, chiếm tỷ lệ dưới 1% tổng số tài liệu của phông tài liệu hoặc khối tài liệu đưa ra số hóa.
 2. Phạt tiền từ 3.000.000 đồng đến 5.000.000 đồng đối với tổ chức có một trong các hành vi vi phạm sau đây:
-   a) Số hóa tài liệu không đáp ứng một trong các yêu cầu sau: tài liệu lưu trữ số hóa không đúng định dạng, độ phân giải; đặt tên tệp tin không đúng quy định; không kết nối dữ liệu chủ, chiếm tỷ lệ từ 1% đến dưới 1,5% tổng số tài liệu của phông tài liệu hoặc khối tài liệu đưa ra số hóa; lãi
+   a) Số hóa tài liệu không đáp ứng một trong các yêu cầu sau: tài liệu lưu trữ số hóa không đúng định dạng, độ phân giải; đặt tên tệp tin không đúng quy định; không kết nối dữ liệu chủ, chiếm tỷ lệ từ 1% đến dưới 1,5% tổng số tài liệu của phông tài liệu hoặc khối tài liệu đưa ra số hóa;
    b) Không xây dựng quy trình xuất tài liệu và trả tài liệu lưu trữ khi thực hiện số hóa; thực hiện số hóa khi quy trình chưa được cơ quan, tổ chức, cá nhân quản lý tài liệu phê duyệt;
    c) Tổ chức số hóa ở địa điểm không đáp ứng yêu cầu theo quy định về cơ sở vật chất, bàn, ghế, ánh sáng, điều hòa không khí hoặc có nguy cơ ngập nước, ẩm mốc, thiếu an toàn, gây hư hỏng tài liệu;
    d) Không lắp đặt hệ thống giám sát 24/7 tại địa điểm số hóa.

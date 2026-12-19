@@ -1,14 +1,16 @@
 MÃ: ND113_2025/D21
 VĂN BẢN: Quy định chi tiết một số điều của Luật Lưu trữ — Nghị định 113/2025/NĐ-CP; ban hành 03/06/2025; hiệu lực từ 21/07/2025
 Điều 21. Chức năng quản trị cơ sở dữ liệu và sao lưu phục hồi dữ liệu
-1. Hệ thống quản lý tài liệu lưu trữ số phải có đầy đủ chức năng thực hiện nghiệp vụ quản trị cơ sở dữ liệu tài liệu lưu trữ sau đây:..a) Kết nối, liên thông với hệ thống thông tin khác để tích hợp, chia sẻ, đồng bộ dữ liệu tài liệu lưu trữ theo quy định.
+1. Hệ thống quản lý tài liệu lưu trữ số phải có đầy đủ chức năng thực hiện nghiệp vụ quản trị cơ sở dữ liệu tài liệu lưu trữ sau đây:
+   a) Kết nối, liên thông với hệ thống thông tin khác để tích hợp, chia sẻ, đồng bộ dữ liệu tài liệu lưu trữ theo quy định.
    b) Kết nối liên tục giữa hồ sơ, tài liệu và dữ liệu chủ của hồ sơ, tài liệu.
    c) Xác định hồ sơ gốc và các hồ sơ liên quan đối với trường hợp một tệp tin tài liệu là thành phần của nhiều hồ sơ.
    d) Quản lý cơ sở dữ liệu tài liệu lưu trữ độc lập.
    đ) Cập nhật cơ sở dữ liệu tài liệu lưu trữ của cơ quan, tổ chức, bộ, ngành, địa phương, quốc gia theo thẩm quyền và trách nhiệm.
    e) Kết nối, chia sẻ cơ sở dữ liệu tài liệu lưu trữ với các hệ thống khác trong và ngoài Kho lưu trữ số.
    g) Xuất được các báo cáo thống kê định kỳ hoặc đột xuất theo yêu cầu của người dùng.
-   h) Lưu vết đầy đủ trong Hệ thống quản lý tài liệu lưu trữ số các thông tin về lịch sử giao dịch, bảo quản, truy cập và sử dụng, bảo vệ, chuyển đổi, giao nhận, xác thực của hồ sơ, tài liệu, dữ liệu số. ï) Xuất ra dạng văn bản đối với các thông tin quy định tại điểm h khoản này.
+   h) Lưu vết đầy đủ trong Hệ thống quản lý tài liệu lưu trữ số các thông tin về lịch sử giao dịch, bảo quản, truy cập và sử dụng, bảo vệ, chuyển đổi, giao nhận, xác thực của hồ sơ, tài liệu, dữ liệu số.
+   i) Xuất ra dạng văn bản đối với các thông tin quy định tại điểm h khoản này.
 2. Hệ thống quản lý tài liệu lưu trữ số phải có đầy đủ chức năng sao lưu và phục hồi dữ liệu sau đây:
    a) Thực hiện quy trình sao lưu và phục hồi dữ liệu.
    b) Kiểm soát quyền của quản trị viên phụ trách việc sao lưu và phục hồi dữ liệu.

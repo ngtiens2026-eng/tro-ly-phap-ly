@@ -1,9 +1,9 @@
 MÃ: ND30_2020/D22
 VĂN BẢN: Về công tác văn thư — Nghị định 30/2020/NĐ-CP; ban hành 05/03/2020; hiệu lực từ 05/03/2020
 Điều 22. Đăng ký văn bản đến
-1. Việc đăng ký văn bản đến phải bảo đảm đầy đủ, rõ ràng, chính xác các thông tin cần thiết theo mẫu Sổ đăng ký văn bản đến hoặc theo thông tin đầu vào của dữ liệu quản lý văn bản đến. Những văn bản đến không được đăng ký tại Văn thư cơ quan thì đơn vị, cá nhân không có trách nhiệm giải quyết, trừ những loại văn bản đến được đăng ký riêng theo quy định của pháp luật.
+1. Việc đăng ký văn bản đến phải bảo đảm đầy đủ, rõ ràng, chính xác các thông tin cần thiết theo mẫu sổ đăng ký văn bản đến hoặc theo thông tin đầu vào của dữ liệu quản lý văn bản đến. Những văn bản đến không được đăng ký tại Văn thư cơ quan thì đơn vị, cá nhân không có trách nhiệm giải quyết, trừ những loại văn bản đến được đăng ký riêng theo quy định của pháp luật.
 2. Số đến của văn bản được lấy liên tiếp theo thứ tự và trình tự thời gian tiếp nhận văn bản trong năm, thống nhất giữa văn bản giấy và văn bản điện tử.
-3. Đăng ký văn bản Văn bản được đăng ký bằng số hoặc bằng Hệ thống.
-   a) Đăng ký văn bản đến bằng số Văn thư cơ quan đăng ký văn bản vào Sổ đăng ký văn bản đến. Mẫu Sổ đăng ký văn bản đến theo quy định tại Phụ lục IV Nghị định này.
-   b) Đăng ký văn bản đến bằng Hệ thống Văn thư cơ quan tiếp nhận văn bản và đăng ký vào Hệ thống. Trường hợp cần thiết, Văn thư cơ quan thực hiện số hóa văn bản đến theo quy định tại Phụ lục I Nghị định này. Văn thư cơ quan cập nhật vào Hệ thống các trường ⁄ thông tin đầu vào của dữ liệu quản lý văn bản đến theo quy định tại Phụ lục VI Nghị định này. Văn bản đến được đăng ký vào Hệ thống phải được in ra giấy đầy đủ các trường thông tin theo mẫu Sổ đăng ký văn bản đến, ký nhận và đóng số để quản lý.
+3. Đăng ký văn bản Văn bản được đăng ký bằng sổ hoặc bằng Hệ thống.
+   a) Đăng ký văn bản đến bằng sổ Văn thư cơ quan đăng ký văn bản vào sổ đăng ký văn bản đến. Mẫu sổ đăng ký văn bản đến theo quy định tại Phụ lục IV Nghị định này.
+   b) Đăng ký văn bản đến bằng Hệ thống Văn thư cơ quan tiếp nhận văn bản và đăng ký vào Hệ thống. Trường hợp cần thiết, Văn thư cơ quan thực hiện số hóa văn bản đến theo quy định tại Phụ lục I Nghị định này. Văn thư cơ quan cập nhật vào Hệ thống các trường thông tin đầu vào của dữ liệu quản lý văn bản đến theo quy định tại Phụ lục VI Nghị định này. Văn bản đến được đăng ký vào Hệ thống phải được in ra giấy đầy đủ các trường thông tin theo mẫu Sổ đăng ký văn bản đến, ký nhận và đóng sổ để quản lý.
 4. Văn bản mật được đăng ký theo quy định của pháp luật về bảo vệ bí mật nhà nước.

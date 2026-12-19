@@ -2,7 +2,7 @@ MÃ: ND113_2025/D38
 VĂN BẢN: Quy định chi tiết một số điều của Luật Lưu trữ — Nghị định 113/2025/NĐ-CP; ban hành 03/06/2025; hiệu lực từ 21/07/2025
 Điều 38. Thủ tục cấp Giấy chứng nhận đủ điều kiện kinh doanh dịch vụ lưu trữ
 1. Giấy chứng nhận đủ điều kiện kinh doanh dịch vụ lưu trữ (viết tắt là Giấy chứng nhận) do Sở Nội vụ tỉnh, thành phố trực thuộc trung ương (viết tắt là Sở Nội vụ) cấp theo đề nghị của tổ chức kinh doanh dịch vụ lưu trữ quy định tại điểm a và điểm b khoản 1 Điều 53 Luật Lưu trữ.
-2. Tổ chức kinh doanh dịch vụ lưu trữ gửi 01 bộ hồ sơ tới Sở Nội vụ nơi - tô chức đặt trụ sở để đề nghị cấp Giấy chứng nhận đủ điều kiện kinh doanh dịch vụ lưu trữ và chịu trách nhiệm về tính chính xác, trung thực của hồ sơ.
+2. Tổ chức kinh doanh dịch vụ lưu trữ gửi 01 bộ hồ sơ tới Sở Nội vụ nơi tổ chức đặt trụ sở để đề nghị cấp Giấy chứng nhận đủ điều kiện kinh doanh dịch vụ lưu trữ và chịu trách nhiệm về tính chính xác, trung thực của hồ sơ.
 3. Hồ sơ đề nghị cấp Giấy chứng nhận theo quy định tại Điều 36 Nghị định này gồm:
    a) Đơn đề nghị theo Mẫu số 03 tại Phụ lục ban hành kèm theo Nghị định này.
    b) Bản sao hợp lệ (bao gồm bản sao được cấp từ sổ gốc hoặc bản sao chứng thực hoặc bản sao chứng thực điện tử hoặc bản sao đối chiếu với bản chính) giấy chứng nhận hoặc giấy phép tương đương với giấy chứng nhận đăng ký kinh doanh hợp lệ khác theo quy định của pháp luật về đầu tư và pháp luật về doanh nghiệp (nếu có).
@@ -11,8 +11,8 @@ VĂN BẢN: Quy định chi tiết một số điều của Luật Lưu trữ �
    đ) Bản vẽ hoàn công hạng mục công trình xây dựng khu vực kho bảo quản tài liệu, hệ thống điện liên quan, hệ thống nước liên quan.
    e) Văn bản chấp thuận kết quả nghiệm thu phòng cháy, chữa cháy của cơ quan quản lý về phòng cháy, chữa cháy.
    g) Danh mục các thiết bị bảo vệ, bảo quản theo quy định tại khoản 4 Điều 10 Nghị định này.
-   h) Danh sách nhân sự có chứng chỉ hành nghề lưu trữ theo Mẫu số 07 tại Phụ lục ban hành kèm theo Nghị định này. :
-4. Hồ sơ đề nghị cấp Giấy chứng nhận theo quy định tại Điều 37 Nghị định này gồm: -
+   h) Danh sách nhân sự có chứng chỉ hành nghề lưu trữ theo Mẫu số 07 tại Phụ lục ban hành kèm theo Nghị định này.
+4. Hồ sơ đề nghị cấp Giấy chứng nhận theo quy định tại Điều 37 Nghị định này gồm:
    a) Đơn đề nghị theo Mẫu số 03 tại Phụ lục ban hành kèm theo Nghị định này.
    b) Bản sao hợp lệ (bao gồm bản sao được cấp từ sổ gốc hoặc bản sao chứng thực hoặc bản sao chứng thực điện tử hoặc bản sao đối chiếu với bản chính) giấy chứng nhận hoặc giấy phép tương đương với giấy chứng nhận đăng ký kinh doanh hợp lệ khác theo quy định của pháp luật về đầu tư và pháp luật về doanh nghiệp (nếu có).
    c) Bản thuyết minh đáp ứng hạ tầng kỹ thuật theo Mẫu số 06 tại Phụ lục ban hành kèm theo Nghị định này.
@@ -20,11 +20,11 @@ VĂN BẢN: Quy định chi tiết một số điều của Luật Lưu trữ �
    đ) Danh mục thiết bị công nghệ thông tin.
    e) Danh sách nhân sự có chứng chỉ hành nghề lưu trữ theo Mẫu số 07 tại Phụ lục ban hành kèm theo Nghị định này.
 5. Hình thức nộp hồ sơ và nhận kết quả
-   a) Hình thức nộp hồ sơ Nộp hồ sơ trực tiếp tại Sở Nội vụ tỉnh (qua bộ phận một cửa) hoặc thông qua dịch vụ bưu chính hoặc thông qua hệ thống dịch vụ công trực tuyến. Đối với hồ sơ nộp trực tiếp, ngày nhận hồ sơ là ngày bộ phận tiếp nhận hồ sơ nhận được hồ sơ do tổ chức trực tiếp nộp. Đối với hồ sơ nộp bằng cách sử dụng dịch vụ bưu chính, ngày nhận hồ sơ là ngày bộ phận tiếp nhận hồ sơ nhận được hồ sơ do đơn vị cung cấp dịch vụ bưu chính chuyển đến. Đối với hồ sơ nộp qua hệ thống dịch vụ công trực tuyến, ngày nhận hồ sơ là ngày hệ thống dịch vụ công trực tuyến thông báo hồ sơ đến Sở Nội vụ,
+   a) Hình thức nộp hồ sơ Nộp hồ sơ trực tiếp tại Sở Nội vụ tỉnh (qua bộ phận một cửa) hoặc thông qua dịch vụ bưu chính hoặc thông qua hệ thống dịch vụ công trực tuyến. Đối với hồ sơ nộp trực tiếp, ngày nhận hồ sơ là ngày bộ phận tiếp nhận hồ sơ nhận được hồ sơ do tổ chức trực tiếp nộp. Đối với hồ sơ nộp bằng cách sử dụng dịch vụ bưu chính, ngày nhận hồ sơ là ngày bộ phận tiếp nhận hồ sơ nhận được hồ sơ do đơn vị cung cấp dịch vụ bưu chính chuyển đến. Đối với hồ sơ nộp qua hệ thống dịch vụ công trực tuyến, ngày nhận hồ sơ là ngày hệ thống dịch vụ công trực tuyến thông báo hồ sơ đến Sở Nội vụ.
    b) Cách thức nhận kết quả Tổ chức kinh doanh dịch vụ lưu trữ có thể lựa chọn hình thức nhận Giấy chứng nhận bằng cách đăng ký trên hệ thống dịch vụ công trực tuyến khi nộp hồ sơ hoặc lựa chọn hình thức trên đơn đề nghị Mẫu số 03 tại Phụ lục ban hành kèm theo Nghị định này. Trường hợp tổ chức đề nghị nhận kết quả qua dịch vụ bưu chính thực hiện theo hướng dẫn của cơ quan cung cấp dịch vụ bưu chính.
 6. Thời hạn và quy trình xử lý hồ sơ
    a) Trường hợp thành phần hồ sơ không đầy đủ hoặc không hợp lệ, trong thời hạn 03 ngày làm việc kể từ ngày nhận được hồ sơ, Sở Nội vụ thông báo bằng văn bản cho tổ chức yêu cầu bổ sung, hoàn thiện hồ sơ. Trong thời hạn 05 ngày làm việc kể từ ngày nhận được thông báo của Sở Nội vụ, tổ chức phải bổ sung, hoàn thiện hồ sơ gửi Sở Nội vụ để xem xét, quyết định.
-   b) Trường hợp hồ sơ hợp lệ và nội ¡ dung tài liệu trong hồ sơ đáp ứng đầy đủ điều kiện, trong thời hạn 10 ngày kế từ ï ngày nhận được hồ sơ, Sở Nội vụ cấp Giấy chứng nhận cho tổ chức theo Mẫu số 08 tại Phụ lục ban hành kèm theo Nghị định này và gửi thông tin về Bộ Nội vụ (Cục Văn thư và Lưu trữ nhà nước) để biết.
+   b) Trường hợp hồ sơ hợp lệ và nội dung tài liệu trong hồ sơ đáp ứng đầy đủ điều kiện, trong thời hạn 10 ngày kể từ ngày nhận được hồ sơ, Sở Nội vụ cấp Giấy chứng nhận cho tổ chức theo Mẫu số 08 tại Phụ lục ban hành kèm theo Nghị định này và gửi thông tin về Bộ Nội vụ (Cục Văn thư và Lưu trữ nhà nước) để biết.
    c) Trường hợp hồ sơ hợp lệ nhưng nội dung tài liệu trong hồ sơ không đáp ứng đầy đủ điều kiện, trong thời hạn 10 ngày kể từ ngày nhận được hồ sơ, Sở Nội vụ thông báo cho tổ chức bằng văn bản nêu rõ lý do từ chối cấp Giấy chứng nhận.
 7. Giấy chứng nhận không còn hiệu lực trong các trường hợp sau đây:
    a) Tổ chức kinh doanh dịch vụ lưu trữ phá sản, bị giải thể.

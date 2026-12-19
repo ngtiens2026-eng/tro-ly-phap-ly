@@ -7,7 +7,7 @@ VĂN BẢN: Quản lý, thanh toán, quyết toán vốn đầu tư công (phầ
 4. Thẩm tra công nợ của dự án.
 5. Thẩm tra các khoản chi phí không hình thành tài sản.
 6. Thẩm tra số lượng, giá trị tài sản hình thành là kết quả của quá trình thực hiện dự án (nếu có).
-7. Việc chấp hành của chủ đầu tư và các đơn vị liên quan đối với kết luận, kiến nghị của các cơ quan thanh tra, kiểm tra, Kiểm toán nhà nước (nếu có).
+7. Việc chấp hành của chủ đầu tư và các đơn vị liên quan đối với kết luận, kiến nghị của các cơ quan thanh tra, kiểm tra, Kiểm toán Nhà nước (nếu có).
 8. Nhận xét, đánh giá, kiến nghị.
 LIÊN KẾT (đã ghi trong hệ thống):
 - Điều 43 Nghị định 254/2025/NĐ-CP bị bãi bỏ bởi điểm b khoản 5 Điều 31 Nghị định 193/2026/NĐ-CP (từ 01/07/2026) [Đã xác minh]

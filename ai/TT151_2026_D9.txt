@@ -1,6 +1,6 @@
 MÃ: TT151_2026/D9
 VĂN BẢN: Chế độ quản lý, tính hao mòn, khấu hao tài sản kết cấu hạ tầng (gồm kết cấu hạ tầng đê điều) — Thông tư 151/2026/TT-BTC; ban hành 09/10/2026; hiệu lực từ 24/11/2026
-Điều 9. Nguyên tắc tính hao mòn, trích khâu hao tài sản kết cấu hạ tầng
+Điều 9. Nguyên tắc tính hao mòn, trích khấu hao tài sản kết cấu hạ tầng
 1. Tài sản kết cấu hạ tầng xác định là tài sản cố định quy định tại Điều 4 Thông tư này được giao cho đối tượng quản lý tài sản phải tính hao mòn theo quy định tại Thông tư này, trừ các trường hợp quy định tại khoản 2, khoản 3 Điều này. Đối với tài sản mà đối tượng quản lý tài sản tiếp nhận từ cơ quan, tổ chức, đơn vị, doanh nghiệp khác theo quyết định của cơ quan, người có thẩm quyền trong năm thì việc tính hao mòn trong năm đó được thực hiện tại đối tượng được tiếp nhận tài sản; việc trích khấu hao được thực hiện tại đối tượng tiếp nhận tài sản kể từ thời điểm tiếp nhận tài sản (theo Biên bản bàn giao, tiếp nhận tài sản).
 2. Tài sản kết cấu hạ tầng được trích khấu hao trong trường hợp sau:
    a) Tài sản kết cấu hạ tầng tại đơn vị sự nghiệp công lập tự bảo đảm chi thường xuyên và chi đầu tư (trừ trường hợp giá dịch vụ sự nghiệp công theo quy định của pháp luật do đơn vị cung cấp không bao gồm chi phí khấu hao tài sản kết cấu hạ tầng, đơn vị quản lý tài sản thực hiện tính hao mòn theo quy định tại Thông tư này).
@@ -9,18 +9,18 @@ VĂN BẢN: Chế độ quản lý, tính hao mòn, khấu hao tài sản kết 
    a) Tài sản kết cấu hạ tầng chưa tính hết hao mòn, chưa trích khấu hao hết giá trị nhưng đã bị hư hỏng không thể sửa chữa để sử dụng được.
    b) Tài sản kết cấu hạ tầng đã tính đủ hao mòn, trích khấu hao hết giá trị nhưng vẫn còn sử dụng được.
    c) Tài sản kết cấu hạ tầng trong thời gian chuyển nhượng có thời hạn quyền khai thác hoặc trong thời gian chuyển giao quyền khai thác theo quy định của pháp luật chuyên ngành về hạ tầng.
-   d) Tài sản kết cấu hạ tầng trong thời gian bàn giao cho nhà đầu tư thực 18 hiện dự án đầu tư theo phương thức đối tác công tư.
+   d) Tài sản kết cấu hạ tầng trong thời gian bàn giao cho nhà đầu tư thực hiện dự án đầu tư theo phương thức đối tác công tư.
 4. Việc tính hao mòn, trích khấu hao tài sản kết cấu hạ tầng được thực hiện trên cơ sở các tiêu chí sau:
    a) Loại tài sản (hệ thống/từng tài sản độc lập).
-   b) Thời gian sử dụng đề tính hao mòn, trích khấu hao tài sản kết cấu hạ tầng.
+   b) Thời gian sử dụng để tính hao mòn, trích khấu hao tài sản kết cấu hạ tầng.
    c) Tỷ lệ hao mòn, khấu hao.
    d) Kỳ kế toán theo quy định của pháp luật về kế toán.
-5. Căn cứ tình hình kết cầu chi phí khấu hao tài sản kết cấu hạ tầng vào giá sản phẩm, dịch vụ hạ tầng, đối tượng quản lý tài sản xác định hình thức tính hao mòn, trích khẩu hao tài sản kết cấu hạ tầng như sau:
+5. Căn cứ tình hình kết cấu chi phí khấu hao tài sản kết cấu hạ tầng vào giá sản phẩm, dịch vụ hạ tầng, đối tượng quản lý tài sản xác định hình thức tính hao mòn, trích khấu hao tài sản kết cấu hạ tầng như sau:
    a) Đối với tài sản kết cấu hạ tầng không được tính (kết cấu) chi phí khấu hao vào giá sản phẩm, dịch vụ hạ tầng thì đối tượng quản lý tài sản chỉ thực hiện tính hao mòn đối với tài sản đó.
    b) Đối với tài sản kết cấu hạ tầng được tính (kết cấu) toàn bộ chi phí khấu hao vào giá sản phẩm, dịch vụ hạ tầng thì đối tượng quản lý tài sản chỉ thực hiện trích khấu hao đối với tài sản đó.
-   c) Đối với tài sản kết cấu hạ tầng được tính (kết cấu) một phần chi phí khấu hao vào giá sản phẩm, dịch vụ hạ tầng thì đối tượng quản lý tài sản vừa thực hiện tính hao mòn, vừa thực hiện trích khấu hao đối với tài sản đó theo nguyên tắc tổng giá trị tính hao mòn và trích khấu hao năm của tài sản bằng mức hao mòn hằng năm của tài sản kết cấu hạ chỉ thực hiện tính hao mòn; trong đó mức trích khấu hao hằng năm là chi phí khấu hao được tính (kết cấu) vào giá sản phẩm, dịch vụ hạ tầng và không vượt quá mức hao mòn hằng năm của tài sản chỉ thực hiện tính hao mòn.
+   c) Đối với tài sản kết cấu hạ tầng được tính (kết cấu) một phần chi phí khấu hao vào giá sản phẩm, dịch vụ hạ tầng thì đối tượng quản lý tài sản vừa thực hiện tính hao mòn, vừa thực hiện trích khấu hao đối với tài sản đó theo nguyên tắc tổng giá trị tính hao mòn và trích khấu hao năm của tài sản bằng mức hao mòn hằng năm của tài sản kết cấu hạ tầng chỉ thực hiện tính hao mòn; trong đó mức trích khấu hao hằng năm là chi phí khấu hao được tính (kết cấu) vào giá sản phẩm, dịch vụ hạ tầng và không vượt quá mức hao mòn hằng năm của tài sản chỉ thực hiện tính hao mòn.
 6. Việc tính hao mòn, trích khấu hao tài sản kết cấu hạ tầng thực hiện như sau:
-   a) Đồi với tài sản kết cấu hạ tầng chỉ thực hiện tính hao mòn thì việc tính hao mòn thực hiện mỗi năm 01 (một) lần vào ngày 31 tháng 12, trước khi khóa sổ kế toán và thực hiện theo quy định tại Điều 11 Thông tư này.
+   a) Đối với tài sản kết cấu hạ tầng chỉ thực hiện tính hao mòn thì việc tính hao mòn thực hiện mỗi năm 01 (một) lần vào ngày 31 tháng 12, trước khi khóa sổ kế toán và thực hiện theo quy định tại Điều 11 Thông tư này.
    b) Đối với tài sản kết cấu hạ tầng chỉ thực hiện trích khấu hao thì việc trích khấu hao được thực hiện theo quy định về trích khấu hao tài sản cố định áp dụng cho doanh nghiệp.
    c) Đối với tài sản kết cấu hạ tầng vừa thực hiện tính hao mòn vừa thực hiện trích khấu hao thì việc tính hao mòn thực hiện mỗi năm 01 (một) lần vào ngày 31 tháng 12, trước khi khóa sổ kế toán, việc trích khấu hao được thực hiện theo tháng và theo quy định tại Điều 11 Thông tư này.
 LIÊN KẾT (đã ghi trong hệ thống):

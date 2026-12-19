@@ -4,10 +4,10 @@ VĂN BẢN: Quy định chi tiết một số điều của Luật Giá — Ngh�
 1. Bộ Tài chính thống nhất quản lý Cơ sở dữ liệu quốc gia về giá; được quyền giao đơn vị chuyên môn trực thuộc tổ chức việc quản trị, điều hành toàn bộ hoạt động của hệ thống Cơ sở dữ liệu quốc gia về giá.
 2. Ủy ban nhân dân cấp tỉnh quản lý cơ sở dữ liệu về giá tại địa phương; được quyền giao cho cơ quan, đơn vị trực thuộc tổ chức việc quản trị, điều hành toàn bộ hoạt động của hệ thống cơ sở dữ liệu về giá tại địa phương.
 3. Theo chức năng, nhiệm vụ, cơ cấu tổ chức, cơ quan, đơn vị được giao tổ chức việc quản trị, điều hành cơ sở dữ liệu về giá theo quy định tại khoản 1 và khoản 2 Điều này phân công đơn vị chuyên môn trực thuộc hoặc đơn vị sự nghiệp công lập để triển khai các hoạt động cụ thể của cơ sở dữ liệu về giá.
-4. Nội dung thông tin, dữ liệu được cập nhật, duy trì thường xuyên, đầy đủ; tăng cường công khai thông tin, dữ liệu về giá theo quy định của pháp luật. Cơ quan, tổ chức, cá nhân có trách nhiệm sử dụng thông tin, dữ liệu từ cơ sở dữ liệu về giá đúng mục đích, phù hợp với tính chất, yêu cầu của nhiệm vụ, chịu trách nhiệm trong việc sử dụng, trích dẫn thông tin, dữ liệu từ cơ sở dữ liệu về giá.
+4. Nội dung thông tin, dữ liệu được cập nhật, duy trì thường xuyên, đầy đủ; tăng cường công khai thông tin, dữ liệu về giá theo quy định của pháp luật. Cơ quan, tổ chức, cá nhân có trách nhiệm, sử dụng thông tin, dữ liệu từ cơ sở dữ liệu về giá đúng mục đích, phù hợp với tính chất, yêu cầu của nhiệm vụ, chịu trách nhiệm trong việc sử dụng, trích dẫn thông tin, dữ liệu từ cơ sở dữ liệu về giá.
 5. Việc vận hành, bảo trì, nâng cấp phải bảo đảm an toàn cho cơ sở dữ liệu về giá:
    a) Thực hiện sao lưu thông tin, dữ liệu, xử lý sự cố và khôi phục dữ liệu;
    b) Bảo dưỡng, sửa chữa, nâng cấp phần cứng, phần mềm;
-   c) Giám sát, kiểm tra, kịp thời phát hiện và ngăn chặn sự xâm phạm bất hợp pháp vào hệ thống:
+   c) Giám sát, kiểm tra, kịp thời phát hiện và ngăn chặn sự xâm phạm bất hợp pháp vào hệ thống;
    d) Có cơ chế lưu vết việc tạo, thay đổi thông tin, dữ liệu.
 6. Cơ quan được giao trách nhiệm quản lý cơ sở dữ liệu về giá theo quy định tại khoản 1 và khoản 2 Điều này tổ chức thực hiện và ban hành quyết định về quy chế hoạt động, vận hành, khai thác thông tin, dữ liệu từ cơ sở dữ liệu về giá.

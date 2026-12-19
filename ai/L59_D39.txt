@@ -10,7 +10,7 @@ VĂN BẢN: Ngân sách nhà nước (gộp đầu tư công; thay Luật NSNN 8
    c) Quốc phòng, an ninh, trật tự, an toàn xã hội phần giao địa phương quản lý; hỗ trợ thực hiện một số nhiệm vụ chi thuộc nhiệm vụ của ngân sách trung ương;
    d) Y tế, dân số và gia đình;
    đ) Văn hóa, thông tin;
-   e) Phát thanh, truyền hình:
+   e) Phát thanh, truyền hình;
    g) Thể dục, thể thao;
    h) Bảo vệ môi trường;
    i) Các hoạt động kinh tế;
@@ -18,7 +18,7 @@ VĂN BẢN: Ngân sách nhà nước (gộp đầu tư công; thay Luật NSNN 8
    l) Chi bảo đảm xã hội;
    m) Các khoản chi khác theo quy định của pháp luật.
 3. Chi trả nợ lãi các khoản do chính quyền địa phương vay.
-4. Chi bổ sung quỹ dự trữ tài chính địa phương. 3 4
+4. Chi bổ sung quỹ dự trữ tài chính địa phương.
 5. Chi viện trợ theo quy định của Chính phủ.
 6. Chi cho vay theo quy định của Chính phủ.
 7. Chi chuyển nguồn ngân sách địa phương sang năm sau.

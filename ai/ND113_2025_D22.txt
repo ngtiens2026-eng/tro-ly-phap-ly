@@ -10,7 +10,8 @@ Hệ thống quản lý tài liệu lưu trữ số phải có đầy đủ các
    đ) Hỗ trợ việc di chuyển hồ sơ, tài liệu, cơ sở dữ liệu tài liệu lưu trữ đến Kho lưu trữ khác.
    e) Lưu lại lịch sử di chuyển của hồ sơ, tài liệu, cơ sở dữ liệu tài liệu lưu trữ đến Kho lưu trữ khác.
    g) Trường hợp di chuyển thất bại, Hệ thống có chức năng lưu lại nguyên nhân thất bại.
-   h) Phục hồi các hồ sơ, tài liệu, cơ sở dữ liệu tài liệu lưu trữ đã được chuyển đến Kho lưu trữ khác trong ít nhất 03 tháng. 1) Lưu hồ sơ lịch sử truy hồi hồ sơ, tài liệu, cơ sở dữ liệu tài liệu lưu trữ.
+   h) Phục hồi các hồ sơ, tài liệu, cơ sở dữ liệu tài liệu lưu trữ đã được chuyển đến Kho lưu trữ khác trong ít nhất 03 tháng.
+   i) Lưu hồ sơ lịch sử truy hồi hồ sơ, tài liệu, cơ sở dữ liệu tài liệu lưu trữ.
    k) Sắp xếp hồ sơ, tài liệu, dữ liệu theo yêu cầu.
 2. Quản trị đối với người dùng
    a) Nhận diện và xác thực người dùng khi đăng ký, đăng nhập (nội bộ, bên ngoài, đơn vị thu nộp, đơn vị tích hợp, khách hàng dịch vụ, độc giả...).
@@ -37,13 +38,13 @@ Hệ thống quản lý tài liệu lưu trữ số phải có đầy đủ các
    đ) Có giải pháp bảo đảm sự toàn vẹn của gói tin trong thời gian lưu trữ tại Kho lưu trữ số.
    e) Xác định thỏa thuận giữa bên giao và bên nhận.
    g) Lưu lịch sử giao, nhận.
-6. Quản lý.hoạt động giao .và. nhận tin -
+6. Quản lý hoạt động giao và nhận tin
    a) Có quy trình giao, nhận tài liệu lưu trữ số.
    b) Có khả năng cung cấp chứng nhận giao, nhận tài liệu lưu trữ số (biên bản giao, nhận tài liệu).
    c) Có khả năng bảo mật quá trình giao, nhận tài liệu đối với dữ liệu chứa thông tin bí mật nhà nước và khi có yêu cầu.
    d) Có chức năng chống chối bỏ quá trình giao, nhận tài liệu.
 7. Quản lý sự di chuyển và tiếp nhận tài liệu
-   a) Có quy trình quản lý và kiểm soát việc di chuyển, tiếp nhận tài liệu trực tiếp, trực tuyến. : „.
+   a) Có quy trình quản lý và kiểm soát việc di chuyển, tiếp nhận tài liệu trực tiếp, trực tuyến.
    b) Có tính năng lưu vết và chống chối bỏ lịch sử quá trình di chuyển và tiếp nhận tài liệu.
    c) Bảo mật thông tin dữ liệu trong quá trình di chuyển và tiếp nhận tài liệu.
    d) Bảo mật thông tin của quá trình di chuyển và tiếp nhận tài liệu.

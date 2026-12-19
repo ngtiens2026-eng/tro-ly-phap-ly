@@ -11,7 +11,7 @@ VĂN BẢN: Quy định việc hành nghề khoan nước dưới đất, kê kh
 3. Chất lượng của nguồn nước: được xác định theo phân vùng chất lượng nước hoặc phân vùng chức năng nguồn nước trong các quy hoạch về tài nguyên nước theo pháp luật về quy hoạch hoặc quy hoạch vùng, quy hoạch tỉnh đã được phê duyệt; trường hợp chưa có quy hoạch hoặc trong quy hoạch chưa phân vùng thì căn cứ vào chất lượng thực tế của nguồn nước khai thác.
 4. Điều kiện khai thác:
    a) Đối với nước mặt xác định theo khu vực nguồn nước mặt được khai thác;
-   b) Đối với nước dưới đất xác định theo loại hình công trình khai thác (giếng khoan, giếng đào, hồ đào, hành lang, mạch lộ, hang động), trường hợp công trình là giếng khoan thì xác định theo chiều sâu khai thác.
+   b) Đối với nước dưới đất xác định theo loại hình công trình khai thác (giếng khoan, giếng đào, hố đào, hành lang, mạch lộ, hang động), trường hợp công trình là giếng khoan thì xác định theo chiều sâu khai thác.
 5. Quy mô khai thác:
    a) Đối với khai thác nước cho thủy điện được xác định theo hồ sơ thiết kế;
    b) Đối với trường hợp khai thác nước cho mục đích khác với quy định tại điểm a khoản này được xác định theo giấy phép khai thác tài nguyên nước và tỷ lệ cấp nước cho các mục đích sử dụng.

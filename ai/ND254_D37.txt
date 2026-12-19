@@ -4,7 +4,7 @@ VĂN BẢN: Quản lý, thanh toán, quyết toán vốn đầu tư công (phầ
 Căn cứ báo cáo, các văn bản pháp lý liên quan của dự án, đối chiếu các quy định của pháp luật có liên quan để có nhận xét về:
 1. Trình tự lập và duyệt văn bản, thẩm quyền phê duyệt văn bản.
 2. Việc chấp hành trình tự đầu tư công theo quy định của pháp luật về đầu tư công và xây dựng.
-3. Việc chấp hành trình tự đầu thầu theo quy định của pháp luật về đấu thầu.
+3. Việc chấp hành trình tự đấu thầu theo quy định của pháp luật về đấu thầu.
 4. Việc tuân thủ quy định của pháp luật về hợp đồng trong ký kết hợp đồng giữa chủ đầu tư với nhà thầu.
 LIÊN KẾT (đã ghi trong hệ thống):
 - Điều 37 Nghị định 254/2025/NĐ-CP bị bãi bỏ bởi điểm b khoản 5 Điều 31 Nghị định 193/2026/NĐ-CP (từ 01/07/2026) [Đã xác minh]

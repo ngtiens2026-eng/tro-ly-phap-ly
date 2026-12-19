@@ -4,7 +4,7 @@ VĂN BẢN: Quy định chi tiết một số điều của Luật Lưu trữ �
 1. Chủ quản cơ sở dữ liệu tài liệu lưu trữ
    a) Bộ Nội vụ là chủ quản cơ sở dữ liệu tài liệu lưu trữ Phông lưu trữ Nhà nước Việt Nam.
    b) Bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ, Tòa án nhân dân tối cao, Viện kiểm sát nhân dân tối cao, Kiểm toán nhà nước, Văn phòng Chủ tịch nước, Văn phòng Quốc hội, cơ quan khác ở trung ương, Ủy ban nhân dân cấp tỉnh là chủ quản cơ sở dữ liệu tài liệu lưu trữ thuộc phạm vi, thẩm quyền quản lý.
-2. Đơn vị quản lý, duy trì dữ liệu và vận hành Hệ thống quản lý tài liệu lưu trữ số :
+2. Đơn vị quản lý, duy trì dữ liệu và vận hành Hệ thống quản lý tài liệu lưu trữ số
    a) Thực hiện nhiệm vụ quản lý, quản trị dữ liệu và Hệ thống quản lý tài liệu lưu trữ số.
    b) Tham mưu, tổ chức thực thi, giám sát các chính sách, quy định, kiểm tra, giám sát dữ liệu.
    c) Thực hiện quản trị dữ liệu, quản lý thiết kế và mô hình hóa dữ liệu; quản lý việc tích hợp và tương tác dữ liệu, quản lý chất lượng dữ liệu; an toàn dữ liệu; quản lý dữ liệu chủ của cơ sở dữ liệu.

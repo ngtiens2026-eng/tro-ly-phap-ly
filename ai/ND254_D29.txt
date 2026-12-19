@@ -1,7 +1,12 @@
 MÃ: ND254/D29
 VĂN BẢN: Quản lý, thanh toán, quyết toán vốn đầu tư công (phần quyết toán dự án đã bị NĐ 193/2026 bãi bỏ) — Nghị định 254/2025/NĐ-CP; ban hành 26/09/2025; hiệu lực từ 26/09/2025
-Điều 29. Nội dung xét duyệt và tổng hợp báo ‹ cáo quyết toán theo niên độ
-- 1. Các bộ, cơ quan trung ương, sở, phòng, ban thuộc Ủy ban nhân dân các cấp theo phân cấp quản lý, cơ quan cấp trên của chủ đầu tư (trường hợp được phân cấp quản lý):
-2. Cơ quan tài chính các cấp: 40
+Điều 29. Nội dung xét duyệt và tổng hợp báo cáo quyết toán theo niên độ
+1. Các bộ, cơ quan trung ương, sở, phòng, ban thuộc Ủy ban nhân dân các cấp theo phân cấp quản lý, cơ quan cấp trên của chủ đầu tư (trường hợp được phân cấp quản lý):
+   a) Kiểm tra tính đầy đủ, đúng về danh mục nhiệm vụ, dự án, vốn kế hoạch và số vốn giải ngân (chi tiết tạm ứng và thanh toán khối lượng hoàn thành) của từng nhiệm vụ, dự án thuộc kế hoạch được giao trong năm quyết toán và thuộc kế hoạch các năm trước được cấp có thẩm quyền cho phép kéo dài thời gian thực hiện và giải ngân sang năm quyết toán.
+   b) Kiểm tra, so sánh số vốn đã giải ngân (chi tiết tạm ứng và thanh toán khối lượng hoàn thành) với vốn kế hoạch của từng nhiệm vụ, dự án; xác định số vốn báo cáo cấp có thẩm quyền cho phép kéo dài thời gian thực hiện và giải ngân sang năm sau hoặc hủy bỏ.
+   c) Kiểm tra sự phù hợp về nguồn vốn, cơ cấu vốn, ngành, lĩnh vực của từng nhiệm vụ, dự án.
+   d) Nhận xét về tình hình thực hiện và giải ngân vốn trong năm quyết toán, tình hình chấp hành chế độ chính sách, các nội dung, nhận xét khác (nếu có).
+   đ) Yêu cầu chủ đầu tư nộp ngay các khoản phải nộp ngân sách nhà nước theo quy định và xuất toán các khoản chi sai chế độ, chi không đúng kế hoạch được giao; xử lý theo thẩm quyền hoặc đề nghị cơ quan có thẩm quyền xử lý đối với chủ đầu tư chi sai chế độ, gây thất thoát ngân sách nhà nước.
+2. Cơ quan tài chính các cấp:
    a) Kiểm tra tính đầy đủ và khớp đúng về tổng số và chi tiết vốn kế hoạch, cơ cấu nguồn vốn, ngành, lĩnh vực, danh mục chương trình, nhiệm vụ, dự án trong báo cáo quyết toán theo niên độ của cơ quan chủ quản và báo cáo tổng hợp, chi tiết quyết toán theo niên độ của cơ quan thanh toán cùng cấp.
-   b) Tổng hợp quyết toán năm của các đơn vị theo quy định tại Điều 70 Luật Ngân sách nhà nước. Mục2 QUYẾT TOÁN VỐN ĐẦU TƯ CÔNG DỰ ÁN HOÀN THÀNH
+   b) Tổng hợp quyết toán năm của các đơn vị theo quy định tại Điều 70 Luật Ngân sách nhà nước.

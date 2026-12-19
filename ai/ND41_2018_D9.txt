@@ -1,10 +1,10 @@
 MÃ: ND41_2018/D9
 VĂN BẢN: Quy định xử phạt vi phạm hành chính trong lĩnh vực kế toán, kiểm toán độc lập — Nghị định 41/2018/NĐ-CP; ban hành 12/03/2018; hiệu lực từ 01/05/2018
-Điều 9. Xử phạt hành vi vi phạm quy định về sổ kế toán .
+Điều 9. Xử phạt hành vi vi phạm quy định về sổ kế toán
 1. Phạt tiền từ 1.000.000 đồng đến 2.000.000 đồng đối với một trong các hành vi sau:
-   a) Lập sổ kế toán không ghi rõ tên đơn vị kế toán; tên sổ, ngày, tháng, năm lập sổ; ngày, tháng, năm khóa sổ; thiếu chữ ký của người lập sổ, kế toán trưởng và người đại diện theo pháp luật của đơn vị kế toán; không đánh số trang: không đóng dấu giáp lai giữa các trang của sổ kế toán trên giấy;
+   a) Lập sổ kế toán không ghi rõ tên đơn vị kế toán; tên sổ, ngày, tháng, năm lập sổ; ngày, tháng, năm khóa sổ; thiếu chữ ký của người lập sổ, kế toán trưởng và người đại diện theo pháp luật của đơn vị kế toán; không đánh số trang; không đóng dấu giáp lai giữa các trang của số kế toán trên giấy;
    b) Sổ kế toán không ghi bằng bút mực (trừ trường hợp đơn vị lựa chọn ghi sổ kế toán bằng phương tiện điện tử), ghi xen thêm vào phía trên hoặc phía dưới, ghi chồng lên nhau, ghi cách dòng; không gạch chéo phần trang sổ không ghi; không thực hiện việc cộng số liệu tổng cộng khi ghi hết trang sổ, không thực hiện việc chuyển số liệu tổng cộng trang sổ trước sang đầu trang sổ kế tiếp;
-   c) Không đóng thành quyển sổ riêng cho từng kỳ kế toán hoặc không có đầy đủ chữ ký và đóng dấu theo quy định sau khi in ra giấy (trừ ‹ các loại sổ không bắt buộc phải in theo quy định đối với trường hợp đơn vị lựa chọn lưu trữ sổ kế toán trên phương tiện điện tử);
+   c) Không đóng thành quyển sổ riêng cho từng kỳ kế toán hoặc không có đầy đủ chữ ký và đóng dấu theo quy định sau khi in ra giấy (trừ các loại sổ không bắt buộc phải in theo quy định đối với trường hợp đơn vị lựa chọn lưu trữ sổ kế toán trên phương tiện điện tử);
    d) Mẫu sổ kế toán không có đầy đủ các nội dung chủ yếu theo quy định.
 2. Phạt tiền từ 3.000.000 đồng đến 5.000.000 đồng đối với một trong các hành vi sau:
    a) Sổ kế toán không được ghi đầy đủ theo các nội dung chủ yếu theo quy định;

@@ -1,7 +1,7 @@
 MÃ: LDT60/D13
 VĂN BẢN: Luật Đấu thầu (thay Luật 22/2023/QH15) — Luật 60/2026/QH16; ban hành 21/11/2026; hiệu lực từ 01/03/2027
 Điều 13. Bảo đảm dự thầu
-1. Nhà thầu, nhà đầu tư phải thực hiện một trong các biện pháp sau đây để bảo đảm trách nhiệm tham dự thầu trong thời gian có hiệu lực theo yêu cầu của hồ sơ mời thầu hoặc hồ sơ yêu cầu: 12
+1. Nhà thầu, nhà đầu tư phải thực hiện một trong các biện pháp sau đây để bảo đảm trách nhiệm tham dự thầu trong thời gian có hiệu lực theo yêu cầu của hồ sơ mời thầu hoặc hồ sơ yêu cầu:
    a) Đặt cọc;
    b) Nộp thư bảo lãnh của tổ chức tín dụng trong nước, chi nhánh ngân hàng nước ngoài được thành lập theo quy định của pháp luật Việt Nam;
    c) Nộp giấy chứng nhận bảo hiểm bảo lãnh của doanh nghiệp bảo hiểm phi nhân thọ trong nước, chi nhánh doanh nghiệp bảo hiểm phi nhân thọ nước ngoài được thành lập theo quy định của pháp luật Việt Nam.
@@ -14,7 +14,7 @@ VĂN BẢN: Luật Đấu thầu (thay Luật 22/2023/QH15) — Luật 60/2026/Q
    b) Nhà thầu, nhà đầu tư có hành vi bị nghiêm cấm quy định tại Điều 14 của Luật này hoặc có hành vi vi phạm pháp luật dẫn đến phải hủy thầu quy định tại Điều 15 của Luật này;
    c) Nhà thầu, nhà đầu tư không thực hiện biện pháp bảo đảm thực hiện hợp đồng hoặc bảo đảm thực hiện dự án đầu tư kinh doanh theo quy định tại Điều 40 và Điều 43 của Luật này;
    d) Nhà thầu, nhà đầu tư không thực hiện hoặc từ chối đối chiếu tài liệu, thương thảo, đàm phán hợp đồng, ký kết biên bản thương thảo, biên bản đàm phán hợp đồng, ký kết hợp đồng, thỏa thuận khung theo quy định, trừ trường hợp bất khả kháng.
-5. Trường hợp nhà thầu, nhà đầu tư vi phạm quy định của pháp luật về đấu thầu dẫn đến không được hoàn trả bảo đảm dự thầu, bảo đảm thực hiện hợp đồng thì việc quản lý, sử dụng khoản thu từ bảo đảm dự thầu, bảo đảm thực hiện hợp đồng không được hoàn trả được thực hiện như sau: 13
+5. Trường hợp nhà thầu, nhà đầu tư vi phạm quy định của pháp luật về đấu thầu dẫn đến không được hoàn trả bảo đảm dự thầu, bảo đảm thực hiện hợp đồng thì việc quản lý, sử dụng khoản thu từ bảo đảm dự thầu, bảo đảm thực hiện hợp đồng không được hoàn trả được thực hiện như sau:
    a) Đối với các dự án, gói thầu có sử dụng vốn ngân sách nhà nước, dự án đầu tư kinh doanh, khoản thu này được nộp vào ngân sách nhà nước theo quy định của pháp luật về ngân sách nhà nước;
    b) Đối với các dự án, gói thầu không sử dụng vốn ngân sách nhà nước, khoản thu này được sử dụng theo quy chế tài chính của chủ đầu tư.
 6. Chính phủ quy định chi tiết Điều này.

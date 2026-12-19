@@ -1,7 +1,7 @@
 MÃ: LDT60/D18
 VĂN BẢN: Luật Đấu thầu (thay Luật 22/2023/QH15) — Luật 60/2026/QH16; ban hành 21/11/2026; hiệu lực từ 01/03/2027
 Điều 18. Hệ thống mạng đấu thầu quốc gia, cơ sở dữ liệu về đấu thầu
-1. Hệ thống mạng đấu thầu quốc gia là hệ thống công nghệ thông tin để thống nhất quản lý thông tin và thực hiện các quy trình nghiệp vụ về đấu thầu trên môi trường điện tử, bao gồm: 18
+1. Hệ thống mạng đấu thầu quốc gia là hệ thống công nghệ thông tin để thống nhất quản lý thông tin và thực hiện các quy trình nghiệp vụ về đấu thầu trên môi trường điện tử, bao gồm:
    a) Cổng thông tin quốc gia về đấu thầu và các phân hệ phần mềm ứng dụng nghiệp vụ;
    b) Cơ sở dữ liệu về đấu thầu, cơ sở dữ liệu có liên quan đến hoạt động đấu thầu;
    c) Hạ tầng kỹ thuật, an ninh mạng và nền tảng kết nối, tích hợp, chia sẻ dữ liệu số.
@@ -11,4 +11,4 @@ VĂN BẢN: Luật Đấu thầu (thay Luật 22/2023/QH15) — Luật 60/2026/Q
    b) Bảo đảm khả năng truy xuất, kiểm tra, đối chiếu và phục vụ công tác thanh tra, kiểm tra, giải quyết kiến nghị, khiếu nại, tố cáo theo quy định của pháp luật;
    c) Tuân thủ quy định của pháp luật về giao dịch điện tử, dữ liệu, bảo vệ dữ liệu cá nhân, an ninh mạng và các tiêu chuẩn kỹ thuật có liên quan.
 4. Hệ thống mạng đấu thầu quốc gia được kết nối, chia sẻ với các cơ sở dữ liệu quốc gia, cơ sở dữ liệu chuyên ngành và các hệ thống thông tin khác theo quy định của pháp luật.
-5. Chính phủ quy định chi tiết Điều này và lộ trình lựa chọn nhà thầu, nhà đầu tư qua mạng. Chương H HÌNH THỨC, PHƯƠNG THỨC LỰA CHỌN NHÀ THẦU, NHÀ ĐẦU TƯ
+5. Chính phủ quy định chi tiết Điều này và lộ trình lựa chọn nhà thầu, nhà đầu tư qua mạng.

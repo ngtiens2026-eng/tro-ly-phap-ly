@@ -4,5 +4,5 @@ VĂN BẢN: Quy định chi tiết một số điều của Luật Lưu trữ �
 1. Khu vực xử lý nghiệp vụ lưu trữ được bố trí gần khu vực kho bảo quản tài liệu lưu trữ để thuận tiện cho quá trình hoạt động, gồm: phòng tiếp nhận tài liệu, phòng khử trùng tài liệu, phòng khử axit, phòng xử lý tài liệu, phòng để tài liệu hết giá trị, phòng tu bổ, phục chế tài liệu, phòng số hóa và tạo lập cơ sở dữ liệu, phòng xử lý nghiệp vụ lưu trữ khác theo nhu cầu thực tế.
 2. Khu vực lắp đặt thiết bị kỹ thuật được bố trí đủ diện tích để lắp đặt hệ thống làm mát; thiết bị theo dõi, giám sát, kiểm soát tình trạng bảo vệ, xử lý trong trường hợp xảy ra cháy, nổ và các thiết bị cần thiết khác để bảo đảm an toàn trong quá trình vận hành kho lưu trữ.
 3. Khu vực hành chính và khu vực phục vụ công chúng được bố trí phù hợp với quy mô của kho lưu trữ và nhu cầu thực tế của từng cơ quan, tổ chức.
-   a) Đối với Kho tài liệu giấy. mức độ 1.hoặc mức độ 2 có thể bố trí hợp nhất khu vực hành chính và khu vực phục vụ công chúng theo nhu cầu thực tế của từng cơ quan, tổ chức.
-   b) Đối với Kho tài liệu giấy mức độ 3 hoặc mức độ 4 phải bố trí riêng biệt. giữa khu vực hành chính và khu vực phục vụ công chúng.
+   a) Đối với Kho tài liệu giấy mức độ 1 hoặc mức độ 2 có thể bố trí hợp nhất khu vực hành chính và khu vực phục vụ công chúng theo nhu cầu thực tế của từng cơ quan, tổ chức.
+   b) Đối với Kho tài liệu giấy mức độ 3 hoặc mức độ 4 phải bố trí riêng biệt giữa khu vực hành chính và khu vực phục vụ công chúng.

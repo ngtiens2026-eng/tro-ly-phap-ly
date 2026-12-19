@@ -1,7 +1,6 @@
 MÃ: ND113_2025/D6
 VĂN BẢN: Quy định chi tiết một số điều của Luật Lưu trữ — Nghị định 113/2025/NĐ-CP; ban hành 03/06/2025; hiệu lực từ 21/07/2025
-Điều 6. Kết nối, chia sẻ, khai thác cơ sở dữ liệu tài liệu lưu trữ thuộc
-Phông lưu trữ quốc gia Việt Nam
+Điều 6. Kết nối, chia sẻ, khai thác cơ sở dữ liệu tài liệu lưu trữ thuộc Phông lưu trữ quốc gia Việt Nam
 1. Cơ sở dữ liệu tài liệu lưu trữ Phông lưu trữ Đảng Cộng sản Việt Nam, Cơ sở dữ liệu tài liệu lưu trữ Phông lưu trữ Nhà nước Việt Nam, Cơ sở dữ liệu tài liệu lưu trữ tư bảo đảm kết nối với Cơ sở dữ liệu tài liệu lưu trữ Phông lưu trữ quốc gia Việt Nam.
 2. Các cơ quan, tổ chức quản lý cơ sở dữ liệu tài liệu lưu trữ quy định tại khoản 1 Điều này được khai thác thông tin từ cơ sở dữ liệu tài liệu lưu trữ của mình thuộc Cơ sở dữ liệu tài liệu lưu trữ Phông lưu trữ quốc gia Việt Nam.
 3. Chủ quản cơ sở dữ liệu quy định tại khoản 1 Điều này chịu trách nhiệm sử dụng, chia sẻ với cơ quan, tổ chức, cá nhân về cơ sở dữ liệu tài liệu lưu trữ thuộc phạm vi quản lý của mình bảo đảm tuân thủ quy định của pháp luật về dữ liệu và pháp luật về lưu trữ.

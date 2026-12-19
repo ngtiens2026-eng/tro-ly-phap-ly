@@ -2,7 +2,7 @@ MÃ: LDT60/D40
 VĂN BẢN: Luật Đấu thầu (thay Luật 22/2023/QH15) — Luật 60/2026/QH16; ban hành 21/11/2026; hiệu lực từ 01/03/2027
 Điều 40. Bảo đảm thực hiện hợp đồng
 1. Nhà thầu phải thực hiện một trong các biện pháp sau đây để bảo đảm trách nhiệm thực hiện hợp đồng trước hoặc cùng thời điểm hợp đồng có hiệu lực:
-   a) Đặt cọc; 35
+   a) Đặt cọc;
    b) Nộp thư bảo lãnh của tổ chức tín dụng trong nước, chi nhánh ngân hàng nước ngoài được thành lập theo quy định của pháp luật Việt Nam;
    c) Nộp giấy chứng nhận bảo hiểm bảo lãnh của doanh nghiệp bảo hiểm phi nhân thọ trong nước, chi nhánh doanh nghiệp bảo hiểm phi nhân thọ nước ngoài được thành lập theo quy định của pháp luật Việt Nam.
 2. Nhà thầu không được hoàn trả bảo đảm thực hiện hợp đồng trong các trường hợp sau đây:
@@ -12,6 +12,6 @@ VĂN BẢN: Luật Đấu thầu (thay Luật 22/2023/QH15) — Luật 60/2026/Q
    d) Trường hợp khác theo thỏa thuận của các bên.
 3. Bảo đảm thực hiện hợp đồng được áp dụng đối với nhà thầu được lựa chọn, trừ các trường hợp sau đây:
    a) Nhà thầu cung cấp dịch vụ tư vấn;
-   b) Nhà thầu được lựa chọn theo hình thức tự thực hiện hoặc hình thức tham gia thực hiện của cộng đồng:
+   b) Nhà thầu được lựa chọn theo hình thức tự thực hiện hoặc hình thức tham gia thực hiện của cộng đồng;
    c) Nhà thầu thực hiện gói thầu có giá gói thầu thuộc hạn mức theo quy định của Chính phủ.
 4. Chính phủ quy định chi tiết Điều này.

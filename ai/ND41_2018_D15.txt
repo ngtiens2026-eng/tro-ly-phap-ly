@@ -1,6 +1,9 @@
 MÃ: ND41_2018/D15
 VĂN BẢN: Quy định xử phạt vi phạm hành chính trong lĩnh vực kế toán, kiểm toán độc lập — Nghị định 41/2018/NĐ-CP; ban hành 12/03/2018; hiệu lực từ 01/05/2018
-Điều 15. Xử phạt hành vi vi phạm quy định về bảo quản, lưu trữ tài liệu kế toán:1. Phạt cảnh cáo đối với một trong các hành vi sau:
+Điều 15. Xử phạt hành vi vi phạm quy định về bảo quản, lưu trữ tài liệu kế toán
+1. Phạt cảnh cáo đối với một trong các hành vi sau:
+   a) Đưa tài liệu kế toán vào lưu trữ chậm từ 12 tháng trở lên so với thời hạn quy định;
+   b) Không sắp xếp tài liệu kế toán đưa vào lưu trữ theo trình tự thời gian phát sinh và theo kỳ kế toán năm.
 2. Phạt tiền từ 5.000.000 đồng đến 10.000.000 đồng đối với một trong các hành vi sau:
    a) Lưu trữ tài liệu kế toán không đầy đủ theo quy định;
    b) Bảo quản tài liệu kế toán không an toàn, để hư hỏng, mất mát tài liệu trong thời hạn lưu trữ;

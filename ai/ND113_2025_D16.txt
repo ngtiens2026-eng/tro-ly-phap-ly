@@ -7,6 +7,6 @@ Hệ thống quản lý tài liệu lưu trữ số phải đáp ứng đầy đ
 3. Hệ thống hóa tài liệu, hồ sơ; thống kê số lượt truy cập văn bản, hồ sơ, hệ thống.
 4. Cho phép tiếp cận, sử dụng và cấp quyền sử dụng hồ sơ, tài liệu, dữ liệu mọi lúc, mọi nơi thông qua nhiều nền tảng khác nhau.
 5. Bảo đảm tính xác thực, tin cậy, toàn vẹn và khả năng sử dụng hồ sơ, tài liệu lưu trữ số; dữ liệu chủ của hồ sơ, tài liệu lưu trữ số và cơ sở dữ liệu tài liệu lưu trữ.
-6. Cho phép ký số, kiểm tra chữ ký số, kiểm tra xác thực chữ ký ‹ số theo quy định.
+6. Cho phép ký số, kiểm tra chữ ký số, kiểm tra xác thực chữ ký số theo quy định.
 7. Có giải pháp hoặc tích hợp với giải pháp xác thực, bảo quản lâu dài tài liệu lưu trữ số.
 8. Có đầy đủ chức năng hỗ trợ thực hiện nghiệp vụ lưu trữ tài liệu lưu trữ số và quản lý cơ sở dữ liệu tài liệu lưu trữ tại Nghị định này và đáp ứng thực tiễn hoạt động nghiệp vụ của từng cơ quan, tổ chức.

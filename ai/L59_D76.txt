@@ -4,7 +4,7 @@ VĂN BẢN: Ngân sách nhà nước (gộp đầu tư công; thay Luật NSNN 8
 1. Phù hợp với chiến lược, phương hướng, kế hoạch phát triển kinh tế - xã hội và quy hoạch theo quy định của pháp luật về quy hoạch đã được cấp có thẩm quyền quyết định hoặc phê duyệt.
 2. Không trùng lặp với các chương trình, dự án đã có quyết định chủ trương đầu tư hoặc đã có quyết định đầu tư.
 3. Phù hợp với khả năng cân đối nguồn vốn đầu tư công và khả năng huy động các nguồn vốn khác đối với chương trình, dự án sử dụng nhiều nguồn vốn.
-4. Phù hợp với khả năng vay, trả nợ công, nợ Chính phủ và nợ chính quyền địa phương. 76
+4. Phù hợp với khả năng vay, trả nợ công, nợ Chính phủ và nợ chính quyền địa phương.
 5. Bảo đảm hiệu quả kinh tế - xã hội, quốc phòng, an ninh và phát triển bền vững.
 6. Các nhiệm vụ, dự án không phải quyết định chủ trương đầu tư, bao gồm:
    a) Nhiệm vụ chuẩn bị đầu tư;
@@ -14,5 +14,5 @@ VĂN BẢN: Ngân sách nhà nước (gộp đầu tư công; thay Luật NSNN 8
    đ) Dự án đầu tư xây dựng đường sắt địa phương, dự án đường sắt địa phương theo mô hình TOD nằm trong quy hoạch đã được cấp có thẩm quyền phê duyệt;
    e) Dự án thuộc chương trình mục tiêu quốc gia, chương trình đầu tư công;
    g) Dự án thành phần thuộc dự án đã được cấp có thẩm quyền quyết định chủ trương đầu tư;
-   h) Dự án đầu tư sử dụng vốn ODA không hoàn lại, dự án hỗ trợ kỹ thuật sử dụng vốn ODA không hoàn lại để chuẩn bị dự án đầu tư:
+   h) Dự án đầu tư sử dụng vốn ODA không hoàn lại, dự án hỗ trợ kỹ thuật sử dụng vốn ODA không hoàn lại để chuẩn bị dự án đầu tư;
    i) Dự án nhóm C.
