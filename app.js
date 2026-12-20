@@ -572,10 +572,15 @@
         const doc = docSet.values().next().value;
         for (const w of want) w.t = pick(w, doc);
         // Một đường dẫn duy nhất (điểm c khoản 1 Điều 3) → cả cụm là một link như cũ
-        const strictW = want.filter(w => w.strict);
-        if (P.length <= 1 && K.length <= 1 && D.length <= 1 && strictW.length === 1 && strictW[0].t) {
-          pieces.push({ s: match.index, e: match.index + match[0].length, t: strictW[0].t });
-          continue;
+        // Một đường dẫn đơn (điểm c khoản 1 Điều 3) → cả cụm một link như cũ; các Điều liệt kê sau đó link riêng
+        if (P.length <= 1 && K.length <= 1) {
+          const head = want[0];
+          const tail = D.length && !thisArt ? D[0] : (K[0] || P[0]);
+          if (head?.t && (P.length || K.length || D.length === 1 || head.it === D[0])) {
+            pieces.push({ s: match.index, e: thisArt ? match.index + match[0].length : tail.e, t: head.t });
+            for (const w of want) if (w.t && w.it !== head.it && !(D.length && w.it === D[0]) && w.it !== K[0]) pieces.push({ s: w.it.s, e: w.it.e, t: w.t });
+            continue;
+          }
         }
         for (const w of want) if (w.t) pieces.push({ s: w.it.s, e: w.it.e, t: w.t });
       }
