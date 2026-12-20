@@ -748,15 +748,19 @@
       let words = (keep.length ? keep : goc).map(w => fold(w).replace(/[^a-z0-9]+/g, "")).filter(Boolean);
       const need = words.length <= 2 ? words.length : Math.ceil(words.length * 0.75);
       const pairs = words.slice(1).map((w, i) => ` ${words[i]} ${w} `), phrase = ` ${words.join(" ")} `;
-      const out = [];
+      const out = [], pats = words.map((w, i) => i === words.length - 1 ? ` ${w}` : ` ${w} `);   /* từ cuối: cho gõ dở */
+      /* trọng số từ hiếm (phạt, lấn chiếm) cao hơn từ phổ biến (công trình, xây dựng) */
+      const wt = pats.map(p => { let df = 0; for (const r of rankIx) if (r.t.includes(p)) df++;
+        return 1 + Math.log((rankIx.length + 1) / (df + 1)); });
+      const wAvg = wt.reduce((x, y) => x + y, 0) / (wt.length || 1);
       for (const r of rankIx) {
-        let hit = 0, own = 0;
-        for (let i = 0; i < words.length; i++) {
-          const p = i === words.length - 1 ? ` ${words[i]}` : ` ${words[i]} `;   /* từ cuối: cho gõ dở */
-          if (r.t.includes(p)) { hit++; own++; } else if (r.a.includes(p)) hit++;
+        let hit = 0, own = 0, base = 0;
+        for (let i = 0; i < pats.length; i++) {
+          if (r.t.includes(pats[i])) { hit++; own++; base += 10 * wt[i] / wAvg; }
+          else if (r.a.includes(pats[i])) { hit++; base += 7 * wt[i] / wAvg; }
         }
         if (hit < need || !own) continue;
-        let s = hit * 10 + r.adj - Math.min(r.n, 4000) / 2000;
+        let s = base + r.adj - Math.floor(Math.min(r.n, 4000) / 1000) * 0.5;
         for (const p of pairs) s += r.t.includes(p) ? 6 : r.a.includes(p) ? 3 : 0;
         if (words.length > 1 && r.t.includes(phrase)) s += 30;
         if (words.length > 1 && r.h.includes(phrase)) s += 20;
