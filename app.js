@@ -508,22 +508,64 @@
     }
     // 20/12/2026 (anh Tiến): dẫn chiếu dạng liệt kê — "các Điều 6, 7, 8 và 13", "các khoản 3, 5 Điều 7",
     // "điểm a, b khoản 2 Điều 5", "khoản 1 và khoản 2 Điều này", "khoản 3" (trong cùng Điều) — mỗi số một link riêng.
-    const REF_SEP = String.raw`(?:\s*,\s*(?:(?:và|hoặc)\s+)?|\s+(?:và|hoặc)\s+)`;
-    const REF_L = String.raw`[a-zđ](?![\p{L}\p{N}_])`, REF_N = String.raw`\d+[a-zđ]?(?![\p{L}\p{N}_])`;
-    const REF_RX = new RegExp(String.raw`(?<![\p{L}\p{N}_])(?=điểm\s|khoản\s|điều\s)` +
-      String.raw`(?:(điểm\s+${REF_L}(?:${REF_SEP}(?:điểm\s+)?${REF_L})*)(?:\s+(?=khoản\s|điều\s)|(?![\s,]*(?:khoản|điều)\s)))?` +
-      String.raw`(?:(khoản\s+${REF_N}(?:${REF_SEP}(?:khoản\s+)?${REF_N})*)(?:\s+(?=điều\s)|(?![\s,]*điều\s)))?` +
-      String.raw`(điều\s+(?:này(?![\p{L}\p{N}_])|${REF_N}(?:${REF_SEP}(?:điều\s+)?${REF_N})*))?`, "giud");
-    function refItems(text, start) {
-      const out = [];
-      let from = -1;
-      for (const t of text.matchAll(/(điểm|khoản|điều)\s+|(này|\d+[a-zđ]?|[a-zđ])(?![\p{L}\p{N}_])/giu)) {
-        if (t[1]) { from = t.index; continue; }
-        if (/^(và|hoặc)$/iu.test(t[0])) continue;
-        out.push({ v: t[2], s: start + (from >= 0 ? from : t.index), e: start + t.index + t[0].length });
-        from = -1;
+    // 20/12/2026 (tối): đọc cả chuỗi như bộ trích lkdk.doc_vi_tri — điểm chờ khoản kế tiếp, khoản chờ Điều kế tiếp;
+    // cho phép trộn "điểm c khoản 2, khoản 3, điểm d khoản 6 Điều 64", "khoản 2, điểm a khoản 3 Điều 68" và nhóm ngăn bằng ";".
+    const REF_KW = /(?<![\p{L}\p{N}_])(?:các\s+)?(điểm|khoản|điều)\s+(này|\d+[a-zđ]?|[a-zđ])(?![\p{L}\p{N}_])/iuy;
+    const REF_START = /(?<![\p{L}\p{N}_])(?:các\s+)?(?:điểm|khoản|điều)\s+(?:này|\d+[a-zđ]?|[a-zđ])(?![\p{L}\p{N}_])/giu;
+    const REF_LV = { "điểm": 0, "khoản": 1, "điều": 2 };
+    function refChain(text, at) {
+      const toks = [];
+      let pos = at;
+      for (;;) {
+        let sep = "";
+        if (toks.length) {
+          const m = /(\s*;\s*(?:(?:và|hoặc)\s+)?|\s*,\s*(?:(?:và|hoặc)\s+)?|\s+(?:và|hoặc)\s+|\s+)/iuy;
+          m.lastIndex = pos;
+          const r = m.exec(text);
+          if (!r) break;
+          sep = r[0];
+          if (sep.includes(";") && toks[toks.length - 1].lv !== 2) break;
+          pos = m.lastIndex;
+        }
+        REF_KW.lastIndex = pos;
+        const k = REF_KW.exec(text);
+        if (k) {
+          const lv = REF_LV[k[1].toLocaleLowerCase("vi")], v = k[2].toLocaleLowerCase("vi");
+          if (lv === 0 ? !/^(?:[a-zđ]|này)$/u.test(v) : !/^(?:\d+[a-zđ]?|này)$/u.test(v)) break;
+          if (toks.length && !sep.trim() && lv <= toks[toks.length - 1].lv) break;   // "Điều 5 khoản 2": cụm khác
+          toks.push({ lv, v, s: k.index, e: REF_KW.lastIndex });
+          pos = REF_KW.lastIndex;
+          continue;
+        }
+        if (toks.length && /,|(?:^|\s)(?:và|hoặc)\s/iu.test(sep)) {
+          const lv = toks[toks.length - 1].lv;
+          const bare = (lv === 0 ? /([a-zđ])(?![\p{L}\p{N}_])/iuy : /(\d+[a-zđ]?)(?![\p{L}\p{N}_])/iuy);
+          bare.lastIndex = pos;
+          const r = bare.exec(text);
+          if (r) { toks.push({ lv, v: r[1].toLocaleLowerCase("vi"), s: r.index, e: bare.lastIndex }); pos = bare.lastIndex; continue; }
+        }
+        break;
       }
-      return out;
+      return toks;
+    }
+    function refGroups(toks, self) {
+      // Mỗi nhóm khép bằng một Điều (hoặc hết chuỗi): [{tok, a, k, p, kind}] ; kind: p|k|d
+      const groups = [];
+      let pts = [], cls = [], cur = [];
+      const closeClause = (k) => { for (const t of pts) cur.push({ tok: t, k, p: t.v, kind: "p" }); pts = []; };
+      const closeArt = (a, dTok) => {
+        if (pts.length) closeClause(self.clause);
+        for (const x of cur) x.a = a;
+        if (dTok) cur.push({ tok: dTok, a, k: "", p: "", kind: "d", self: dTok.v === "này" });
+        groups.push(cur); cur = []; cls = [];
+      };
+      for (const t of toks) {
+        if (t.lv === 0) { if (t.v === "này") return []; pts.push(t); }
+        else if (t.lv === 1) { const k = t.v === "này" ? self.clause : t.v; closeClause(k); cur.push({ tok: t, k, p: "", kind: "k" }); }
+        else closeArt(t.v === "này" ? self.article : t.v, t);
+      }
+      if (pts.length || cur.length) closeArt(self.article, null);
+      return groups;
     }
     function appendContent(container, text, code) {
       if (!text) return;
@@ -543,46 +585,39 @@
       }
       const self = referenceParts(code) || {};
       const pieces = [];
-      for (const match of text.matchAll(REF_RX)) {
-        if (!match[0]) continue;
-        const [P, K, D] = [1, 2, 3].map(i => match[i] ? refItems(match[i], match.indices[i][0]) : []);
-        if (!P.length && !K.length && !D.length) continue;
-        const thisArt = D.length === 1 && /^này$/iu.test(D[0].v);
-        if (thisArt && !P.length && !K.length) continue;   // "Điều này" trơ: chính nó
-        const art = D.length ? (thisArt ? self.article : D[0].v) : self.article;
-        const cl = K.length ? K[0].v : (P.length ? self.clause : "");
-        if (!art) continue;
-        const want = [];   // {item, a, k, p, strict}
-        for (const it of P) want.push({ it, a: art, k: cl, p: it.v.toLowerCase(), strict: true });
-        for (const it of K) want.push({ it, a: art, k: it.v, p: "", strict: !P.length });
-        D.forEach((it, i) => { if (!thisArt) want.push({ it, a: it.v, k: "", p: "", strict: i > 0 || !(P.length || K.length) }); });
-        const pick = (w, doc) => {
-          const opts = targets.get(refKey(w.a, w.k, w.p));
-          if (opts?.size === 1 && (!doc || owner(opts.values().next().value) === doc)) return opts.values().next().value;
-          if (opts && doc) for (const o of opts) if (owner(o) === doc) return o;
-          if (!w.strict && doc) {
-            const c = `${doc}/D${w.a}` + (w.k ? `/K${w.k}` : "") + (w.k && w.p ? `/${w.p}` : "");
-            if (units.has(c)) return c;
-          }
-          return null;
-        };
-        const docSet = new Set();
-        for (const w of want) { const t = pick(w); if (t) docSet.add(owner(t)); }
-        if (docSet.size !== 1) continue;
-        const doc = docSet.values().next().value;
-        for (const w of want) w.t = pick(w, doc);
-        // Một đường dẫn duy nhất (điểm c khoản 1 Điều 3) → cả cụm là một link như cũ
-        // Một đường dẫn đơn (điểm c khoản 1 Điều 3) → cả cụm một link như cũ; các Điều liệt kê sau đó link riêng
-        if (P.length <= 1 && K.length <= 1) {
-          const head = want[0];
-          const tail = D.length && !thisArt ? D[0] : (K[0] || P[0]);
-          if (head?.t && (P.length || K.length || D.length === 1 || head.it === D[0])) {
-            pieces.push({ s: match.index, e: thisArt ? match.index + match[0].length : tail.e, t: head.t });
-            for (const w of want) if (w.t && w.it !== head.it && !(D.length && w.it === D[0]) && w.it !== K[0]) pieces.push({ s: w.it.s, e: w.it.e, t: w.t });
+      let consumed = 0;
+      for (const st of text.matchAll(REF_START)) {
+        if (st.index < consumed) continue;
+        const toks = refChain(text, st.index);
+        if (!toks.length) continue;
+        consumed = toks[toks.length - 1].e;
+        for (const g of refGroups(toks, self)) {
+          if (!g.length || !g[0].a) continue;
+          const hasSub = g.some(x => x.kind !== "d");
+          const pick = (x, doc) => {
+            const opts = targets.get(refKey(x.a, x.k, x.p));
+            if (opts?.size === 1 && (!doc || owner(opts.values().next().value) === doc)) return opts.values().next().value;
+            if (opts && doc) for (const o of opts) if (owner(o) === doc) return o;
+            if (x.kind === "d" && hasSub && doc) {   // Điều chứa các khoản/điểm đã có link: link tới Điều
+              const c = `${doc}/D${x.a}`;
+              if (units.has(c)) return c;
+            }
+            return null;
+          };
+          const docSet = new Set();
+          for (const x of g) { const t = pick(x); if (t) docSet.add(owner(t)); }
+          if (docSet.size !== 1) continue;
+          const doc = docSet.values().next().value;
+          for (const x of g) x.t = pick(x, doc);
+          const nP = g.filter(x => x.kind === "p").length, nK = g.filter(x => x.kind === "k").length;
+          const d = g.find(x => x.kind === "d");
+          // Một đường dẫn đơn (điểm c khoản 1 Điều 3 / khoản 4 Điều 23 / khoản 1 Điều này) → cả cụm một link
+          if (nP <= 1 && nK <= 1 && hasSub && g[0].t && (!d || d.tok.s > g[0].tok.s)) {
+            pieces.push({ s: g[0].tok.s, e: (d || g[g.length - 1]).tok.e, t: g[0].t });
             continue;
           }
+          for (const x of g) if (x.t && !(x.kind === "d" && x.self)) pieces.push({ s: x.tok.s, e: x.tok.e, t: x.t });
         }
-        for (const w of want) if (w.t) pieces.push({ s: w.it.s, e: w.it.e, t: w.t });
       }
       pieces.sort((x, y) => x.s - y.s);
       let end = 0;
