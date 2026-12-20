@@ -506,6 +506,25 @@
     function refKey(article, clause, point) {
       return [article, clause || "", point || ""].join("/").toLocaleLowerCase("vi");
     }
+    // 20/12/2026 (anh Tiến): dẫn chiếu dạng liệt kê — "các Điều 6, 7, 8 và 13", "các khoản 3, 5 Điều 7",
+    // "điểm a, b khoản 2 Điều 5", "khoản 1 và khoản 2 Điều này", "khoản 3" (trong cùng Điều) — mỗi số một link riêng.
+    const REF_SEP = String.raw`(?:\s*,\s*(?:(?:và|hoặc)\s+)?|\s+(?:và|hoặc)\s+)`;
+    const REF_L = String.raw`[a-zđ](?![\p{L}\p{N}_])`, REF_N = String.raw`\d+[a-zđ]?(?![\p{L}\p{N}_])`;
+    const REF_RX = new RegExp(String.raw`(?<![\p{L}\p{N}_])(?=điểm\s|khoản\s|điều\s)` +
+      String.raw`(?:(điểm\s+${REF_L}(?:${REF_SEP}(?:điểm\s+)?${REF_L})*)(?:\s+(?=khoản\s|điều\s)|(?![\s,]*(?:khoản|điều)\s)))?` +
+      String.raw`(?:(khoản\s+${REF_N}(?:${REF_SEP}(?:khoản\s+)?${REF_N})*)(?:\s+(?=điều\s)|(?![\s,]*điều\s)))?` +
+      String.raw`(điều\s+(?:này(?![\p{L}\p{N}_])|${REF_N}(?:${REF_SEP}(?:điều\s+)?${REF_N})*))?`, "giud");
+    function refItems(text, start) {
+      const out = [];
+      let from = -1;
+      for (const t of text.matchAll(/(điểm|khoản|điều)\s+|(này|\d+[a-zđ]?|[a-zđ])(?![\p{L}\p{N}_])/giu)) {
+        if (t[1]) { from = t.index; continue; }
+        if (/^(và|hoặc)$/iu.test(t[0])) continue;
+        out.push({ v: t[2], s: start + (from >= 0 ? from : t.index), e: start + t.index + t[0].length });
+        from = -1;
+      }
+      return out;
+    }
     function appendContent(container, text, code) {
       if (!text) return;
       const references = outgoing.get(code) || [];
@@ -522,24 +541,60 @@
         if (!targets.has(key)) targets.set(key, new Set());
         targets.get(key).add(edge.dich_ma);
       }
-      const pattern = /(?<![\p{L}\p{N}_])(?:điểm\s+([a-zđ])\s+)?(?:khoản\s+(\d+[a-zđ]?)\s+)?điều\s+(\d+[a-zđ]?)(?![\p{L}\p{N}_])/giu;
+      const self = referenceParts(code) || {};
+      const pieces = [];
+      for (const match of text.matchAll(REF_RX)) {
+        if (!match[0]) continue;
+        const [P, K, D] = [1, 2, 3].map(i => match[i] ? refItems(match[i], match.indices[i][0]) : []);
+        if (!P.length && !K.length && !D.length) continue;
+        const thisArt = D.length === 1 && /^này$/iu.test(D[0].v);
+        if (thisArt && !P.length && !K.length) continue;   // "Điều này" trơ: chính nó
+        const art = D.length ? (thisArt ? self.article : D[0].v) : self.article;
+        const cl = K.length ? K[0].v : (P.length ? self.clause : "");
+        if (!art) continue;
+        const want = [];   // {item, a, k, p, strict}
+        for (const it of P) want.push({ it, a: art, k: cl, p: it.v.toLowerCase(), strict: true });
+        for (const it of K) want.push({ it, a: art, k: it.v, p: "", strict: !P.length });
+        D.forEach((it, i) => { if (!thisArt) want.push({ it, a: it.v, k: "", p: "", strict: i > 0 || !(P.length || K.length) }); });
+        const pick = (w, doc) => {
+          const opts = targets.get(refKey(w.a, w.k, w.p));
+          if (opts?.size === 1 && (!doc || owner(opts.values().next().value) === doc)) return opts.values().next().value;
+          if (opts && doc) for (const o of opts) if (owner(o) === doc) return o;
+          if (!w.strict && doc) {
+            const c = `${doc}/D${w.a}` + (w.k ? `/K${w.k}` : "") + (w.k && w.p ? `/${w.p}` : "");
+            if (units.has(c)) return c;
+          }
+          return null;
+        };
+        const docSet = new Set();
+        for (const w of want) { const t = pick(w); if (t) docSet.add(owner(t)); }
+        if (docSet.size !== 1) continue;
+        const doc = docSet.values().next().value;
+        for (const w of want) w.t = pick(w, doc);
+        // Một đường dẫn duy nhất (điểm c khoản 1 Điều 3) → cả cụm là một link như cũ
+        const strictW = want.filter(w => w.strict);
+        if (P.length <= 1 && K.length <= 1 && D.length <= 1 && strictW.length === 1 && strictW[0].t) {
+          pieces.push({ s: match.index, e: match.index + match[0].length, t: strictW[0].t });
+          continue;
+        }
+        for (const w of want) if (w.t) pieces.push({ s: w.it.s, e: w.it.e, t: w.t });
+      }
+      pieces.sort((x, y) => x.s - y.s);
       let end = 0;
-      for (const match of text.matchAll(pattern)) {
-        const options = targets.get(refKey(match[3], match[2], match[1]));
-        if (options?.size !== 1) continue;
-        const target = options.values().next().value;
-        hitText(container, text.slice(end, match.index), code);
-        const link = routeLink(target, match[0]);
+      for (const pc of pieces) {
+        if (pc.s < end) continue;
+        hitText(container, text.slice(end, pc.s), code);
+        const link = routeLink(pc.t, text.slice(pc.s, pc.e));
         link.className = incoming.has(code) ? "reference hit" : "reference";
         if (incoming.has(code)) link.dataset.code = code;
         // 18/12/2026 (anh Tiến): bấm dẫn chiếu → hiện nội dung nổi tại chỗ, không nhảy trang
-        if (link.tagName === "A" && units.has(target)) link.addEventListener("click", ev => {
+        if (link.tagName === "A" && units.has(pc.t)) link.addEventListener("click", ev => {
           if (ev.ctrlKey || ev.metaKey || ev.shiftKey || ev.altKey) return;
           ev.preventDefault(); ev.stopPropagation();
-          showRef(target, link);
+          showRef(pc.t, link);
         });
         container.append(link);
-        end = match.index + match[0].length;
+        end = pc.e;
       }
       hitText(container, text.slice(end), code);
     }
