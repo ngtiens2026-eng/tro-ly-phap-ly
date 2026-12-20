@@ -46,7 +46,7 @@
     .brand {
       font-size: 19px; font-weight: 700; color: var(--forest); text-decoration: none;
     }
-    .search { width: min(410px, 43%); position: relative; }
+    .search { width: min(410px, 43%); position: relative; z-index: 10; }   /* kết quả tìm nổi trên thanh lĩnh vực */
     .search input {
       width: 100%; min-width: 0; padding: 8px 12px;
       border: 1px solid #a8b9af; border-radius: 3px; background: #fcfdfc;
@@ -378,7 +378,10 @@
 
 .mm-request-status { margin: .35rem 0 0; }
 .mm-request-status:empty, .mm-shortcut-status:empty { display: none; }
-.mm-shortcut-wrap { display: inline-flex; flex-wrap: wrap; align-items: center; gap: .4rem; }
+.mm-shortcut-wrap { display: inline-flex; flex: none; flex-wrap: wrap; align-items: center; gap: .4rem; }
+/* 20/12/2026: thanh lĩnh vực không đủ chỗ -> nút Sơ đồ bị ép còn 1 chữ; ẩn bớt chú thích phụ theo bề rộng */
+@media (max-width: 1820px) { .strip .stats { display: none; } }
+@media (max-width: 1540px) { .strip .legend-mini { display: none; } }
 
 .mm-overlay[hidden] { display: none !important; }
 
@@ -843,7 +846,7 @@ body.ai-open .ai-fab, body.mm-open .ai-fab { display: none; }
   const bao = document.getElementById("nap-du-lieu");
   // 19/12/2026: GitHub Pages cho trình duyệt giữ index.html ~10 phút -> hỏi phien_ban.txt (không qua bộ nhớ đệm);
   // có bản mới hơn thì mở lại chính trang với ?v=<bản mới> (địa chỉ mới nên tải index.html mới), mỗi bản chỉ chuyển 1 lần.
-  let pb = "20261220092227";
+  let pb = "20261220092456";
   try {
     const t = await fetch("phien_ban.txt?t=" + Date.now(), { cache: "no-store" });
     const s = t.ok ? (await t.text()).trim() : "";
