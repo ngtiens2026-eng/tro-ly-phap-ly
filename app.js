@@ -524,6 +524,8 @@
           const r = m.exec(text);
           if (!r) break;
           sep = r[0];
+          // 20/12/2026 (Codex + Antigravity): xuống dòng không có dấu nối (",", ";", "và") hoặc gặp tiêu đề "Điều N." → dừng
+          if (sep.includes("\n") && (!/[,;]|(?:^|\s)(?:và|hoặc)\s/iu.test(sep) || /^Điều\s+\d+[a-zđ]?\.\s/u.test(text.slice(pos)))) break;
           if (sep.includes(";") && toks[toks.length - 1].lv !== 2) break;
           pos = m.lastIndex;
         }
@@ -539,7 +541,8 @@
         }
         if (toks.length && /,|(?:^|\s)(?:và|hoặc)\s/iu.test(sep)) {
           const lv = toks[toks.length - 1].lv;
-          const bare = (lv === 0 ? /([a-zđ])(?![\p{L}\p{N}_])/iuy : /(\d+[a-zđ]?)(?![\p{L}\p{N}_])/iuy);
+          // 20/12/2026: "Điều 5, 10 ngày", "Điều 5, 30% giá trị" — số trần là số đo, không phải số Điều
+          const bare = (lv === 0 ? /([a-zđ])(?![\p{L}\p{N}_])/iuy : /(\d+[a-zđ]?)(?![\p{L}\p{N}_])(?!\s*(?:%|[.\/]\d|ngày|tháng|năm|đồng|triệu|tỷ|lần|người|giờ|phút|ha\b|km|cm|mm|kg|tấn|m[23²³]?(?![\p{L}])))/iuy);
           bare.lastIndex = pos;
           const r = bare.exec(text);
           if (r) { toks.push({ lv, v: r[1].toLocaleLowerCase("vi"), s: r.index, e: bare.lastIndex }); pos = bare.lastIndex; continue; }
@@ -557,14 +560,16 @@
         if (pts.length) closeClause(self.clause);
         for (const x of cur) x.a = a;
         if (dTok) cur.push({ tok: dTok, a, k: "", p: "", kind: "d", self: dTok.v === "này" });
+        cur.own = !dTok || dTok.v === "này";   // nhóm khép bằng Điều hiện hành → dẫn chiếu trong chính văn bản
         groups.push(cur); cur = []; cls = [];
       };
       for (const t of toks) {
-        if (t.lv === 0) { if (t.v === "này") return []; pts.push(t); }
+        if (t.lv === 0) { if (t.v === "này") continue; pts.push(t); }   // 20/12/2026: "điểm này" không hủy cả chuỗi
         else if (t.lv === 1) {
+          if (t.v === "này" && !self.clause) continue;   // đang ở cấp Điều: "khoản này" không có nghĩa
           const k = t.v === "này" ? self.clause : t.v, n0 = cur.length;
           closeClause(k);
-          const kx = { tok: t, k, p: "", kind: "k", pts: cur.slice(n0) };
+          const kx = { tok: t, k, p: "", kind: "k", pts: cur.slice(n0), self: t.v === "này" };
           for (const x of kx.pts) x.cl = kx;
           cur.push(kx);
           if (t.v === "này") closeArt(self.article, null);   // "điểm h khoản này và điểm p khoản 1 Điều 38": khép ngay Điều hiện hành
@@ -619,7 +624,8 @@
           if (!vote.size) continue;
           const ranked = [...vote].sort((p, q) => q[1].size - p[1].size ||
             (docs.get(p[0])?.vai === "hop_nhat") - (docs.get(q[0])?.vai === "hop_nhat"));
-          const doc = ranked[0][0];
+          // 20/12/2026 (Codex + Antigravity): "khoản 1 Điều này", "khoản 3" (không nêu Điều) → chỉ chính văn bản
+          const doc = g.own && vote.has(owner(code)) ? owner(code) : ranked[0][0];
           for (const x of g) x.t = pick(x, doc);
           const nP = g.filter(x => x.kind === "p").length, nK = g.filter(x => x.kind === "k").length;
           const d = g.find(x => x.kind === "d");
@@ -632,7 +638,7 @@
             if (x.kind === "k" && !x.t && x.pts?.length === 1 && x.pts[0].t) continue;   // "điểm c khoản 2": gộp vào điểm
             if (x.kind === "k" && !x.t && x.pts?.length > 1 && units.has(`${doc}/D${x.a}/K${x.k}`)) x.t = `${doc}/D${x.a}/K${x.k}`;
             const e = x.kind === "p" && x.cl && !x.cl.t && x.cl.pts.length === 1 ? x.cl.tok.e : x.tok.e;
-            if (x.t && !(x.kind === "d" && x.self)) pieces.push({ s: x.tok.s, e, t: x.t });
+            if (x.t && !(x.self && (x.kind === "d" || x.kind === "k"))) pieces.push({ s: x.tok.s, e, t: x.t });
           }
         }
       }
