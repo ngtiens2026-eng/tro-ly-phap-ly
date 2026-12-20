@@ -854,6 +854,9 @@
         if (doc.hieu_luc && doc.hieu_luc > today) adj -= 5;
         if (hasVbhn.has(doc.id)) adj -= 4;
         if (doc.vai === "sua_doi") adj -= 3;
+        /* 20/12/2026: Điều/khoản đã bị bãi bỏ (ban_hien_hanh "(được bãi bỏ)") xếp xuống dưới */
+        for (let x = unit, g = 0; x && g < 6; x = units.get(x.cha), g++)
+          if (/^\((?:được |đã )?bãi bỏ|không còn nội dung/i.test(x.ban_hien_hanh || "")) { adj -= 12; break; }
         adj += {dieu: 2, khoan: 2, diem: 1, toan_van: 0}[unit.cap];
         rankIx.push({code, t: syl(unit.tieu_de + " " + unit.noi_dung), h: syl(unit.tieu_de),
           a: art && art !== unit ? syl(art.tieu_de) : " ", adj, n: (unit.noi_dung || "").length});
