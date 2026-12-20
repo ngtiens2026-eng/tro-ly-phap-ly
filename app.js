@@ -561,7 +561,13 @@
       };
       for (const t of toks) {
         if (t.lv === 0) { if (t.v === "này") return []; pts.push(t); }
-        else if (t.lv === 1) { const k = t.v === "này" ? self.clause : t.v; closeClause(k); cur.push({ tok: t, k, p: "", kind: "k" }); }
+        else if (t.lv === 1) {
+          const k = t.v === "này" ? self.clause : t.v, n0 = cur.length;
+          closeClause(k);
+          const kx = { tok: t, k, p: "", kind: "k", pts: cur.slice(n0) };
+          for (const x of kx.pts) x.cl = kx;
+          cur.push(kx);
+        }
         else closeArt(t.v === "này" ? self.article : t.v, t);
       }
       if (pts.length || cur.length) closeArt(self.article, null);
@@ -616,7 +622,12 @@
             pieces.push({ s: g[0].tok.s, e: (d || g[g.length - 1]).tok.e, t: g[0].t });
             continue;
           }
-          for (const x of g) if (x.t && !(x.kind === "d" && x.self)) pieces.push({ s: x.tok.s, e: x.tok.e, t: x.t });
+          for (const x of g) {
+            if (x.kind === "k" && !x.t && x.pts?.length === 1 && x.pts[0].t) continue;   // "điểm c khoản 2": gộp vào điểm
+            if (x.kind === "k" && !x.t && x.pts?.length > 1 && units.has(`${doc}/D${x.a}/K${x.k}`)) x.t = `${doc}/D${x.a}/K${x.k}`;
+            const e = x.kind === "p" && x.cl && !x.cl.t && x.cl.pts.length === 1 ? x.cl.tok.e : x.tok.e;
+            if (x.t && !(x.kind === "d" && x.self)) pieces.push({ s: x.tok.s, e, t: x.t });
+          }
         }
       }
       pieces.sort((x, y) => x.s - y.s);
