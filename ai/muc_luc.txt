@@ -1,3 +1,6 @@
+L133_2025/D25	Điều 25. Sửa đổi, bổ sung, bãi bỏ một số điều, khoản của các luật có liên quan	l133 2025 d25 dieu 25 sua doi bo sung bai bo mot so dieu khoan cua cac luat co lien quan
+L146_2025/D9	Điều 9. Sửa đổi, bổ sung một số điều của Luật Phòng, chống thiên tai	l146 2025 d9 dieu 9 sua doi bo sung mot so dieu cua luat phong chong thien tai
+L146_2025/D13	Điều 13. Sửa đổi, bổ sung một số điều của Luật Thủy lợi	l146 2025 d13 dieu 13 sua doi bo sung mot so dieu cua luat thuy loi
 L21_2026/D1	Điều 1. Sửa đổi, bổ sung một số điều của Luật Trồng trọt	l21 2026 d1 dieu 1 sua doi bo sung mot so dieu cua luat trong trot
 L21_2026/D2	Điều 2. Sửa đổi, bổ sung một số điều của Luật Bảo vệ và kiểm dịch thực vật	l21 2026 d2 dieu 2 sua doi bo sung mot so dieu cua luat bao ve va kiem dich thuc vat
 L21_2026/D3	Điều 3. Sửa đổi, bổ sung một số điều của Luật Chăn nuôi	l21 2026 d3 dieu 3 sua doi bo sung mot so dieu cua luat chan nuoi
@@ -13,6 +16,7 @@ L21_2026/D12	Điều 12. Điều khoản chuyển tiếp	l21 2026 d12 dieu 12 di
 L24/D1	Điều 1. Sửa đổi, bổ sung một số điều của Luật Đầu tư	l24 d1 dieu 1 sua doi bo sung mot so dieu cua luat dau tu
 L24/D2	Điều 2. Điều khoản thi hành	l24 d2 dieu 2 dieu khoan thi hanh
 L24/D3	Điều 3. Điều khoản chuyển tiếp	l24 d3 dieu 3 dieu khoan chuyen tiep
+L35_2018/D14	Điều 14. Sửa đổi, bổ sung một số điều của Luật Thủy lợi	l35 2018 d14 dieu 14 sua doi bo sung mot so dieu cua luat thuy loi
 L57/D1	Điều 1. Sửa đổi, bổ sung một số điều của Luật Quy hoạch	l57 d1 dieu 1 sua doi bo sung mot so dieu cua luat quy hoach
 L57/D2	Điều 2. Sửa đổi, bổ sung một số điều của Luật Đầu tư	l57 d2 dieu 2 sua doi bo sung mot so dieu cua luat dau tu
 L57/D3	Điều 3. Sửa đổi, bổ sung một số điều của Luật Đầu tư theo phương thức đối tác công tư	l57 d3 dieu 3 sua doi bo sung mot so dieu cua luat dau tu theo phuong thuc doi tac cong tu
@@ -122,6 +126,9 @@ L59/D100	Điều 100. Hiệu lực thi hành	l59 d100 dieu 100 hieu luc thi hanh
 L59/D101	Điều 101. Sửa đổi, bổ sung một số điều của Luật Xây dựng số 135/2025/QH15 đã được sửa đổi, bổ sung một số điều theo Luật số 24/2026/QH16	l59 d101 dieu 101 sua doi bo sung mot so dieu cua luat xay dung so 135 2025 qh15 da duoc sua doi bo sung mot so dieu theo luat so 24 2026 qh16
 L59/D102	Điều 102. Điều khoản chuyển tiếp	l59 d102 dieu 102 dieu khoan chuyen tiep
 L59/D103	Điều 103. Hướng dẫn thi hành đối với một số nội dung đặc thù và quy định chi tiết	l59 d103 dieu 103 huong dan thi hanh doi voi mot so noi dung dac thu va quy dinh chi tiet
+L59_2020/D217	Điều 217. Điều khoản thi hành	l59 2020 d217 dieu 217 dieu khoan thi hanh
+L72_2020/D79	Điều 79. Chi phí thu gom, vận chuyển, xử lý chất thải rắn sinh hoạt	l72 2020 d79 dieu 79 chi phi thu gom van chuyen xu ly chat thai ran sinh hoat
+L72_2020/D169	Điều 169. Sửa đổi, bổ sung một số luật có liên quan đến bảo vệ môi trường	l72 2020 d169 dieu 169 sua doi bo sung mot so luat co lien quan den bao ve moi truong
 L90/D1	Điều 1. Sửa đổi, bổ sung một số điều của Luật Đấu thầu	l90 d1 dieu 1 sua doi bo sung mot so dieu cua luat dau thau
 L90/D2	Điều 2. Sửa đổi, bổ sung một số điều của Luật Đầu tư theo phương thức đối tác công tư	l90 d2 dieu 2 sua doi bo sung mot so dieu cua luat dau tu theo phuong thuc doi tac cong tu
 L90/D3	Điều 3. Sửa đổi, bổ sung một số điều của Luật Hải quan	l90 d3 dieu 3 sua doi bo sung mot so dieu cua luat hai quan
@@ -803,6 +810,8 @@ ND132_2026/D3	Điều 3. Bổ sung Mục 8 và Điều 35a Chương II	nd132 202
 ND132_2026/D4	Điều 4. Sửa đổi, bổ sung Chương IV	nd132 2026 d4 dieu 4 sua doi bo sung chuong iv
 ND132_2026/D5	Điều 5. Hiệu lực thi hành	nd132 2026 d5 dieu 5 hieu luc thi hanh
 ND132_2026/D6	Điều 6. Trách nhiệm thi hành	nd132 2026 d6 dieu 6 trach nhiem thi hanh
+ND165_2026/D94	Điều 94. Hiệu lực thi hành	nd165 2026 d94 dieu 94 hieu luc thi hanh
+ND170_2026/D42	Điều 42. Sửa đổi, bổ sung điểm i, n khoản 4 Điều 84 của Nghị định số 214/2025/NĐ-CP ngày 04 tháng 8 năm 2025 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Đấu thầu về lựa chọn nhà thầu như sau:	nd170 2026 d42 dieu 42 sua doi bo sung diem i n khoan 4 dieu 84 cua nghi dinh so 214 2025 nd cp ngay 04 thang 8 nam 2025 cua chinh phu quy dinh chi tiet mot so dieu va bien phap thi hanh luat dau thau ve lua chon nha thau nhu sau
 ND178_2026/D1	Điều 1. Phạm vi điều chỉnh	nd178 2026 d1 dieu 1 pham vi dieu chinh
 ND178_2026/D2	Điều 2. Đối tượng áp dụng	nd178 2026 d2 dieu 2 doi tuong ap dung
 ND178_2026/D3	Điều 3. Giải thích từ ngữ	nd178 2026 d3 dieu 3 giai thich tu ngu
@@ -1030,6 +1039,7 @@ ND193/D28	Điều 28. Nhiệm vụ của chủ đầu tư, ban quản lý dự �
 ND193/D29	Điều 29. Xử lý chuyển tiếp	nd193 d29 dieu 29 xu ly chuyen tiep
 ND193/D30	Điều 30. Tổ chức thực hiện	nd193 d30 dieu 30 to chuc thuc hien
 ND193/D31	Điều 31. Hiệu lực thi hành	nd193 d31 dieu 31 hieu luc thi hanh
+ND200_2025/D52	Điều 52. Thay thế, bãi bỏ một số điểm, khoản, điều của các Nghị định có liên quan đến phòng thủ dân sự	nd200 2025 d52 dieu 52 thay the bai bo mot so diem khoan dieu cua cac nghi dinh co lien quan den phong thu dan su
 ND206/D1	Điều 1. Phạm vi điều chỉnh	nd206 d1 dieu 1 pham vi dieu chinh
 ND206/D2	Điều 2. Đối tượng áp dụng	nd206 d2 dieu 2 doi tuong ap dung
 ND206/D3	Điều 3. Nguyên tắc quản lý chi phí đầu tư xây dựng	nd206 d3 dieu 3 nguyen tac quan ly chi phi dau tu xay dung

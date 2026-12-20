@@ -94,3 +94,11 @@ ND412_2026 | Nghị định 412/2026/NĐ-CP | Quy định về xử phạt vi ph
 ND41_2018 | Nghị định 41/2018/NĐ-CP | Quy định xử phạt vi phạm hành chính trong lĩnh vực kế toán, kiểm toán độc lập | hiệu lực 01/05/2018 | xử phạt
 ND132_2026 | Nghị định 132/2026/NĐ-CP | Sửa đổi, bổ sung một số điều của Nghị định số 41/2018/NĐ-CP | hiệu lực 21/05/2026 | văn bản sửa đổi | xử phạt
 VBHN60_BTC | Văn bản hợp nhất 60/2026/VBHN-NĐ-BTC | Nghị định quy định xử phạt vi phạm hành chính trong lĩnh vực kế hoạch và đầu tư (NĐ 122/2021 hợp nhất đến NĐ 288) | hiệu lực 01/01/2022 | xử phạt, đấu thầu
+L146_2025 | Luật 146/2025/QH15 | Luật sửa đổi, bổ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi trường (Điều 9 sửa Luật PCTT, Điều 13 sửa Luật Thủy lợi) | hiệu lực 01/01/2026 | văn bản sửa đổi | thủy lợi
+L35_2018 | Luật 35/2018/QH14 | Luật sửa đổi, bổ sung một số điều của 37 luật có liên quan đến quy hoạch (Điều 14 sửa Luật Thủy lợi) | hiệu lực 01/01/2019 | văn bản sửa đổi | thủy lợi
+L72_2020 | Luật 72/2020/QH14 | Luật Bảo vệ môi trường (Điều 169 khoản 1–2 sửa Luật Tài nguyên nước, Luật Thủy lợi) | hiệu lực 01/01/2022 | văn bản sửa đổi | thủy lợi
+L59_2020 | Luật 59/2020/QH14 | Luật Doanh nghiệp (Điều 217 thay cụm từ tại Luật Thủy lợi) | hiệu lực 01/01/2021 | văn bản sửa đổi | thủy lợi
+ND200_2025 | Nghị định 200/2025/NĐ-CP | Quy định chi tiết Luật Phòng thủ dân sự (Điều 52 thay cụm từ tại NĐ 66/2021, 78/2021, 114/2018) | hiệu lực 23/08/2025 | văn bản sửa đổi | thủy lợi
+L133_2025 | Luật 133/2025/QH15 | Luật Công nghệ cao (khoản 3 Điều 25 sửa Luật Đấu thầu) | hiệu lực 01/07/2026 | văn bản sửa đổi | đấu thầu
+ND170_2026 | Nghị định 170/2026/NĐ-CP | Hướng dẫn Luật Thi hành án hình sự (Điều 42 sửa điểm i, n khoản 4 Điều 84 NĐ 214/2025) | hiệu lực 01/07/2026 | văn bản sửa đổi | đấu thầu
+ND165_2026 | Nghị định 165/2026/NĐ-CP | Hướng dẫn Luật Phòng bệnh (khoản 6 Điều 94 sửa điểm g khoản 1 Điều 78 NĐ 214/2025) | hiệu lực 01/07/2026 | văn bản sửa đổi | đấu thầu
