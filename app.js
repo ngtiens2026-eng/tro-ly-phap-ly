@@ -567,6 +567,7 @@
           const kx = { tok: t, k, p: "", kind: "k", pts: cur.slice(n0) };
           for (const x of kx.pts) x.cl = kx;
           cur.push(kx);
+          if (t.v === "này") closeArt(self.article, null);   // "điểm h khoản này và điểm p khoản 1 Điều 38": khép ngay Điều hiện hành
         }
         else closeArt(t.v === "này" ? self.article : t.v, t);
       }
@@ -610,10 +611,15 @@
             }
             return null;
           };
-          const docSet = new Set();
-          for (const x of g) { const t = pick(x); if (t) docSet.add(owner(t)); }
-          if (docSet.size !== 1) continue;
-          const doc = docSet.values().next().value;
+          // Chọn văn bản đích: khớp nhiều mục nhất; hòa thì ưu tiên văn bản gốc (không phải VBHN)
+          const vote = new Map();
+          for (const x of g) for (const o of targets.get(refKey(x.a, x.k, x.p)) || []) {
+            const dv = owner(o), w = vote.get(dv) || new Set(); w.add(x); vote.set(dv, w);
+          }
+          if (!vote.size) continue;
+          const ranked = [...vote].sort((p, q) => q[1].size - p[1].size ||
+            (docs.get(p[0])?.vai === "hop_nhat") - (docs.get(q[0])?.vai === "hop_nhat"));
+          const doc = ranked[0][0];
           for (const x of g) x.t = pick(x, doc);
           const nP = g.filter(x => x.kind === "p").length, nK = g.filter(x => x.kind === "k").length;
           const d = g.find(x => x.kind === "d");
