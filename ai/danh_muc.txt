@@ -51,6 +51,7 @@ ND114_2018 | Nghị định 114/2018/NĐ-CP | Quản lý an toàn đập, hồ c
 VBHN118 | Văn bản hợp nhất 118/VBHN-BNNMT | Nghị định 114/2018 an toàn đập, hồ chứa (hợp nhất NĐ 200/2025, 40/2026, 402/2026) | hiệu lực 04/09/2018 | hợp nhất của ND114_2018 (dùng bản này thay văn bản gốc) | thủy lợi
 ND402_2026 | Nghị định 402/2026/NĐ-CP | Sửa đổi, bổ sung Nghị định 114/2018 về quản lý an toàn đập, hồ chứa nước | hiệu lực 20/12/2026 | văn bản sửa đổi | thủy lợi
 ND03_2022 | Nghị định 03/2022/NĐ-CP | Xử phạt vi phạm hành chính lĩnh vực phòng, chống thiên tai; thủy lợi; đê điều | hiệu lực 06/01/2022 | thủy lợi, xử phạt
+ND183_2026 | Nghị định 183/2026/NĐ-CP | Sửa đổi, bổ sung một số điều của Nghị định 03/2022/NĐ-CP xử phạt vi phạm hành chính trong lĩnh vực phòng, chống thiên tai; thủy lợi; đê điều | hiệu lực 10/07/2026 | văn bản sửa đổi | thủy lợi, xử phạt
 VBHN68 | Văn bản hợp nhất 68/VBHN-BNNMT | Nghị định 03/2022 xử phạt (hợp nhất NĐ 183/2026) | hiệu lực 06/01/2022 | hợp nhất của ND03_2022 (dùng bản này thay văn bản gốc) | thủy lợi, xử phạt
 VBHN169 | Văn bản hợp nhất 169/VBHN-VPQH | Luật Đê điều (hợp nhất đến Luật 21/2026/QH16) | hiệu lực 01/07/2007 | thủy lợi
 ND40_2026 | Nghị định 40/2026/NĐ-CP | Quy định chi tiết một số điều của Luật Thủy lợi (thay NĐ 67/2018, NĐ 40/2023) | hiệu lực 25/01/2026 | thủy lợi

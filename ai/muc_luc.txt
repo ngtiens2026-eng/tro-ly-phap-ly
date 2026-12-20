@@ -852,6 +852,35 @@ ND178_2026/D46	Điều 46. Báo cáo tài sản kết cấu hạ tầng và cơ 
 ND178_2026/D47	Điều 47. Trách nhiệm thi hành	nd178 2026 d47 dieu 47 trach nhiem thi hanh
 ND178_2026/D48	Điều 48. Điều khoản chuyển tiếp	nd178 2026 d48 dieu 48 dieu khoan chuyen tiep
 ND178_2026/D49	Điều 49. Hiệu lực thi hành	nd178 2026 d49 dieu 49 hieu luc thi hanh
+ND183_2026/D1	Điều 1. Sửa đổi, bổ sung điểm b khoản 1 Điều 4 như sau:	nd183 2026 d1 dieu 1 sua doi bo sung diem b khoan 1 dieu 4 nhu sau
+ND183_2026/D2	Điều 2. Sửa đổi, bổ sung khoản 2 Điều 6 như sau:	nd183 2026 d2 dieu 2 sua doi bo sung khoan 2 dieu 6 nhu sau
+ND183_2026/D3	Điều 3. Bãi bỏ Điều 7.	nd183 2026 d3 dieu 3 bai bo dieu 7
+ND183_2026/D4	Điều 4. Sửa đổi, bổ sung khoản 1 và khoản 4 Điều 9 như sau:	nd183 2026 d4 dieu 4 sua doi bo sung khoan 1 va khoan 4 dieu 9 nhu sau
+ND183_2026/D5	Điều 5. Sửa đổi, bổ sung một số khoản Điều 10 như sau:	nd183 2026 d5 dieu 5 sua doi bo sung mot so khoan dieu 10 nhu sau
+ND183_2026/D6	Điều 6. Bổ sung điểm c vào sau điểm b khoản 4 Điều 11 như sau:	nd183 2026 d6 dieu 6 bo sung diem c vao sau diem b khoan 4 dieu 11 nhu sau
+ND183_2026/D7	Điều 7. Sửa đổi đoạn mở đầu khoản 1 Điều 15 như sau:	nd183 2026 d7 dieu 7 sua doi doan mo dau khoan 1 dieu 15 nhu sau
+ND183_2026/D8	Điều 8. Sửa đổi, bổ sung, bãi bỏ một số khoản, điểm Điều 24 như sau:	nd183 2026 d8 dieu 8 sua doi bo sung bai bo mot so khoan diem dieu 24 nhu sau
+ND183_2026/D9	Điều 9. Sửa đổi, bổ sung một số khoản, điểm Điều 26 như sau:	nd183 2026 d9 dieu 9 sua doi bo sung mot so khoan diem dieu 26 nhu sau
+ND183_2026/D10	Điều 10. Sửa đổi, bổ sung một số điểm, khoản Điều 27 như sau:	nd183 2026 d10 dieu 10 sua doi bo sung mot so diem khoan dieu 27 nhu sau
+ND183_2026/D11	Điều 11. Sửa đổi, bổ sung một số khoản Điều 28 như sau:	nd183 2026 d11 dieu 11 sua doi bo sung mot so khoan dieu 28 nhu sau
+ND183_2026/D12	Điều 12. Bãi bỏ cụm từ “tang vật,” tại khoản 4 Điều 29.	nd183 2026 d12 dieu 12 bai bo cum tu tang vat tai khoan 4 dieu 29
+ND183_2026/D13	Điều 13. Sửa đổi, bổ sung đoạn mở đầu khoản 1 Điều 32 như sau:	nd183 2026 d13 dieu 13 sua doi bo sung doan mo dau khoan 1 dieu 32 nhu sau
+ND183_2026/D14	Điều 14. Sửa đổi, bổ sung khoản 2 Điều 37 như sau:	nd183 2026 d14 dieu 14 sua doi bo sung khoan 2 dieu 37 nhu sau
+ND183_2026/D15	Điều 15. Sửa đổi, bổ sung, bãi bỏ một số khoản Điều 38 như sau:	nd183 2026 d15 dieu 15 sua doi bo sung bai bo mot so khoan dieu 38 nhu sau
+ND183_2026/D16	Điều 16. Bổ sung Điều 38a vào sau Điều 38 như sau:	nd183 2026 d16 dieu 16 bo sung dieu 38a vao sau dieu 38 nhu sau
+ND183_2026/D17	Điều 17. Bãi bỏ Điều 39.	nd183 2026 d17 dieu 17 bai bo dieu 39
+ND183_2026/D18	Điều 18. Sửa đổi, bổ sung Điều 40 như sau:	nd183 2026 d18 dieu 18 sua doi bo sung dieu 40 nhu sau
+ND183_2026/D19	Điều 19. Sửa đổi, bổ sung Điều 41 như sau:	nd183 2026 d19 dieu 19 sua doi bo sung dieu 41 nhu sau
+ND183_2026/D20	Điều 20. Sửa đổi, bổ sung Điều 42 như sau:	nd183 2026 d20 dieu 20 sua doi bo sung dieu 42 nhu sau
+ND183_2026/D21	Điều 21. Sửa đổi, bổ sung Điều 43 như sau:	nd183 2026 d21 dieu 21 sua doi bo sung dieu 43 nhu sau
+ND183_2026/D22	Điều 22. Sửa đổi, bổ sung Điều 44 như sau:	nd183 2026 d22 dieu 22 sua doi bo sung dieu 44 nhu sau
+ND183_2026/D23	Điều 23. Bãi bỏ Điều 45.	nd183 2026 d23 dieu 23 bai bo dieu 45
+ND183_2026/D24	Điều 24. Sửa đổi, bổ sung Điều 46 như sau:	nd183 2026 d24 dieu 24 sua doi bo sung dieu 46 nhu sau
+ND183_2026/D25	Điều 25. Sửa đổi, bổ sung Điều 47 như sau:	nd183 2026 d25 dieu 25 sua doi bo sung dieu 47 nhu sau
+ND183_2026/D26	Điều 26. Sửa đổi, bổ sung điểm b, điểm c khoản 4 Điều 48 như sau:	nd183 2026 d26 dieu 26 sua doi bo sung diem b diem c khoan 4 dieu 48 nhu sau
+ND183_2026/D27	Điều 27. Bổ sung Điều 48a vào sau Điều 48 như sau:	nd183 2026 d27 dieu 27 bo sung dieu 48a vao sau dieu 48 nhu sau
+ND183_2026/D28	Điều 28. Điều khoản thi hành	nd183 2026 d28 dieu 28 dieu khoan thi hanh
+ND183_2026/D29	Điều 29. Điều khoản chuyển tiếp	nd183 2026 d29 dieu 29 dieu khoan chuyen tiep
 ND186_2025/D1	Điều 1. Phạm vi điều chỉnh	nd186 2025 d1 dieu 1 pham vi dieu chinh
 ND186_2025/D2	Điều 2. Đối tượng áp dụng	nd186 2025 d2 dieu 2 doi tuong ap dung
 ND186_2025/D3	Điều 3. Mua sắm tài sản công phục vụ hoạt động của cơ quan nhà nước	nd186 2025 d3 dieu 3 mua sam tai san cong phuc vu hoat dong cua co quan nha nuoc
