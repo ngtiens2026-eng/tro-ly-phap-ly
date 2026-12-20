@@ -3898,7 +3898,7 @@ VBHN85/D40	Điều 40. Cơ quan đầu mối và cơ quan có thẩm quyền h�
 VBHN85/D41	Điều 41. Quyền và nghĩa vụ của tổ chức, cá nhân nước ngoài, tổ chức quốc tế tham gia hoạt động ứng phó và khắc phục hậu quả thiên tai tại	vbhn85 d41 dieu 41 quyen va nghia vu cua to chuc ca nhan nuoc ngoai to chuc quoc te tham gia hoat dong ung pho va khac phuc hau qua thien tai tai
 VBHN85/D42	Điều 42. Trách nhiệm quản lý nhà nước của Chính phủ, bộ và cơ quan ngang bộ	vbhn85 d42 dieu 42 trach nhiem quan ly nha nuoc cua chinh phu bo va co quan ngang bo
 VBHN85/D43	Điều 43. Trách nhiệm của Ủy ban nhân dân các cấp	vbhn85 d43 dieu 43 trach nhiem cua uy ban nhan dan cac cap
-VBHN85/D44	Điều 44. '?” (được bãi bỏ)	vbhn85 d44 dieu 44 duoc bai bo
+VBHN85/D44	Điều 44. (được bãi bỏ)	vbhn85 d44 dieu 44 duoc bai bo
 VBHN85/D45	Điều 45. Xử lý vi phạm pháp luật về phòng, chống thiên tai	vbhn85 d45 dieu 45 xu ly vi pham phap luat ve phong chong thien tai
 VBHN85/D17~2	Điều 17. Điều khoản chuyển tiếp	vbhn85 d17 2 dieu 17 dieu khoan chuyen tiep
 VBHN85/D46	Điều 46. Hiệu lực thi hành	vbhn85 d46 dieu 46 hieu luc thi hanh

@@ -710,13 +710,62 @@
     }
 
     const docSearch = documents.map(doc => ({
-      doc, text: fold([doc.id, doc.loai, doc.so_hieu, doc.ten].join(" "))
+      doc, text: syl([doc.id, doc.loai, doc.so_hieu, doc.ten].join(" "))
     }));
     const unitSearch = new Map();
     function searchText(code, unit) {
       if (!unitSearch.has(code)) unitSearch.set(code, fold([code, unit.tieu_de, unit.noi_dung].join(" ")));
       return unitSearch.get(code);
     }
+    /* Tìm theo âm tiết + xếp hạng: khớp nguyên âm tiết, bỏ từ đệm, tính tiêu đề Điều chứa khoản,
+       ưu tiên cụm liền nhau, văn bản đang hiệu lực, bản hợp nhất. */
+    const STOP = new Set("của về và các được thế nào như là gì có không những một này đó khi thì với cho tại trong hay bị phải cần bao nhiêu ra sao".split(" "));   /* so khi còn dấu: "thì" ≠ "thi công" */
+    let rankIx = null;
+    function syl(value) { return " " + fold(value).replace(/[^a-z0-9]+/g, " ").trim() + " "; }
+    function buildRankIx() {
+      const today = new Date().toISOString().slice(0, 10), docs = new Map(documents.map(d => [d.id, d]));
+      const hasVbhn = new Set(documents.filter(d => d.hop_nhat_cua).map(d => d.hop_nhat_cua));
+      rankIx = [];
+      for (const [code, unit] of units) {
+        if (!["dieu", "khoan", "diem", "toan_van"].includes(unit.cap)) continue;
+        let art = unit, guard = 0;
+        while (art && art.cap !== "dieu" && art.cha && guard++ < 6) art = units.get(art.cha);
+        const doc = docs.get(unit.id_vb) || {};
+        let adj = 0;
+        if (doc.het_hieu_luc && doc.het_hieu_luc <= today) adj -= 15;
+        if (doc.hieu_luc && doc.hieu_luc > today) adj -= 5;
+        if (hasVbhn.has(doc.id)) adj -= 4;
+        if (doc.vai === "sua_doi") adj -= 3;
+        adj += {dieu: 2, khoan: 2, diem: 1, toan_van: 0}[unit.cap];
+        rankIx.push({code, t: syl(unit.tieu_de + " " + unit.noi_dung), h: syl(unit.tieu_de),
+          a: art && art !== unit ? syl(art.tieu_de) : " ", adj, n: (unit.noi_dung || "").length});
+      }
+    }
+    function rankUnits(raw) {
+      if (!rankIx) buildRankIx();
+      const goc = String(raw).toLowerCase().normalize("NFC").split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+      const keep = goc.filter(w => !STOP.has(w));
+      let words = (keep.length ? keep : goc).map(w => fold(w).replace(/[^a-z0-9]+/g, "")).filter(Boolean);
+      const need = words.length <= 2 ? words.length : Math.ceil(words.length * 0.75);
+      const pairs = words.slice(1).map((w, i) => ` ${words[i]} ${w} `), phrase = ` ${words.join(" ")} `;
+      const out = [];
+      for (const r of rankIx) {
+        let hit = 0, own = 0;
+        for (let i = 0; i < words.length; i++) {
+          const p = i === words.length - 1 ? ` ${words[i]}` : ` ${words[i]} `;   /* từ cuối: cho gõ dở */
+          if (r.t.includes(p)) { hit++; own++; } else if (r.a.includes(p)) hit++;
+        }
+        if (hit < need || !own) continue;
+        let s = hit * 10 + r.adj - Math.min(r.n, 4000) / 2000;
+        for (const p of pairs) s += r.t.includes(p) ? 6 : r.a.includes(p) ? 3 : 0;
+        if (words.length > 1 && r.t.includes(phrase)) s += 30;
+        if (words.length > 1 && r.h.includes(phrase)) s += 20;
+        for (const w of words) if (r.h.includes(` ${w} `)) s += 2;
+        out.push([r.code, s]);
+      }
+      return out.sort((x, y) => y[1] - x[1]);
+    }
+    setTimeout(() => (window.requestIdleCallback || (f => f()))(() => { if (!rankIx) buildRankIx(); }), 2500);   /* dựng sẵn chỉ mục cho lần tìm đầu */
     function docMatches(doc, term) {
       const number = String(doc.so_hieu || "").split("/")[0];
       if (/^\d+$/.test(term)) return number === term;
@@ -752,12 +801,11 @@
       } else {
         const terms = query.split(" ");
         for (const {doc, text} of docSearch) {
-          if (terms.every(term => text.includes(term))) found.set(doc.id, `${docName(doc)} — ${doc.ten}`);
+          const ws = query.replace(/[^a-z0-9]+/g, " ").trim().split(" ");
+          if (ws.every((w, i) => text.includes(i === ws.length - 1 ? ` ${w}` : ` ${w} `))) found.set(doc.id, `${docName(doc)} — ${doc.ten}`);
         }
-        for (const [code, unit] of units) {
-          if (found.size >= 41) break;
-          if (!terms.every(term => searchText(code, unit).includes(term))) continue;
-          const excerpt = unit.tieu_de || unit.noi_dung || "";
+        for (const [code] of rankUnits(raw).slice(0, 41 - found.size)) {
+          const unit = units.get(code), excerpt = unit.tieu_de || unit.noi_dung || "";
           found.set(code, `${refName(code)}${excerpt ? " — " + excerpt.slice(0, 90) : ""}${excerpt.length > 90 ? "…" : ""}`);
         }
       }
