@@ -465,12 +465,53 @@
       positionDialog();
     }
 
+    // 21/12/2026 (anh Tiến): trong khung nổi, các dẫn chiếu cũng là liên kết — bấm là hiện nguyên văn tại chỗ, có nút quay lại
+    let refStack = [], refNow = "", inDialogText = false;
+    function refBodyNode(target) {
+      const p = el("p", undefined, "original src");
+      let any = false;
+      inDialogText = true;
+      try {
+        const u0 = units.get(target), k0 = u0 && u0.cap === "diem" && u0.cha ? units.get(u0.cha) : null;
+        if (k0 && k0.cap === "khoan" && k0.noi_dung) {   // điểm: kèm câu dẫn của khoản
+          p.append(k0.so ? k0.so + ". " : "");
+          appendContent(p, k0.noi_dung, u0.cha);
+          p.append("\n   " + (u0.so ? u0.so + ") " : ""));
+        }
+        const walk = (c, d) => {
+          const u = units.get(c);
+          if (!u) return;
+          const lbl = d === 0 ? "" : u.cap === "khoan" ? u.so + ". " : u.cap === "diem" ? u.so + ") " : unitTitle(u, c) + ". ";
+          if (u.noi_dung) {
+            if (any) p.append("\n");
+            p.append("  ".repeat(Math.max(0, d - 1)) + lbl);
+            appendContent(p, u.noi_dung, c);
+            any = true;
+          }
+          for (const k of children.get(c) || []) walk(k, d + 1);
+        };
+        walk(target, 0);
+      } finally { inDialogText = false; }
+      return any ? p : null;
+    }
     function showRef(target, trigger) {
+      const fromBack = !!(trigger && trigger.dataset && trigger.dataset.refBack);
+      const inside = !!(dialog.open && trigger && dialog.contains(trigger));
+      if (!fromBack) { if (inside && refNow) refStack.push(refNow); else if (!inside) refStack = []; }
+      refNow = target;
+      const keep = anchor;
       const nm = refName(target) || target;
       prepareDialog(nm.charAt(0).toLocaleUpperCase("vi") + nm.slice(1), "edges");
-      anchor = trigger;
-      const text = withLead(target, unitBody(target));
-      if (text) body.append(el("p", text, "original src"));
+      anchor = inside ? keep : trigger;
+      if (refStack.length) {
+        const prev = refStack[refStack.length - 1], back = el("button", "← Quay lại " + (refName(prev) || prev), "ref-back");
+        back.type = "button";
+        back.dataset.refBack = "1";
+        back.addEventListener("click", () => { const t = refStack.pop(); showRef(t, back); });
+        body.append(back);
+      }
+      const node = refBodyNode(target);
+      if (node) body.append(node);
       else body.append(el("p", "Chưa có nội dung đơn vị này trong dữ liệu.", "muted"));
       const current = units.get(target)?.ban_hien_hanh;
       if (current) body.append(el("h3", "Nội dung hiện hành (sau sửa đổi)"), el("p", current, "original"));
@@ -485,7 +526,7 @@
 
     function hitText(container, text, code) {
       if (!text) return;
-      if (!incoming.has(code)) {
+      if (!incoming.has(code) || inDialogText) {
         container.append(text);
         return;
       }
@@ -648,8 +689,8 @@
         if (pc.s < end) continue;
         hitText(container, text.slice(end, pc.s), code);
         const link = routeLink(pc.t, text.slice(pc.s, pc.e));
-        link.className = incoming.has(code) ? "reference hit" : "reference";
-        if (incoming.has(code)) link.dataset.code = code;
+        link.className = incoming.has(code) && !inDialogText ? "reference hit" : "reference";
+        if (incoming.has(code) && !inDialogText) link.dataset.code = code;
         // 18/12/2026 (anh Tiến): bấm dẫn chiếu → hiện nội dung nổi tại chỗ, không nhảy trang
         if (link.tagName === "A" && units.has(pc.t)) link.addEventListener("click", ev => {
           if (ev.ctrlKey || ev.metaKey || ev.shiftKey || ev.altKey) return;
