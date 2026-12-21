@@ -2887,11 +2887,23 @@ if (document.readyState === "loading") {
         if (ul) out.push("</ul>");
         return out.join("");
       }
-      function luu() { try { localStorage.setItem(KEY, JSON.stringify(hist.slice(-30))); } catch (e) {} }
+      function luu() {
+        try { localStorage.setItem(KEY, JSON.stringify(hist.slice(-30))); }
+        catch (e) {   /* đầy bộ nhớ máy: bỏ ảnh nhỏ của các câu cũ, giữ chữ */
+          try { const h = hist.slice(-30).map((m, i, a) => i < a.length - 4 && m.anh ? Object.assign({}, m, { anh: undefined }) : m); localStorage.setItem(KEY, JSON.stringify(h)); } catch (e2) {}
+        }
+      }
       function bubble(m) {
         const box = el("div", null, "ai-msg " + (m.role === "user" ? "u" : "a"));
         const b = el("div", null, "ai-b");
-        if (m.role === "user") b.textContent = m.content;
+        if (m.role === "user") {
+          b.textContent = m.content;
+          if (m.anh && m.anh.length) {
+            const g = el("div", null, "ai-imgs");
+            for (const u of m.anh) { if (!/^data:image\/(jpeg|png|webp);base64,/.test(u)) continue; const im = document.createElement("img"); im.src = u; im.alt = "Ảnh đính kèm"; im.loading = "lazy"; im.addEventListener("click", () => xemAnh(u)); g.append(im); }
+            box.append(g);
+          }
+        }
         else b.innerHTML = m.content ? md(m.content) : '<span class="ai-wait ai-dots">Đang tra kho văn bản và soạn câu trả lời</span>';
         box.append(b);
         if (m.role !== "user") {
@@ -2958,12 +2970,70 @@ if (document.readyState === "loading") {
       /* ---------- hỏi ---------- */
       input.addEventListener("input", () => { input.style.height = "auto"; input.style.height = Math.min(140, input.scrollHeight) + "px"; });
       input.addEventListener("keydown", ev => { if (ev.key === "Enter" && !ev.shiftKey && !ev.isComposing) { ev.preventDefault(); form.requestSubmit(); } });
-      form.addEventListener("submit", ev => { ev.preventDefault(); const q = input.value.trim(); if (q) hoi(q); });
+      form.addEventListener("submit", ev => {
+        ev.preventDefault();
+        if (anhCho.some(a => !a.d)) return;               /* ảnh còn đang nén */
+        let q = input.value.trim();
+        if (!q && anhCho.length) q = "Đọc nội dung trong ảnh đính kèm và cho biết quy định pháp lý liên quan, chỗ nào cần lưu ý.";
+        if (q) hoi(q);
+      });
+
+      /* ---------- đính kèm ảnh (21/12/2026) ---------- */
+      const MAX_ANH = 4, CANH = 1600, CANH_NHO = 160;
+      const fileIn = document.getElementById("ai-file"), attBtn = document.getElementById("ai-att"), thumbs = document.getElementById("ai-thumbs");
+      let anhCho = [];   /* {d: base64 JPEG gửi máy chủ, nho: dataURL ảnh nhỏ để hiện} */
+      function xemAnh(u) { const o = el("div", null, "ai-xem"); const im = document.createElement("img"); im.src = u; o.append(im); o.addEventListener("click", () => o.remove()); document.body.append(o); }
+      function napAnh(file, canh, chat) {
+        return new Promise((ok, loi) => {
+          const url = URL.createObjectURL(file), im = new Image();
+          im.onload = () => {
+            const k = Math.min(1, canh / Math.max(im.naturalWidth, im.naturalHeight));
+            const c = document.createElement("canvas"); c.width = Math.max(1, Math.round(im.naturalWidth * k)); c.height = Math.max(1, Math.round(im.naturalHeight * k));
+            const g = c.getContext("2d"); g.fillStyle = "#fff"; g.fillRect(0, 0, c.width, c.height); g.drawImage(im, 0, 0, c.width, c.height);
+            URL.revokeObjectURL(url); ok(c.toDataURL("image/jpeg", chat));
+          };
+          im.onerror = () => { URL.revokeObjectURL(url); loi(new Error("khong_doc_duoc_anh")); };
+          im.src = url;
+        });
+      }
+      function veAnh() {
+        thumbs.replaceChildren();
+        thumbs.hidden = !anhCho.length;
+        attBtn.innerHTML = "📎" + (anhCho.length ? '<span class="n">' + anhCho.length + "</span>" : "");
+        anhCho.forEach((a, i) => {
+          const t = el("div", null, "ai-th" + (a.d ? "" : " dang"));
+          if (a.nho) { const im = document.createElement("img"); im.src = a.nho; im.alt = "Ảnh " + (i + 1); t.append(im); }
+          const x = el("button", "✕"); x.type = "button"; x.title = "Bỏ ảnh này"; x.addEventListener("click", () => { anhCho.splice(i, 1); veAnh(); });
+          t.append(x); thumbs.append(t);
+        });
+        if (anhCho.length) thumbs.append(el("span", anhCho.length + "/" + MAX_ANH + " ảnh — gõ câu hỏi rồi bấm Gửi (để trống thì AI đọc ảnh và nêu quy định liên quan)", "ai-th-t"));
+      }
+      async function themAnh(files) {
+        const ds = [...files].filter(f => f && /^image\//.test(f.type));
+        if (!ds.length) return;
+        for (const f of ds) {
+          if (anhCho.length >= MAX_ANH) { alert("Mỗi câu hỏi đính kèm tối đa " + MAX_ANH + " ảnh."); break; }
+          const a = { d: "", nho: "" }; anhCho.push(a); veAnh();
+          try {
+            const [lon, nho] = await Promise.all([napAnh(f, CANH, .85), napAnh(f, CANH_NHO, .7)]);
+            a.d = lon.slice(lon.indexOf(",") + 1); a.nho = nho;
+          } catch (e) { anhCho = anhCho.filter(x => x !== a); alert("Không đọc được ảnh " + (f.name || "") + ". Anh/chị chọn ảnh JPG hoặc PNG."); }
+          veAnh();
+        }
+        input.focus();
+      }
+      attBtn.addEventListener("click", () => fileIn.click());
+      fileIn.addEventListener("change", () => { themAnh(fileIn.files); fileIn.value = ""; });
+      input.addEventListener("paste", ev => { const f = [...(ev.clipboardData?.files || [])].filter(x => /^image\//.test(x.type)); if (f.length) { ev.preventDefault(); themAnh(f); } });
+      form.addEventListener("dragover", ev => { if ([...ev.dataTransfer.types].includes("Files")) { ev.preventDefault(); form.classList.add("keo"); } });
+      form.addEventListener("dragleave", () => form.classList.remove("keo"));
+      form.addEventListener("drop", ev => { form.classList.remove("keo"); if (ev.dataTransfer.files.length) { ev.preventDefault(); themAnh(ev.dataTransfer.files); } });
 
       async function hoi(q) {
         if (busy) return;
         busy = true; send.disabled = true;
         input.value = ""; input.style.height = "";
+        const anh = anhCho.filter(a => a.d); anhCho = []; veAnh();
         const truoc = hist.filter(m => m.role === "user").slice(-1)[0]?.content || "";
         let sel = { ma: [], hd: [] };
         const tiep = truoc && (q.length < 45 || /^(còn|vậy|thế|nếu|trường hợp|còn nếu|điều này|khoản này|văn bản này|ý trên|như trên|con|vay|neu)\b/i.test(q.trim()));
@@ -2974,7 +3044,7 @@ if (document.readyState === "loading") {
           sel.ma = sel.ma.slice(0, 16);
         }
         const turns = hist.filter((m, i) => m.content && m.done !== false && !m.loi && !(m.role === "user" && hist[i + 1]?.loi)).slice(-6).map(m => ({ role: m.role, content: m.content }));
-        hist.push({ role: "user", content: q });
+        hist.push(anh.length ? { role: "user", content: q, anh: anh.map(a => a.nho) } : { role: "user", content: q });
         const m = { role: "assistant", content: "", ma: sel.ma, done: false };
         hist.push(m);
         ve();
@@ -2990,11 +3060,13 @@ if (document.readyState === "loading") {
         }
         try {
           const r = await fetch(AI_URL + "/api/ask", { method: "POST", headers: { "content-type": "application/json" },
-            body: JSON.stringify({ q, ma: sel.ma, hd: sel.hd, turns }) });
+            body: JSON.stringify(Object.assign({ q, ma: sel.ma, hd: sel.hd, turns }, anh.length ? { anh: anh.map(a => a.d) } : {})) });
           if (!r.ok) {
             let j = {}; try { j = await r.json(); } catch (e) {}
             m.loi = true;
             m.content = j.error === "het_luot" ? (j.msg || "Đã hết lượt hỏi hôm nay.") : j.error === "chua_cai_khoa" ? "Máy chủ hỏi đáp chưa được cài khóa API. Báo người quản trị trang giúp."
+              : j.error === "qua_dai" || r.status === 413 ? "Ảnh đính kèm quá lớn. Anh/chị bớt số ảnh hoặc chụp gọn lại rồi gửi lại."
+              : j.error === "anh_sai" ? "Máy chủ không nhận được ảnh (định dạng lạ). Anh/chị chụp lại ảnh JPG/PNG rồi gửi lại."
               : j.error === "ai_tam_nghi" ? "Dịch vụ AI đang tạm nghỉ (mã " + (j.status || r.status) + "). Anh/chị thử lại sau ít phút."
               : "Máy chủ hỏi đáp báo lỗi (" + r.status + "). Anh/chị thử lại sau.";
           } else {
@@ -3020,11 +3092,12 @@ if (document.readyState === "loading") {
       window.__tlplAiChon = chon;   /* để kiểm thử */
       /* nút chỉ hiện khi máy chủ sẵn sàng (đã cài khóa) — chưa dựng Worker thì trang vẫn như cũ */
       (async () => {
-        if (XEM_THU) { fab.hidden = false; document.getElementById("ai-title").textContent = "Hỏi đáp AI (xem thử)"; }
+        if (XEM_THU) { fab.hidden = false; attBtn.hidden = false; document.getElementById("ai-title").textContent = "Hỏi đáp AI (xem thử)"; }
         else try {
           const ac = new AbortController(); setTimeout(() => ac.abort(), 8000);
           const j = await (await fetch(AI_URL + "/api/ping", { signal: ac.signal })).json();
           if (j && j.key) fab.hidden = false;
+          if (j && j.anh) attBtn.hidden = false;   /* máy chủ đã nhận ảnh thì mới hiện nút 📎 */
         } catch (e) {}
         if (!fab.hidden) {
           let moLai = false; try { moLai = localStorage.getItem(KHOA_MO) === "1"; } catch (e) {}
