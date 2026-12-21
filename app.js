@@ -2119,6 +2119,12 @@ async function mmPdf() {
       first = false; y = end;
     }
     const ten = (sheet.querySelector(".mm-sheet-title")?.textContent || "So do tu duy").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d").replace(/Đ/g, "D").replace(/[^\w\- ]+/g, " ").replace(/\s+/g, " ").trim();
+    /* 21/12/2026: trình duyệt mở từ ứng dụng (Zalo, Messenger…) có thể nạp lại trang gốc sau khi tải -> nhớ chỗ đang mở 15 phút */
+    try {
+      const mmNow = JSON.parse(sessionStorage.getItem("tlpl_mm") || "null");
+      localStorage.setItem("tlpl_pdf", JSON.stringify({ t: Date.now(), hash: location.hash, req: mmNow && mmNow.req, y: scrollY,
+        mmY: document.getElementById("mm-overlay").scrollTop }));
+    } catch (e) {}
     pdf.save(`So do - ${ten}.pdf`);
     btn.textContent = "✔ Đã tải PDF";
   } catch (e) {
@@ -2211,7 +2217,7 @@ function mmCloseRaw(restoreFocus = true) {
   cancelAnimationFrame(mmFrame);
   overlay.hidden = true;
   document.body.classList.remove("mm-open");
-  try { sessionStorage.removeItem("tlpl_mm"); } catch (e) {}
+  try { sessionStorage.removeItem("tlpl_mm"); localStorage.removeItem("tlpl_pdf"); } catch (e) {}
   for (const node of mmInert) node.removeAttribute("inert");
   mmInert = [];
   if (restoreFocus && mmFocus?.isConnected) mmFocus.focus({ preventScroll: true });
@@ -2375,16 +2381,28 @@ if (document.readyState === "loading") {
         } catch (e) {}
       };
       addEventListener("pagehide", luuViTri);
+      addEventListener("hashchange", () => { try { localStorage.removeItem("tlpl_pdf"); } catch (e) {} });
       document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden") luuViTri(); });
-      let vt = null, mm = null;
+      let vt = null, mm = null, pdfVt = null;
       try { vt = JSON.parse(sessionStorage.getItem("tlpl_vt") || "null"); mm = JSON.parse(sessionStorage.getItem("tlpl_mm") || "null"); } catch (e) {}
+      try { pdfVt = JSON.parse(localStorage.getItem("tlpl_pdf") || "null"); localStorage.removeItem("tlpl_pdf"); } catch (e) {}
+      /* vừa tải PDF (≤ 15 phút) mà trang bị nạp lại từ đầu (mất cả lịch sử, vd khung trình duyệt của Zalo) -> đưa về đúng chỗ cũ */
+      if (pdfVt && Date.now() - pdfVt.t < 15 * 60 * 1000 && pdfVt.hash && !((history.state && history.state.mm) > 0)) {
+        /* giữ trang chủ làm bước lùi: [trang chủ] -> [văn bản] -> [sơ đồ] */
+        if (location.hash !== pdfVt.hash) { history.pushState(null, "", pdfVt.hash); route(); }
+        vt = { hash: pdfVt.hash, y: pdfVt.y, mmY: pdfVt.mmY };
+        if (pdfVt.req) {
+          mm = { hash: pdfVt.hash, req: pdfVt.req };
+          history.pushState({ mm: 1 }, "", location.href);
+        }
+      }
       const depth = (history.state && history.state.mm) || 0;
       if (mm && mm.req && mm.hash === location.hash && depth > 0) {
         try {
           mmHist = depth;            /* mục lịch sử của sơ đồ vẫn còn -> không đẩy thêm */
           mmOpen(mm.req, null);
           const ov = document.getElementById("mm-overlay");
-          if (vt && vt.hash === location.hash && vt.mmY) setTimeout(() => { ov.scrollTop = vt.mmY; }, 350);
+          if (vt && vt.hash === location.hash && vt.mmY) [200, 500, 900, 1500].forEach(ms => setTimeout(() => { if (Math.abs(ov.scrollTop - vt.mmY) > 4) ov.scrollTop = vt.mmY; }, ms));
         } catch (e) { mmHist = 0; }
       } else if (mm && depth === 0) {
         try { sessionStorage.removeItem("tlpl_mm"); } catch (e) {}
