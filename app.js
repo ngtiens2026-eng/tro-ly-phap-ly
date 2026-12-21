@@ -2194,6 +2194,7 @@ function mmOpen(request, trigger) {
   mmScheduleDraw();
   document.fonts?.ready.then(mmScheduleDraw);
   if (!preDone) mmAi(model, JSON.stringify([request.kind, request.code, request.docId, request.query || ""]));
+  try { sessionStorage.setItem("tlpl_mm", JSON.stringify({ hash: location.hash, req: request })); } catch (e) {}
 }
 
 function mmClose(restoreFocus = true) {
@@ -2210,6 +2211,7 @@ function mmCloseRaw(restoreFocus = true) {
   cancelAnimationFrame(mmFrame);
   overlay.hidden = true;
   document.body.classList.remove("mm-open");
+  try { sessionStorage.removeItem("tlpl_mm"); } catch (e) {}
   for (const node of mmInert) node.removeAttribute("inert");
   mmInert = [];
   if (restoreFocus && mmFocus?.isConnected) mmFocus.focus({ preventScroll: true });
@@ -2362,6 +2364,41 @@ if (document.readyState === "loading") {
     window.addEventListener("hashchange", route);
     $("footer").textContent = `Dữ liệu tạo lúc ${data.tao_luc || "chưa ghi"}; nhãn: ${legend}.`;
     route();
+
+    /* 21/12/2026 (anh Tiến): tải PDF trên điện thoại rồi bấm Trở lại, trình duyệt có thể nạp lại trang
+       -> giữ chỗ đang đọc (vị trí cuộn + sơ đồ đang mở) trong sessionStorage và mở lại đúng chỗ đó */
+    (() => {
+      const luuViTri = () => {
+        try {
+          const ov = document.getElementById("mm-overlay");
+          sessionStorage.setItem("tlpl_vt", JSON.stringify({ hash: location.hash, y: scrollY, mmY: ov && !ov.hidden ? ov.scrollTop : 0 }));
+        } catch (e) {}
+      };
+      addEventListener("pagehide", luuViTri);
+      document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden") luuViTri(); });
+      let vt = null, mm = null;
+      try { vt = JSON.parse(sessionStorage.getItem("tlpl_vt") || "null"); mm = JSON.parse(sessionStorage.getItem("tlpl_mm") || "null"); } catch (e) {}
+      const depth = (history.state && history.state.mm) || 0;
+      if (mm && mm.req && mm.hash === location.hash && depth > 0) {
+        try {
+          mmHist = depth;            /* mục lịch sử của sơ đồ vẫn còn -> không đẩy thêm */
+          mmOpen(mm.req, null);
+          const ov = document.getElementById("mm-overlay");
+          if (vt && vt.hash === location.hash && vt.mmY) setTimeout(() => { ov.scrollTop = vt.mmY; }, 350);
+        } catch (e) { mmHist = 0; }
+      } else if (mm && depth === 0) {
+        try { sessionStorage.removeItem("tlpl_mm"); } catch (e) {}
+      }
+      if (vt && vt.hash === location.hash && vt.y > 0) {
+        const t0 = Date.now();
+        const ve = () => {          /* đợi văn bản dựng đủ dài rồi cuộn về chỗ cũ */
+          if (document.documentElement.scrollHeight >= vt.y + innerHeight || (mounted && mounted.done) || Date.now() - t0 > 4000) {
+            pendingJump = ""; window.scrollTo(0, vt.y);
+          } else requestAnimationFrame(ve);
+        };
+        requestAnimationFrame(ve);
+      }
+    })();
   
     /* Khung nhắc khi rê chuột lên đoạn tô vàng (như thư viện pháp luật) */
     (() => {
