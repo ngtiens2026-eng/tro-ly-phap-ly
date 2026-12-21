@@ -352,22 +352,6 @@
       dialog.scrollTop = 0;
       anchor = null;
     }
-    function showAnswer(q) {
-      prepareDialog(q.cau_hoi, "answer");
-      for (const paragraph of String(q.tra_loi || "Chưa có nội dung trả lời.").split(/\r?\n+/)) {
-        if (paragraph.trim()) body.append(el("p", paragraph));
-      }
-      body.append(el("h3", "Căn cứ:"));
-      const list = el("ul", undefined, "bases");
-      for (const code of q.can_cu || []) {
-        const item = el("li");
-        item.append(routeLink(code));
-        list.append(item);
-      }
-      body.append(list.childElementCount ? list : el("p", "Chưa có căn cứ trong dữ liệu."),
-        badge(q.nhan), el("p", "Tham khảo — đối chiếu văn bản gốc trước khi trích dẫn chính thức", "muted"));
-      dialog.showModal();
-    }
     function positionDialog() {
       if (!dialog.open || !anchor) return;
       if (mobile.matches) {
@@ -433,38 +417,120 @@
       }
       return code;
     }
-    function showEdges(code, trigger) {
+    // 21/12/2026 (anh Tiến): mọi khung nổi đi chung một "ngăn xem" — bấm dẫn chiếu / căn cứ / văn bản sửa đổi
+    // bên trong khung thì hiện tại chỗ, nút "← Quay lại" lùi từng tầng; nút Trở lại của điện thoại cũng lùi tầng rồi mới đóng khung
+    let viewStack = [], curView = null, inDialogText = false, dlgNav = null, dlgGoing = false;
+    function viewName(v) {
+      if (v.k === "ref") return refName(v.v) || v.v;
+      if (v.k === "ans") return "câu trả lời";
+      if (v.k === "edgesIn") return "sửa đổi / hướng dẫn " + (refName(v.v) || v.v);
+      return "danh sách sửa đổi / hướng dẫn";
+    }
+    // mỗi tầng khung = một mục lịch sử {dlg: số tầng}; Quay lại / nút Trở lại điện thoại đều đi qua history
+    function dlgState(level) {
+      const st = Object.assign({}, history.state || {});
+      delete st.dlg;
+      if (level) st.dlg = level;
+      return st;
+    }
+    function openView(v, trigger) {
+      const inside = !!(dialog.open && trigger && dialog.contains(trigger) && curView);
+      if (inside) viewStack.push(curView);
+      else viewStack = [];
+      curView = v;
+      renderView(v, inside ? anchor : trigger || null);
+      const level = viewStack.length + 1;
+      if (inside || !(history.state && history.state.dlg)) history.pushState(dlgState(level), "", location.href);
+      else history.replaceState(dlgState(level), "", location.href);
+    }
+    function viewBack() {
+      if (!viewStack.length) return false;
+      history.back();
+      return true;
+    }
+    function renderView(v, anchorEl) {   // anchorEl: phần tử để canh khung (giữ nguyên khi đổi tầng trong khung)
+      if (v.k === "ref") refView(v.v);
+      else if (v.k === "edges") edgesView(v.v);
+      else if (v.k === "edgesIn") edgesInView(v.v);
+      else answerView(v.v);
+      anchor = anchorEl || null;
+      if (!dialog.open) dialog.showModal();
+      positionDialog();
+    }
+    function addBack() {
+      if (!viewStack.length) return;
+      const back = el("button", "← Quay lại " + viewName(viewStack[viewStack.length - 1]), "ref-back");
+      back.type = "button";
+      back.addEventListener("click", ev => { ev.stopPropagation(); viewBack(); });
+      body.append(back);
+    }
+    function inPlace(link, code) {   // liên kết trong khung: hiện nguyên văn tại chỗ
+      if (link.tagName !== "A" || !units.has(code)) return link;
+      link.addEventListener("click", ev => {
+        if (ev.ctrlKey || ev.metaKey || ev.shiftKey || ev.altKey) return;
+        ev.preventDefault(); ev.stopPropagation();
+        openView({ k: "ref", v: code }, link);
+      });
+      return link;
+    }
+    function showAnswer(q) { openView({ k: "ans", v: q }, null); }
+    function showEdges(code, trigger) { openView({ k: "edges", v: code }, trigger); }
+    function showEdgesIn(target, trigger) { openView({ k: "edgesIn", v: target }, trigger); }
+    function showRef(target, trigger) { openView({ k: "ref", v: target }, trigger); }
+
+    function answerView(q) {
+      prepareDialog(q.cau_hoi, "answer");
+      addBack();
+      for (const paragraph of String(q.tra_loi || "Chưa có nội dung trả lời.").split(/\r?\n+/)) {
+        if (paragraph.trim()) body.append(el("p", paragraph));
+      }
+      body.append(el("h3", "Căn cứ:"));
+      const list = el("ul", undefined, "bases");
+      for (const code of q.can_cu || []) {
+        const item = el("li");
+        item.append(inPlace(routeLink(code), code));
+        list.append(item);
+      }
+      body.append(list.childElementCount ? list : el("p", "Chưa có căn cứ trong dữ liệu."),
+        badge(q.nhan), el("p", "Tham khảo — đối chiếu văn bản gốc trước khi trích dẫn chính thức", "muted"));
+    }
+    function edgesView(code) {
       prepareDialog("Nội dung này được sửa đổi / hướng dẫn bởi:", "edges");
-      anchor = trigger;
+      addBack();
       edgeItems(code, false);
       const current = units.get(code)?.ban_hien_hanh;
       if (current) body.append(el("h3", "Nội dung hiện hành (theo văn bản hợp nhất)"), el("p", current, "original"));
-      dialog.showModal();
-      positionDialog();
     }
-    // 21/12/2026 (anh Tiến): nút "Xem văn bản sửa đổi / hướng dẫn" trong khung nổi — danh sách hiện ngay trong khung, có Quay lại
     function subtreeEdges(target) {
       const out = [];
       const walk = c => { if (incoming.has(c)) out.push(c); for (const k of children.get(c) || []) walk(k); };
       walk(target);
       return out;
     }
-    function showEdgesIn(target) {
-      const keep = anchor, nm = refName(target) || target;
-      prepareDialog("Sửa đổi / hướng dẫn: " + nm, "edges");
-      anchor = keep;
-      const back = el("button", "← Quay lại " + nm, "ref-back");
-      back.type = "button";
-      back.dataset.refBack = "1";
-      back.addEventListener("click", () => showRef(target, back));
-      body.append(back);
+    function edgesInView(target) {
+      prepareDialog("Sửa đổi / hướng dẫn: " + (refName(target) || target), "edges");
+      addBack();
       const codes = subtreeEdges(target);
       for (const c of codes) {
         if (codes.length > 1 || c !== target) body.append(el("h3", "▸ " + (refName(c) || c), "edge-of"));
         edgeItems(c, true);
       }
-      dialog.showModal();
-      positionDialog();
+    }
+    function addRich(container, node, len) {   // nguyên văn có liên kết; dài thì thu gọn, bấm "Xem thêm"
+      container.append(node);
+      if (len <= 700) return;
+      node.classList.add("clamp");
+      const button = el("button", "Xem thêm", "more");
+      button.type = "button";
+      button.setAttribute("aria-expanded", "false");
+      button.onclick = ev => {
+        ev.stopPropagation();
+        const expand = node.classList.toggle("clamp") === false;
+        button.textContent = expand ? "Thu gọn" : "Xem thêm";
+        button.setAttribute("aria-expanded", String(expand));
+        positionDialog();
+      };
+      container.append(button);
     }
     function edgeItems(code, inPopup) {
       const grouped = new Map();
@@ -474,13 +540,7 @@
         body.append(el(inPopup ? "h4" : "h3", title));
         for (const edge of grouped.get(title)) {
           const item = el("div", undefined, "edge");
-          const src = routeLink(edge.nguon_ma);
-          if (inPopup && src.tagName === "A" && units.has(edge.nguon_ma)) src.addEventListener("click", ev => {
-            if (ev.ctrlKey || ev.metaKey || ev.shiftKey || ev.altKey) return;
-            ev.preventDefault(); ev.stopPropagation();
-            showRef(edge.nguon_ma, src);
-          });
-          item.append(src);
+          item.append(inPlace(routeLink(edge.nguon_ma), edge.nguon_ma));
           if (!units.has(edge.nguon_ma) && !docs.has(edge.nguon_ma) && !edge.nguon_ma.startsWith("NGOAI:")) {
             item.append(el("div", "Chưa có nội dung đơn vị nguồn trong dữ liệu.", "muted"));
           }
@@ -491,21 +551,21 @@
           const text = part ? unitBody(part) : "";
           if (text) {
             if (part !== edge.nguon_ma) item.append(el("div", "Nội dung: " + refName(part), "muted"));
-            addQuote(item, text, 700, "original src");
+            const node = refBodyNode(part, false);
+            if (node) addRich(item, node, Array.from(text).length);
+            else addQuote(item, text, 700, "original src");
           } else addQuote(item, edge.trich);
           body.append(item);
         }
       }
     }
 
-    // 21/12/2026 (anh Tiến): trong khung nổi, các dẫn chiếu cũng là liên kết — bấm là hiện nguyên văn tại chỗ, có nút quay lại
-    let refStack = [], refNow = "", inDialogText = false;
-    function refBodyNode(target) {
+    function refBodyNode(target, lead = true) {
       const p = el("p", undefined, "original src");
       let any = false;
       inDialogText = true;
       try {
-        const u0 = units.get(target), k0 = u0 && u0.cap === "diem" && u0.cha ? units.get(u0.cha) : null;
+        const u0 = units.get(target), k0 = lead && u0 && u0.cap === "diem" && u0.cha ? units.get(u0.cha) : null;
         if (k0 && k0.cap === "khoan" && k0.noi_dung) {   // điểm: kèm câu dẫn của khoản
           p.append(k0.so ? k0.so + ". " : "");
           appendContent(p, k0.noi_dung, u0.cha);
@@ -527,22 +587,10 @@
       } finally { inDialogText = false; }
       return any ? p : null;
     }
-    function showRef(target, trigger) {
-      const fromBack = !!(trigger && trigger.dataset && trigger.dataset.refBack);
-      const inside = !!(dialog.open && trigger && dialog.contains(trigger));
-      if (!fromBack) { if (inside && refNow) refStack.push(refNow); else if (!inside) refStack = []; }
-      refNow = target;
-      const keep = anchor;
+    function refView(target) {
       const nm = refName(target) || target;
       prepareDialog(nm.charAt(0).toLocaleUpperCase("vi") + nm.slice(1), "edges");
-      anchor = inside ? keep : trigger;
-      if (refStack.length) {
-        const prev = refStack[refStack.length - 1], back = el("button", "← Quay lại " + (refName(prev) || prev), "ref-back");
-        back.type = "button";
-        back.dataset.refBack = "1";
-        back.addEventListener("click", () => { const t = refStack.pop(); showRef(t, back); });
-        body.append(back);
-      }
+      addBack();
       const node = refBodyNode(target);
       if (node) body.append(node);
       else body.append(el("p", "Chưa có nội dung đơn vị này trong dữ liệu.", "muted"));
@@ -553,16 +601,58 @@
         const n = ec.reduce((s, c) => s + (incoming.get(c) || []).length, 0);
         const eb = el("button", `📝 Xem văn bản sửa đổi / hướng dẫn (${n})`, "ref-edges");
         eb.type = "button";
-        eb.addEventListener("click", () => showEdgesIn(target));
+        eb.addEventListener("click", () => showEdgesIn(target, eb));
         body.append(eb);
       }
       const go = routeLink(target, "Mở trong văn bản →");
       go.classList.add("ref-open");
-      go.addEventListener("click", () => dialog.close());
       body.append(go);
-      dialog.showModal();
-      positionDialog();
     }
+    // Nút Trở lại của điện thoại / trình duyệt khi khung đang mở
+    addEventListener("popstate", ev => {
+      if (dlgNav !== null) {   // bấm liên kết mở văn bản trong khung: đã lùi hết các tầng khung, giờ mới chuyển trang
+        const h = dlgNav; dlgNav = null;
+        if (getHash() === h) route(); else location.hash = h;
+        return;
+      }
+      if (dlgGoing) {          // lần lùi của khung vừa đóng; nếu đã kịp mở khung mới thì cấp lại mục lịch sử cho khung mới
+        dlgGoing = false;
+        if (dialog.open && curView) history.pushState(dlgState(viewStack.length + 1), "", location.href);
+        return;
+      }
+      if (!dialog.open || !curView) return;
+      const lv = (ev.state && ev.state.dlg) || 0, cur = viewStack.length + 1;
+      if (lv >= cur) return;
+      if (lv === 0) { dialog.close(); afterDlgClose(true); return; }
+      while (viewStack.length + 1 > lv) curView = viewStack.pop();
+      renderView(curView, anchor);
+    });
+    // Đóng khung (×, bấm ra ngoài, Esc): trả lại các mục lịch sử của khung. Không dựa riêng vào sự kiện "close"
+    // vì có trình duyệt nhúng không phát sự kiện này; sự kiện close (nếu có) chỉ là đường dự phòng, chạy một lần.
+    function afterDlgClose(fromPop) {
+      if (!curView) return;
+      viewStack = []; curView = null; anchor = null;
+      if (fromPop) return;
+      const lv = (history.state && history.state.dlg) || 0;
+      if (lv > 0) { dlgGoing = true; history.go(-lv); }
+    }
+    function closeDlg() { if (dialog.open) dialog.close(); afterDlgClose(false); }
+    dialog.addEventListener("close", () => { if (!dialog.open) afterDlgClose(false); });
+    // Tải lại trang / nhân bản tab khi khung đang mở: bỏ cờ khung còn sót trong mục lịch sử hiện tại
+    if (history.state && history.state.dlg) history.replaceState(dlgState(0), "", location.href);
+    dialog.addEventListener("keydown", ev => { if (ev.key === "Escape") { ev.preventDefault(); closeDlg(); } });
+    dialog.addEventListener("click", ev => {       // liên kết chuyển trang trong khung (Mở trong văn bản, văn bản chưa có nguyên văn…)
+      const a = ev.target.closest && ev.target.closest("a[href^='#']");
+      if (!a || ev.defaultPrevented || ev.ctrlKey || ev.metaKey || ev.shiftKey || ev.altKey) return;
+      const lv = (history.state && history.state.dlg) || 0;
+      if (!lv) { dialog.close(); afterDlgClose(true); return; }
+      ev.preventDefault();
+      let h = a.getAttribute("href").slice(1);
+      try { h = decodeURIComponent(h); } catch (e) {}
+      dlgNav = h;
+      dialog.close(); afterDlgClose(true);
+      history.go(-lv);
+    });
 
     function hitText(container, text, code) {
       if (!text) return;
@@ -1065,12 +1155,12 @@
     $("field").onchange = renderQuestions;
     $("menu").onclick = () => setDrawer(!document.body.classList.contains("drawer"));
     $("shade").onclick = () => { setDrawer(false); $("menu").focus(); };
-    $("close").onclick = () => dialog.close();
+    $("close").onclick = () => closeDlg();
     dialog.addEventListener("click", event => {
       if (event.target !== dialog) return;
       const rect = dialog.getBoundingClientRect();
       if (event.clientX < rect.left || event.clientX > rect.right ||
-          event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+          event.clientY < rect.top || event.clientY > rect.bottom) closeDlg();
     });
     document.addEventListener("keydown", event => {
       if (event.key !== "Escape" || dialog.open) return;
