@@ -436,14 +436,51 @@
     function showEdges(code, trigger) {
       prepareDialog("Nội dung này được sửa đổi / hướng dẫn bởi:", "edges");
       anchor = trigger;
+      edgeItems(code, false);
+      const current = units.get(code)?.ban_hien_hanh;
+      if (current) body.append(el("h3", "Nội dung hiện hành (theo văn bản hợp nhất)"), el("p", current, "original"));
+      dialog.showModal();
+      positionDialog();
+    }
+    // 21/12/2026 (anh Tiến): nút "Xem văn bản sửa đổi / hướng dẫn" trong khung nổi — danh sách hiện ngay trong khung, có Quay lại
+    function subtreeEdges(target) {
+      const out = [];
+      const walk = c => { if (incoming.has(c)) out.push(c); for (const k of children.get(c) || []) walk(k); };
+      walk(target);
+      return out;
+    }
+    function showEdgesIn(target) {
+      const keep = anchor, nm = refName(target) || target;
+      prepareDialog("Sửa đổi / hướng dẫn: " + nm, "edges");
+      anchor = keep;
+      const back = el("button", "← Quay lại " + nm, "ref-back");
+      back.type = "button";
+      back.dataset.refBack = "1";
+      back.addEventListener("click", () => showRef(target, back));
+      body.append(back);
+      const codes = subtreeEdges(target);
+      for (const c of codes) {
+        if (codes.length > 1 || c !== target) body.append(el("h3", "▸ " + (refName(c) || c), "edge-of"));
+        edgeItems(c, true);
+      }
+      dialog.showModal();
+      positionDialog();
+    }
+    function edgeItems(code, inPopup) {
       const grouped = new Map();
       for (const edge of incoming.get(code) || []) add(grouped, groups.get(edge.loai), edge);
       for (const title of new Set(groups.values())) {
         if (!grouped.has(title)) continue;
-        body.append(el("h3", title));
+        body.append(el(inPopup ? "h4" : "h3", title));
         for (const edge of grouped.get(title)) {
           const item = el("div", undefined, "edge");
-          item.append(routeLink(edge.nguon_ma));
+          const src = routeLink(edge.nguon_ma);
+          if (inPopup && src.tagName === "A" && units.has(edge.nguon_ma)) src.addEventListener("click", ev => {
+            if (ev.ctrlKey || ev.metaKey || ev.shiftKey || ev.altKey) return;
+            ev.preventDefault(); ev.stopPropagation();
+            showRef(edge.nguon_ma, src);
+          });
+          item.append(src);
           if (!units.has(edge.nguon_ma) && !docs.has(edge.nguon_ma) && !edge.nguon_ma.startsWith("NGOAI:")) {
             item.append(el("div", "Chưa có nội dung đơn vị nguồn trong dữ liệu.", "muted"));
           }
@@ -459,10 +496,6 @@
           body.append(item);
         }
       }
-      const current = units.get(code)?.ban_hien_hanh;
-      if (current) body.append(el("h3", "Nội dung hiện hành (theo văn bản hợp nhất)"), el("p", current, "original"));
-      dialog.showModal();
-      positionDialog();
     }
 
     // 21/12/2026 (anh Tiến): trong khung nổi, các dẫn chiếu cũng là liên kết — bấm là hiện nguyên văn tại chỗ, có nút quay lại
@@ -515,7 +548,14 @@
       else body.append(el("p", "Chưa có nội dung đơn vị này trong dữ liệu.", "muted"));
       const current = units.get(target)?.ban_hien_hanh;
       if (current) body.append(el("h3", "Nội dung hiện hành (sau sửa đổi)"), el("p", current, "original"));
-      if (incoming.has(target)) body.append(el("p", "Nội dung này có văn bản sửa đổi / hướng dẫn — mở trong văn bản để xem.", "muted"));
+      const ec = subtreeEdges(target);
+      if (ec.length) {
+        const n = ec.reduce((s, c) => s + (incoming.get(c) || []).length, 0);
+        const eb = el("button", `📝 Xem văn bản sửa đổi / hướng dẫn (${n})`, "ref-edges");
+        eb.type = "button";
+        eb.addEventListener("click", () => showEdgesIn(target));
+        body.append(eb);
+      }
       const go = routeLink(target, "Mở trong văn bản →");
       go.classList.add("ref-open");
       go.addEventListener("click", () => dialog.close());
