@@ -2493,7 +2493,7 @@ TT08_2026/D22	Điều 22. Hồ sơ phương án cắm mốc chỉ giới	tt08 20
 TT08_2026/D23	Điều 23. Phê duyệt phương án, dự toán cắm mốc chỉ giới	tt08 2026 d23 dieu 23 phe duyet phuong an du toan cam moc chi gioi
 TT08_2026/D24	Điều 24. Điều chỉnh phương án cắm mốc chỉ giới	tt08 2026 d24 dieu 24 dieu chinh phuong an cam moc chi gioi
 TT08_2026/D25	Điều 25. Trách nhiệm cắm mốc, bảo vệ mốc chỉ giới	tt08 2026 d25 dieu 25 trach nhiem cam moc bao ve moc chi gioi
-TT08_2026/D26	Điều 26. Tổ chức quản lý, khai thác công trình th ủy lợi nhỏ, thủy lợi nội đồng	tt08 2026 d26 dieu 26 to chuc quan ly khai thac cong trinh th uy loi nho thuy loi noi dong
+TT08_2026/D26	Điều 26. Tổ chức quản lý, khai thác công trình thủy lợi nhỏ, thủy lợi nội đồng	tt08 2026 d26 dieu 26 to chuc quan ly khai thac cong trinh thuy loi nho thuy loi noi dong
 TT08_2026/D27	Điều 27. Bộ máy quản lý, bộ phận chuyên môn, nghiệp vụ của tổ chức thủy lợi cơ sở	tt08 2026 d27 dieu 27 bo may quan ly bo phan chuyen mon nghiep vu cua to chuc thuy loi co so
 TT08_2026/D28	Điều 28. Phương thức quản lý, khai thác thủy lợi nhỏ, thủy lợi nội đồng	tt08 2026 d28 dieu 28 phuong thuc quan ly khai thac thuy loi nho thuy loi noi dong
 TT08_2026/D29	Điều 29. Nội dung hoạt động của tổ chức thủy lợi cơ sở	tt08 2026 d29 dieu 29 noi dung hoat dong cua to chuc thuy loi co so
