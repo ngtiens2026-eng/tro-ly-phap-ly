@@ -20,7 +20,7 @@
       ["het_hieu_luc", "VĂN BẢN ĐÃ HẾT HIỆU LỰC (tra chuyển tiếp)"]
     ];
     /* 17/12/2026: văn bản tới ngày hết hiệu lực tự rời mảng chính, sang mục "đã hết hiệu lực" */
-    const today = new Date().toISOString().slice(0, 10);
+    const today = new Date(Date.now() + 7 * 36e5).toISOString().slice(0, 10);
     const expired = doc => !!doc.het_hieu_luc && doc.het_hieu_luc <= today;
     const types = ["Luật", "Nghị định", "Thông tư", "Văn bản hợp nhất", "Văn bản khác"];
     const levels = new Map(Object.entries({
@@ -289,6 +289,11 @@
         t.append(el("b", so.toLocaleString("vi-VN")), el("span", nhan));
         tiles.append(t);
       }
+      const hl = hieuLucSection();
+      if (hl) page.append(hl);
+      const loiTat = el("div", undefined, "tn-loi-tat tn-loi-tat-chinh");
+      for (const [k, t] of [["tn", "📖 Thuật ngữ"], ["luu", "★ Đã lưu"]]) { const b = el("button", t); b.type = "button"; b.dataset.tnMo = k; loiTat.append(b); }
+      head.append(loiTat);
       head.append(tiles, el("p", `Dữ liệu tạo lúc ${data.tao_luc || "chưa ghi"}`, "meta"));
       for (const [sector, title] of sectors) {
         if (!types.some(type => inGroup(sector, type).length)) continue;
@@ -312,7 +317,7 @@
         page.append(section);
       }
       const note = el("p", undefined, "note muted");
-      note.append(el("mark", "Chữ tô vàng"), " có liên kết sửa đổi hoặc hướng dẫn. Bấm vào chữ để xem nguồn. ", legend, ".");
+      note.append("Chữ có màu là chỗ có liên kết: ", el("mark", "vàng"), " sửa đổi, bổ sung; ", el("mark", "xanh lá", "m-hd"), " hướng dẫn; ", el("mark", "tím nhạt", "m-ct"), " thay, bỏ cụm từ; ", el("mark", "xám", "m-bo"), " bãi bỏ. Bấm vào chữ để xem nguồn. ", legend, ".");
       page.append(note);
     }
 
@@ -350,9 +355,11 @@
       $("dialog-title").textContent = title;
       body.replaceChildren();
       dialog.scrollTop = 0;
+      dialog.classList.remove("tn-can-giua");
       anchor = null;
     }
     function positionDialog() {
+      if (dialog.open && !anchor && !mobile.matches) dialog.classList.add("tn-can-giua");
       if (!dialog.open || !anchor) return;
       if (mobile.matches) {
         dialog.style.removeProperty("left");
@@ -423,6 +430,12 @@
     function viewName(v) {
       if (v.k === "ref") return refName(v.v) || v.v;
       if (v.k === "ans") return "câu trả lời";
+      if (v.k === "ldo") return "lược đồ";
+      if (v.k === "ss") return "bảng so sánh";
+      if (v.k === "tt") return "so sánh luật cũ – mới";
+      if (v.k === "tn") return "thuật ngữ";
+      if (v.k === "luu") return "mục đã lưu";
+      if (v.k === "dieu") return refName(v.v) || v.v;
       if (v.k === "edgesIn") return "sửa đổi / hướng dẫn " + (refName(v.v) || v.v);
       return "danh sách sửa đổi / hướng dẫn";
     }
@@ -452,6 +465,12 @@
       if (v.k === "ref") refView(v.v);
       else if (v.k === "edges") edgesView(v.v);
       else if (v.k === "edgesIn") edgesInView(v.v);
+      else if (v.k === "ldo") luocDoView(v.v);
+      else if (v.k === "ss") soSanhView(v.v);
+      else if (v.k === "tt") thayTheView(v.v);
+      else if (v.k === "tn") thuatNguView(v.v);
+      else if (v.k === "luu") luuView();
+      else if (v.k === "dieu") dieuView(v.v);
       else answerView(v.v);
       anchor = anchorEl || null;
       if (!dialog.open) dialog.showModal();
@@ -660,7 +679,7 @@
         container.append(text);
         return;
       }
-      const hit = el("span", text, "hit");
+      const hit = el("span", text, "hit " + tnMau(code));
       hit.tabIndex = 0;
       hit.setAttribute("role", "button");
       hit.setAttribute("aria-haspopup", "dialog");
@@ -1063,7 +1082,7 @@
         if (pc.s < end) continue;
         hitText(container, text.slice(end, pc.s), code);
         const link = routeLink(pc.t, text.slice(pc.s, pc.e));
-        link.className = incoming.has(code) && !inDialogText ? "reference hit" : "reference";
+        link.className = incoming.has(code) && !inDialogText ? "reference hit " + tnMau(code) : "reference";
         if (incoming.has(code) && !inDialogText) link.dataset.code = code;
         // 18/12/2026 (anh Tiến): bấm dẫn chiếu → hiện nội dung nổi tại chỗ, không nhảy trang
         if (link.tagName === "A" && units.has(pc.t)) link.addEventListener("click", ev => {
@@ -1094,6 +1113,13 @@
             catch (e) { mm.textContent = "Không dựng được"; }
           });
           heading.append(" ", mm);
+          if (unit.cap === "dieu") {
+            const da = daLuu(code), nut = el("button", da ? "★" : "⋯", "mm-unit-btn tn-dieu" + (da ? " tn-da" : ""));
+            nut.type = "button"; nut.dataset.tnDieu = code;
+            nut.title = "Lưu, ghi chú, chép kèm căn cứ"; nut.setAttribute("aria-label", nut.title + " " + unitTitle(unit, code));
+            nut.addEventListener("click", ev => { ev.stopPropagation(); openView({ k: "dieu", v: code }, null); });
+            heading.append(" ", nut);
+          }
         }
         wrapper.append(heading);
       }
@@ -1145,7 +1171,7 @@
       }
       if (doc.ghi_chu) head.append(el("p", doc.ghi_chu, "meta"));
       if (doc.hieu_luc_ghi_chu) head.append(el("p", doc.hieu_luc_ghi_chu, "meta"));
-      head.append(mmRequestBox(doc));
+      head.append(thanhCongCu(doc), mmRequestBox(doc));
       return head;
     }
 
@@ -1256,7 +1282,7 @@
     let rankIx = null;
     function syl(value) { return " " + fold(value).replace(/[^a-z0-9]+/g, " ").trim() + " "; }
     function buildRankIx() {
-      const today = new Date().toISOString().slice(0, 10), docs = new Map(documents.map(d => [d.id, d]));
+      const today = new Date(Date.now() + 7 * 36e5).toISOString().slice(0, 10), docs = new Map(documents.map(d => [d.id, d]));
       const hasVbhn = new Set(documents.filter(d => d.hop_nhat_cua).map(d => d.hop_nhat_cua));
       rankIx = [];
       for (const [code, unit] of units) {
@@ -1312,15 +1338,74 @@
       return fold(doc.so_hieu).includes(term) || fold(doc.id).includes(term) ||
         fold(doc.ten).includes(term) || fold(doc.loai).includes(term);
     }
+    /* 23/12/2026: tìm đúng cụm từ trong ngoặc kép; lọc theo loại văn bản và tình trạng */
+    const locTim = { loai: "", tt: "" };
+    function hopLoc(doc) {
+      if (!doc) return false;
+      if (locTim.loai && typeOf(doc) !== locTim.loai) return false;
+      if (locTim.tt === "dang") return !expired(doc) && !(doc.hieu_luc && doc.hieu_luc > today);
+      if (locTim.tt === "sap") return !!doc.hieu_luc && doc.hieu_luc > today;
+      return true;
+    }
+    function thanhLoc() {
+      const bar = el("div", undefined, "tn-loc");
+      const chon = (nhan, khoa, ds) => {
+        const s = el("select"); s.setAttribute("aria-label", nhan);
+        for (const [v, t] of ds) { const o = el("option", t); o.value = v; s.append(o); }
+        s.value = locTim[khoa];
+        s.addEventListener("change", () => { locTim[khoa] = s.value; searchNow(); results.querySelectorAll("select")[khoa === "loai" ? 0 : 1]?.focus(); });
+        return s;
+      };
+      bar.append(chon("Loại văn bản", "loai", [["", "Mọi loại văn bản"], ...types.map(t => [t, t])]),
+        chon("Tình trạng", "tt", [["", "Mọi tình trạng"], ["dang", "Đang hiệu lực"], ["sap", "Chưa hiệu lực"]]));
+      return bar;
+    }
+    const chuCum = s => " " + String(s || "").toLocaleLowerCase("vi").normalize("NFC").replace(/(\d)([.,])(?=\d)/g, (m, so, dau) => so + (dau === "," ? "¬" : "¦")).replace(/%/g, " % ").replace(/[^\p{L}\p{N}¬¦%]+/gu, " ").trim() + " ";   // số giữ dấu phân cách và %: 0,5% khác 0,5 m3
+    const khoCum = new Map();   // chữ đã chuẩn hoá của từng đơn vị: gõ tiếp không phải tính lại
+    const chuCumCua = code => {
+      let t = khoCum.get(code);
+      if (t === undefined) { const u = units.get(code); khoCum.set(code, t = chuCum((u.tieu_de || "") + " " + (u.noi_dung || ""))); }
+      return t;
+    };
+    function timCum(cums, ngoai) {   // ngoai: phần gõ ngoài ngoặc kép, dùng để thu hẹp (vd Điều 37, tên văn bản)
+      const ra = [], cs = cums.map(chuCum).filter(c => c.trim());
+      if (!cs.length) return ra;
+      const dieu = /(?:^|\s)dieu\s+(\d+[a-z]*)/.exec(fold(ngoai)), khoan = /(?:^|\s)khoan\s+(\d+[a-z]*)/.exec(fold(ngoai));
+      const tu = fold(ngoai).replace(/(^|\s)(dieu|khoan)\s+\d+[a-z]*/g, " ").split(/[^a-z0-9]+/).filter(Boolean), hopVb = new Map();
+      const dungVb = doc => {
+        if (!hopVb.has(doc.id)) { const h = " " + fold([doc.loai, doc.so_hieu, doc.ten].join(" ")).replace(/[^a-z0-9]+/g, " ") + " "; hopVb.set(doc.id, tu.every(w => h.includes(" " + w + " "))); }
+        return hopVb.get(doc.id);
+      };
+      for (const [code, unit] of units) {
+        if (!["dieu", "khoan", "diem", "toan_van", "phu_luc"].includes(unit.cap) || !hopLoc(docs.get(unit.id_vb))) continue;
+        if (dieu && !fold(code + "/").includes("/d" + dieu[1] + "/") || khoan && !fold(code + "/").includes("/k" + khoan[1] + "/") || !dungVb(docs.get(unit.id_vb))) continue;
+        const t = chuCumCua(code);
+        if (cs.every(c => t.includes(c))) ra.push(code);
+      }
+      const daHopNhat = new Set(documents.map(x => x.hop_nhat_cua).filter(Boolean));
+      const diem = c => { const d = docs.get(units.get(c).id_vb) || {}; return (expired(d) ? 4 : 0) + (d.hieu_luc > today ? 2 : 0) + (daHopNhat.has(d.id) ? 1 : 0); };
+      return ra.map((c, i) => [c, diem(c), i]).sort((a, b) => a[1] - b[1] || a[2] - b[2]).map(x => x[0]);
+    }
     function searchNow() {
       const raw = input.value.trim(), query = fold(raw);
       results.replaceChildren();
       if (!query) { hideResults(); return; }
       const found = new Map();
+      const cums = [...raw.matchAll(/["“”]([^"“”]*)["“”]/g)].map(m => m[1]).filter(c => chuCum(c).trim());
+      const ngoaiCum = raw.replace(/["“”][^"“”]*["“”]?/g, " ").trim();
+      let soCum = 0;
       const articleRE = /(?:^|\s)(?:dieu|d)\s*(\d+[a-z]?)(?=\s|$)/;
       const clauseRE = /(?:^|\s)(?:khoan|k)\s*(\d+[a-z]?)(?=\s|$)/;
       const article = query.match(articleRE)?.[1], clause = query.match(clauseRE)?.[1];
-      if (article || clause) {
+      if (cums.length) {
+        const mauCum = new RegExp(chuCum(cums[0]).trim().split(" ").join("[^\\p{L}\\p{N}%]*").replace(/¬/g, ",").replace(/¦/g, "[.]"), "iu");
+        const trung = timCum(cums, ngoaiCum);
+        soCum = trung.length;
+        for (const code of trung.slice(0, 40)) {
+          const unit = units.get(code), t = (unit.tieu_de ? unit.tieu_de + ". " : "") + (unit.noi_dung || ""), i = Math.max(0, t.normalize("NFC").search(mauCum));
+          found.set(code, `${refName(code)} — ${i > 30 ? "…" : ""}${t.slice(i > 30 ? i - 30 : 0, i + 90).replace(/\n/g, " ")}…`);
+        }
+      } else if (article || clause) {
         let rest = query.replace(articleRE, " ").replace(clauseRE, " ").trim();
         const kind = rest.match(/(?:^|\s)(nghi dinh|nd|thong tu|tt|luat|vbhn|qd|cv)\s*(?=\d|\s|$)/);
         const type = {nd: "Nghị định", "nghi dinh": "Nghị định", tt: "Thông tư", "thong tu": "Thông tư",
@@ -1328,7 +1413,7 @@
         if (kind) rest = rest.replace(kind[0], " ").trim();
         const terms = rest.split(/\s+/).filter(Boolean);
         for (const doc of documents) {
-          if (type && doc.loai !== type) continue;
+          if (type && doc.loai !== type || !hopLoc(doc)) continue;
           if (!terms.every(term => docMatches(doc, term))) continue;
           for (const code of byDoc.get(doc.id) || []) {
             const unit = units.get(code), bits = referenceParts(code);
@@ -1341,16 +1426,20 @@
       } else {
         const terms = query.split(" ");
         for (const {doc, text} of docSearch) {
+          if (!hopLoc(doc)) continue;
           const ws = query.replace(/[^a-z0-9]+/g, " ").trim().split(" ");
           if (ws.every((w, i) => text.includes(i === ws.length - 1 ? ` ${w}` : ` ${w} `))) found.set(doc.id, `${docName(doc)} — ${doc.ten}`);
         }
-        for (const [code] of rankUnits(raw).slice(0, 41 - found.size)) {
+        const loc = locTim.loai || locTim.tt;
+        for (const [code] of (loc ? rankUnits(raw).filter(([c]) => hopLoc(docs.get(owner(c)))) : rankUnits(raw)).slice(0, Math.max(0, 41 - found.size))) {
           const unit = units.get(code), excerpt = unit.tieu_de || unit.noi_dung || "";
           found.set(code, `${refName(code)}${excerpt ? " — " + excerpt.slice(0, 90) : ""}${excerpt.length > 90 ? "…" : ""}`);
         }
       }
+      results.append(thanhLoc());
+      if (cums.length) results.append(el("p", `Đúng cụm từ: ${soCum} chỗ${soCum > 40 ? ", hiện 40 chỗ đầu. Gõ thêm số hiệu, Điều hoặc chọn bộ lọc để thu hẹp" : ""}`, "muted"));
       for (const [code, label] of [...found].slice(0, 40)) results.append(routeLink(code, label));
-      if (!found.size) results.append(el("p", "Không tìm thấy kết quả trong dữ liệu đã nhúng.", "muted"));
+      if (!found.size) results.append(el("p", locTim.loai || locTim.tt ? "Không có kết quả với bộ lọc đang chọn. Thử bỏ bớt bộ lọc." : "Không tìm thấy kết quả trong dữ liệu đã nhúng.", "muted"));
       if (found.size > 40) results.append(el("p", "Đang hiện 40 kết quả đầu. Nhập thêm từ khóa để thu hẹp.", "muted"));
       results.hidden = false;
     }
@@ -1416,6 +1505,1199 @@
       positionDialog();
     });
     window.addEventListener("scroll", positionDialog, {passive: true});
+
+    /* === HỌC TỪ THƯ VIỆN PHÁP LUẬT, LUẬT VIỆT NAM (23/12/2026; Codex viết nháp, Claude ghép) === */
+    const TN_LOAI = { bai_bo: "m-bo", sua_doi: "m-sd", bo_sung: "m-sd", dinh_chinh: "m-sd", thay_phu_luc: "m-sd", thay_cum_tu: "m-ct", huong_dan: "m-hd" };
+    const TN_UU = ["m-bo", "m-sd", "m-ct", "m-hd"];
+    function tnMau(code) {   // một chỗ có nhiều loại liên kết: bãi bỏ > sửa đổi > cụm từ > hướng dẫn
+      const ds = new Set((incoming.get(code) || []).map(e => TN_LOAI[e.loai]));
+      return TN_UU.find(x => ds.has(x)) || "m-sd";
+    }
+    const TN_MAU = [["m-sd", "Sửa đổi, bổ sung"], ["m-hd", "Được hướng dẫn"], ["m-ct", "Thay, bỏ cụm từ"], ["m-bo", "Bãi bỏ"]];
+    function tnDocCaiDat() { try { const c = JSON.parse(localStorage.getItem("tlpl_xem") || "{}") || {}; return { co: +c.co || 1, tat: Array.isArray(c.tat) ? c.tat : [] }; } catch (e) { return { co: 1, tat: [] }; } }
+    function tnGhiCaiDat(o) { try { localStorage.setItem("tlpl_xem", JSON.stringify(Object.assign(tnDocCaiDat(), o))); } catch (e) {} }
+    function tnApCaiDat() {
+      const c = tnDocCaiDat();
+      for (const [m] of TN_MAU) document.body.classList.toggle("tat-" + m, !!(c.tat || []).includes(m));
+      document.documentElement.style.setProperty("--co-chu", String(Math.min(1.5, Math.max(.85, +c.co || 1))));
+    }
+    function thanhCongCu(doc) {
+      const hop = el("div", undefined, "tn-thanh"), hang = el("div", undefined, "tn-hang");
+      const nut = (chu, ham, lop) => { const b = el("button", chu, "tn-cc " + (lop || "")); b.type = "button"; b.addEventListener("click", ham); return b; };
+      hang.append(nut("🗺 Lược đồ", () => openView({ k: "ldo", v: doc.id }, null)));
+      if (doc.hop_nhat_cua && docs.has(doc.hop_nhat_cua) || documents.some(d => d.hop_nhat_cua === doc.id))
+        hang.append(nut("⇄ So sánh cũ – mới", () => openView({ k: "ss", v: doc.id }, null)));
+      if (tnCapThayThe(doc.id)) hang.append(nut("⇄ Luật cũ – luật mới", () => openView({ k: "tt", v: doc.id }, null)));
+      const co = buoc => () => { tnGhiCaiDat({ co: Math.min(1.5, Math.max(.85, (+tnDocCaiDat().co || 1) + buoc)) }); tnApCaiDat(); };
+      const nho = nut("A−", co(-.1), "tn-co"), to = nut("A+", co(.1), "tn-co");
+      nho.setAttribute("aria-label", "Chữ nhỏ hơn"); to.setAttribute("aria-label", "Chữ to hơn");
+      hang.append(nho, to);
+      const mau = el("div", undefined, "tn-mau");
+      const co_ = new Set(orderedUnits(doc.id).filter(c => incoming.has(c)).map(tnMau));
+      for (const [m, ten] of TN_MAU) {
+        if (!co_.has(m)) continue;
+        const b = el("button", ten, "tn-mau-nut " + m); b.type = "button";
+        const ve = () => b.setAttribute("aria-pressed", String(!(tnDocCaiDat().tat || []).includes(m)));
+        b.title = "Bấm để tắt / bật màu này"; ve();
+        b.addEventListener("click", () => {
+          const tat = new Set(tnDocCaiDat().tat || []);
+          tat.has(m) ? tat.delete(m) : tat.add(m);
+          tnGhiCaiDat({ tat: [...tat] }); tnApCaiDat(); ve();
+        });
+        mau.append(b);
+      }
+      hop.append(hang);
+      if (mau.childNodes.length) hop.append(mau);
+      return hop;
+    }
+    tnApCaiDat();
+    document.addEventListener("click", ev => {   // nút 📖 Thuật ngữ, ★ Đã lưu ở Danh mục và trang chủ
+      const nut = ev.target.closest?.("[data-tn-mo]");
+      if (nut) { if (document.body.classList.contains("drawer")) $("shade").click(); openView({ k: nut.dataset.tnMo, v: "" }, null); }
+    });
+    // === JS ===
+    // Chèn vào cùng phạm vi script sau các hàm trong trich_ma.txt,
+    // trước lần dựng trang đầu tiên.
+    const tnLoaiSua = new Set([
+      "sua_doi", "bo_sung", "bai_bo", "thay_cum_tu", "thay_phu_luc", "dinh_chinh"
+    ]);
+    const tnKhoaLuu = "tlpl_luu";
+    const tnMotNgay = 24 * 60 * 60 * 1000;
+
+    function tnNut(chu, xuLy) {
+      const nut = el("button", chu, "tn-nut");
+      nut.type = "button";
+      nut.addEventListener("click", xuLy);
+      return nut;
+    }
+
+
+    function tnNgay(value) {
+      if (typeof value !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return "";
+      const ms = Date.parse(value);
+      return Number.isFinite(ms) && new Date(ms).toISOString().slice(0, 10) === value
+        ? value : "";
+    }
+
+    function tnHienNgay(value, khiThieu = "Chưa có ngày trong dữ liệu") {
+      const iso = tnNgay(value);
+      return iso ? date(iso) : value ? `Ngày không đọc được (${value})` : khiThieu;
+    }
+
+    function tnKiemTraHieuLuc(doc) {
+      const dau = tnNgay(doc.hieu_luc);
+      const cuoi = tnNgay(doc.het_hieu_luc);
+      if (dau && cuoi && cuoi < dau) return ["Ngày hiệu lực mâu thuẫn", "tn-thieu"];
+      if (cuoi && expired(doc)) return ["Hết hiệu lực", "tn-het"];
+      if (dau > today) return ["Chưa hiệu lực", "tn-sap"];
+      if (!dau || (doc.het_hieu_luc && !cuoi)) {
+        return ["Chưa đủ dữ liệu về hiệu lực", "tn-thieu"];
+      }
+      return ["Đang hiệu lực", "tn-dang"];
+    }
+
+    function tnIdGoc(id) {
+      return docs.get(id)?.hop_nhat_cua || id;
+    }
+
+    function tnThem(map, key, value) {
+      if (!map.has(key)) map.set(key, []);
+      map.get(key).push(value);
+    }
+
+    function tnViTri(ma, id) {
+      if (ma === id) return "";
+      return ma.startsWith(`${id}/`) ? ma.slice(id.length + 1) : ma;
+    }
+
+    function tnCanhDau(ma) {
+      if (typeof ma !== "string" || !ma) return null;
+      if (ma.startsWith("NGOAI:")) {
+        const conLai = ma.slice(6);
+        const viTri = /\/(?:[DK]\d+[a-zđ]*|PL(?:\d+[a-zđ]*|[IVXLCDM]+))(?=\/|$)/u.exec(conLai);
+        return {
+          id: viTri ? ma.slice(0, 6 + viTri.index) : ma,
+          vi: viTri ? conLai.slice(viTri.index + 1) : "",
+          trongKho: ""
+        };
+      }
+      const id = owner(ma);
+      const goc = tnIdGoc(id);
+      return { id: goc, vi: tnViTri(ma, id), trongKho: docs.has(goc) ? goc : id };
+    }
+
+    function tnTenVanBan(dau) {
+      const doc = docs.get(dau.trongKho);
+      if (doc) return docName(doc);
+      return dau.id.startsWith("NGOAI:")
+        ? dau.id.slice(6) || "Thiếu số hiệu"
+        : dau.id || "Thiếu mã";
+    }
+
+    function tnLinkVanBan(dau) {
+      const ten = tnTenVanBan(dau);
+      return docs.has(dau.trongKho)
+        ? routeLink(dau.trongKho, ten)
+        : el("span", `${ten} (chưa có trong kho)`, "tn-mo");
+    }
+
+    function tnHoatDong(doc, sua) {
+      const tinhTrang = tnKiemTraHieuLuc(doc);
+      if (tinhTrang[1] === "tn-dang" && sua) {
+        return ["Đang hiệu lực – đã sửa đổi một phần", "tn-dang"];
+      }
+      return tinhTrang;
+    }
+
+    function tnHopQuanHe(tieuDe, bang) {
+      if (!bang?.size) return null;
+      const hop = el("section", null, "tn-hop");
+      const danhSach = el("ul", null, "tn-danh-sach");
+      const cacDong = [...bang.values()].sort((a, b) =>
+        tnTenVanBan(a.dau).localeCompare(tnTenVanBan(b.dau), "vi")
+      );
+
+      hop.append(el("h3", `${tieuDe} (${cacDong.length})`), danhSach);
+      cacDong.forEach(({ dau, dem }, i) => {
+        const dong = el("li", null, "tn-dong");
+        dong.hidden = i >= 6;
+        const ten = docs.get(dau.trongKho)?.ten;
+        const chu = el("span");
+        chu.append(tnLinkVanBan(dau));
+        if (ten) chu.append(el("small", ten, "tn-ten-vb"));
+        dong.append(chu, el("span", tieuDe === "Bản hợp nhất" || tieuDe === "Văn bản gốc được hợp nhất" ? "" : `${dem} chỗ`, "tn-so"));
+        danhSach.append(dong);
+      });
+
+      if (cacDong.length > 6) {
+        const nhan = `Xem thêm (${cacDong.length - 6})`;
+        const nut = tnNut(nhan, () => {
+          const mo = nut.getAttribute("aria-expanded") !== "true";
+          nut.setAttribute("aria-expanded", String(mo));
+          nut.textContent = mo ? "Thu gọn" : nhan;
+          for (const dong of Array.from(danhSach.children).slice(6)) dong.hidden = !mo;
+        });
+        nut.setAttribute("aria-expanded", "false");
+        hop.append(nut);
+      }
+      return hop;
+    }
+
+    function luocDoView(docId) {
+      tnKhung("Lược đồ", khung => {
+        const doc = docs.get(docId);
+        if (!doc) {
+          khung.append(el("p", "Chưa có văn bản này trong dữ liệu.", "tn-mo"));
+          return;
+        }
+
+        const goc = tnIdGoc(docId);
+        const trai = new Map();
+        const phai = new Map();
+        const sua = new Map();
+        const daDem = new Set();
+        const nhanTrai = [
+          ["huong_dan", "Hướng dẫn cho"], ["sua", "Sửa đổi, bổ sung"],
+          ["thay_the_van_ban", "Thay thế"], ["hop_nhat", "Văn bản gốc được hợp nhất"],
+          ["dan_chieu", "Dẫn chiếu tới"]
+        ];
+        const nhanPhai = [
+          ["huong_dan", "Được hướng dẫn bởi"], ["sua", "Được sửa đổi, bổ sung bởi"],
+          ["thay_the_van_ban", "Bị thay thế bởi"], ["hop_nhat", "Bản hợp nhất"],
+          ["dan_chieu", "Được dẫn chiếu tại"]
+        ];
+
+        function tnDemCho(cot, loai, dau, key = dau.id) {
+          if (!cot.has(loai)) cot.set(loai, new Map());
+          const bang = cot.get(loai);
+          if (!bang.has(key)) bang.set(key, { dau, dem: 0 });
+          const muc = bang.get(key);
+          if (!docs.has(muc.dau.trongKho) && docs.has(dau.trongKho)) muc.dau = dau;
+          muc.dem++;
+        }
+
+        for (const canh of edges) {
+          const nguon = tnCanhDau(canh.nguon_ma);
+          const dich = tnCanhDau(canh.dich_ma);
+          if (!nguon || !dich || nguon.id === dich.id) continue;
+          if (nguon.id !== goc && dich.id !== goc) continue;
+
+          const laSua = tnLoaiSua.has(canh.loai);
+          const loai = laSua ? "sua" : canh.loai;
+          if (!nhanTrai.some(([k]) => k === loai) || loai === "hop_nhat") continue;
+
+          if (dich.id === goc && laSua) {
+            const vbNguon = docs.get(owner(canh.nguon_ma)) || docs.get(nguon.trongKho);
+            const raw = canh.hieu_luc_tu || vbNguon?.hieu_luc;
+            const iso = tnNgay(raw);
+            if (!sua.has(nguon.id)) sua.set(nguon.id, { dau: nguon, ngay: new Map() });
+            const muc = sua.get(nguon.id);
+            if (!docs.has(muc.dau.trongKho) && docs.has(nguon.trongKho)) muc.dau = nguon;
+            muc.ngay.set(iso || String(raw ?? ""), { iso, raw });
+          }
+
+          const khoa = JSON.stringify([nguon.id, nguon.vi, dich.id, dich.vi, loai]);
+          if (daDem.has(khoa)) continue;
+          daDem.add(khoa);
+          if (nguon.id === goc) tnDemCho(trai, loai, dich);
+          if (dich.id === goc) tnDemCho(phai, loai, nguon);
+        }
+
+        if (doc.hop_nhat_cua) {
+          tnDemCho(trai, "hop_nhat", { id: goc, trongKho: goc });
+        } else {
+          for (const ban of documents) {
+            if (ban.hop_nhat_cua === docId) {
+              tnDemCho(phai, "hop_nhat", { id: ban.id, trongKho: ban.id });
+            }
+          }
+        }
+
+        const daSua = [...sua.values()].some(muc =>
+          [...muc.ngay.values()].some(moc => moc.iso && moc.iso <= today)
+        );
+        const [tinhTrang, lop] = tnHoatDong(doc, daSua);
+        const luoi = el("div", null, "tn-luoc-do");
+        const giua = el("section", null, "tn-hop tn-giua");
+        const thongTin = el("dl", null, "tn-thong-tin");
+        for (const [ten, giaTri] of [
+          ["Số hiệu", doc.so_hieu || "Chưa có số hiệu"],
+          ["Loại", doc.loai || "Chưa có loại văn bản"],
+          ["Tên", doc.ten || "Chưa có tên văn bản"],
+          ["Ban hành", tnHienNgay(doc.ngay_ban_hanh)],
+          ["Hiệu lực", tnHienNgay(doc.hieu_luc)],
+          ["Hết hiệu lực", tnHienNgay(doc.het_hieu_luc)]
+        ]) {
+          thongTin.append(el("dt", ten), el("dd", giaTri));
+        }
+        giua.append(el("h3", "Văn bản đang xem"), el("span", tinhTrang, `tn-nhan ${lop}`), thongTin);
+        luoi.append(giua);
+
+        for (const [lopCot, bang, nhan] of [
+          ["tn-trai", trai, nhanTrai], ["tn-phai", phai, nhanPhai]
+        ]) {
+          const cot = el("div", null, lopCot);
+          for (const [loai, tieuDe] of nhan) {
+            const hop = tnHopQuanHe(tieuDe, bang.get(loai));
+            if (hop) cot.append(hop);
+          }
+          if (cot.childElementCount) luoi.append(cot);
+        }
+
+        const moc = [
+          { ten: "Ban hành", raw: doc.ngay_ban_hanh, iso: tnNgay(doc.ngay_ban_hanh) },
+          { ten: "Có hiệu lực", raw: doc.hieu_luc, iso: tnNgay(doc.hieu_luc) }
+        ];
+        if (doc.het_hieu_luc) {
+          moc.push({ ten: "Hết hiệu lực", raw: doc.het_hieu_luc, iso: tnNgay(doc.het_hieu_luc) });
+        }
+        for (const { dau, ngay } of sua.values()) {
+          for (const ngaySua of ngay.values()) moc.push({ ten: "Sửa đổi", dau, ...ngaySua });
+        }
+
+        moc.sort((a, b) => {
+          if (!a.iso) return b.iso ? 1 : 0;
+          return b.iso ? a.iso.localeCompare(b.iso) : -1;
+        });
+        const thoiGian = el("section", null, "tn-hop");
+        const danhSach = el("ol", null, "tn-danh-sach tn-thoi-gian");
+        for (const { ten, dau, raw, iso } of moc) {
+          const dong = el("li");
+          const ngay = iso ? el("time", date(iso)) : el("span", tnHienNgay(raw), "tn-mo");
+          if (iso) ngay.dateTime = iso;
+          dong.append(ngay, document.createTextNode(` · ${ten}`));
+          if (dau) dong.append(document.createTextNode(" · "), tnLinkVanBan(dau));
+          if (iso > today) dong.append(el("span", "sắp tới", "tn-nhan tn-sap"));
+          danhSach.append(dong);
+        }
+        thoiGian.append(el("h3", "Dòng thời gian"), danhSach);
+        khung.append(luoi, thoiGian);
+      });
+    }
+
+    function tnChuRieng(unit) {
+      if (!unit) return "";
+      return [unit.tieu_de, unit.noi_dung]
+        .filter(chu => typeof chu === "string" && chu !== "").join("\n");
+    }
+
+    // Khóa so sánh: chữ không dấu thanh + chuỗi dấu thanh theo thứ tự. Nhờ vậy "hóa"/"hoá", "m3"/"m³",
+    // chữ dính nhau không bị coi là sửa đổi, còn đổi chữ, đổi dấu thanh hoặc đổi số (1,5/15) vẫn bắt được.
+    function tnChuanChu(chu) {
+      const n = String(chu).toLocaleLowerCase("vi").replace(/(\d)([.,])(?=\d)/g, (m, so, dau) => so + (dau === "," ? "¬" : "¦")).normalize("NFKD");
+      return n.replace(/[\u0300\u0301\u0303\u0309\u0323]/g, "").replace(/[\s\p{P}]+/gu, "") + "|" + (n.match(/[\u0300\u0301\u0303\u0309\u0323]/g) || []).join("");
+    }
+
+    function tnTuTach(chu) {
+      const tu = [];
+      for (const m of chu.matchAll(/[\p{L}\p{M}\p{N}]+/gu)) {
+        tu.push({ t: m[0], s: tnChuanChu(m[0]), a: m.index, b: m.index + m[0].length });
+        if (tu.length > 900) break;
+      }
+      return tu;
+    }
+
+    function tnCauTach(chu) {
+      const cau = [];
+      let dau = 0;
+      function tnGhiCau(cuoi) {
+        const tho = chu.slice(dau, cuoi);
+        const t = tho.trim();
+        if (t) {
+          const a = dau + tho.search(/\S/u);
+          cau.push({ t, s: tnChuanChu(t), a, b: a + t.length });
+        }
+        dau = cuoi;
+      }
+      for (const moc of chu.matchAll(/[.!?…]+(?=\s|$)|\r\n|[\r\n]/gu)) {
+        tnGhiCau(moc.index + moc[0].length);
+      }
+      tnGhiCau(chu.length);
+      return cau;
+    }
+
+    function tnKhopDai(cu, moi, dau, hetCu, hetMoi, cap) {
+      const viTri = new Map();
+      const conTro = new Map();
+      for (let j = dau; j < hetMoi; j++) tnThem(viTri, moi[j].s, j);
+      let tu = dau;
+      for (let i = dau; i < hetCu && tu < hetMoi; i++) {
+        const t = cu[i].s;
+        const ds = viTri.get(t);
+        if (!ds) continue;
+        let n = conTro.get(t) || 0;
+        while (n < ds.length && ds[n] < tu) n++;
+        conTro.set(t, n + 1);
+        if (n >= ds.length) continue;
+        cap.push([i, ds[n]]);
+        tu = ds[n] + 1;
+      }
+    }
+
+    function tnKhopLCS(cu, moi) {
+      const cap = [];
+      let dau = 0;
+      let hetCu = cu.length;
+      let hetMoi = moi.length;
+      while (dau < hetCu && dau < hetMoi && cu[dau].s === moi[dau].s) {
+        cap.push([dau, dau]);
+        dau++;
+      }
+      while (hetCu > dau && hetMoi > dau && cu[hetCu - 1].s === moi[hetMoi - 1].s) {
+        hetCu--;
+        hetMoi--;
+      }
+
+      const n = hetCu - dau;
+      const m = hetMoi - dau;
+      if (n && m && n * m <= 900 * 900) {
+        const rong = m + 1;
+        const bang = new Uint32Array((n + 1) * rong);
+        for (let i = n - 1; i >= 0; i--) {
+          for (let j = m - 1; j >= 0; j--) {
+            const p = i * rong + j;
+            bang[p] = cu[dau + i].s === moi[dau + j].s
+              ? 1 + bang[p + rong + 1]
+              : Math.max(bang[p + rong], bang[p + 1]);
+          }
+        }
+        let i = 0;
+        let j = 0;
+        while (i < n && j < m) {
+          const p = i * rong + j;
+          if (cu[dau + i].s === moi[dau + j].s) {
+            cap.push([dau + i, dau + j]);
+            i++;
+            j++;
+          } else if (bang[p + rong] >= bang[p + 1]) {
+            i++;
+          } else {
+            j++;
+          }
+        }
+      } else if (n && m) {
+        tnKhopDai(cu, moi, dau, hetCu, hetMoi, cap);
+      }
+
+      for (let i = hetCu, j = hetMoi; i < cu.length; i++, j++) cap.push([i, j]);
+      return cap;
+    }
+
+    function khacTu(cu, moi) {
+      cu = String(cu ?? "");
+      moi = String(moi ?? "");
+      if (cu === moi) return cu ? [{ t: cu, k: 0, m: cu }] : [];
+
+      let tuCu = tnTuTach(cu);
+      let tuMoi = tnTuTach(moi);
+      if (tuCu.length > 900 || tuMoi.length > 900) {
+        tuCu = tnCauTach(cu);
+        tuMoi = tnCauTach(moi);
+      }
+
+      const doan = [];
+      function tnGhi(t, k, m = t) {   // m: chữ bên mới khi hai bên coi như giống mà viết hơi khác
+        if (!t && !m) return;
+        const truoc = doan[doan.length - 1];
+        if (truoc?.k === k) { truoc.t += t; truoc.m += m; }
+        else doan.push({ t, k, m });
+      }
+      function tnGhiKhac(a, b) {
+        if (a === b || !a.trim() && !b.trim()) tnGhi(a, 0, b);
+        else {
+          tnGhi(a, -1);
+          tnGhi(b, 1);
+        }
+      }
+
+      let a = 0;
+      let b = 0;
+      for (const [i, j] of tnKhopLCS(tuCu, tuMoi)) {
+        tnGhiKhac(cu.slice(a, tuCu[i].a), moi.slice(b, tuMoi[j].a));
+        tnGhi(tuCu[i].t, 0, tuMoi[j].t);
+        a = tuCu[i].b;
+        b = tuMoi[j].b;
+      }
+      tnGhiKhac(cu.slice(a), moi.slice(b));
+      return doan;
+    }
+
+    function tnToTien(ma, id) {
+      const thay = new Set([ma]);
+      const canXem = [ma];
+      while (canXem.length) {
+        const code = canXem.pop();
+        const cha = parent.get(code) || units.get(code)?.cha;
+        const tienTo = code.startsWith(`${id}/`) ? code.slice(0, code.lastIndexOf("/")) : "";
+        for (const next of [cha, tienTo]) {
+          if (!next || thay.has(next) || (next !== id && owner(next) !== id)) continue;
+          thay.add(next);
+          canXem.push(next);
+        }
+      }
+      thay.delete(ma);
+      return thay;
+    }
+
+    function tnDieuCua(ma, id) {
+      for (const code of [ma, ...tnToTien(ma, id)]) {
+        const unit = units.get(code);
+        if (unit?.cap === "dieu") {
+          return { ma: code, khoa: tnViTri(code, id), ten: unitTitle(unit, code) };
+        }
+      }
+      const vi = tnViTri(ma, id);
+      const moc = /(?:^|\/)D(\d+[a-zđ]*)(?=\/|$)/iu.exec(vi);
+      return moc
+        ? { ma: "", khoa: vi.slice(0, moc.index + moc[0].length), ten: `Điều ${moc[1]}` }
+        : { ma: "", khoa: "", ten: "Đơn vị ngoài Điều" };
+    }
+
+    function tnThuTuSoSanh(cu, moi) {
+      const truoc = new Map();
+      let moc = null;
+      for (const khoa of [...cu.keys()].reverse()) {
+        if (moi.has(khoa)) moc = khoa;
+        else tnThem(truoc, moc, khoa);
+      }
+      const thuTu = [];
+      for (const khoa of moi.keys()) {
+        for (const chen of (truoc.get(khoa) || []).reverse()) thuTu.push(chen);
+        thuTu.push(khoa);
+      }
+      for (const chen of (truoc.get(null) || []).reverse()) thuTu.push(chen);
+      return thuTu;
+    }
+
+    function tnChiMucSua(idCu, idMoi) {
+      const trucTiep = new Map();
+      const oCapCon = new Map();
+      for (const canh of edges) {
+        if (!tnLoaiSua.has(canh.loai) || typeof canh.dich_ma !== "string") continue;
+        const dich = canh.dich_ma;
+        const id = owner(dich);
+        if (id !== idCu && id !== idMoi) continue;
+        tnThem(trucTiep, dich, canh.nguon_ma);
+        for (const cha of tnToTien(dich, id)) tnThem(oCapCon, cha, canh.nguon_ma);
+      }
+
+      return (maCu, maMoi) => {
+        const nguon = new Set();
+        for (const [ma, id] of [[maCu, idCu], [maMoi, idMoi]]) {
+          for (const code of [ma, ...tnToTien(ma, id)]) {
+            if (code === id) continue;   // liên kết cấp cả văn bản không nói khoản nào bị sửa
+            for (const x of trucTiep.get(code) || []) nguon.add(x);
+          }
+          if (["dieu", "khoan"].includes(units.get(ma)?.cap)) for (const x of oCapCon.get(ma) || []) nguon.add(x);
+        }
+        return [...nguon];
+      };
+    }
+
+    function tnDuLieuSoSanh(goc, ban) {
+      const cu = new Map(orderedUnits(goc.id).map(ma => [tnViTri(ma, goc.id), ma]));
+      const moi = new Map(orderedUnits(ban.id).map(ma => [tnViTri(ma, ban.id), ma]));
+      if (!cu.size || !moi.size) return null;
+
+      const timSua = tnChiMucSua(goc.id, ban.id);
+      const dong = [];
+      for (const vi of tnThuTuSoSanh(cu, moi)) {
+        const maCu = cu.get(vi);
+        const maMoi = moi.get(vi);
+        const chuCu = tnChuRieng(units.get(maCu));
+        const chuMoi = tnChuRieng(units.get(maMoi));
+        if (tnChuanChu(chuCu) === tnChuanChu(chuMoi)) continue;
+
+        const doi = maMoi ? tnDieuCua(maMoi, ban.id) : tnDieuCua(maCu, goc.id);
+        const viDuoi = vi ? `/${vi}` : "";
+        const nguon = timSua(maCu ?? goc.id + viDuoi, maMoi ?? ban.id + viDuoi);
+        dong.push({
+          maCu, maMoi, chuCu, chuMoi, doi, nguon,
+          loai: maCu && maMoi ? "sua" : maMoi ? "them" : "bo"
+        });
+      }
+      return dong;
+    }
+
+    function tnChiKhiMo(nhan, lop, dung) {
+      const the = el("details", null, lop);
+      the.append(el("summary", nhan));
+      let xong = false;
+      the.addEventListener("toggle", () => {
+        if (!the.open || xong) return;
+        dung(the);
+        xong = true;
+      });
+      return the;
+    }
+
+    function tnNhanDem(dong) {
+      const dem = { sua: 0, them: 0, bo: 0 };
+      for (const muc of dong) dem[muc.loai]++;
+      return `sửa ${dem.sua} / thêm ${dem.them} / bỏ ${dem.bo}`;
+    }
+
+    function tnDongSoSanh(muc) {
+      const { maCu, maMoi, chuCu, chuMoi, nguon } = muc;
+      const ma = maMoi || maCu;
+      const the = el("section", null, "tn-dong-so-sanh");
+      const doi = el("div", null, "tn-hai-cot");
+      const doan = khacTu(chuCu, chuMoi);
+      for (const [ten, maBen, dau] of [["Cũ", maCu, -1], ["Mới", maMoi, 1]]) {
+        const cot = el("div", null, "tn-o-chu");
+        const chu = el("div", null, "tn-nguyen-van");
+        if (!maBen) chu.append(el("span", "Không có đơn vị tương ứng.", "tn-mo"));
+        else if (!(dau === -1 ? chuCu : chuMoi)) {
+          chu.append(el("span", "Chưa có chữ riêng của đơn vị.", "tn-mo"));
+        } else {
+          for (const { t, k, m } of doan) {
+            if (!k) chu.append(document.createTextNode(dau === 1 ? m : t));
+            else if (k === dau) {
+              chu.append(el(k === -1 ? "del" : "ins", t, k === -1 ? "tn-bo" : "tn-them"));
+            }
+          }
+        }
+        cot.append(el("strong", ten), chu);
+        doi.append(cot);
+      }
+
+      the.append(el("h4", unitTitle(units.get(ma), ma)), doi);
+      if (nguon.length) {
+        const dong = el("div", null, "tn-nguon");
+        dong.append(el("strong", "Sửa bởi:"));
+        const ds = el("ul", null, "tn-danh-sach");
+        for (const code of nguon) {
+          const item = el("li");
+          if (typeof code !== "string" || !code) {
+            item.append(el("span", "Thiếu mã nguồn sửa đổi.", "tn-mo"));
+          } else if (code.startsWith("NGOAI:")) {
+            const dau = tnCanhDau(code);
+            item.append(el("span", `${code.slice(6) || tnTenVanBan(dau)} (chưa có trong kho)`, "tn-mo"));
+          } else {
+            item.append(inPlace(routeLink(code, refName(code)), code));
+            if (!units.has(code) && !docs.has(code)) {
+              item.append(el("span", " · Chưa có nội dung đơn vị nguồn.", "tn-mo"));
+            }
+          }
+          ds.append(item);
+        }
+        dong.append(ds);
+        the.append(dong);
+      }
+      return the;
+    }
+
+    function tnVeCacDieu(noi, dong) {
+      const theoDieu = new Map();
+      for (const muc of dong) tnThem(theoDieu, muc.doi.khoa, muc);
+      for (const cacMuc of theoDieu.values()) {
+        const ten = cacMuc[0].doi.ten;
+        noi.append(tnChiKhiMo(`${ten} · ${tnNhanDem(cacMuc)}`, "tn-the-dieu", the => {
+          for (const muc of cacMuc) the.append(tnDongSoSanh(muc));
+        }));
+      }
+    }
+
+    function soSanhView(docId) {
+      tnKhung("So sánh cũ – mới", khung => {
+        const doc = docs.get(docId);
+        const goc = docs.get(tnIdGoc(docId));
+        if (!doc || !goc) {
+          khung.append(el("p", "Chưa có văn bản gốc tương ứng trong kho.", "tn-mo"));
+          return;
+        }
+
+        const cacBan = documents.filter(ban => ban.hop_nhat_cua === goc.id)
+          .sort((a, b) => tnNgay(b.ngay_ban_hanh).localeCompare(tnNgay(a.ngay_ban_hanh)) ||
+            docName(a).localeCompare(docName(b), "vi"));
+        if (!cacBan.length) {
+          khung.append(el("p", "Chưa có bản hợp nhất tương ứng trong kho.", "tn-mo"));
+          return;
+        }
+
+        const chonBan = el("select");
+        for (const ban of cacBan) {
+          const option = el("option", docName(ban));
+          option.value = ban.id;
+          chonBan.append(option);
+        }
+        chonBan.value = doc.hop_nhat_cua ? docId : cacBan[0].id;
+
+        const chonLoai = el("select");
+        for (const [giaTri, nhan] of [["", "Tất cả"], ["sua", "Sửa"], ["them", "Thêm"], ["bo", "Bỏ"]]) {
+          const option = el("option", nhan);
+          option.value = giaTri;
+          chonLoai.append(option);
+        }
+        const boLoc = el("div", null, "tn-cong-cu");
+        const nhanLoai = el("label", "Loại thay đổi", "tn-truong");
+        nhanLoai.append(chonLoai);
+        if (cacBan.length > 1) {
+          const nhanBan = el("label", "Bản hợp nhất", "tn-truong");
+          nhanBan.append(chonBan);
+          boLoc.append(nhanBan);
+        }
+        boLoc.append(nhanLoai);
+
+        const cap = el("p");
+        const tong = el("p", null, "tn-mo");
+        tong.setAttribute("role", "status");
+        const ketQua = el("div", null, "tn-ket-qua");
+        khung.append(cap, boLoc, tong, ketQua);
+        let dong = null;
+
+        function tnLoc() {
+          ketQua.replaceChildren();
+          if (!dong) {
+            tong.textContent = "Thiếu đơn vị của văn bản gốc hoặc bản hợp nhất để so sánh.";
+            return;
+          }
+
+          const loc = chonLoai.value;
+          const chon = dong.filter(muc => !loc || muc.loai === loc);
+          const coCanCu = chon.filter(muc => muc.nguon.length);
+          const chuaCo = chon.filter(muc => !muc.nguon.length);
+          tong.textContent = `Hiện ${chon.length}/${dong.length} đơn vị khác chữ · ` +
+            `${coCanCu.length} có liên kết sửa đổi (${tnNhanDem(coCanCu)}) · ` +
+            `${chuaCo.length} chưa thấy liên kết sửa đổi.`;
+
+          if (!chon.length) ketQua.append(el("p", "Không có thay đổi phù hợp.", "tn-mo"));
+          tnVeCacDieu(ketQua, coCanCu);
+          if (chuaCo.length) {
+            ketQua.append(tnChiKhiMo(
+              `Khác chữ nhưng chưa thấy văn bản sửa (thường là lỗi gõ, số chú thích trong bản nguồn) · ${chuaCo.length}`,
+              "tn-the-dieu", the => tnVeCacDieu(the, chuaCo)
+            ));
+          }
+        }
+
+        function tnDoiBan() {
+          const ban = docs.get(chonBan.value);
+          cap.replaceChildren(
+            document.createTextNode("Cũ · "), routeLink(goc.id),
+            document.createTextNode(" | Mới · "), routeLink(ban.id)
+          );
+          dong = tnDuLieuSoSanh(goc, ban);
+          tnLoc();
+        }
+
+        chonBan.addEventListener("change", tnDoiBan);
+        chonLoai.addEventListener("change", tnLoc);
+        tnDoiBan();
+      });
+    }
+
+    function tnMaCon(ma) {
+      const ds = [];
+      const daXem = new Set([ma]);
+      const canXem = [...(children.get(ma) || [])].reverse();
+      while (canXem.length) {
+        const code = canXem.pop();
+        if (daXem.has(code)) continue;
+        daXem.add(code);
+        if (!units.has(code)) continue;
+        ds.push(code);
+        for (const con of [...(children.get(code) || [])].reverse()) canXem.push(con);
+      }
+      return ds;
+    }
+
+    function tnVanBanDonVi(ma) {
+      const unit = units.get(ma);
+      const noiDung = typeof unit.noi_dung === "string" ? unit.noi_dung : "";
+      const tieuDe = typeof unit.tieu_de === "string" ? unit.tieu_de : "";
+      if (unit.cap === "khoan" || unit.cap === "diem") {
+        const dau = unit.so ? `${unit.so}${unit.cap === "diem" ? ")" : "."}` : "";
+        return [dau, tieuDe, noiDung].filter(chu => chu !== "").join(" ");
+      }
+      return [unitTitle(unit, ma), noiDung].filter(chu => chu !== "").join("\n");
+    }
+
+    function tnTachThuatNgu(ma) {
+      const chu = tnChuRieng(units.get(ma)).trim().replace(/^\d+[a-zđ]*[.)]\s+/iu, "");
+      let ngoac = 0;
+      for (const m of chu.matchAll(/[()]|được\s+hiểu\s+là|bao\s+gồm|gồm|là/giu)) {
+        if (m[0] === "(") ngoac++;
+        else if (m[0] === ")") ngoac = Math.max(0, ngoac - 1);
+        else {
+          const sau = m.index + m[0].length;
+          if (ngoac || !m.index || !/\s/u.test(chu[m.index - 1])) continue;
+          if (sau < chu.length && !/[\s:：]/u.test(chu[sau])) continue;
+
+          const tenDayDu = chu.slice(0, m.index).trim();
+          const ten = tenDayDu.replace(/\s+\([^()]+\)\s*$/u, "")
+            .replace(/^["“«‘']|["”»’']$/gu, "").trim();
+          if (!ten) return null;
+
+          const cacDong = tnMaCon(ma)
+            .filter(code => tnChuRieng(units.get(code)).trim())
+            .map(tnVanBanDonVi);
+          const noiDung = chu.slice(sau).replace(/^[\s:：]+/u, "").trim();
+          if (!noiDung && !cacDong.length) return null;
+          const loiDan = noiDung ? chu.slice(m.index).trim() : `${m[0]}:`;
+          return { ten, dinh_nghia: [loiDan, ...cacDong].join("\n"), ma, tenDayDu };
+        }
+      }
+      return null;
+    }
+
+    let tnKhoThuatNgu = null;
+    function tnDuLieuThuatNgu() {
+      if (tnKhoThuatNgu) return tnKhoThuatNgu;
+      const daHopNhat = new Set(documents.map(doc => doc.hop_nhat_cua).filter(Boolean));
+      const theoTen = new Map();
+      for (const doc of documents) {
+        if (doc.vai === "sua_doi" || daHopNhat.has(doc.id)) continue;
+        const thuTu = orderedUnits(doc.id);
+        const dieu = new Set(thuTu.filter(ma => {
+          const u = units.get(ma);
+          return u.cap === "dieu" && fold(u.tieu_de).includes("giai thich tu ngu");
+        }));
+        if (!dieu.size) continue;
+
+        for (const ma of thuTu) {
+          if (units.get(ma).cap !== "khoan" || !dieu.has(tnDieuCua(ma, doc.id).ma)) continue;
+          const term = tnTachThuatNgu(ma);
+          if (!term) continue;
+          const khoa = term.ten.normalize("NFC").toLocaleLowerCase("vi").replace(/\s+/g, " ");
+          tnThem(theoTen, khoa, term);
+        }
+      }
+      return tnKhoThuatNgu = [...theoTen.values()].sort((a, b) => a[0].ten.localeCompare(b[0].ten, "vi"));
+    }
+
+    function thuatNguView(tu) {
+      tnKhung("Thuật ngữ", khung => {
+        const duLieu = tnDuLieuThuatNgu();
+        const nhan = el("label", "Tìm thuật ngữ", "tn-truong");
+        const tim = el("input");
+        tim.type = "search";
+        tim.value = String(tu ?? "");
+        nhan.append(tim);
+        const so = el("p", null, "tn-mo");
+        so.setAttribute("role", "status");
+        const ketQua = el("div", null, "tn-ket-qua");
+        khung.append(nhan, so, ketQua);
+
+        function tnLoc() {
+          const q = fold(tim.value);
+          const ds = duLieu.filter(nhom => nhom.some(muc => fold(muc.tenDayDu).includes(q)));
+          ketQua.replaceChildren();
+          so.textContent = ds.length ? `${ds.length} thuật ngữ` : q
+            ? "Không tìm thấy thuật ngữ phù hợp." : "Chưa đọc được thuật ngữ từ dữ liệu.";
+          for (const nhom of ds.slice(0, 60)) {
+            const the = el("section", null, "tn-hop");
+            the.append(el("h3", nhom[0].ten));
+            const dinhNghia = [...nhom].sort((a, b) => {
+              const docA = docs.get(owner(a.ma));
+              const docB = docs.get(owner(b.ma));
+              const trangThaiA = tnKiemTraHieuLuc(docA)[1] === "tn-dang";
+              const trangThaiB = tnKiemTraHieuLuc(docB)[1] === "tn-dang";
+              return Number(trangThaiB) - Number(trangThaiA) ||
+                docName(docA).localeCompare(docName(docB), "vi");
+            });
+            for (const muc of dinhNghia) {
+              const nguon = docs.get(owner(muc.ma));
+              const noi = el("div", null, "tn-dinh-nghia");
+              noi.append(inPlace(routeLink(muc.ma, docName(nguon)), muc.ma),
+                el("p", muc.dinh_nghia, "tn-nguyen-van"));
+              the.append(noi);
+            }
+            ketQua.append(the);
+          }
+          if (ds.length > 60) ketQua.append(el("p", "Gõ thêm để thu hẹp.", "tn-mo"));
+        }
+
+        let henGio;
+        tim.addEventListener("input", () => {
+          clearTimeout(henGio);
+          henGio = setTimeout(() => {
+            if (khung.isConnected) tnLoc();
+          }, 120);
+        });
+        tnLoc();
+      });
+    }
+
+    function hieuLucSection() {
+      const homNay = tnNgay(today);
+      if (!homNay) return null;
+      const sapCo = [];
+      const sapHet = [];
+      const moiCo = [];
+      const ms = Date.parse(homNay);
+      for (const doc of documents) {
+        if (doc.hop_nhat_cua && docs.has(doc.hop_nhat_cua)) continue;
+        if (tnKiemTraHieuLuc(doc)[0] === "Ngày hiệu lực mâu thuẫn") continue;
+
+        const hieuLuc = tnNgay(doc.hieu_luc);
+        const het = tnNgay(doc.het_hieu_luc);
+        if (het > homNay) sapHet.push({ doc, ngay: het });
+        if (!hieuLuc) continue;
+        if (hieuLuc > homNay) sapCo.push({ doc, ngay: hieuLuc });
+        else if (!(het && het <= homNay) && ms - Date.parse(hieuLuc) <= 60 * tnMotNgay) {
+          moiCo.push({ doc, ngay: hieuLuc });
+        }
+      }
+      if (!sapCo.length && !sapHet.length && !moiCo.length) return null;
+
+      const theoNgay = (a, b) => a.ngay.localeCompare(b.ngay) ||
+        docName(a.doc).localeCompare(docName(b.doc), "vi");
+      const section = el("section", null, "tn-hieu-luc");
+      section.append(el("h2", "Hiệu lực văn bản"));
+      const nhom = el("div", null, "tn-nhom-hieu-luc");
+      for (const [ten, ds, tuongLai] of [
+        ["Sắp có hiệu lực", sapCo.sort(theoNgay), true],
+        ["Sắp hết hiệu lực", sapHet.sort(theoNgay), true],
+        ["Mới có hiệu lực", moiCo.sort((a, b) => b.ngay.localeCompare(a.ngay) ||
+          docName(a.doc).localeCompare(docName(b.doc), "vi")).slice(0, 6), false]
+      ]) {
+        if (!ds.length) continue;
+        const hop = el("section", null, "tn-hop");
+        const list = el("ul", null, "tn-danh-sach");
+        for (const { doc, ngay } of ds) {
+          const n = Math.abs(Date.parse(ngay) - ms) / tnMotNgay;
+          const dong = el("li", null, "tn-hieu-luc-dong");
+          const moc = el("time", date(ngay));
+          moc.dateTime = ngay;
+          const chiTiet = el("span", null, "tn-mo");
+          chiTiet.append(moc, document.createTextNode(` · ${tuongLai ? `còn ${n} ngày` : n ? `${n} ngày trước` : "hôm nay"}`));
+          dong.append(routeLink(doc.id), chiTiet);
+          list.append(dong);
+        }
+        hop.append(el("h3", ten), list);
+        nhom.append(hop);
+      }
+      section.append(nhom);
+      return section;
+    }
+
+    function tnDocLuu() {
+      const rong = () => Object.create(null);
+      try {
+        const raw = localStorage.getItem(tnKhoaLuu);
+        if (raw === null) return rong();
+        const value = JSON.parse(raw);
+        if (!value || typeof value !== "object" || Array.isArray(value)) return rong();
+
+        const ds = rong();
+        for (const [ma, muc] of Object.entries(value)) {
+          if (!ma || !muc || Array.isArray(muc) || typeof muc !== "object" ||
+              !Number.isFinite(muc.t) || muc.t < 0 || typeof muc.g !== "string") continue;   // bỏ qua riêng mục hỏng
+          ds[ma] = { t: muc.t, g: muc.g };
+        }
+        return ds;
+      } catch {
+        return rong();
+      }
+    }
+
+    function tnGhiLuu(ds) {
+      try {
+        localStorage.setItem(tnKhoaLuu, JSON.stringify(ds));
+        return true;
+      } catch {
+        return false;
+      }
+    }
+
+    function daLuu(ma) {
+      return ma in tnDocLuu();
+    }
+
+    // datLuu(mã, ghi chú) = lưu; datLuu(mã, null) = bỏ lưu. Trả về true khi máy ghi được.
+    function datLuu(ma, ghiChu) {
+      if (typeof ma !== "string" || !ma) return false;
+      const ds = tnDocLuu();
+      if (ghiChu === null) delete ds[ma];
+      else ds[ma] = { t: ds[ma]?.t ?? Date.now(), g: String(ghiChu ?? "") };
+      if (!tnGhiLuu(ds)) return false;
+      const kq = ghiChu !== null;
+      for (const nut of document.querySelectorAll("[data-tn-dieu]")) if (nut.dataset.tnDieu === ma) {
+        nut.textContent = kq ? "★" : "⋯"; nut.classList.toggle("tn-da", kq);
+      }
+      return true;
+    }
+
+    function tnOChu(nhan, giaTri) {
+      const label = el("label", nhan, "tn-truong");
+      const o = el("textarea");
+      o.rows = 2;
+      o.value = giaTri;
+      label.append(o);
+      return { label, o };
+    }
+
+    function luuView() {
+      tnKhung("Đã lưu", khung => {
+        const loc = el("label", "Tìm trong mục đã lưu", "tn-truong");
+        const tim = el("input");
+        tim.type = "search";
+        loc.append(tim);
+        const noi = el("div", null, "tn-ket-qua");
+        khung.append(el("p", "Chỉ lưu trên máy này", "tn-mo"), loc, noi);
+
+        function tnVe() {
+          const ds = Object.entries(tnDocLuu()).sort((a, b) => b[1].t - a[1].t);
+          loc.hidden = ds.length <= 8;
+          const q = loc.hidden ? "" : fold(tim.value);
+          noi.replaceChildren();
+          const khop = ds.filter(([ma, muc]) => fold(`${refName(ma)} ${ma} ${muc.g}`).includes(q));
+          for (const [ma, muc] of khop) {
+            const the = el("section", null, "tn-hop");
+            const tieuDe = el("h3");
+            const chu = refName(ma) || ma;
+            tieuDe.append(units.has(ma) || docs.has(ma)
+              ? inPlace(routeLink(ma, chu), ma)
+              : el("span", `${chu} (chưa có nội dung trong kho)`, "tn-mo"));
+            const { label, o } = tnOChu("Ghi chú", muc.g);
+            const bao = el("p", null, "tn-mo");
+            bao.setAttribute("role", "status");
+            o.addEventListener("input", () => {   // ghi ngay khi gõ: đóng khung kiểu gì cũng không mất chữ
+              bao.textContent = datLuu(ma, o.value) ? "" : "Không lưu được ghi chú.";
+            });
+            const xoa = tnNut("Bỏ lưu", () => {
+              if (!datLuu(ma, null)) bao.textContent = "Không bỏ lưu được mục này.";
+              else tnVe();
+            });
+            the.append(tieuDe, label, xoa, bao);
+            noi.append(the);
+          }
+          if (!khop.length) {
+            noi.append(el("p", ds.length ? "Không có mục phù hợp." : "Chưa có mục đã lưu.", "tn-mo"));
+          }
+        }
+
+        tim.addEventListener("input", tnVe);
+        tnVe();
+      });
+    }
+
+    async function tnChep(chu) {
+      try {
+        await navigator.clipboard.writeText(chu);
+        return true;
+      } catch {
+        const truoc = document.activeElement;
+        const o = el("textarea", null, "tn-chep-tam");
+        o.value = chu;
+        o.readOnly = true;
+        o.tabIndex = -1;
+        body.append(o);
+        try {
+          o.focus({ preventScroll: true });
+          o.select();
+          o.setSelectionRange(0, o.value.length);
+          return document.execCommand("copy");
+        } catch {
+          return false;
+        } finally {
+          o.remove();
+          if (truoc instanceof HTMLElement && truoc.isConnected) {
+            truoc.focus({ preventScroll: true });
+          }
+        }
+      }
+    }
+
+    function tnCanCuDieu(unit, doc) {
+      const goc = doc?.hop_nhat_cua ? docs.get(doc.hop_nhat_cua) : doc;
+      const ngay = tnNgay(goc?.ngay_ban_hanh);
+      if (!unit.so || !goc?.loai || !goc.so_hieu || !ngay ||
+          (doc.hop_nhat_cua && !doc.so_hieu)) return "";
+      const hopNhat = doc.hop_nhat_cua ? `, hợp nhất tại ${doc.so_hieu}` : "";
+      return `(Điều ${unit.so} ${goc.loai} số ${goc.so_hieu} ngày ${date(ngay)}${hopNhat})`;
+    }
+
+    function dieuView(ma) {
+      tnKhung(refName(ma) || "Điều", khung => {
+        const unit = units.get(ma);
+        if (unit?.cap !== "dieu") {
+          khung.append(el("p", "Chưa có Điều tương ứng trong dữ liệu.", "tn-mo"));
+          return;
+        }
+
+        const doc = docs.get(unit.id_vb);
+        const canCu = tnCanCuDieu(unit, doc);
+        const cacMa = [ma, ...tnMaCon(ma).filter(code => ["khoan", "diem"].includes(units.get(code).cap))];
+        const coChu = cacMa.some(code => tnChuRieng(units.get(code)).trim());
+        const noiDung = coChu ? cacMa.map(tnVanBanDonVi).filter(Boolean).join("\n") : "";
+        const ghiChu = tnOChu("Ghi chú", tnDocLuu()[ma]?.g ?? "");
+        const thongBao = el("p", null, "tn-mo");
+        thongBao.setAttribute("role", "status");
+        let henGio;
+        let lanChep = 0;
+
+        const luu = tnNut(daLuu(ma) ? "Bỏ lưu" : "Lưu", () => {
+          const muonLuu = !daLuu(ma);
+          const duoc = datLuu(ma, muonLuu ? ghiChu.o.value : null);
+          luu.textContent = daLuu(ma) ? "Bỏ lưu" : "Lưu";
+          thongBao.textContent = !duoc ? "Máy không cho ghi, chưa cập nhật được." : muonLuu ? "Đã lưu" : "Đã bỏ lưu";
+          if (duoc && !muonLuu) ghiChu.o.value = "";
+        });
+        ghiChu.o.addEventListener("input", () => {   // gõ tới đâu lưu tới đó
+          if (!daLuu(ma) && !ghiChu.o.value.trim()) return;
+          thongBao.textContent = datLuu(ma, ghiChu.o.value) ? "Đã tự lưu ghi chú" : "Không lưu được ghi chú.";
+          luu.textContent = daLuu(ma) ? "Bỏ lưu" : "Lưu";
+        });
+
+        function tnNutChep(nhan, chu) {
+          const nut = tnNut(nhan, async () => {
+            const lan = ++lanChep;
+            clearTimeout(henGio);
+            const xong = await tnChep(chu);
+            if (lan !== lanChep || !khung.isConnected) return;
+            thongBao.textContent = xong ? "Đã chép" : "Không chép được.";
+            if (xong) henGio = setTimeout(() => {
+              if (thongBao.textContent === "Đã chép") thongBao.textContent = "";
+            }, 1500);
+          });
+          nut.disabled = !chu;
+          return nut;
+        }
+
+        const congCu = el("div", null, "tn-cong-cu");
+        const link = routeLink(ma);
+        congCu.append(
+          tnNutChep("Chép nguyên văn kèm căn cứ", noiDung && canCu ? `${noiDung}\n${canCu}` : ""),
+          tnNutChep("Chép trích dẫn", canCu),
+          tnNutChep("Chép đường dẫn", link.href || "")
+        );
+        khung.append(congCu, ghiChu.label, luu);
+        if (!coChu) khung.append(el("p", "Chưa có nguyên văn của Điều, khoản hoặc điểm.", "tn-mo"));
+        if (!canCu) {
+          khung.append(el("p", "Thiếu thông tin Điều, văn bản hoặc ngày ban hành hợp lệ để lập căn cứ.", "tn-mo"));
+        }
+        khung.append(thongBao);
+      });
+    }
+
+
+    function tnKhung(tieuDe, ve) {
+      prepareDialog(tieuDe, "wide");
+      addBack();
+      const khung = el("div", null, "tn-khung");
+      body.append(khung);
+      ve(khung);
+    }
+
+    /* So sánh luật mới với luật bị thay thế: ghép Điều theo tên và nội dung gần nhau nhất */
+    function tnCapThayThe(docId) {
+      const goc = tnIdGoc(docId);
+      for (const e of edges) {
+        if (e.loai !== "thay_the_van_ban" || !e.nguon_ma || !e.dich_ma) continue;
+        const moi = tnIdGoc(owner(e.nguon_ma)), cu = tnIdGoc(owner(e.dich_ma));
+        if (!docs.has(moi) || !docs.has(cu) || moi !== goc && cu !== goc) continue;
+        const coDieu = id => orderedUnits(id).some(c => units.get(c).cap === "dieu");
+        const hn = documents.filter(d => d.hop_nhat_cua === cu && coDieu(d.id)).sort((a, b) => tnNgay(b.ngay_ban_hanh).localeCompare(tnNgay(a.ngay_ban_hanh)))[0];
+        const banCu = hn ? hn.id : cu;
+        if (coDieu(moi) && coDieu(banCu)) return { moi, cu: banCu };
+      }
+      return null;
+    }
+    function tnChuDieu(ma) {
+      return [unitTitle(units.get(ma), ma), ...[ma, ...tnMaCon(ma)].map((c, i) => i ? tnVanBanDonVi(c) : (units.get(c).noi_dung || ""))].filter(Boolean).join("\n");
+    }
+    function tnBoTu(chu) { return new Set(fold(chu).split(/[^a-z0-9]+/).filter(w => w.length > 1)); }
+    function tnGiong(a, b) {
+      if (!a.size || !b.size) return 0;
+      let n = 0;
+      for (const w of a) if (b.has(w)) n++;
+      return n / (a.size + b.size - n);
+    }
+    const tnKhoGhep = new Map();
+    function tnGhepDieu(moi, cu) {
+      const khoa = moi + "|" + cu;
+      if (tnKhoGhep.has(khoa)) return tnKhoGhep.get(khoa);
+      const lay = id => orderedUnits(id).filter(c => units.get(c).cap === "dieu").map(ma => ({ ma, t: tnBoTu(units.get(ma).tieu_de || ""), n: tnBoTu(tnChuDieu(ma)) }));
+      const A = lay(moi), B = lay(cu), cap = [];
+      for (const a of A) for (const b of B) {
+        const d = tnGiong(a.t, b.t) * .55 + tnGiong(a.n, b.n) * .45;
+        if (d >= .42) cap.push([d, a.ma, b.ma]);
+      }
+      cap.sort((x, y) => y[0] - x[0]);
+      const theoMoi = new Map(), daDung = new Set();
+      for (const [d, a, b] of cap) if (!theoMoi.has(a) && !daDung.has(b)) { theoMoi.set(a, { ma: b, d }); daDung.add(b); }
+      const kq = { A: A.map(x => x.ma), con: B.map(x => x.ma).filter(m => !daDung.has(m)), theoMoi };
+      tnKhoGhep.set(khoa, kq);
+      return kq;
+    }
+    function thayTheView(docId) {
+      tnKhung("So sánh luật cũ – luật mới", khung => {
+        const c = tnCapThayThe(docId);
+        if (!c) { khung.append(el("p", "Chưa có cặp văn bản thay thế trong kho.", "tn-mo")); return; }
+        const cap = el("p");
+        cap.append("Cũ · ", routeLink(c.cu), " | Mới · ", routeLink(c.moi));
+        const g = tnGhepDieu(c.moi, c.cu);
+        khung.append(cap, el("p", `Máy ghép ${g.theoMoi.size} Điều theo tên và nội dung gần nhau nhất, có thể ghép chưa đúng; đọc lại nguyên văn trước khi dùng. ` +
+          `${g.A.length - g.theoMoi.size} Điều mới không có Điều cũ gần giống, ${g.con.length} Điều cũ không có Điều mới gần giống.`, "tn-mo"));
+        const noi = el("div", null, "tn-ket-qua");
+        const ten = ma => unitTitle(units.get(ma), ma);
+        const cot = (the, chuCu, chuMoi) => {
+          const doi = el("div", null, "tn-hai-cot"), doan = khacTu(chuCu, chuMoi);
+          for (const [nhan, dau, rong] of [["Cũ", -1, !chuCu], ["Mới", 1, !chuMoi]]) {
+            const o = el("div", null, "tn-o-chu"), chu = el("div", null, "tn-nguyen-van");
+            if (rong) chu.append(el("span", "Không có Điều gần giống.", "tn-mo"));
+            else for (const { t, k, m } of doan) {
+              if (!k) chu.append(document.createTextNode(dau === 1 ? m : t));
+              else if (k === dau) chu.append(el(k < 0 ? "del" : "ins", t, k < 0 ? "tn-bo" : "tn-them"));
+            }
+            o.append(el("strong", nhan), chu);
+            doi.append(o);
+          }
+          the.append(doi);
+        };
+        for (const a of g.A) {
+          const b = g.theoMoi.get(a);
+          noi.append(tnChiKhiMo(b ? `Cũ: ${ten(b.ma)}  →  Mới: ${ten(a)}` : `Mới: ${ten(a)} · không có Điều cũ gần giống`, "tn-the-dieu", the => cot(the, b ? tnChuDieu(b.ma) : "", tnChuDieu(a))));
+        }
+        if (g.con.length) noi.append(tnChiKhiMo(`Điều của luật cũ không có Điều mới gần giống · ${g.con.length}`, "tn-the-dieu", the => {
+          for (const b of g.con) the.append(tnChiKhiMo(ten(b), "tn-the-dieu", t2 => cot(t2, tnChuDieu(b), "")));
+        }));
+        khung.append(noi);
+      });
+    }
+
     /* === SƠ ĐỒ TƯ DUY (Codex viết nháp 16/12/2026, Claude ghép) === */
 // Trong documentHead(doc), ngay sau khi gắn dòng meta cuối:
 // head.append(mmRequestBox(doc)); // Thay head bằng biến DOM chứa dòng meta.
