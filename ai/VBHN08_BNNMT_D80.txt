@@ -5,4 +5,5 @@ VĂN BẢN: Nghị định quy định chi tiết thi hành một số điều c
 2. Việc chia sẻ thông tin, dữ liệu tài nguyên nước thực hiện theo mô hình được quy định tại Khung kiến trúc Chính phủ số Việt Nam , thông qua các dịch vụ trên nền tảng chia sẻ, tích hợp dữ liệu, trục liên thông văn bản quốc gia và nền tảng chia sẻ, tích hợp dữ liệu quốc gia. Các tiêu chuẩn kỹ thuật dịch vụ chia sẻ thông tin, dữ liệu tài nguyên nước thực hiện theo quy định về kết nối của cơ sở dữ liệu quốc gia với các hệ thống thông tin cơ sở dữ liệu khác.
 3. Nội dung thông tin, dữ liệu tài nguyên nước được kết nối liên thông, chia sẻ phải có sự thống nhất giữa các bên có liên quan và theo quy định của pháp luật.
 LIÊN KẾT (đã ghi trong hệ thống):
-- khoản 2 Điều 80 Văn bản hợp nhất 08/VBHN-BNNMT bị thay / bỏ cụm từ bởi điểm n khoản 43 Điều 1 Nghị định 23/2026/NĐ-CP (từ 17/01/2026) [Máy bắt]
+- khoản 1 Điều 80 Văn bản hợp nhất 08/VBHN-BNNMT bị thay / bỏ cụm từ bởi điểm b khoản 43 Điều 1 Nghị định 23/2026/NĐ-CP (từ 17/01/2026) [Đã xác minh]
+- khoản 2 Điều 80 Văn bản hợp nhất 08/VBHN-BNNMT bị thay / bỏ cụm từ bởi điểm n khoản 43 Điều 1 Nghị định 23/2026/NĐ-CP (từ 17/01/2026) [Đã xác minh]

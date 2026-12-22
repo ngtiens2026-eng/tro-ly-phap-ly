@@ -109,6 +109,12 @@
       margin: 8px 0; scroll-margin-top: calc(var(--bar) + 18px);
       white-space: pre-wrap;
     }
+    .bang-khung { display: block; overflow-x: auto; margin: 8px 0; max-width: 100%; }
+    .bang-vb { border-collapse: collapse; width: 100%; font-size: .94em; white-space: normal; overflow-wrap: normal; word-break: normal; }
+    .bang-vb th, .bang-vb td { border: 1px solid #b9c9be; padding: 6px 8px; text-align: left; vertical-align: top; }
+    @media (max-width: 600px) { .bang-vb { font-size: .86em; } .bang-vb th, .bang-vb td { padding: 5px 5px; } }
+    .bang-vb th { background: #e6f1e9; font-weight: 700; }
+    .bang-vb td.so { text-align: center; white-space: nowrap; }
     .unit h2 { text-align: center; text-transform: uppercase; font-size: 18px; margin: 25px 0 10px; }
     .unit h3 { font-size: 16px; margin: 19px 0 5px; }
     .unit.khoan { padding-left: .8em; }
@@ -1251,7 +1257,7 @@ dialog.wide .dialog-head { position: sticky; top: 0; z-index: 2; }
   const bao = document.getElementById("nap-du-lieu");
   // 19/12/2026: GitHub Pages cho trình duyệt giữ index.html ~10 phút -> hỏi phien_ban.txt (không qua bộ nhớ đệm);
   // có bản mới hơn thì mở lại chính trang với ?v=<bản mới> (địa chỉ mới nên tải index.html mới), mỗi bản chỉ chuyển 1 lần.
-  let pb = "20261222222043";
+  let pb = "20261222230647";
   try {
     const t = await fetch("phien_ban.txt?t=" + Date.now(), { cache: "no-store" });
     const s = t.ok ? (await t.text()).trim() : "";

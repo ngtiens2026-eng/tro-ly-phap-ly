@@ -102,3 +102,18 @@ ND200_2025 | Nghị định 200/2025/NĐ-CP | Quy định chi tiết Luật Phò
 L133_2025 | Luật 133/2025/QH15 | Luật Công nghệ cao (khoản 3 Điều 25 sửa Luật Đấu thầu) | hiệu lực 01/07/2026 | văn bản sửa đổi | đấu thầu
 ND170_2026 | Nghị định 170/2026/NĐ-CP | Hướng dẫn Luật Thi hành án hình sự (Điều 42 sửa điểm i, n khoản 4 Điều 84 NĐ 214/2025) | hiệu lực 01/07/2026 | văn bản sửa đổi | đấu thầu
 ND165_2026 | Nghị định 165/2026/NĐ-CP | Hướng dẫn Luật Phòng bệnh (khoản 6 Điều 94 sửa điểm g khoản 1 Điều 78 NĐ 214/2025) | hiệu lực 01/07/2026 | văn bản sửa đổi | đấu thầu
+VBHN29_BNNMT | Văn bản hợp nhất 29/VBHN-BNNMT | Nghị định quy định chi tiết Luật Phòng, chống thiên tai (NĐ 66/2021 hợp nhất NĐ 53/2026) | hiệu lực 20/08/2021 | thủy lợi
+VBHN30_BNNMT | Văn bản hợp nhất 30/VBHN-BNNMT | Nghị định về thành lập và quản lý Quỹ phòng, chống thiên tai (NĐ 78/2021 hợp nhất NĐ 53/2026) | hiệu lực 15/09/2021 | thủy lợi
+VBHN32_BNNMT | Văn bản hợp nhất 32/VBHN-BNNMT | Nghị định về hỗ trợ khôi phục sản xuất nông nghiệp vùng bị thiên tai (NĐ 9/2025 hợp nhất NĐ 53/2026) | hiệu lực 25/02/2025 | thủy lợi
+VBHN33_BNNMT | Văn bản hợp nhất 33/VBHN-BNNMT | Thông tư hướng dẫn xây dựng kế hoạch phòng, chống thiên tai các cấp ở địa phương (TT 02/2021 hợp nhất TT 10/2026) | hiệu lực 25/07/2021 | thủy lợi
+VBHN34_BNNMT | Văn bản hợp nhất 34/VBHN-BNNMT | Thông tư bảo đảm yêu cầu phòng, chống thiên tai trong quản lý, vận hành công trình (TT 13/2021 hợp nhất TT 10/2026) | hiệu lực 10/12/2021 | thủy lợi
+VBHN36_BNNMT | Văn bản hợp nhất 36/VBHN-BNNMT | Nghị định về quy hoạch đê điều và phòng, chống lũ của tuyến sông có đê (NĐ 53/2019 hợp nhất NĐ 53/2026) | hiệu lực 17/06/2019 | thủy lợi
+VBHN37_BNNMT | Văn bản hợp nhất 37/VBHN-BNNMT | Nghị định quy định chi tiết Luật Đê điều (NĐ 113/2007 hợp nhất NĐ 53/2026) | hiệu lực 27/07/2007 | thủy lợi
+VBHN42_BNNMT | Văn bản hợp nhất 42/VBHN-BNNMT | Thông tư về chấp thuận, có ý kiến đối với hoạt động liên quan đến đê điều (TT 04/2021 hợp nhất TT 10/2026) | hiệu lực 15/08/2021 | thủy lợi
+VBHN44_BNNMT | Văn bản hợp nhất 44/VBHN-BNNMT | Thông tư quy trình duy tu, bảo dưỡng đê điều và xử lý khẩn cấp sự cố đê điều (TT 25/2023 hợp nhất TT 10/2026) | hiệu lực 15/02/2024 | thủy lợi
+VBHN45_BNNMT | Văn bản hợp nhất 45/VBHN-BNNMT | Thông tư phân cấp đê và tải trọng xe cơ giới đi trên đê (TT 54/2013 hợp nhất TT 10/2026) | hiệu lực 07/02/2014 | thủy lợi
+VBHN132 | Văn bản hợp nhất 132/VBHN-VPQH | Luật Phòng thủ dân sự (hợp nhất đến Luật 14/2026/QH16) | hiệu lực 01/07/2024 | thủy lợi
+TT10_2026 | Thông tư 10/2026/TT-BNNMT | Thông tư sửa đổi các Thông tư trong lĩnh vực đê điều và phòng, chống thiên tai | hiệu lực 06/02/2026 | văn bản sửa đổi | thủy lợi
+TT59_2026 | Thông tư 59/2026/TT-BNNMT | Thông tư hướng dẫn thống kê, đánh giá thiệt hại do thiên tai gây ra | hiệu lực 11/01/2027 | thủy lợi
+TT80_2026 | Thông tư 80/2026/TT-BNNMT | Thông tư sửa đổi, bổ sung một số điều của các thông tư trong lĩnh vực nông nghiệp và môi trường (có sửa TT 04/2021 về đê điều) | hiệu lực 01/01/2027 | văn bản sửa đổi | thủy lợi
+TT81_2026 | Thông tư 81/2026/TT-BNNMT | Thông tư quy định chế độ, quy trình bảo trì tài sản kết cấu hạ tầng thủy lợi | hiệu lực 01/02/2027 | thủy lợi

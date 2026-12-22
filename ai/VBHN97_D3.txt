@@ -16,4 +16,5 @@ Trong Luật này, các từ ngữ dưới đây được hiểu như sau:
 12. Hệ thống thông tin về tài sản công là hệ thống tổng hợp các yếu tố hạ tầng kỹ thuật công nghệ thông tin, phần mềm, dữ liệu và quy trình, thủ tục được xây dựng để thu thập, lưu trữ, cập nhật, xử lý, phân tích, tổng hợp và truy xuất thông tin về tài sản công.
 13. Cơ sở dữ liệu quốc gia về tài sản công là tập hợp các dữ liệu về tài sản công được sắp xếp, tổ chức để truy cập, khai thác, quản lý và cập nhật thông qua phương tiện điện tử.
 LIÊN KẾT (đã ghi trong hệ thống):
-- khoản 10 Điều 3 Văn bản hợp nhất 97/VBHN-VPQH bị thay / bỏ cụm từ bởi điểm a khoản 13 Điều 8 Luật 90/2025/QH15 (từ 01/07/2025) [Máy bắt]
+- khoản 3 Điều 3 Văn bản hợp nhất 97/VBHN-VPQH bị thay / bỏ cụm từ bởi điểm a khoản 22 Điều 5 văn bản số 56/2024/QH15 (chưa có trong kho) (từ 01/01/2025) [Đã xác minh]
+- khoản 10 Điều 3 Văn bản hợp nhất 97/VBHN-VPQH bị thay / bỏ cụm từ bởi điểm a khoản 13 Điều 8 Luật 90/2025/QH15 (từ 01/07/2025) [Đã xác minh]

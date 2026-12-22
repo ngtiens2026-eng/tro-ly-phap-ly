@@ -10,3 +10,5 @@ VĂN BẢN: Luật Lưu trữ (hợp nhất đến Luật 116/2025/QH15) — Vă
 4. Cấp độ an toàn hệ thống thông tin của kho lưu trữ số được xác định và thực hiện theo quy định về cấp độ bảo đảm an toàn hệ thống thông tin.
 5. Kho lưu trữ số nhà nước được thiết lập để quản lý, vận hành cơ sở dữ liệu tài liệu lưu trữ Phông lưu trữ Nhà nước Việt Nam và tài liệu lưu trữ số thuộc thẩm quyền quản lý của Bộ Nội vụ theo quy định tại khoản 2 Điều 10 của Luật này. Kho lưu trữ số nhà nước do Bộ Nội vụ quản lý.
 6. Kho lưu trữ số của Bộ, ngành, địa phương được thiết lập để quản lý, vận hành cơ sở dữ liệu tài liệu lưu trữ và tài liệu lưu trữ số thuộc thẩm quyền quản lý của Bộ, ngành, địa phương.
+LIÊN KẾT (đã ghi trong hệ thống):
+- điểm b khoản 1 Điều 35 Văn bản hợp nhất 34/VBHN-VPQH bị thay / bỏ cụm từ bởi điểm a khoản 1 Điều 43 văn bản số 116/2025/QH15 (chưa có trong kho) [Đã xác minh]

@@ -15,4 +15,4 @@ Việc giám sát hoạt động khai thác nước dưới đất được th�
    a) Đối với thông số quan trắc để giám sát trực tuyến, không quá 01 giờ 01 lần;
    b) Đối với các thông số quan trắc để giám sát định kỳ, không quá 24 giờ 01 lần và phải cập nhật số liệu vào Hệ thống thông tin, cơ sở dữ liệu tài nguyên nước quốc gia trước 10 giờ sáng ngày hôm sau đối với thông số lưu lượng, mực nước; đối với thông số chất lượng nước trong quá trình khai thác, thực hiện cập nhật số liệu vào Hệ thống thông tin, cơ sở dữ liệu tài nguyên nước quốc gia không quá 05 ngày làm việc kể từ ngày có kết quả phân tích. Vị trí, thông số, tần suất quan trắc chất lượng nước phục vụ giám sát thực hiện theo quy định của giấy phép khai thác, sử dụng nước dưới đất (nếu có).
 LIÊN KẾT (đã ghi trong hệ thống):
-- điểm d khoản 1 Điều 92 Văn bản hợp nhất 08/VBHN-BNNMT được sửa đổi bởi khoản 40 Điều 1 Nghị định 23/2026/NĐ-CP (từ 17/01/2026) [Máy bắt]
+- điểm d khoản 1 Điều 92 Văn bản hợp nhất 08/VBHN-BNNMT được sửa đổi bởi khoản 40 Điều 1 Nghị định 23/2026/NĐ-CP (từ 17/01/2026) [Đã xác minh]

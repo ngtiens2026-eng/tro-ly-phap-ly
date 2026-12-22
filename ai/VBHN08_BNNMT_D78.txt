@@ -4,3 +4,5 @@ VĂN BẢN: Nghị định quy định chi tiết thi hành một số điều c
 1. Hạ tầng kỹ thuật công nghệ thông tin bao gồm tập hợp thiết bị máy chủ, máy trạm, thiết bị kết nối mạng, hệ thống đường truyền, thiết bị bảo đảm an ninh, an toàn, thiết bị lưu trữ, thiết bị ngoại vi và thiết bị khác.
 2. Phần mềm của Hệ thống thông tin, cơ sở dữ liệu tài nguyên nước quốc gia bao gồm các phần mềm hệ thống, phần mềm tiện ích và phần mềm ứng dụng phục vụ quản lý, vận hành, cập nhật, khai thác cơ sở dữ liệu tài nguyên nước quốc gia và Cổng thông tin của Hệ thống thông tin, cơ sở dữ liệu tài nguyên nước quốc gia.
 3. Hạ tầng kỹ thuật công nghệ thông tin và phần mềm của Hệ thống thông tin, cơ sở dữ liệu tài nguyên nước quốc gia bảo đảm các yêu cầu theo quy định kỹ thuật của Bộ trưởng Bộ Nông nghiệp và Môi trường .
+LIÊN KẾT (đã ghi trong hệ thống):
+- khoản 3 Điều 78 Văn bản hợp nhất 08/VBHN-BNNMT bị thay / bỏ cụm từ bởi điểm b khoản 43 Điều 1 Nghị định 23/2026/NĐ-CP (từ 17/01/2026) [Đã xác minh]

@@ -714,7 +714,7 @@ ND114_2018/D32	Điều 32. Trách nhiệm của Ủy ban nhân dân cấp tỉnh
 ND114_2018/D33	Điều 33. Quy định chuyển tiếp	nd114 2018 d33 dieu 33 quy dinh chuyen tiep
 ND114_2018/D34	Điều 34. Hiệu lực thi hành	nd114 2018 d34 dieu 34 hieu luc thi hanh
 ND114_2018/D35	Điều 35. Trách nhiệm thi hành	nd114 2018 d35 dieu 35 trach nhiem thi hanh
-ND114_2018/PL1	Phụ lục 1. PHỤ LỤC	nd114 2018 pl1 phu luc 1 phu luc
+ND114_2018/PL1	Phụ lục 1. MẪU TỜ KHAI ĐĂNG KÝ AN TOÀN ĐẬP, HỒ CHỨA NƯỚC	nd114 2018 pl1 phu luc 1 mau to khai dang ky an toan dap ho chua nuoc
 ND115_2026/D1	Điều 1. Phạm vi điều chỉnh	nd115 2026 d1 dieu 1 pham vi dieu chinh
 ND115_2026/D2	Điều 2. Đối tượng áp dụng	nd115 2026 d2 dieu 2 doi tuong ap dung
 ND115_2026/D3	Điều 3. Định giá sản phẩm, dịch vụ thủy lợi	nd115 2026 d3 dieu 3 dinh gia san pham dich vu thuy loi
@@ -747,7 +747,7 @@ ND115_2026/D29	Điều 29. Thẩm quyền và trách nhiệm của các bộ, ng
 ND115_2026/D30	Điều 30. Điều khoản chuyển tiếp	nd115 2026 d30 dieu 30 dieu khoan chuyen tiep
 ND115_2026/D31	Điều 31. Hiệu lực thi hành	nd115 2026 d31 dieu 31 hieu luc thi hanh
 ND115_2026/D32	Điều 32. Trách nhiệm thi hành	nd115 2026 d32 dieu 32 trach nhiem thi hanh
-ND115_2026/PL1	Phụ lục 1. PHỤ LỤC	nd115 2026 pl1 phu luc 1 phu luc
+ND115_2026/PL1	Phụ lục 1. MẪU BIÊN BẢN THỐNG KÊ NHU CẦU KINH PHÍ VÀ NỘI DUNG HỖ TRỢ PHÒNG, CHỐNG HẠN HÁN, THIẾU NƯỚC, XÂM NHẬP MẶN, NGẬP LỤT, ÚNG	nd115 2026 pl1 phu luc 1 mau bien ban thong ke nhu cau kinh phi va noi dung ho tro phong chong han han thieu nuoc xam nhap man ngap lut ung
 ND118_2021/D1	Điều 1. Phạm vi điều chỉnh	nd118 2021 d1 dieu 1 pham vi dieu chinh
 ND118_2021/D2	Điều 2. Đối tượng áp dụng	nd118 2021 d2 dieu 2 doi tuong ap dung
 ND118_2021/D3	Điều 3. Đối tượng bị xử phạt vi phạm hành chính	nd118 2021 d3 dieu 3 doi tuong bi xu phat vi pham hanh chinh
@@ -1133,16 +1133,16 @@ ND207/D51	Điều 51. Trách nhiệm thi hành	nd207 d51 dieu 51 trach nhiem thi
 ND207/D52	Điều 52. Hiệu lực thi hành	nd207 d52 dieu 52 hieu luc thi hanh
 ND207/D53	Điều 53. Điều khoản chuyển tiếp	nd207 d53 dieu 53 dieu khoan chuyen tiep
 ND207/D54	Điều 54. Tổ chức thực hiện	nd207 d54 dieu 54 to chuc thuc hien
-ND207/PLI	Phụ lục I. Phụ lục I	nd207 pli phu luc i phu luc i
+ND207/PLI	Phụ lục I. PHÂN LOẠI CÔNG TRÌNH THEO CÔNG NĂNG SỬ DỤNG	nd207 pli phu luc i phan loai cong trinh theo cong nang su dung
 ND207/PLII	Phụ lục II. Phụ lục II	nd207 plii phu luc ii phu luc ii
-ND207/PLIII	Phụ lục III. Phụ lục III	nd207 pliii phu luc iii phu luc iii
-ND207/PLIV	Phụ lục IV. Phụ lục IV	nd207 pliv phu luc iv phu luc iv
+ND207/PLIII	Phụ lục III. BIỆN PHÁP BẢO ĐẢM AN TOÀN TRONG THI CÔNG XÂY DỰNG CÔNG TRÌNH	nd207 pliii phu luc iii bien phap bao dam an toan trong thi cong xay dung cong trinh
+ND207/PLIV	Phụ lục IV. BÁO CÁO VỀ CÔNG TÁC GIÁM SÁT THI CÔNG XÂY DỰNG CÔNG TRÌNH	nd207 pliv phu luc iv bao cao ve cong tac giam sat thi cong xay dung cong trinh
 ND207/PLV	Phụ lục V. Phụ lục V	nd207 plv phu luc v phu luc v
-ND207/PLVI	Phụ lục VI. Phụ lục VI	nd207 plvi phu luc vi phu luc vi
-ND207/PLVII	Phụ lục VII. Phụ lục VII	nd207 plvii phu luc vii phu luc vii
+ND207/PLVI	Phụ lục VI. BÁO CÁO HOÀN THÀNH THI CÔNG XÂY DỰNG HẠNG MỤC CÔNG TRÌNH, CÔNG TRÌNH XÂY DỰNG	nd207 plvi phu luc vi bao cao hoan thanh thi cong xay dung hang muc cong trinh cong trinh xay dung
+ND207/PLVII	Phụ lục VII. DANH MỤC HỒ SƠ HOÀN THÀNH CÔNG TRÌNH	nd207 plvii phu luc vii danh muc ho so hoan thanh cong trinh
 ND207/PLVIII	Phụ lục VIII. Phụ lục VIII	nd207 plviii phu luc viii phu luc viii
-ND207/PLIX	Phụ lục IX. Phụ lục IX	nd207 plix phu luc ix phu luc ix
-ND207/PLX	Phụ lục X. Phụ lục X	nd207 plx phu luc x phu luc x
+ND207/PLIX	Phụ lục IX. DANH MỤC CÔNG TRÌNH QUY MÔ LỚN, KỸ THUẬT PHỨC TẠP	nd207 plix phu luc ix danh muc cong trinh quy mo lon ky thuat phuc tap
+ND207/PLX	Phụ lục X. DANH MỤC HỒ SƠ PHỤC VỤ QUẢN LÝ, SỬ DỤNG CÔNG TRÌNH XÂY DỰNG	nd207 plx phu luc x danh muc ho so phuc vu quan ly su dung cong trinh xay dung
 ND207/PLXI	Phụ lục XI. Phụ lục XI	nd207 plxi phu luc xi phu luc xi
 ND209/D1	Điều 1. Phạm vi điều chỉnh	nd209 d1 dieu 1 pham vi dieu chinh
 ND209/D2	Điều 2. Đối tượng áp dụng	nd209 d2 dieu 2 doi tuong ap dung
@@ -1255,10 +1255,10 @@ ND212/D55	Điều 55. Điều khoản chuyển tiếp	nd212 d55 dieu 55 dieu kho
 ND212/D56	Điều 56. Xử lý vi phạm, khen thưởng, kỷ luật, trách nhiệm liên quan khi xây dựng, cập nhật dữ liệu vào Cơ sở dữ liệu quốc gia về hoạt động xây dựng	nd212 d56 dieu 56 xu ly vi pham khen thuong ky luat trach nhiem lien quan khi xay dung cap nhat du lieu vao co so du lieu quoc gia ve hoat dong xay dung
 ND212/D57	Điều 57. Hiệu lực thi hành	nd212 d57 dieu 57 hieu luc thi hanh
 ND212/D58	Điều 58. Trách nhiệm thi hành	nd212 d58 dieu 58 trach nhiem thi hanh
-ND212/PLI	Phụ lục I. Phụ lục I	nd212 pli phu luc i phu luc i
-ND212/PLII	Phụ lục II. Phụ lục II	nd212 plii phu luc ii phu luc ii
-ND212/PLIII	Phụ lục III. Phụ lục III	nd212 pliii phu luc iii phu luc iii
-ND212/PLIV	Phụ lục IV. Phụ lục IV	nd212 pliv phu luc iv phu luc iv
+ND212/PLI	Phụ lục I. CHUYÊN MÔN VÀ LĨNH VỰC CẤP CHỨNG CHỈ HÀNH NGHỀ HOẠT ĐỘNG XÂY DỰNG	nd212 pli phu luc i chuyen mon va linh vuc cap chung chi hanh nghe hoat dong xay dung
+ND212/PLII	Phụ lục II. LĨNH VỰC VÀ PHẠM VI HOẠT ĐỘNG XÂY DỰNG CỦA CHỨNG CHỈ HÀNH NGHỀ HOẠT ĐỘNG XÂY DỰNG	nd212 plii phu luc ii linh vuc va pham vi hoat dong xay dung cua chung chi hanh nghe hoat dong xay dung
+ND212/PLIII	Phụ lục III. MẪU CÁC VĂN BẢN TRONG QUY TRÌNH CẤP CHỨNG CHỈ HÀNH NGHỀ HOẠT ĐỘNG XÂY DỰNG VÀ GIẤY PHÉP HOẠT ĐỘNG XÂY DỰNG	nd212 pliii phu luc iii mau cac van ban trong quy trinh cap chung chi hanh nghe hoat dong xay dung va giay phep hoat dong xay dung
+ND212/PLIV	Phụ lục IV. KÝ HIỆU NƠI CẤP CHỨNG CHỈ HÀNH NGHỀ HOẠT ĐỘNG XÂY DỰNG	nd212 pliv phu luc iv ky hieu noi cap chung chi hanh nghe hoat dong xay dung
 ND214/D1	Điều 1. Phạm vi điều chỉnh	nd214 d1 dieu 1 pham vi dieu chinh
 ND214/D2	Điều 2. Giải thích từ ngữ	nd214 d2 dieu 2 giai thich tu ngu
 ND214/D3	Điều 3. Áp dụng Luật Đấu thầu trong trường hợp có quy định khác với điều ước quốc tế, thỏa thuận vay nước ngoài	nd214 d3 dieu 3 ap dung luat dau thau trong truong hop co quy dinh khac voi dieu uoc quoc te thoa thuan vay nuoc ngoai
@@ -1481,10 +1481,10 @@ ND217/D73	Điều 73. Trách nhiệm thi hành	nd217 d73 dieu 73 trach nhiem thi
 ND217/D74	Điều 74. Sửa đổi, bổ sung, bãi bỏ một số điều của Nghị định số 105/2025/NĐ-CP ngày 15 tháng 5 năm 2025 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ	nd217 d74 dieu 74 sua doi bo sung bai bo mot so dieu cua nghi dinh so 105 2025 nd cp ngay 15 thang 5 nam 2025 cua chinh phu quy dinh chi tiet mot so dieu va bien phap thi hanh luat phong chay chua chay va cuu nan cuu ho
 ND217/D75	Điều 75. Hiệu lực thi hành	nd217 d75 dieu 75 hieu luc thi hanh
 ND217/D76	Điều 76. Điều khoản chuyển tiếp	nd217 d76 dieu 76 dieu khoan chuyen tiep
-ND217/PLI	Phụ lục I. Phụ lục I	nd217 pli phu luc i phu luc i
-ND217/PLII	Phụ lục II. Phụ lục II	nd217 plii phu luc ii phu luc ii
-ND217/PLIII	Phụ lục III. Phụ lục III	nd217 pliii phu luc iii phu luc iii
-ND217/PLIV	Phụ lục IV. Phụ lục IV	nd217 pliv phu luc iv phu luc iv
+ND217/PLI	Phụ lục I. MẪU TỜ TRÌNH VÀ CÁC VĂN BẢN TRONG QUY TRÌNH THỰC HIỆN THẨM ĐỊNH BÁO CÁO NGHIÊN CỨU KHẢ THI, THIẾT KẾ XÂY DỰNG TRIỂN KHAI SAU KHI DỰ ÁN ĐƯỢC PHÊ DUYỆT	nd217 pli phu luc i mau to trinh va cac van ban trong quy trinh thuc hien tham dinh bao cao nghien cuu kha thi thiet ke xay dung trien khai sau khi du an duoc phe duyet
+ND217/PLII	Phụ lục II. MẪU CÁC VĂN BẢN TRONG QUY TRÌNH CẤP GIẤY PHÉP XÂY DỰNG	nd217 plii phu luc ii mau cac van ban trong quy trinh cap giay phep xay dung
+ND217/PLIII	Phụ lục III. PHÂN LOẠI DỰ ÁN ĐẦU TƯ XÂY DỰNG THEO CÔNG NĂNG PHỤC VỤ VÀ TÍNH CHẤT CHUYÊN NGÀNH CỦA CÔNG TRÌNH	nd217 pliii phu luc iii phan loai du an dau tu xay dung theo cong nang phuc vu va tinh chat chuyen nganh cua cong trinh
+ND217/PLIV	Phụ lục IV. DANH MỤC CÔNG TRÌNH ẢNH HƯỞNG LỚN ĐẾN AN TOÀN, LỢI ÍCH CỘNG ĐỒNG	nd217 pliv phu luc iv danh muc cong trinh anh huong lon den an toan loi ich cong dong
 ND23_2026/D1	Điều 1. Sửa đổi, bổ sung một số điều của Nghị định số 53/2024/NĐ-CP ngày 16 tháng 5 năm 2024 của Chính phủ quy định chi tiết thi hành một số điều của Luật Tài nguyên nước	nd23 2026 d1 dieu 1 sua doi bo sung mot so dieu cua nghi dinh so 53 2024 nd cp ngay 16 thang 5 nam 2024 cua chinh phu quy dinh chi tiet thi hanh mot so dieu cua luat tai nguyen nuoc
 ND23_2026/D2	Điều 2. Sửa đổi, bổ sung một số điều của Nghị định số 54/2024/NĐ-CP ngày 16 tháng 5 năm 2024 của Chính phủ quy định việc hành nghề khoan nước dưới đất, kê khai, đăng ký, cấp phép, dịch vụ tài nguyên nước và tiền cấp quyền khai thác tài nguyên nước	nd23 2026 d2 dieu 2 sua doi bo sung mot so dieu cua nghi dinh so 54 2024 nd cp ngay 16 thang 5 nam 2024 cua chinh phu quy dinh viec hanh nghe khoan nuoc duoi dat ke khai dang ky cap phep dich vu tai nguyen nuoc va tien cap quyen khai thac tai nguyen nuoc
 ND23_2026/D3	Điều 3. Quy định chuyển tiếp	nd23 2026 d3 dieu 3 quy dinh chuyen tiep
@@ -1972,9 +1972,9 @@ ND40_2026/D32	Điều 32. Kiểm tra, thanh tra	nd40 2026 d32 dieu 32 kiem tra t
 ND40_2026/D33	Điều 33. Điều khoản thi hành	nd40 2026 d33 dieu 33 dieu khoan thi hanh
 ND40_2026/D34	Điều 34. Điều khoản chuyển tiếp	nd40 2026 d34 dieu 34 dieu khoan chuyen tiep
 ND40_2026/D35	Điều 35. Trách nhiệm thi hành	nd40 2026 d35 dieu 35 trach nhiem thi hanh
-ND40_2026/PLI	Phụ lục I. Phụ lục I	nd40 2026 pli phu luc i phu luc i
-ND40_2026/PLII	Phụ lục II. Phụ lục II	nd40 2026 plii phu luc ii phu luc ii
-ND40_2026/PLIII	Phụ lục III. Phụ lục III	nd40 2026 pliii phu luc iii phu luc iii
+ND40_2026/PLI	Phụ lục I. BẢNG PHÂN CẤP CÔNG TRÌNH THỦY LỢI	nd40 2026 pli phu luc i bang phan cap cong trinh thuy loi
+ND40_2026/PLII	Phụ lục II. MẪU VĂN BẢN TRONG THỦ TỤC HÀNH CHÍNH PHÊ DUYỆT PHƯƠNG ÁN BẢO VỆ CÔNG TRÌNH THỦY LỢI	nd40 2026 plii phu luc ii mau van ban trong thu tuc hanh chinh phe duyet phuong an bao ve cong trinh thuy loi
+ND40_2026/PLIII	Phụ lục III. MẪU ĐƠN ĐỀ NGHỊ CẤP GIẤY PHÉP; GIA HẠN, ĐIỀU CHỈNH NỘI DUNG GIẤY PHÉP; CẤP LẠI GIẤY PHÉP	nd40 2026 pliii phu luc iii mau don de nghi cap giay phep gia han dieu chinh noi dung giay phep cap lai giay phep
 ND412_2026/D1	Điều 1. Phạm vi điều chỉnh	nd412 2026 d1 dieu 1 pham vi dieu chinh
 ND412_2026/D2	Điều 2. Đối tượng áp dụng	nd412 2026 d2 dieu 2 doi tuong ap dung
 ND412_2026/D3	Điều 3. Giải thích từ ngữ	nd412 2026 d3 dieu 3 giai thich tu ngu
@@ -2434,7 +2434,7 @@ ND77_2018/D10	Điều 10. Trách nhiệm của các bộ	nd77 2018 d10 dieu 10 t
 ND77_2018/D11	Điều 11. Trách nhiệm của địa phương	nd77 2018 d11 dieu 11 trach nhiem cua dia phuong
 ND77_2018/D12	Điều 12. Hiệu lực thi hành	nd77 2018 d12 dieu 12 hieu luc thi hanh
 ND77_2018/D13	Điều 13. Trách nhiệm thi hành	nd77 2018 d13 dieu 13 trach nhiem thi hanh
-ND77_2018/PL1	Phụ lục 1. PHỤ LỤC	nd77 2018 pl1 phu luc 1 phu luc
+ND77_2018/PL1	Phụ lục 1. MẪU ĐƠN ĐỀ NGHỊ HỖ TRỢ	nd77 2018 pl1 phu luc 1 mau don de nghi ho tro
 ND85_2024/D1	Điều 1. Phạm vi điều chỉnh	nd85 2024 d1 dieu 1 pham vi dieu chinh
 ND85_2024/D2	Điều 2. Đối tượng áp dụng	nd85 2024 d2 dieu 2 doi tuong ap dung
 ND85_2024/D3	Điều 3. Giải thích từ ngữ	nd85 2024 d3 dieu 3 giai thich tu ngu
@@ -2465,7 +2465,7 @@ ND85_2024/D27	Điều 27. Sửa đổi, bổ sung, bãi bỏ một số điều,
 ND85_2024/D28	Điều 28. Tổ chức thực hiện	nd85 2024 d28 dieu 28 to chuc thuc hien
 ND85_2024/D29	Điều 29. Điều khoản chuyển tiếp	nd85 2024 d29 dieu 29 dieu khoan chuyen tiep
 ND85_2024/D30	Điều 30. Hiệu lực thi hành	nd85 2024 d30 dieu 30 hieu luc thi hanh
-QD1538/D1	Điều 1. Đính chính lỗi kỹ thuật trình bày tại Điều 4, Điều 11, Phụ lục I, Phụ lục II và Phụ lục III Thông tư số 36/2026/TT-BXD ngày 26 tháng 6 năm 2026 của	qd1538 d1 dieu 1 dinh chinh loi ky thuat trinh bay tai dieu 4 dieu 11 phu luc i phu luc ii va phu luc iii thong tu so 36 2026 tt bxd ngay 26 thang 6 nam 2026 cua
+QD1538/D1	Điều 1. Đính chính lỗi kỹ thuật trình bày tại Điều 4, Điều 11, Phụ lục I, Phụ lục II và Phụ lục III Thông tư số 36/2026/TT-BXD ngày 26 tháng 6 năm 2026 của Bộ trưởng Bộ Xây dựng hướng dẫn một số nội dung, phương pháp xác định và quản lý chi phí đầu tư xây dựng.	qd1538 d1 dieu 1 dinh chinh loi ky thuat trinh bay tai dieu 4 dieu 11 phu luc i phu luc ii va phu luc iii thong tu so 36 2026 tt bxd ngay 26 thang 6 nam 2026 cua bo truong bo xay dung huong dan mot so noi dung phuong phap xac dinh va quan ly chi phi dau tu xay dung
 QD1538/D2	Điều 2. Quyết định này có hiệu lực kể từ ngày ký và là một bộ phận không thể tách rời của Thông tư số 36/2026/TT-BXD ngày 26 tháng 6 năm 2026 của Bộ trưởng Bộ Xây dựng hướng dẫn một số nội dung, phương pháp xác định và quản lý chi phí đầu tư xây dựng.	qd1538 d2 dieu 2 quyet dinh nay co hieu luc ke tu ngay ky va la mot bo phan khong the tach roi cua thong tu so 36 2026 tt bxd ngay 26 thang 6 nam 2026 cua bo truong bo xay dung huong dan mot so noi dung phuong phap xac dinh va quan ly chi phi dau tu xay dung
 QD1538/D3	Điều 3. Thủ trưởng các đơn vị thuộc Bộ, các cơ quan, đơn vị, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./.	qd1538 d3 dieu 3 thu truong cac don vi thuoc bo cac co quan don vi to chuc ca nhan co lien quan chiu trach nhiem thi hanh quyet dinh nay
 TT08_2026/D1	Điều 1. Phạm vi điều chỉnh	tt08 2026 d1 dieu 1 pham vi dieu chinh
@@ -2506,7 +2506,37 @@ TT08_2026/D35	Điều 35. Điều khoản chuyển tiếp	tt08 2026 d35 dieu 35 
 TT08_2026/PLI	Phụ lục I. Phụ lục I	tt08 2026 pli phu luc i phu luc i
 TT08_2026/PL2	Phụ lục 2. PHỤ LỤC	tt08 2026 pl2 phu luc 2 phu luc
 TT08_2026/PL3	Phụ lục 3. PHỤ LỤC	tt08 2026 pl3 phu luc 3 phu luc
-TT08_2026/PLII	Phụ lục II. Phụ lục II	tt08 2026 plii phu luc ii phu luc ii
+TT08_2026/PLII	Phụ lục II. DANH MỤC QUẢN LÝ CÔNG TRÌNH THỦY LỢI MÀ VIỆC KHAI THÁC VÀ BẢO VỆ LIÊN QUAN ĐẾN 02 ĐƠN VỊ HÀNH CHÍNH CẤP TỈNH TRỞ LÊN	tt08 2026 plii phu luc ii danh muc quan ly cong trinh thuy loi ma viec khai thac va bao ve lien quan den 02 don vi hanh chinh cap tinh tro len
+TT10_2026/D1	Điều 1. Sửa đổi, bổ sung một số khoản của Điều 6	tt10 2026 d1 dieu 1 sua doi bo sung mot so khoan cua dieu 6
+TT10_2026/D2	Điều 2. Sửa đổi, bổ sung khoản 1 và 2 của Điều 16 (được sửa đổi, bổ sung bởi khoản 2 Điều 5 Thông tư số 18/2025/TT-BNNMT ngày 19 tháng 6 năm 2025 của Bộ trưởng Bộ Nông nghiệp và Môi trường quy định chi tiết về phân quyền, phân cấp, phân định thẩm quyền quản lý nhà nước trong lĩnh vực đê điều và phòng, chống thiên tai)	tt10 2026 d2 dieu 2 sua doi bo sung khoan 1 va 2 cua dieu 16 duoc sua doi bo sung boi khoan 2 dieu 5 thong tu so 18 2025 tt bnnmt ngay 19 thang 6 nam 2025 cua bo truong bo nong nghiep va moi truong quy dinh chi tiet ve phan quyen phan cap phan dinh tham quyen quan ly nha nuoc trong linh vuc de dieu va phong chong thien tai
+TT10_2026/D3	Điều 3. Thay thế, bãi bỏ một số cụm từ sau	tt10 2026 d3 dieu 3 thay the bai bo mot so cum tu sau
+TT10_2026/D4	Điều 4. Sửa đổi, bổ sung một số khoản của Điều 2 (được sửa đổi, bổ sung bởi khoản 1 Điều 6 Thông tư số 18/2025/TT-BNNMT ngày 19 tháng 6 năm 2025 của Bộ trưởng Bộ Nông nghiệp và Môi trường quy định chi tiết về phân quyền, phân cấp, phân định thẩm quyền quản lý nhà nước trong lĩnh vực đê điều và phòng, chống thiên tai)	tt10 2026 d4 dieu 4 sua doi bo sung mot so khoan cua dieu 2 duoc sua doi bo sung boi khoan 1 dieu 6 thong tu so 18 2025 tt bnnmt ngay 19 thang 6 nam 2025 cua bo truong bo nong nghiep va moi truong quy dinh chi tiet ve phan quyen phan cap phan dinh tham quyen quan ly nha nuoc trong linh vuc de dieu va phong chong thien tai
+TT10_2026/D5	Điều 5. Sửa đổi, bổ sung khoản 1 của Điều 3 (được sửa đổi, bổ sung bởi khoản 2 Điều 6 Thông tư số 18/2025/TT-BNNMT ngày 19 tháng 6 năm 2025 của Bộ trưởng Bộ Nông nghiệp và Môi trường quy định chi tiết về phân quyền, phân cấp, phân định thẩm quyền quản lý nhà nước trong lĩnh vực đê điều và phòng, chống thiên tai)	tt10 2026 d5 dieu 5 sua doi bo sung khoan 1 cua dieu 3 duoc sua doi bo sung boi khoan 2 dieu 6 thong tu so 18 2025 tt bnnmt ngay 19 thang 6 nam 2025 cua bo truong bo nong nghiep va moi truong quy dinh chi tiet ve phan quyen phan cap phan dinh tham quyen quan ly nha nuoc trong linh vuc de dieu va phong chong thien tai
+TT10_2026/D6	Điều 6. Sửa đổi, bổ sung các khoản 1, 2 và 3 của Điều 4 (được sửa đổi, bổ sung bởi khoản 3 Điều 6 Thông tư số 18/2025/TT-BNNMT ngày 19 tháng 6 năm 2025 của Bộ trưởng Bộ Nông nghiệp và Môi trường quy định chi tiết về phân quyền, phân cấp, phân định thẩm quyền quản lý nhà nước trong lĩnh vực đê điều và phòng, chống thiên tai)	tt10 2026 d6 dieu 6 sua doi bo sung cac khoan 1 2 va 3 cua dieu 4 duoc sua doi bo sung boi khoan 3 dieu 6 thong tu so 18 2025 tt bnnmt ngay 19 thang 6 nam 2025 cua bo truong bo nong nghiep va moi truong quy dinh chi tiet ve phan quyen phan cap phan dinh tham quyen quan ly nha nuoc trong linh vuc de dieu va phong chong thien tai
+TT10_2026/D7	Điều 7. Sửa đổi, bổ sung khoản 4 của Điều 5	tt10 2026 d7 dieu 7 sua doi bo sung khoan 4 cua dieu 5
+TT10_2026/D8	Điều 8. Sửa đổi, bổ sung khoản 2 và 3 của Điều 6 (được sửa đổi, bổ sung bởi khoản 4 Điều 6 Thông tư số 18/2025/TT-BNNMT ngày 19 tháng 6 năm 2025 của Bộ trưởng Bộ Nông nghiệp và Môi trường quy định chi tiết về phân quyền, phân cấp, phân định thẩm quyền quản lý nhà nước trong lĩnh vực đê điều và phòng, chống thiên tai)	tt10 2026 d8 dieu 8 sua doi bo sung khoan 2 va 3 cua dieu 6 duoc sua doi bo sung boi khoan 4 dieu 6 thong tu so 18 2025 tt bnnmt ngay 19 thang 6 nam 2025 cua bo truong bo nong nghiep va moi truong quy dinh chi tiet ve phan quyen phan cap phan dinh tham quyen quan ly nha nuoc trong linh vuc de dieu va phong chong thien tai
+TT10_2026/D9	Điều 9. Sửa đổi, bổ sung khoản 2 của Điều 7 (được sửa đổi, bổ sung bởi khoản 5 Điều 6 Thông tư số 18/2025/TT-BNNMT ngày 19 tháng 6 năm 2025 của Bộ trưởng Bộ Nông nghiệp và Môi trường quy định chi tiết về phân quyền, phân cấp, phân định thẩm quyền quản lý nhà nước trong lĩnh vực đê điều và phòng, chống thiên tai)	tt10 2026 d9 dieu 9 sua doi bo sung khoan 2 cua dieu 7 duoc sua doi bo sung boi khoan 5 dieu 6 thong tu so 18 2025 tt bnnmt ngay 19 thang 6 nam 2025 cua bo truong bo nong nghiep va moi truong quy dinh chi tiet ve phan quyen phan cap phan dinh tham quyen quan ly nha nuoc trong linh vuc de dieu va phong chong thien tai
+TT10_2026/D10	Điều 10. Thay thế một số cụm từ sau	tt10 2026 d10 dieu 10 thay the mot so cum tu sau
+TT10_2026/D11	Điều 11. Sửa đổi, bổ sung Điều 11	tt10 2026 d11 dieu 11 sua doi bo sung dieu 11
+TT10_2026/D12	Điều 12. Sửa đổi, bổ sung khoản 2 và 3 của Điều 13	tt10 2026 d12 dieu 12 sua doi bo sung khoan 2 va 3 cua dieu 13
+TT10_2026/D13	Điều 13. Thay thế một số cụm từ sau	tt10 2026 d13 dieu 13 thay the mot so cum tu sau
+TT10_2026/D14	Điều 14. Sửa đổi, bổ sung khoản 1 của Điều 6	tt10 2026 d14 dieu 14 sua doi bo sung khoan 1 cua dieu 6
+TT10_2026/D15	Điều 15. Sửa đổi, bổ sung một số điểm, khoản của Điều 23	tt10 2026 d15 dieu 15 sua doi bo sung mot so diem khoan cua dieu 23
+TT10_2026/D16	Điều 16. Thay thế, bãi bỏ một số cụm từ sau	tt10 2026 d16 dieu 16 thay the bai bo mot so cum tu sau
+TT10_2026/D17	Điều 17. Sửa đổi, bổ sung tên Thông tư	tt10 2026 d17 dieu 17 sua doi bo sung ten thong tu
+TT10_2026/D18	Điều 18. Sửa đổi, bổ sung Điều 1 (được sửa đổi, bổ sung bởi khoản 1	tt10 2026 d18 dieu 18 sua doi bo sung dieu 1 duoc sua doi bo sung boi khoan 1
+TT10_2026/D19	Điều 19. Sửa đổi, bổ sung một số điểm, khoản của Điều 3	tt10 2026 d19 dieu 19 sua doi bo sung mot so diem khoan cua dieu 3
+TT10_2026/D20	Điều 20. Sửa đổi, bổ sung Điều 4 (được sửa đổi, bổ sung bởi các khoản 2, 3 và 4 Điều 10 Thông tư số 18/2025/TT-BNNMT ngày 19 tháng 6 năm 2025 của Bộ trưởng Bộ Nông nghiệp và Môi trường quy định chi tiết về phân quyền, phân cấp, phân định thẩm quyền quản lý nhà nước trong lĩnh vực đê điều và phòng, chống thiên tai)	tt10 2026 d20 dieu 20 sua doi bo sung dieu 4 duoc sua doi bo sung boi cac khoan 2 3 va 4 dieu 10 thong tu so 18 2025 tt bnnmt ngay 19 thang 6 nam 2025 cua bo truong bo nong nghiep va moi truong quy dinh chi tiet ve phan quyen phan cap phan dinh tham quyen quan ly nha nuoc trong linh vuc de dieu va phong chong thien tai
+TT10_2026/D21	Điều 21. Thay thế cụm từ sau	tt10 2026 d21 dieu 21 thay the cum tu sau
+TT10_2026/D22	Điều 22. Bãi bỏ một số điều, khoản sau	tt10 2026 d22 dieu 22 bai bo mot so dieu khoan sau
+TT10_2026/D23	Điều 23. Thay thế, bãi bỏ một số cụm từ sau	tt10 2026 d23 dieu 23 thay the bai bo mot so cum tu sau
+TT10_2026/D24	Điều 24. Sửa đổi, bổ sung tên Thông tư	tt10 2026 d24 dieu 24 sua doi bo sung ten thong tu
+TT10_2026/D25	Điều 25. Sửa đổi, bổ sung Điều 1	tt10 2026 d25 dieu 25 sua doi bo sung dieu 1
+TT10_2026/D26	Điều 26. Thay thế cụm từ, Định mức kinh tế - kỹ thuật ban hành kèm theo Thông tư	tt10 2026 d26 dieu 26 thay the cum tu dinh muc kinh te ky thuat ban hanh kem theo thong tu
+TT10_2026/D27	Điều 27. Thay thế một số cụm từ sau	tt10 2026 d27 dieu 27 thay the mot so cum tu sau
+TT10_2026/D28	Điều 28. Bãi bỏ một phần Thông tư	tt10 2026 d28 dieu 28 bai bo mot phan thong tu
+TT10_2026/D29	Điều 29. Điều khoản thi hành	tt10 2026 d29 dieu 29 dieu khoan thi hanh
+TT10_2026/PL1	Phụ lục 1. PHỤ LỤC	tt10 2026 pl1 phu luc 1 phu luc
 TT134/D1	Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng	tt134 d1 dieu 1 pham vi dieu chinh va doi tuong ap dung
 TT134/D2	Điều 2. Áp dụng Mẫu và Phụ lục	tt134 d2 dieu 2 ap dung mau va phu luc
 TT134/D3	Điều 3. Quy định về định dạng của tệp tin (file) đính kèm và xử lý kỹ thuật trong trường hợp Hệ thống gặp sự cố ngoài khả năng kiểm soát	tt134 d3 dieu 3 quy dinh ve dinh dang cua tep tin file dinh kem va xu ly ky thuat trong truong hop he thong gap su co ngoai kha nang kiem soat
@@ -2562,10 +2592,10 @@ TT34/D2	Điều 2. Nguyên tắc xác định cấp công trình	tt34 d2 dieu 2 
 TT34/D3	Điều 3. Áp dụng cấp công trình trong quản lý các hoạt động xây dựng	tt34 d3 dieu 3 ap dung cap cong trinh trong quan ly cac hoat dong xay dung
 TT34/D4	Điều 4. Hiệu lực thi hành	tt34 d4 dieu 4 hieu luc thi hanh
 TT34/D5	Điều 5. Điều khoản chuyển tiếp	tt34 d5 dieu 5 dieu khoan chuyen tiep
-TT34/PLI	Phụ lục I. Phụ lục I	tt34 pli phu luc i phu luc i
+TT34/PLI	Phụ lục I. PHÂN CẤP CÔNG TRÌNH XÂY DỰNG THEO MỨC ĐỘ QUAN TRỌNG HOẶC QUY MÔ CÔNG SUẤT	tt34 pli phu luc i phan cap cong trinh xay dung theo muc do quan trong hoac quy mo cong suat
 TT34/PLII	Phụ lục II. Phụ lục II.	tt34 plii phu luc ii phu luc ii
-TT34/PLII~2	Phụ lục II. Phụ lục II	tt34 plii 2 phu luc ii phu luc ii
-TT34/PLIII	Phụ lục III. Phụ lục III	tt34 pliii phu luc iii phu luc iii
+TT34/PLII~2	Phụ lục II. PHÂN CẤP CÔNG TRÌNH XÂY DỰNG THEO QUY MÔ KẾT CẤU	tt34 plii 2 phu luc ii phan cap cong trinh xay dung theo quy mo ket cau
+TT34/PLIII	Phụ lục III. VÍ DỤ XÁC ĐỊNH CẤP CÔNG TRÌNH VÀ ÁP DỤNG CẤP CÔNG TRÌNH TRONG QUẢN LÝ HOẠT ĐỘNG XÂY DỰNG	tt34 pliii phu luc iii vi du xac dinh cap cong trinh va ap dung cap cong trinh trong quan ly hoat dong xay dung
 TT36/D1	Điều 1. Phạm vi điều chỉnh	tt36 d1 dieu 1 pham vi dieu chinh
 TT36/D2	Điều 2. Đối tượng áp dụng	tt36 d2 dieu 2 doi tuong ap dung
 TT36/D3	Điều 3. Xác định sơ bộ tổng mức đầu tư xây dựng	tt36 d3 dieu 3 xac dinh so bo tong muc dau tu xay dung
@@ -2587,24 +2617,24 @@ TT36/PLIV~dm	Phụ lục IV. Phụ lục IV	tt36 pliv dm phu luc iv phu luc iv
 TT36/PLV~dm	Phụ lục V. Phụ lục V	tt36 plv dm phu luc v phu luc v
 TT36/PLVII~dm	Phụ lục VII. Phụ lục VII	tt36 plvii dm phu luc vii phu luc vii
 TT36/PLVIII~dm	Phụ lục VIII. Phụ lục VIII	tt36 plviii dm phu luc viii phu luc viii
-TT36/PLI	Phụ lục I. Phụ lục I	tt36 pli phu luc i phu luc i
-TT36/PLII	Phụ lục II. Phụ lục II	tt36 plii phu luc ii phu luc ii
-TT36/PLIII	Phụ lục III. Phụ lục III	tt36 pliii phu luc iii phu luc iii
-TT36/PLIV	Phụ lục IV. Phụ lục IV	tt36 pliv phu luc iv phu luc iv
-TT36/PLV	Phụ lục V. Phụ lục V	tt36 plv phu luc v phu luc v
-TT36/PLVI	Phụ lục VI. Phụ lục VI	tt36 plvi phu luc vi phu luc vi
-TT36/PLVII	Phụ lục VII. Phụ lục VII	tt36 plvii phu luc vii phu luc vii
-TT36/PLVIII	Phụ lục VIII. Phụ lục VIII	tt36 plviii phu luc viii phu luc viii
+TT36/PLI	Phụ lục I. PHƯƠNG PHÁP XÁC ĐỊNH SƠ BỘ TỔNG MỨC ĐẦU TƯ XÂY DỰNG, TỔNG MỨC ĐẦU TƯ XÂY DỰNG	tt36 pli phu luc i phuong phap xac dinh so bo tong muc dau tu xay dung tong muc dau tu xay dung
+TT36/PLII	Phụ lục II. PHƯƠNG PHÁP XÁC ĐỊNH DỰ TOÁN XÂY DỰNG	tt36 plii phu luc ii phuong phap xac dinh du toan xay dung
+TT36/PLIII	Phụ lục III. PHƯƠNG PHÁP XÁC ĐỊNH CHI PHÍ XÂY DỰNG	tt36 pliii phu luc iii phuong phap xac dinh chi phi xay dung
+TT36/PLIV	Phụ lục IV. PHƯƠNG PHÁP XÁC ĐỊNH GIÁ CÔNG TÁC XÂY DỰNG VÀ GIÁ NHÓM CÔNG TÁC XÂY DỰNG	tt36 pliv phu luc iv phuong phap xac dinh gia cong tac xay dung va gia nhom cong tac xay dung
+TT36/PLV	Phụ lục V. PHƯƠNG PHÁP XÁC ĐỊNH DỰ TOÁN CHI PHÍ KHẢO SÁT XÂY DỰNG VÀ CHI PHÍ THÍ NGHIỆM CHUYÊN NGÀNH XÂY DỰNG	tt36 plv phu luc v phuong phap xac dinh du toan chi phi khao sat xay dung va chi phi thi nghiem chuyen nganh xay dung
+TT36/PLVI	Phụ lục VI. PHƯƠNG PHÁP XÁC ĐỊNH DỰ TOÁN CHI PHÍ TƯ VẤN	tt36 plvi phu luc vi phuong phap xac dinh du toan chi phi tu van
+TT36/PLVII	Phụ lục VII. MẪU CÔNG BỐ GIÁ VẬT LIỆU XÂY DỰNG, GIÁ NHÂN CÔNG XÂY DỰNG, GIÁ CA MÁY VÀ THIẾT BỊ THI CÔNG	tt36 plvii phu luc vii mau cong bo gia vat lieu xay dung gia nhan cong xay dung gia ca may va thiet bi thi cong
+TT36/PLVIII	Phụ lục VIII. MẪU BÁO CÁO THẨM TRA, THẨM ĐỊNH TỔNG MỨC ĐẦU TƯ, DỰ TOÁN XÂY DỰNG CÔNG TRÌNH	tt36 plviii phu luc viii mau bao cao tham tra tham dinh tong muc dau tu du toan xay dung cong trinh
 TT37/D1	Điều 1. Ban hành kèm theo Thông tư này phương pháp xác định định mức dự toán và các chỉ tiêu kinh tế kỹ thuật gồm:	tt37 d1 dieu 1 ban hanh kem theo thong tu nay phuong phap xac dinh dinh muc du toan va cac chi tieu kinh te ky thuat gom
 TT37/D2	Điều 2. Xử lý chuyển tiếp áp dụng giá nhân công	tt37 d2 dieu 2 xu ly chuyen tiep ap dung gia nhan cong
 TT37/D3	Điều 3. Thông tư này có hiệu lực kể từ ngày 01 tháng 7 năm 2026.	tt37 d3 dieu 3 thong tu nay co hieu luc ke tu ngay 01 thang 7 nam 2026
-TT37/D4	Điều 4. Thông tư này thay thế Thông tư số 13/2021/TT-BXD ngày 31 tháng 8 năm 2021, Thông tư số 01/2025/TT-BXD ngày 22 tháng 01 năm 2025,	tt37 d4 dieu 4 thong tu nay thay the thong tu so 13 2021 tt bxd ngay 31 thang 8 nam 2021 thong tu so 01 2025 tt bxd ngay 22 thang 01 nam 2025
-TT37/PLI	Phụ lục I. Phụ lục I	tt37 pli phu luc i phu luc i
-TT37/PLII	Phụ lục II. Phụ lục II	tt37 plii phu luc ii phu luc ii
-TT37/PLIII	Phụ lục III. Phụ lục III	tt37 pliii phu luc iii phu luc iii
-TT37/PLIV	Phụ lục IV. Phụ lục IV	tt37 pliv phu luc iv phu luc iv
-TT37/PLV	Phụ lục V. Phụ lục V	tt37 plv phu luc v phu luc v
-TT37/PLVI	Phụ lục VI. Phụ lục VI	tt37 plvi phu luc vi phu luc vi
+TT37/D4	Điều 4. Thông tư này thay thế Thông tư số 13/2021/TT-BXD ngày 31 tháng 8 năm 2021, Thông tư số 01/2025/TT-BXD ngày 22 tháng 01 năm 2025, Điều 12 Thông tư số 09/2025/TT-BXD ngày 13 tháng 6 năm 2025, khoản 6 Điều 1 và Điều 3 Thông tư số 60/2025/TT-BXD ngày 30 tháng 12 năm 2025 của Bộ trưởng Bộ Xây dựng./.	tt37 d4 dieu 4 thong tu nay thay the thong tu so 13 2021 tt bxd ngay 31 thang 8 nam 2021 thong tu so 01 2025 tt bxd ngay 22 thang 01 nam 2025 dieu 12 thong tu so 09 2025 tt bxd ngay 13 thang 6 nam 2025 khoan 6 dieu 1 va dieu 3 thong tu so 60 2025 tt bxd ngay 30 thang 12 nam 2025 cua bo truong bo xay dung
+TT37/PLI	Phụ lục I. PHƯƠNG PHÁP XÁC ĐỊNH ĐỊNH MỨC DỰ TOÁN MỚI, ĐIỀU CHỈNH ĐỊNH MỨC DỰ TOÁN VÀ RÀ SOÁT, CẬP NHẬT HỆ THỐNG ĐỊNH MỨC	tt37 pli phu luc i phuong phap xac dinh dinh muc du toan moi dieu chinh dinh muc du toan va ra soat cap nhat he thong dinh muc
+TT37/PLII	Phụ lục II. HƯỚNG DẪN KHẢO SÁT, THU THẬP, CÔNG BỐ THÔNG TIN VỀ GIÁ VẬT LIỆU XÂY DỰNG	tt37 plii phu luc ii huong dan khao sat thu thap cong bo thong tin ve gia vat lieu xay dung
+TT37/PLIII	Phụ lục III. PHƯƠNG PHÁP XÁC ĐỊNH GIÁ NHÂN CÔNG XÂY DỰNG	tt37 pliii phu luc iii phuong phap xac dinh gia nhan cong xay dung
+TT37/PLIV	Phụ lục IV. PHƯƠNG PHÁP XÁC ĐỊNH GIÁ CA MÁY VÀ THIẾT BỊ THI CÔNG XÂY DỰNG	tt37 pliv phu luc iv phuong phap xac dinh gia ca may va thiet bi thi cong xay dung
+TT37/PLV	Phụ lục V. PHƯƠNG PHÁP XÁC ĐỊNH CHỈ SỐ GIÁ XÂY DỰNG	tt37 plv phu luc v phuong phap xac dinh chi so gia xay dung
+TT37/PLVI	Phụ lục VI. PHƯƠNG PHÁP XÁC ĐỊNH SUẤT VỐN ĐẦU TƯ VÀ SUẤT CHI PHÍ	tt37 plvi phu luc vi phuong phap xac dinh suat von dau tu va suat chi phi
 TT37_2026/D1	Điều 1. Ban hành kèm theo Thông tư này Định mức dự toán chuyên ngành xây dựng công trình thủy lợi và đê điều.	tt37 2026 d1 dieu 1 ban hanh kem theo thong tu nay dinh muc du toan chuyen nganh xay dung cong trinh thuy loi va de dieu
 TT37_2026/D2	Điều 2. Điều khoản thi hành	tt37 2026 d2 dieu 2 dieu khoan thi hanh
 TT38/D1	Điều 1. Ban hành kèm theo Thông tư này các định mức xây dựng sau:	tt38 d1 dieu 1 ban hanh kem theo thong tu nay cac dinh muc xay dung sau
@@ -2625,11 +2655,11 @@ TT39/D13	Điều 13. Quy trình, biểu mẫu cung cấp thông tin, dữ liệu
 TT39/D14	Điều 14. Trách nhiệm quản lý việc cung cấp thông tin, dữ liệu định mức xây dựng, giá xây dựng, chỉ số giá xây dựng	tt39 d14 dieu 14 trach nhiem quan ly viec cung cap thong tin du lieu dinh muc xay dung gia xay dung chi so gia xay dung
 TT39/D15	Điều 15. Tổ chức thực hiện	tt39 d15 dieu 15 to chuc thuc hien
 TT39/D16	Điều 16. Điều khoản thi hành	tt39 d16 dieu 16 dieu khoan thi hanh
-TT39/PLI	Phụ lục I. Phụ lục I	tt39 pli phu luc i phu luc i
-TT39/PLII	Phụ lục II. Phụ lục II	tt39 plii phu luc ii phu luc ii
-TT39/PLIII	Phụ lục III. Phụ lục III	tt39 pliii phu luc iii phu luc iii
-TT39/PLIV	Phụ lục IV. Phụ lục IV	tt39 pliv phu luc iv phu luc iv
-TT39/PLV	Phụ lục V. Phụ lục V	tt39 plv phu luc v phu luc v
+TT39/PLI	Phụ lục I. DỮ LIỆU VỀ QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN	tt39 pli phu luc i du lieu ve quy hoach do thi va nong thon
+TT39/PLII	Phụ lục II. DỮ LIỆU VỀ DỰ ÁN ĐẦU TƯ XÂY DỰNG, CÔNG TRÌNH XÂY DỰNG, NĂNG LỰC HOẠT ĐỘNG XÂY DỰNG ĐƯỢC THU THẬP, CẬP NHẬT ĐỂ TẠO LẬP CƠ SỞ DỮ LIỆU QUỐC GIA VỀ HOẠT ĐỘNG XÂY DỰNG, CƠ SỞ DỮ LIỆU CHUYÊN NGÀNH	tt39 plii phu luc ii du lieu ve du an dau tu xay dung cong trinh xay dung nang luc hoat dong xay dung duoc thu thap cap nhat de tao lap co so du lieu quoc gia ve hoat dong xay dung co so du lieu chuyen nganh
+TT39/PLIII	Phụ lục III. THÔNG SỐ CHỦ YẾU VỀ QUY MÔ ĐẦU TƯ XÂY DỰNG	tt39 pliii phu luc iii thong so chu yeu ve quy mo dau tu xay dung
+TT39/PLIV	Phụ lục IV. CÁC MẪU PHIẾU ĐỀ NGHỊ ĐĂNG TẢI THÔNG TIN, ĐĂNG KÝ TÀI KHOẢN, THAY ĐỔI THÔNG TIN TÀI KHOẢN	tt39 pliv phu luc iv cac mau phieu de nghi dang tai thong tin dang ky tai khoan thay doi thong tin tai khoan
+TT39/PLV	Phụ lục V. CÁC MẪU VĂN BẢN ĐIỆN TỬ ĐỀ NGHỊ CUNG CẤP, KHAI THÁC THÔNG TIN, PHIẾU CUNG CẤP THÔNG TIN HOẠT ĐỘNG XÂY DỰNG PHỤC VỤ TỔ CHỨC, CÁ NHÂN CÓ NHU CẦU	tt39 plv phu luc v cac mau van ban dien tu de nghi cung cap khai thac thong tin phieu cung cap thong tin hoat dong xay dung phuc vu to chuc ca nhan co nhu cau
 TT40/D1	Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng	tt40 d1 dieu 1 pham vi dieu chinh va doi tuong ap dung
 TT40/D2	Điều 2. Xác định chi phí bảo trì công trình xây dựng	tt40 d2 dieu 2 xac dinh chi phi bao tri cong trinh xay dung
 TT40/D3	Điều 3. Xác định chi phí bảo dưỡng công trình	tt40 d3 dieu 3 xac dinh chi phi bao duong cong trinh
@@ -2638,10 +2668,10 @@ TT40/D5	Điều 5. Xác định chi phí các công việc khác trong kế ho�
 TT40/D6	Điều 6. Định mức công việc bảo trì công trình xây dựng	tt40 d6 dieu 6 dinh muc cong viec bao tri cong trinh xay dung
 TT40/D7	Điều 7. Tổ chức thực hiện và hiệu lực thi hành	tt40 d7 dieu 7 to chuc thuc hien va hieu luc thi hanh
 TT40/D8	Điều 8. Điều khoản chuyển tiếp	tt40 d8 dieu 8 dieu khoan chuyen tiep
-TT40/PLI	Phụ lục I. Phụ lục I	tt40 pli phu luc i phu luc i
-TT40/PLII	Phụ lục II. Phụ lục II	tt40 plii phu luc ii phu luc ii
-TT40/PLIII	Phụ lục III. Phụ lục III	tt40 pliii phu luc iii phu luc iii
-TT40/PLIV	Phụ lục IV. Phụ lục IV	tt40 pliv phu luc iv phu luc iv
+TT40/PLI	Phụ lục I. TỔNG HỢP CHI PHÍ BẢO TRÌ CÔNG TRÌNH XÂY DỰNG	tt40 pli phu luc i tong hop chi phi bao tri cong trinh xay dung
+TT40/PLII	Phụ lục II. DỰ TOÁN CHI PHÍ BẢO DƯỠNG CÔNG TRÌNH	tt40 plii phu luc ii du toan chi phi bao duong cong trinh
+TT40/PLIII	Phụ lục III. DỰ TOÁN CHI PHÍ SỬA CHỮA CÔNG TRÌNH XÂY DỰNG	tt40 pliii phu luc iii du toan chi phi sua chua cong trinh xay dung
+TT40/PLIV	Phụ lục IV. CHI PHÍ QUẢN LÝ CỦA CHỦ SỞ HỮU, CHỦ SỬ DỤNG CÔNG TRÌNH	tt40 pliv phu luc iv chi phi quan ly cua chu so huu chu su dung cong trinh
 TT41/D1	Điều 1. Phạm vi điều chỉnh	tt41 d1 dieu 1 pham vi dieu chinh
 TT41/D2	Điều 2. Đối tượng áp dụng	tt41 d2 dieu 2 doi tuong ap dung
 TT41/D3	Điều 3. Sản phẩm, hàng hóa vật liệu xây dựng và phân loại rủi ro	tt41 d3 dieu 3 san pham hang hoa vat lieu xay dung va phan loai rui ro
@@ -2661,10 +2691,10 @@ TT41/D16	Điều 16. Trách nhiệm của tổ chức đánh giá sự phù hợ
 TT41/D17	Điều 17. Điều khoản chuyển tiếp	tt41 d17 dieu 17 dieu khoan chuyen tiep
 TT41/D18	Điều 18. Hiệu lực thi hành	tt41 d18 dieu 18 hieu luc thi hanh
 TT41/PL1	Phụ lục 1. PHỤ LỤC	tt41 pl1 phu luc 1 phu luc
-TT41/PLI	Phụ lục I. Phụ lục I	tt41 pli phu luc i phu luc i
-TT41/PLII	Phụ lục II. Phụ lục II	tt41 plii phu luc ii phu luc ii
-TT41/PLIII	Phụ lục III. Phụ lục III	tt41 pliii phu luc iii phu luc iii
-TT41/PLIV	Phụ lục IV. Phụ lục IV	tt41 pliv phu luc iv phu luc iv
+TT41/PLI	Phụ lục I. DANH MỤC SẢN PHẨM, HÀNG HÓA VẬT LIỆU XÂY DỰNG	tt41 pli phu luc i danh muc san pham hang hoa vat lieu xay dung
+TT41/PLII	Phụ lục II. DANH MỤC SẢN PHẨM, HÀNG HÓA VẬT LIỆU XÂY DỰNG THUỘC NHÓM RỦI RO CAO	tt41 plii phu luc ii danh muc san pham hang hoa vat lieu xay dung thuoc nhom rui ro cao
+TT41/PLIII	Phụ lục III. DANH MỤC SẢN PHẨM, HÀNG HÓA VẬT LIỆU XÂY DỰNG THUỘC NHÓM RỦI RO TRUNG BÌNH	tt41 pliii phu luc iii danh muc san pham hang hoa vat lieu xay dung thuoc nhom rui ro trung binh
+TT41/PLIV	Phụ lục IV. BÁO CÁO TÌNH HÌNH KIỂM TRA CHẤT LƯỢNG SẢN PHẨM, HÀNG HÓA VẬT LIỆU XÂY DỰNG	tt41 pliv phu luc iv bao cao tinh hinh kiem tra chat luong san pham hang hoa vat lieu xay dung
 TT45_2024/D1	Điều 1. Phạm vi điều chỉnh	tt45 2024 d1 dieu 1 pham vi dieu chinh
 TT45_2024/D2	Điều 2. Đối tượng áp dụng	tt45 2024 d2 dieu 2 doi tuong ap dung
 TT45_2024/D3	Điều 3. Giải thích từ ngữ	tt45 2024 d3 dieu 3 giai thich tu ngu
@@ -2699,6 +2729,18 @@ TT54_2026/D14	Điều 14. Mẫu báo cáo kê khai lần đầu và báo cáo k�
 TT54_2026/D15	Điều 15. Mẫu báo cáo tình hình quản lý, sử dụng và khai thác tài sản kết cấu hạ tầng thủy lợi	tt54 2026 d15 dieu 15 mau bao cao tinh hinh quan ly su dung va khai thac tai san ket cau ha tang thuy loi
 TT54_2026/D16	Điều 16. Điều khoản chuyển tiếp	tt54 2026 d16 dieu 16 dieu khoan chuyen tiep
 TT54_2026/D17	Điều 17. Hiệu lực và trách nhiệm thi hành	tt54 2026 d17 dieu 17 hieu luc va trach nhiem thi hanh
+TT59_2026/D1	Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng	tt59 2026 d1 dieu 1 pham vi dieu chinh va doi tuong ap dung
+TT59_2026/D2	Điều 2. Giải thích từ ngữ	tt59 2026 d2 dieu 2 giai thich tu ngu
+TT59_2026/D3	Điều 3. Nguyên tắc thống kê, đánh giá thiệt hại	tt59 2026 d3 dieu 3 nguyen tac thong ke danh gia thiet hai
+TT59_2026/D4	Điều 4. Mức độ thiệt hại do thiên tai gây ra	tt59 2026 d4 dieu 4 muc do thiet hai do thien tai gay ra
+TT59_2026/D5	Điều 5. Chỉ tiêu và biểu mẫu thống kê, đánh giá thiệt hại	tt59 2026 d5 dieu 5 chi tieu va bieu mau thong ke danh gia thiet hai
+TT59_2026/D6	Điều 6. Nội dung thực hiện thống kê, đánh giá thiệt hại	tt59 2026 d6 dieu 6 noi dung thuc hien thong ke danh gia thiet hai
+TT59_2026/D7	Điều 7. Phương pháp, trình tự thực hiện thống kê, đánh giá thiệt hại	tt59 2026 d7 dieu 7 phuong phap trinh tu thuc hien thong ke danh gia thiet hai
+TT59_2026/D8	Điều 8. Chế độ báo cáo thống kê, đánh giá thiệt hại do thiên tai	tt59 2026 d8 dieu 8 che do bao cao thong ke danh gia thiet hai do thien tai
+TT59_2026/D9	Điều 9. Trách nhiệm thực hiện thống kê, đánh giá thiệt hại do thiên tai	tt59 2026 d9 dieu 9 trach nhiem thuc hien thong ke danh gia thiet hai do thien tai
+TT59_2026/D10	Điều 10. Trách nhiệm công bố số liệu thiệt hại do thiên tai gây ra	tt59 2026 d10 dieu 10 trach nhiem cong bo so lieu thiet hai do thien tai gay ra
+TT59_2026/D11	Điều 11. Hiệu lực thi hành	tt59 2026 d11 dieu 11 hieu luc thi hanh
+TT59_2026/D12	Điều 12. Quy định chuyển tiếp	tt59 2026 d12 dieu 12 quy dinh chuyen tiep
 TT73_2018/D1	Điều 1. Phạm vi điều chỉnh	tt73 2018 d1 dieu 1 pham vi dieu chinh
 TT73_2018/D2	Điều 2. Đối tượng áp dụng	tt73 2018 d2 dieu 2 doi tuong ap dung
 TT73_2018/D3	Điều 3. Nguyên tắc xác định nguồn tài chính của các đơn vị khai thác công trình thủy lợi sử dụng vốn nhà nước	tt73 2018 d3 dieu 3 nguyen tac xac dinh nguon tai chinh cua cac don vi khai thac cong trinh thuy loi su dung von nha nuoc
@@ -2773,10 +2815,42 @@ TT79_2026/D14	Điều 14. Trách nhiệm của các đơn vị liên quan	tt79 2
 TT79_2026/D15	Điều 15. Hiệu lực thi hành	tt79 2026 d15 dieu 15 hieu luc thi hanh
 TT79_2026/D16	Điều 16. Quy định chuyển tiếp	tt79 2026 d16 dieu 16 quy dinh chuyen tiep
 TT79_2026/D17	Điều 17. Tổ chức thực hiện	tt79 2026 d17 dieu 17 to chuc thuc hien
+TT80_2026/D1	Điều 1. Sửa đổi, bổ sung, bãi bỏ một số quy định của Thông tư số 21/2015/TT-BNNPTNT ngày 08 tháng 6 năm 2015 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn về quản lý thuốc bảo vệ thực vật, được sửa đổi, bổ sung bởi Thông tư số 12/2025/TT-BNNMT và Thông tư số 07/2026/TT-BNNMT	tt80 2026 d1 dieu 1 sua doi bo sung bai bo mot so quy dinh cua thong tu so 21 2015 tt bnnptnt ngay 08 thang 6 nam 2015 cua bo truong bo nong nghiep va phat trien nong thon ve quan ly thuoc bao ve thuc vat duoc sua doi bo sung boi thong tu so 12 2025 tt bnnmt va thong tu so 07 2026 tt bnnmt
+TT80_2026/D2	Điều 2. Sửa đổi, bổ sung khoản 2 Điều 8 của Thông tư số 35/2015/TT-BNNPTNT ngày 14 tháng 10 năm 2015 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn quy định về kiểm dịch thực vật nội địa, được sửa đổi, bổ sung bởi Thông tư số 12/2025/TT-BNNMT	tt80 2026 d2 dieu 2 sua doi bo sung khoan 2 dieu 8 cua thong tu so 35 2015 tt bnnptnt ngay 14 thang 10 nam 2015 cua bo truong bo nong nghiep va phat trien nong thon quy dinh ve kiem dich thuc vat noi dia duoc sua doi bo sung boi thong tu so 12 2025 tt bnnmt
+TT80_2026/D3	Điều 3. Sửa đổi, bổ sung Điều 3 của Thông tư số 12/2018/TT-BNNPTNT ngày 05 tháng 10 năm 2018 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn ban hành Quy chuẩn kỹ thuật quốc gia về chất lượng thuốc bảo vệ thực vật, được sửa đổi, bổ sung bởi Thông tư số 12/2025/TT-BNNMT	tt80 2026 d3 dieu 3 sua doi bo sung dieu 3 cua thong tu so 12 2018 tt bnnptnt ngay 05 thang 10 nam 2018 cua bo truong bo nong nghiep va phat trien nong thon ban hanh quy chuan ky thuat quoc gia ve chat luong thuoc bao ve thuc vat duoc sua doi bo sung boi thong tu so 12 2025 tt bnnmt
+TT80_2026/D4	Điều 4. Sửa đổi, bổ sung một số điều của Thông tư số 26/2019/TT-BNNPTNT ngày 27 tháng 12 năm 2019 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn quy định về lưu mẫu giống cây trồng; kiểm định ruộng giống, lấy mẫu vật liệu nhân giống cây trồng; kiểm tra nhà nước về chất lượng giống cây trồng nhập khẩu, được sửa đổi, bổ sung bởi Thông tư số 12/2025/TT-BNNMT	tt80 2026 d4 dieu 4 sua doi bo sung mot so dieu cua thong tu so 26 2019 tt bnnptnt ngay 27 thang 12 nam 2019 cua bo truong bo nong nghiep va phat trien nong thon quy dinh ve luu mau giong cay trong kiem dinh ruong giong lay mau vat lieu nhan giong cay trong kiem tra nha nuoc ve chat luong giong cay trong nhap khau duoc sua doi bo sung boi thong tu so 12 2025 tt bnnmt
+TT80_2026/D5	Điều 5. Sửa đổi, bổ sung một số điều của Thông tư số 07/2026/TT-BNNMT ngày 23 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường quy định chi tiết một số điều của Luật Bảo vệ và kiểm dịch thực vật, Luật Trồng trọt và sửa đổi, bổ sung một số điều của các thông tư trong lĩnh vực trồng trọt và bảo vệ thực vật, được sửa đổi, bổ sung bởi Thông tư số 22/2026/TT-BNNMT	tt80 2026 d5 dieu 5 sua doi bo sung mot so dieu cua thong tu so 07 2026 tt bnnmt ngay 23 thang 01 nam 2026 cua bo truong bo nong nghiep va moi truong quy dinh chi tiet mot so dieu cua luat bao ve va kiem dich thuc vat luat trong trot va sua doi bo sung mot so dieu cua cac thong tu trong linh vuc trong trot va bao ve thuc vat duoc sua doi bo sung boi thong tu so 22 2026 tt bnnmt
+TT80_2026/D6	Điều 6. Bãi bỏ Điều 5 và cụm từ “, mua bán, nhập khẩu” tại tên Chương II của Thông tư số 16/2026/TT-BNNMT ngày 09 tháng 3 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường quy định về quản lý giống thủy sản, thức ăn thủy sản, sản phẩm xử lý môi trường nuôi trồng thủy sản	tt80 2026 d6 dieu 6 bai bo dieu 5 va cum tu mua ban nhap khau tai ten chuong ii cua thong tu so 16 2026 tt bnnmt ngay 09 thang 3 nam 2026 cua bo truong bo nong nghiep va moi truong quy dinh ve quan ly giong thuy san thuc an thuy san san pham xu ly moi truong nuoi trong thuy san
+TT80_2026/D7	Điều 7. Sửa đổi, bổ sung một số điều của Thông tư số 04/2021/TT-BNNPTNT ngày 28 tháng 6 năm 2021 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn hướng dẫn thực hiện việc chấp thuận, thẩm định các hoạt động liên quan đến đê điều, được sửa đổi, bổ sung bởi Thông tư số 18/2025/TT-BNNMT ngày 19 tháng 6 năm 2025 và Thông tư số 10/2026/TT-BNNMT ngày 06 tháng 02 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường	tt80 2026 d7 dieu 7 sua doi bo sung mot so dieu cua thong tu so 04 2021 tt bnnptnt ngay 28 thang 6 nam 2021 cua bo truong bo nong nghiep va phat trien nong thon huong dan thuc hien viec chap thuan tham dinh cac hoat dong lien quan den de dieu duoc sua doi bo sung boi thong tu so 18 2025 tt bnnmt ngay 19 thang 6 nam 2025 va thong tu so 10 2026 tt bnnmt ngay 06 thang 02 nam 2026 cua bo truong bo nong nghiep va moi truong
+TT80_2026/D8	Điều 8. Hiệu lực thi hành	tt80 2026 d8 dieu 8 hieu luc thi hanh
+TT80_2026/D9	Điều 9. Điều khoản chuyển tiếp	tt80 2026 d9 dieu 9 dieu khoan chuyen tiep
+TT80_2026/D10	Điều 10. Trách nhiệm thi hành	tt80 2026 d10 dieu 10 trach nhiem thi hanh
+TT80_2026/PL1	Phụ lục 1. PHỤ LỤC	tt80 2026 pl1 phu luc 1 phu luc
+TT81_2026/D1	Điều 1. Phạm vi điều chỉnh	tt81 2026 d1 dieu 1 pham vi dieu chinh
+TT81_2026/D2	Điều 2. Đối tượng áp dụng	tt81 2026 d2 dieu 2 doi tuong ap dung
+TT81_2026/D3	Điều 3. Giải thích từ ngữ	tt81 2026 d3 dieu 3 giai thich tu ngu
+TT81_2026/D4	Điều 4. Nguyên tắc bảo trì tài sản kết cấu hạ tầng thủy lợi	tt81 2026 d4 dieu 4 nguyen tac bao tri tai san ket cau ha tang thuy loi
+TT81_2026/D5	Điều 5. Chế độ bảo trì tài sản kết cấu hạ tầng thủy lợi	tt81 2026 d5 dieu 5 che do bao tri tai san ket cau ha tang thuy loi
+TT81_2026/D6	Điều 6. Các trường hợp phải lập quy trình bảo trì	tt81 2026 d6 dieu 6 cac truong hop phai lap quy trinh bao tri
+TT81_2026/D7	Điều 7. Nội dung chính của quy trình bảo trì công trình thủy lợi quan trọng đặc biệt, lớn, vừa và đập, hồ chứa thủy lợi	tt81 2026 d7 dieu 7 noi dung chinh cua quy trinh bao tri cong trinh thuy loi quan trong dac biet lon vua va dap ho chua thuy loi
+TT81_2026/D8	Điều 8. Nội dung chính của quy trình bảo trì công trình thủy lợi nhỏ, thủy lợi nội đồng	tt81 2026 d8 dieu 8 noi dung chinh cua quy trinh bao tri cong trinh thuy loi nho thuy loi noi dong
+TT81_2026/D9	Điều 9. Lập, phê duyệt, điều chỉnh quy trình bảo trì	tt81 2026 d9 dieu 9 lap phe duyet dieu chinh quy trinh bao tri
+TT81_2026/D10	Điều 10. Quy trình thực hiện bảo trì tài sản kết cấu hạ tầng thủy lợi	tt81 2026 d10 dieu 10 quy trinh thuc hien bao tri tai san ket cau ha tang thuy loi
+TT81_2026/D11	Điều 11. Kiểm tra tài sản kết cấu hạ tầng thủy lợi	tt81 2026 d11 dieu 11 kiem tra tai san ket cau ha tang thuy loi
+TT81_2026/D12	Điều 12. Quan trắc tài sản kết cấu hạ tầng thủy lợi	tt81 2026 d12 dieu 12 quan trac tai san ket cau ha tang thuy loi
+TT81_2026/D13	Điều 13. Kiểm định xây dựng, đánh giá an toàn tài sản kết cấu hạ tầng thủy lợi	tt81 2026 d13 dieu 13 kiem dinh xay dung danh gia an toan tai san ket cau ha tang thuy loi
+TT81_2026/D14	Điều 14. Bảo dưỡng tài sản kết cấu hạ tầng thủy lợi	tt81 2026 d14 dieu 14 bao duong tai san ket cau ha tang thuy loi
+TT81_2026/D15	Điều 15. Sửa chữa tài sản kết cấu hạ tầng thủy lợi	tt81 2026 d15 dieu 15 sua chua tai san ket cau ha tang thuy loi
+TT81_2026/D16	Điều 16. Thẩm quyền phê duyệt nhiệm vụ bảo trì	tt81 2026 d16 dieu 16 tham quyen phe duyet nhiem vu bao tri
+TT81_2026/D17	Điều 17. Định mức chi phí bảo trì hằng năm tài sản kết cấu hạ tầng thủy lợi	tt81 2026 d17 dieu 17 dinh muc chi phi bao tri hang nam tai san ket cau ha tang thuy loi
+TT81_2026/D18	Điều 18. Kinh phí thực hiện bảo trì tài sản kết cấu hạ tầng thủy lợi	tt81 2026 d18 dieu 18 kinh phi thuc hien bao tri tai san ket cau ha tang thuy loi
+TT81_2026/D19	Điều 19. Hiệu lực thi hành	tt81 2026 d19 dieu 19 hieu luc thi hanh
+TT81_2026/D20	Điều 20. Điều khoản chuyển tiếp	tt81 2026 d20 dieu 20 dieu khoan chuyen tiep
+TT81_2026/D21	Điều 21. Tổ chức thực hiện	tt81 2026 d21 dieu 21 to chuc thuc hien
 TT85/D1	Điều 1. Sửa đổi, bổ sung một số định mức ban hành kèm theo Thông tư số 38/2026/TT-BXD ngày 26 tháng 6 năm 2026 của Bộ trưởng Bộ Xây dựng ban hành định mức xây dựng, cụ thể như sau:	tt85 d1 dieu 1 sua doi bo sung mot so dinh muc ban hanh kem theo thong tu so 38 2026 tt bxd ngay 26 thang 6 nam 2026 cua bo truong bo xay dung ban hanh dinh muc xay dung cu the nhu sau
 TT85/D2	Điều 2. Điều khoản thi hành	tt85 d2 dieu 2 dieu khoan thi hanh
 TT85/D3	Điều 3. Quy định chuyển tiếp	tt85 d3 dieu 3 quy dinh chuyen tiep
-TT85/PLI	Phụ lục I. Phụ lục I	tt85 pli phu luc i phu luc i
+TT85/PLI	Phụ lục I. SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐỊNH MỨC DỰ TOÁN XÂY DỰNG CÔNG TRÌNH BAN HÀNH TẠI PHỤ LỤC II THÔNG TƯ SỐ 38/2026/TT-BXD NGÀY 26/6/2026 CỦA BỘ TRƯỞNG BỘ XÂY DỰNG	tt85 pli phu luc i sua doi bo sung mot so dinh muc du toan xay dung cong trinh ban hanh tai phu luc ii thong tu so 38 2026 tt bxd ngay 26 6 2026 cua bo truong bo xay dung
 VBHN02_BTP/D1	Điều 1. Phạm vi điều chỉnh	vbhn02 btp d1 dieu 1 pham vi dieu chinh
 VBHN02_BTP/D2	Điều 2. Đối tượng áp dụng	vbhn02 btp d2 dieu 2 doi tuong ap dung
 VBHN02_BTP/D3	Điều 3. Quy định thẩm quyền xử phạt vi phạm hành chính trong các lĩnh vực quản lý nhà nước	vbhn02 btp d3 dieu 3 quy dinh tham quyen xu phat vi pham hanh chinh trong cac linh vuc quan ly nha nuoc
@@ -2793,7 +2867,7 @@ VBHN02_BTP/D13	Điều 13. Thẩm quyền của cơ quan Thuế	vbhn02 btp d13 d
 VBHN02_BTP/D14	Điều 14. Thẩm quyền của Kiểm lâm	vbhn02 btp d14 dieu 14 tham quyen cua kiem lam
 VBHN02_BTP/D15	Điều 15. Thẩm quyền của Kiểm ngư	vbhn02 btp d15 dieu 15 tham quyen cua kiem ngu
 VBHN02_BTP/D16	Điều 16. Thẩm quyền của cơ quan thi hành án dân sự	vbhn02 btp d16 dieu 16 tham quyen cua co quan thi hanh an dan su
-VBHN02_BTP/D17	Điều 17. Thẩm quyền của Cảng vụ hàng hải, Cảng vụ hàng không,	vbhn02 btp d17 dieu 17 tham quyen cua cang vu hang hai cang vu hang khong
+VBHN02_BTP/D17	Điều 17. Thẩm quyền của Cảng vụ hàng hải, Cảng vụ hàng không, Cảng vụ đường thủy	vbhn02 btp d17 dieu 17 tham quyen cua cang vu hang hai cang vu hang khong cang vu duong thuy
 VBHN02_BTP/D18	Điều 18. Thẩm quyền của cơ quan đại diện ngoại giao, cơ quan lãnh sự, cơ quan khác được ủy quyền thực hiện chức năng lãnh sự của nước	vbhn02 btp d18 dieu 18 tham quyen cua co quan dai dien ngoai giao co quan lanh su co quan khac duoc uy quyen thuc hien chuc nang lanh su cua nuoc
 VBHN02_BTP/D19	Điều 19. Trách nhiệm thi hành	vbhn02 btp d19 dieu 19 trach nhiem thi hanh
 VBHN02_BTP/D20	Điều 20. Hiệu lực thi hành	vbhn02 btp d20 dieu 20 hieu luc thi hanh
@@ -2897,8 +2971,8 @@ VBHN08_BNNMT/D95	Điều 95. Trách nhiệm thực hiện	vbhn08 bnnmt d95 dieu 
 VBHN08_BNNMT/D96	Điều 96. Sửa đổi, bổ sung một số Nghị định có liên quan đến tài nguyên nước	vbhn08 bnnmt d96 dieu 96 sua doi bo sung mot so nghi dinh co lien quan den tai nguyen nuoc
 VBHN08_BNNMT/D97	Điều 97. Quy định chuyển tiếp	vbhn08 bnnmt d97 dieu 97 quy dinh chuyen tiep
 VBHN08_BNNMT/D98	Điều 98. Hiệu lực thi hành	vbhn08 bnnmt d98 dieu 98 hieu luc thi hanh
-VBHN08_BNNMT/PLI	Phụ lục I. Phụ lục I	vbhn08 bnnmt pli phu luc i phu luc i
-VBHN08_BNNMT/PLII	Phụ lục II. Phụ lục II	vbhn08 bnnmt plii phu luc ii phu luc ii
+VBHN08_BNNMT/PLI	Phụ lục I. QUY ĐỊNH TỶ LỆ BẢN ĐỒ ĐỐI VỚI QUY HOẠCH TỔNG HỢP TÀI NGUYÊN NƯỚC VÀ HẠ TẦNG THỦY LỢI LƯU VỰC SÔNG LIÊN TỈNH	vbhn08 bnnmt pli phu luc i quy dinh ty le ban do doi voi quy hoach tong hop tai nguyen nuoc va ha tang thuy loi luu vuc song lien tinh
+VBHN08_BNNMT/PLII	Phụ lục II. MẪU QUY ĐỊNH VIỆC CHUYỂN NƯỚC LƯU VỰC SÔNG	vbhn08 bnnmt plii phu luc ii mau quy dinh viec chuyen nuoc luu vuc song
 VBHN118/D1	Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng	vbhn118 d1 dieu 1 pham vi dieu chinh va doi tuong ap dung
 VBHN118/D2	Điều 2. Giải thích từ ngữ	vbhn118 d2 dieu 2 giai thich tu ngu
 VBHN118/D3	Điều 3. Phân loại đập, hồ chứa thuỷ lợi	vbhn118 d3 dieu 3 phan loai dap ho chua thuy loi
@@ -2935,6 +3009,61 @@ VBHN118/D33	Điều 33. Quy định chuyển tiếp	vbhn118 d33 dieu 33 quy dinh
 VBHN118/D34	Điều 34. Hiệu lực thi hành	vbhn118 d34 dieu 34 hieu luc thi hanh
 VBHN118/D35	Điều 35. Trách nhiệm thi hành	vbhn118 d35 dieu 35 trach nhiem thi hanh
 VBHN118/PL1	Phụ lục 1. PHỤ LỤC	vbhn118 pl1 phu luc 1 phu luc
+VBHN132/D1	Điều 1. Phạm vi điều chỉnh	vbhn132 d1 dieu 1 pham vi dieu chinh
+VBHN132/D2	Điều 2. Giải thích từ ngữ	vbhn132 d2 dieu 2 giai thich tu ngu
+VBHN132/D3	Điều 3. Nguyên tắc hoạt động phòng thủ dân sự	vbhn132 d3 dieu 3 nguyen tac hoat dong phong thu dan su
+VBHN132/D4	Điều 4. Áp dụng Luật Phòng thủ dân sự và pháp luật có liên quan	vbhn132 d4 dieu 4 ap dung luat phong thu dan su va phap luat co lien quan
+VBHN132/D5	Điều 5. Chính sách của Nhà nước về phòng thủ dân sự	vbhn132 d5 dieu 5 chinh sach cua nha nuoc ve phong thu dan su
+VBHN132/D6	Điều 6. Thông tin về sự cố, thảm họa	vbhn132 d6 dieu 6 thong tin ve su co tham hoa
+VBHN132/D7	Điều 7. Cấp độ phòng thủ dân sự	vbhn132 d7 dieu 7 cap do phong thu dan su
+VBHN132/D8	Điều 8. Khoa học và công nghệ trong phòng thủ dân sự	vbhn132 d8 dieu 8 khoa hoc va cong nghe trong phong thu dan su
+VBHN132/D9	Điều 9. Hợp tác quốc tế trong phòng thủ dân sự	vbhn132 d9 dieu 9 hop tac quoc te trong phong thu dan su
+VBHN132/D10	Điều 10. Các hành vi bị nghiêm cấm trong phòng thủ dân sự	vbhn132 d10 dieu 10 cac hanh vi bi nghiem cam trong phong thu dan su
+VBHN132/D11	Điều 11. Xây dựng Chiến lược quốc gia phòng thủ dân sự	vbhn132 d11 dieu 11 xay dung chien luoc quoc gia phong thu dan su
+VBHN132/D12	Điều 12. Xây dựng kế hoạch phòng thủ dân sự	vbhn132 d12 dieu 12 xay dung ke hoach phong thu dan su
+VBHN132/D13	Điều 13. Công trình phòng thủ dân sự	vbhn132 d13 dieu 13 cong trinh phong thu dan su
+VBHN132/D14	Điều 14. Trang thiết bị phòng thủ dân sự	vbhn132 d14 dieu 14 trang thiet bi phong thu dan su
+VBHN132/D15	Điều 15. Hoạt động theo dõi, giám sát nguy cơ về sự cố, thảm họa	vbhn132 d15 dieu 15 hoat dong theo doi giam sat nguy co ve su co tham hoa
+VBHN132/D16	Điều 16. Tuyên truyền, giáo dục về phòng thủ dân sự	vbhn132 d16 dieu 16 tuyen truyen giao duc ve phong thu dan su
+VBHN132/D17	Điều 17. Đào tạo, huấn luyện, bồi dưỡng, diễn tập phòng thủ dân sự	vbhn132 d17 dieu 17 dao tao huan luyen boi duong dien tap phong thu dan su
+VBHN132/D18	Điều 18. Biện pháp được áp dụng khi có nguy cơ xảy ra sự cố, thảm họa	vbhn132 d18 dieu 18 bien phap duoc ap dung khi co nguy co xay ra su co tham hoa
+VBHN132/D19	Điều 19. Chuẩn bị lực lượng, trang thiết bị	vbhn132 d19 dieu 19 chuan bi luc luong trang thiet bi
+VBHN132/D20	Điều 20. Thẩm quyền ban bố, bãi bỏ cấp độ phòng thủ dân sự	vbhn132 d20 dieu 20 tham quyen ban bo bai bo cap do phong thu dan su
+VBHN132/D21	Điều 21. Thẩm quyền điều động, huy động lực lượng, trang thiết bị, tài sản	vbhn132 d21 dieu 21 tham quyen dieu dong huy dong luc luong trang thiet bi tai san
+VBHN132/D22	Điều 22. Biện pháp được áp dụng trong phòng thủ dân sự cấp độ 1	vbhn132 d22 dieu 22 bien phap duoc ap dung trong phong thu dan su cap do 1
+VBHN132/D23	Điều 23. Biện pháp được áp dụng trong phòng thủ dân sự cấp độ 2	vbhn132 d23 dieu 23 bien phap duoc ap dung trong phong thu dan su cap do 2
+VBHN132/D24	Điều 24. Biện pháp được áp dụng trong phòng thủ dân sự cấp độ 3	vbhn132 d24 dieu 24 bien phap duoc ap dung trong phong thu dan su cap do 3
+VBHN132/D25	Điều 25. Biện pháp phòng thủ dân sự được áp dụng trong tình trạng khẩn cấp	vbhn132 d25 dieu 25 bien phap phong thu dan su duoc ap dung trong tinh trang khan cap
+VBHN132/D26	Điều 26. Biện pháp phòng thủ dân sự được áp dụng trong tình trạng chiến tranh	vbhn132 d26 dieu 26 bien phap phong thu dan su duoc ap dung trong tinh trang chien tranh
+VBHN132/D27	Điều 27. Biện pháp khắc phục hậu quả sự cố, thảm họa	vbhn132 d27 dieu 27 bien phap khac phuc hau qua su co tham hoa
+VBHN132/D28	Điều 28. Thống kê, đánh giá thiệt hại	vbhn132 d28 dieu 28 thong ke danh gia thiet hai
+VBHN132/D29	Điều 29. Cứu trợ, hỗ trợ khắc phục thiệt hại	vbhn132 d29 dieu 29 cuu tro ho tro khac phuc thiet hai
+VBHN132/D30	Điều 30. Huy động, vận động đóng góp tự nguyện và phân bổ nguồn lực cứu trợ, hỗ trợ	vbhn132 d30 dieu 30 huy dong van dong dong gop tu nguyen va phan bo nguon luc cuu tro ho tro
+VBHN132/D31	Điều 31. Hoạt động chỉ đạo phòng thủ dân sự	vbhn132 d31 dieu 31 hoat dong chi dao phong thu dan su
+VBHN132/D32	Điều 32. Thẩm quyền chỉ đạo phòng thủ dân sự	vbhn132 d32 dieu 32 tham quyen chi dao phong thu dan su
+VBHN132/D33	Điều 33. Chỉ huy lực lượng phòng thủ dân sự	vbhn132 d33 dieu 33 chi huy luc luong phong thu dan su
+VBHN132/D34	Điều 34. Cơ quan chỉ đạo quốc gia, cơ quan chỉ huy phòng thủ dân sự	vbhn132 d34 dieu 34 co quan chi dao quoc gia co quan chi huy phong thu dan su
+VBHN132/D35	Điều 35. Lực lượng phòng thủ dân sự	vbhn132 d35 dieu 35 luc luong phong thu dan su
+VBHN132/D36	Điều 36. Quyền và nghĩa vụ của cá nhân	vbhn132 d36 dieu 36 quyen va nghia vu cua ca nhan
+VBHN132/D37	Điều 37. Quyền và nghĩa vụ của cơ quan, tổ chức	vbhn132 d37 dieu 37 quyen va nghia vu cua co quan to chuc
+VBHN132/D38	Điều 38. Quyền và nghĩa vụ của tổ chức, cá nhân nước ngoài, tổ chức quốc tế	vbhn132 d38 dieu 38 quyen va nghia vu cua to chuc ca nhan nuoc ngoai to chuc quoc te
+VBHN132/D39	Điều 39. Nguồn lực cho phòng thủ dân sự	vbhn132 d39 dieu 39 nguon luc cho phong thu dan su
+VBHN132/D40	Điều 40. Quỹ phòng thủ dân sự	vbhn132 d40 dieu 40 quy phong thu dan su
+VBHN132/D41	Điều 41. Chế độ, chính sách đối với lực lượng phòng thủ dân sự	vbhn132 d41 dieu 41 che do chinh sach doi voi luc luong phong thu dan su
+VBHN132/D42	Điều 42. Nội dung, trách nhiệm quản lý nhà nước về phòng thủ dân sự	vbhn132 d42 dieu 42 noi dung trach nhiem quan ly nha nuoc ve phong thu dan su
+VBHN132/D43	Điều 43. Trách nhiệm của Bộ Quốc phòng	vbhn132 d43 dieu 43 trach nhiem cua bo quoc phong
+VBHN132/D44	Điều 44. Trách nhiệm của Bộ Công an	vbhn132 d44 dieu 44 trach nhiem cua bo cong an
+VBHN132/D45	Điều 45. Trách nhiệm của Bộ Nông nghiệp và Môi trường	vbhn132 d45 dieu 45 trach nhiem cua bo nong nghiep va moi truong
+VBHN132/D46	Điều 46. Trách nhiệm của Bộ Xây dựng	vbhn132 d46 dieu 46 trach nhiem cua bo xay dung
+VBHN132/D47	Điều 47. Trách nhiệm của Bộ Tài chính	vbhn132 d47 dieu 47 trach nhiem cua bo tai chinh
+VBHN132/D48	Điều 48. Trách nhiệm của Bộ Y tế	vbhn132 d48 dieu 48 trach nhiem cua bo y te
+VBHN132/D49	Điều 49. (được bãi bỏ)	vbhn132 d49 dieu 49 duoc bai bo
+VBHN132/D50	Điều 50. Trách nhiệm của Bộ Công Thương	vbhn132 d50 dieu 50 trach nhiem cua bo cong thuong
+VBHN132/D51	Điều 51. Trách nhiệm của Bộ, ngành trung ương, cơ quan ngang Bộ	vbhn132 d51 dieu 51 trach nhiem cua bo nganh trung uong co quan ngang bo
+VBHN132/D52	Điều 52. Trách nhiệm của chính quyền địa phương	vbhn132 d52 dieu 52 trach nhiem cua chinh quyen dia phuong
+VBHN132/D53	Điều 53. Trách nhiệm của Mặt trận Tổ quốc Việt Nam và các tổ chức thành viên của Mặt trận	vbhn132 d53 dieu 53 trach nhiem cua mat tran to quoc viet nam va cac to chuc thanh vien cua mat tran
+VBHN132/D54	Điều 54. Sửa đổi, bổ sung, thay thế, bãi bỏ một số điều của các luật có liên quan đến phòng thủ dân sự	vbhn132 d54 dieu 54 sua doi bo sung thay the bai bo mot so dieu cua cac luat co lien quan den phong thu dan su
+VBHN132/D55	Điều 55. Hiệu lực thi hành	vbhn132 d55 dieu 55 hieu luc thi hanh
 VBHN146/D1	Điều 1. Phạm vi điều chỉnh	vbhn146 d1 dieu 1 pham vi dieu chinh
 VBHN146/D2	Điều 2. Đối tượng áp dụng	vbhn146 d2 dieu 2 doi tuong ap dung
 VBHN146/D3	Điều 3. Giải thích từ ngữ	vbhn146 d3 dieu 3 giai thich tu ngu
@@ -3439,8 +3568,112 @@ VBHN25/D72	Điều 72. Xử lý vi phạm pháp luật về giá, thẩm định
 VBHN25/D73	Điều 73. Sửa đổi, bổ sung, thay thế, bãi bỏ một số khoản, điều của các luật có liên quan	vbhn25 d73 dieu 73 sua doi bo sung thay the bai bo mot so khoan dieu cua cac luat co lien quan
 VBHN25/D74	Điều 74. Hiệu lực thi hành	vbhn25 d74 dieu 74 hieu luc thi hanh
 VBHN25/D75	Điều 75. Quy định chuyển tiếp	vbhn25 d75 dieu 75 quy dinh chuyen tiep
-VBHN25/PL01	Phụ lục 01. PHỤ LỤC SỐ 01	vbhn25 pl01 phu luc 01 phu luc so 01
-VBHN25/PL02	Phụ lục 02. PHỤ LỤC SỐ 02	vbhn25 pl02 phu luc 02 phu luc so 02
+VBHN25/PL01	Phụ lục 01. DANH MỤC HÀNG HÓA, DỊCH VỤ BÌNH ỔN GIÁ	vbhn25 pl01 phu luc 01 danh muc hang hoa dich vu binh on gia
+VBHN25/PL02	Phụ lục 02. DANH MỤC HÀNG HÓA, DỊCH VỤ DO NHÀ NƯỚC ĐỊNH GIÁ	vbhn25 pl02 phu luc 02 danh muc hang hoa dich vu do nha nuoc dinh gia
+VBHN29_BNNMT/D1	Điều 1. Phạm vi điều chỉnh	vbhn29 bnnmt d1 dieu 1 pham vi dieu chinh
+VBHN29_BNNMT/D2	Điều 2. Đối tượng áp dụng	vbhn29 bnnmt d2 dieu 2 doi tuong ap dung
+VBHN29_BNNMT/D3	Điều 3. Cơ quan có trách nhiệm truyền tin	vbhn29 bnnmt d3 dieu 3 co quan co trach nhiem truyen tin
+VBHN29_BNNMT/D4	Điều 4. Tần suất, thời lượng phát tin chỉ đạo, chỉ huy ứng phó thiên tai	vbhn29 bnnmt d4 dieu 4 tan suat thoi luong phat tin chi dao chi huy ung pho thien tai
+VBHN29_BNNMT/D5	Điều 5. Mạng lưới thông tin, trang thiết bị phục vụ hoạt động chỉ đạo, chỉ huy ứng phó thiên tai	vbhn29 bnnmt d5 dieu 5 mang luoi thong tin trang thiet bi phuc vu hoat dong chi dao chi huy ung pho thien tai
+VBHN29_BNNMT/D6	Điều 6. Cấp độ rủi ro thiên tai	vbhn29 bnnmt d6 dieu 6 cap do rui ro thien tai
+VBHN29_BNNMT/D7	Điều 7. Phân công, phân cấp trách nhiệm và phối hợp trong ứng phó rủi ro thiên tai cấp độ 1	vbhn29 bnnmt d7 dieu 7 phan cong phan cap trach nhiem va phoi hop trong ung pho rui ro thien tai cap do 1
+VBHN29_BNNMT/D8	Điều 8. Phân công, phân cấp trách nhiệm và phối hợp trong ứng phó rủi ro thiên tai cấp độ 2	vbhn29 bnnmt d8 dieu 8 phan cong phan cap trach nhiem va phoi hop trong ung pho rui ro thien tai cap do 2
+VBHN29_BNNMT/D9	Điều 9. Phân công, phân cấp trách nhiệm và phối hợp trong ứng phó rủi ro thiên tai cấp độ 3	vbhn29 bnnmt d9 dieu 9 phan cong phan cap trach nhiem va phoi hop trong ung pho rui ro thien tai cap do 3
+VBHN29_BNNMT/D10	Điều 10. Phân công, phân cấp trách nhiệm và phối hợp trong ứng phó thiên tai cấp độ 4	vbhn29 bnnmt d10 dieu 10 phan cong phan cap trach nhiem va phoi hop trong ung pho thien tai cap do 4
+VBHN29_BNNMT/D11	Điều 11. Phân công, phân cấp trách nhiệm và phối hợp trong ứng phó tình trạng khẩn cấp về thiên tai	vbhn29 bnnmt d11 dieu 11 phan cong phan cap trach nhiem va phoi hop trong ung pho tinh trang khan cap ve thien tai
+VBHN29_BNNMT/D12	Điều 12. Tình huống khẩn cấp về thiên tai	vbhn29 bnnmt d12 dieu 12 tinh huong khan cap ve thien tai
+VBHN29_BNNMT/D13	Điều 13. Dự án khẩn cấp phòng, chống, khắc phục hậu quả thiên tai	vbhn29 bnnmt d13 dieu 13 du an khan cap phong chong khac phuc hau qua thien tai
+VBHN29_BNNMT/D14	Điều 14. Nguyên tắc thực hiện khắc phục hậu quả thiên tai	vbhn29 bnnmt d14 dieu 14 nguyen tac thuc hien khac phuc hau qua thien tai
+VBHN29_BNNMT/D15	Điều 15. Thống kê, đánh giá thiệt hại	vbhn29 bnnmt d15 dieu 15 thong ke danh gia thiet hai
+VBHN29_BNNMT/D16	Điều 16. Nhu cầu cứu trợ, hỗ trợ khắc phục hậu quả thiên tai	vbhn29 bnnmt d16 dieu 16 nhu cau cuu tro ho tro khac phuc hau qua thien tai
+VBHN29_BNNMT/D17	Điều 17. Huy động, phân bổ và triển khai nguồn lực tài chính hỗ trợ khắc phục hậu quả thiên tai	vbhn29 bnnmt d17 dieu 17 huy dong phan bo va trien khai nguon luc tai chinh ho tro khac phuc hau qua thien tai
+VBHN29_BNNMT/D18	Điều 18. Hỗ trợ về hàng hóa, dân sinh khắc phục hậu quả thiên tai	vbhn29 bnnmt d18 dieu 18 ho tro ve hang hoa dan sinh khac phuc hau qua thien tai
+VBHN29_BNNMT/D19	Điều 19. Hỗ trợ khẩn cấp di dời dân cư	vbhn29 bnnmt d19 dieu 19 ho tro khan cap di doi dan cu
+VBHN29_BNNMT/D20	Điều 20. Vận động, quyên góp và phân bổ nguồn lực	vbhn29 bnnmt d20 dieu 20 van dong quyen gop va phan bo nguon luc
+VBHN29_BNNMT/D21	Điều 21. Thuế, lệ phí nhập khẩu, xuất khẩu đối với phương tiện, trang thiết bị, hàng hóa phục vụ hoạt động cứu trợ khẩn cấp, tìm kiếm cứu nạn, cứu trợ, hỗ trợ thiên tai	vbhn29 bnnmt d21 dieu 21 thue le phi nhap khau xuat khau doi voi phuong tien trang thiet bi hang hoa phuc vu hoat dong cuu tro khan cap tim kiem cuu nan cuu tro ho tro thien tai
+VBHN29_BNNMT/D22	Điều 22. Đăng ký hoạt động ứng phó và khắc phục hậu quả thiên tai tại Việt Nam	vbhn29 bnnmt d22 dieu 22 dang ky hoat dong ung pho va khac phuc hau qua thien tai tai viet nam
+VBHN29_BNNMT/D23	Điều 23. Nhập cảnh, xuất cảnh; thủ tục nhập khẩu, xuất khẩu đối với phương tiện, trang thiết bị, hàng hóa phòng chống thiên tai chuyên dùng phục vụ hoạt động ứng phó khẩn cấp và tìm kiếm cứu nạn, cứu trợ, hỗ trợ khắc phục hậu quả thiên tai	vbhn29 bnnmt d23 dieu 23 nhap canh xuat canh thu tuc nhap khau xuat khau doi voi phuong tien trang thiet bi hang hoa phong chong thien tai chuyen dung phuc vu hoat dong ung pho khan cap va tim kiem cuu nan cuu tro ho tro khac phuc hau qua thien tai
+VBHN29_BNNMT/D24	Điều 24. Lưu trú đối với người nước ngoài tham gia hoạt động ứng phó và khắc phục hậu quả thiên tai tại Việt Nam	vbhn29 bnnmt d24 dieu 24 luu tru doi voi nguoi nuoc ngoai tham gia hoat dong ung pho va khac phuc hau qua thien tai tai viet nam
+VBHN29_BNNMT/D33	Điều 33. Chế độ tiền lương, tiền công đối với người tham gia lực lượng xung kích được huy động tập huấn, huấn luyện, diễn tập và làm nhiệm vụ phòng chống thiên tai	vbhn29 bnnmt d33 dieu 33 che do tien luong tien cong doi voi nguoi tham gia luc luong xung kich duoc huy dong tap huan huan luyen dien tap va lam nhiem vu phong chong thien tai
+VBHN29_BNNMT/D34	Điều 34. Chế độ khám chữa bệnh, trợ cấp tai nạn, trợ cấp tiền tuất đối với trường hợp tham gia bảo hiểm y tế, bảo hiểm xã hội	vbhn29 bnnmt d34 dieu 34 che do kham chua benh tro cap tai nan tro cap tien tuat doi voi truong hop tham gia bao hiem y te bao hiem xa hoi
+VBHN29_BNNMT/D35	Điều 35. Chế độ khám chữa bệnh, trợ cấp tai nạn, trợ cấp tiền tuất đối với trường hợp chưa tham gia bảo hiểm y tế, bảo hiểm xã hội	vbhn29 bnnmt d35 dieu 35 che do kham chua benh tro cap tai nan tro cap tien tuat doi voi truong hop chua tham gia bao hiem y te bao hiem xa hoi
+VBHN29_BNNMT/D36	Điều 36. Các chế độ khác	vbhn29 bnnmt d36 dieu 36 cac che do khac
+VBHN29_BNNMT/D37	Điều 37. Nguồn kinh phí	vbhn29 bnnmt d37 dieu 37 nguon kinh phi
+VBHN29_BNNMT/D38	Điều 38. Hiệu lực thi hành	vbhn29 bnnmt d38 dieu 38 hieu luc thi hanh
+VBHN29_BNNMT/D39	Điều 39. Trách nhiệm thi hành	vbhn29 bnnmt d39 dieu 39 trach nhiem thi hanh
+VBHN29_BNNMT/PLI	Phụ lục I. ĐƠN ĐĂNG KÝ HOẠT ĐỘNG ỨNG PHÓ VÀ KHẮC PHỤC HẬU QUẢ THIÊN TAI TẠI VIỆT NAM	vbhn29 bnnmt pli phu luc i don dang ky hoat dong ung pho va khac phuc hau qua thien tai tai viet nam
+VBHN29_BNNMT/PLII	Phụ lục II. Phụ lục II	vbhn29 bnnmt plii phu luc ii phu luc ii
+VBHN29_BNNMT/PLIII	Phụ lục III. Phụ lục III	vbhn29 bnnmt pliii phu luc iii phu luc iii
+VBHN29_BNNMT/PLIV	Phụ lục IV. TIÊU CHUẨN, ĐỊNH MỨC TRANG THIẾT BỊ LÀM VIỆC	vbhn29 bnnmt pliv phu luc iv tieu chuan dinh muc trang thiet bi lam viec
+VBHN29_BNNMT/PLV	Phụ lục V. TRANG PHỤC XUNG KÍCH PHÒNG CHỐNG THIÊN TAI CẤP XÃ	vbhn29 bnnmt plv phu luc v trang phuc xung kich phong chong thien tai cap xa
+VBHN29_BNNMT/PLVI	Phụ lục VI. MẪU ĐƠN ĐỀ NGHỊ THANH TOÁN CHI PHÍ KHÁM BỆNH, CHỮA BỆNH	vbhn29 bnnmt plvi phu luc vi mau don de nghi thanh toan chi phi kham benh chua benh
+VBHN29_BNNMT/PLVII	Phụ lục VII. MẪU ĐƠN ĐỀ NGHỊ TRỢ CẤP TAI NẠN, TIỀN TUẤT	vbhn29 bnnmt plvii phu luc vii mau don de nghi tro cap tai nan tien tuat
+VBHN30_BNNMT/D1	Điều 1. Phạm vi điều chỉnh	vbhn30 bnnmt d1 dieu 1 pham vi dieu chinh
+VBHN30_BNNMT/D2	Điều 2. Đối tượng áp dụng	vbhn30 bnnmt d2 dieu 2 doi tuong ap dung
+VBHN30_BNNMT/D3	Điều 3. Tên gọi, địa vị pháp lý của Quỹ phòng, chống thiên tai	vbhn30 bnnmt d3 dieu 3 ten goi dia vi phap ly cua quy phong chong thien tai
+VBHN30_BNNMT/D4	Điều 4. Nhiệm vụ của Quỹ phòng, chống thiên tai	vbhn30 bnnmt d4 dieu 4 nhiem vu cua quy phong chong thien tai
+VBHN30_BNNMT/D5	Điều 5. Bộ máy quản lý và điều hành	vbhn30 bnnmt d5 dieu 5 bo may quan ly va dieu hanh
+VBHN30_BNNMT/D6	Điều 6. Nguồn tài chính	vbhn30 bnnmt d6 dieu 6 nguon tai chinh
+VBHN30_BNNMT/D7	Điều 7. Nội dung chi	vbhn30 bnnmt d7 dieu 7 noi dung chi
+VBHN30_BNNMT/D8	Điều 8. Lập kế hoạch tài chính và quyết toán thu, chi quỹ	vbhn30 bnnmt d8 dieu 8 lap ke hoach tai chinh va quyet toan thu chi quy
+VBHN30_BNNMT/D8a	Điều 8a. Chế độ kế toán, kiểm toán, quản lý tài sản	vbhn30 bnnmt d8a dieu 8a che do ke toan kiem toan quan ly tai san
+VBHN30_BNNMT/D9	Điều 9. Công khai thông tin	vbhn30 bnnmt d9 dieu 9 cong khai thong tin
+VBHN30_BNNMT/D10	Điều 10. Mối quan hệ giữa Quỹ trung ương và Quỹ cấp tỉnh	vbhn30 bnnmt d10 dieu 10 moi quan he giua quy trung uong va quy cap tinh
+VBHN30_BNNMT/D11	Điều 11. Bộ máy quản lý và điều hành	vbhn30 bnnmt d11 dieu 11 bo may quan ly va dieu hanh
+VBHN30_BNNMT/D12	Điều 12. Nguồn tài chính	vbhn30 bnnmt d12 dieu 12 nguon tai chinh
+VBHN30_BNNMT/D13	Điều 13. Đối tượng được miễn, giảm, tạm hoãn đóng góp	vbhn30 bnnmt d13 dieu 13 doi tuong duoc mien giam tam hoan dong gop
+VBHN30_BNNMT/D14	Điều 14. Thẩm quyền quyết định miễn, giảm, tạm hoãn và thời hạn được miễn, giảm, tạm hoãn	vbhn30 bnnmt d14 dieu 14 tham quyen quyet dinh mien giam tam hoan va thoi han duoc mien giam tam hoan
+VBHN30_BNNMT/D15	Điều 15. Quản lý thu, kế hoạch thu nộp	vbhn30 bnnmt d15 dieu 15 quan ly thu ke hoach thu nop
+VBHN30_BNNMT/D16	Điều 16. Nội dung chi	vbhn30 bnnmt d16 dieu 16 noi dung chi
+VBHN30_BNNMT/D17	Điều 17. Thẩm quyền chi	vbhn30 bnnmt d17 dieu 17 tham quyen chi
+VBHN30_BNNMT/D18	Điều 18. Báo cáo, phê duyệt quyết toán	vbhn30 bnnmt d18 dieu 18 bao cao phe duyet quyet toan
+VBHN30_BNNMT/D18a	Điều 18a. Chế độ kế toán, kiểm toán, quản lý tài sản	vbhn30 bnnmt d18a dieu 18a che do ke toan kiem toan quan ly tai san
+VBHN30_BNNMT/D19	Điều 19. Thanh tra, kiểm toán và giám sát hoạt động	vbhn30 bnnmt d19 dieu 19 thanh tra kiem toan va giam sat hoat dong
+VBHN30_BNNMT/D20	Điều 20. Chế độ thông tin, công khai nguồn thu, chi	vbhn30 bnnmt d20 dieu 20 che do thong tin cong khai nguon thu chi
+VBHN30_BNNMT/D21	Điều 21. Điều tiết từ Quỹ cấp tỉnh về Quỹ trung ương	vbhn30 bnnmt d21 dieu 21 dieu tiet tu quy cap tinh ve quy trung uong
+VBHN30_BNNMT/D22	Điều 22. Điều tiết từ Quỹ trung ương về Quỹ cấp tỉnh	vbhn30 bnnmt d22 dieu 22 dieu tiet tu quy trung uong ve quy cap tinh
+VBHN30_BNNMT/D23	Điều 23. Điều chuyển giữa các Quỹ cấp tỉnh	vbhn30 bnnmt d23 dieu 23 dieu chuyen giua cac quy cap tinh
+VBHN30_BNNMT/D24	Điều 24. Trách nhiệm của Bộ Nông nghiệp và Phát triển nông thôn và các bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ liên quan và Ủy ban nhân dân các cấp	vbhn30 bnnmt d24 dieu 24 trach nhiem cua bo nong nghiep va phat trien nong thon va cac bo co quan ngang bo co quan thuoc chinh phu lien quan va uy ban nhan dan cac cap
+VBHN30_BNNMT/D25	Điều 25. Hiệu lực thi hành	vbhn30 bnnmt d25 dieu 25 hieu luc thi hanh
+VBHN30_BNNMT/D26	Điều 26. Trách nhiệm thi hành	vbhn30 bnnmt d26 dieu 26 trach nhiem thi hanh
+VBHN32_BNNMT/D1	Điều 1. Phạm vi điều chỉnh	vbhn32 bnnmt d1 dieu 1 pham vi dieu chinh
+VBHN32_BNNMT/D2	Điều 2. Đối tượng áp dụng	vbhn32 bnnmt d2 dieu 2 doi tuong ap dung
+VBHN32_BNNMT/D3	Điều 3. Nguyên tắc hỗ trợ	vbhn32 bnnmt d3 dieu 3 nguyen tac ho tro
+VBHN32_BNNMT/D4	Điều 4. Đối tượng hỗ trợ	vbhn32 bnnmt d4 dieu 4 doi tuong ho tro
+VBHN32_BNNMT/D5	Điều 5. Mức hỗ trợ bị thiệt hại do thiên tai, dịch hại thực vật	vbhn32 bnnmt d5 dieu 5 muc ho tro bi thiet hai do thien tai dich hai thuc vat
+VBHN32_BNNMT/D6	Điều 6. Trình tự, trách nhiệm thực hiện hỗ trợ	vbhn32 bnnmt d6 dieu 6 trinh tu trach nhiem thuc hien ho tro
+VBHN32_BNNMT/D7	Điều 7. Nguồn lực, nguyên tắc hỗ trợ kinh phí	vbhn32 bnnmt d7 dieu 7 nguon luc nguyen tac ho tro kinh phi
+VBHN32_BNNMT/D8	Điều 8. Trách nhiệm của các bộ, cơ quan ngang bộ	vbhn32 bnnmt d8 dieu 8 trach nhiem cua cac bo co quan ngang bo
+VBHN32_BNNMT/D9	Điều 9. Trách nhiệm của Ủy ban nhân dân cấp tỉnh	vbhn32 bnnmt d9 dieu 9 trach nhiem cua uy ban nhan dan cap tinh
+VBHN32_BNNMT/D10	Điều 10. Trách nhiệm của các đối tượng thụ hưởng từ ngân sách nhà nước	vbhn32 bnnmt d10 dieu 10 trach nhiem cua cac doi tuong thu huong tu ngan sach nha nuoc
+VBHN32_BNNMT/D11	Điều 11. Quy định chuyển tiếp	vbhn32 bnnmt d11 dieu 11 quy dinh chuyen tiep
+VBHN32_BNNMT/D12	Điều 12. Điều khoản thi hành	vbhn32 bnnmt d12 dieu 12 dieu khoan thi hanh
+VBHN32_BNNMT/PL1	Phụ lục 1. PHỤ LỤC	vbhn32 bnnmt pl1 phu luc 1 phu luc
+VBHN33_BNNMT/D1	Điều 1. Phạm vi điều chỉnh	vbhn33 bnnmt d1 dieu 1 pham vi dieu chinh
+VBHN33_BNNMT/D2	Điều 2. Đối tượng áp dụng	vbhn33 bnnmt d2 dieu 2 doi tuong ap dung
+VBHN33_BNNMT/D3	Điều 3. Trình tự xây dựng kế hoạch phòng, chống thiên tai	vbhn33 bnnmt d3 dieu 3 trinh tu xay dung ke hoach phong chong thien tai
+VBHN33_BNNMT/D4	Điều 4. Nội dung kế hoạch phòng, chống thiên tai cấp tỉnh	vbhn33 bnnmt d4 dieu 4 noi dung ke hoach phong chong thien tai cap tinh
+VBHN33_BNNMT/D5	Điều 5. Đặc điểm dân sinh, kinh tế - xã hội và cơ sở hạ tầng trên địa bàn cấp tỉnh	vbhn33 bnnmt d5 dieu 5 dac diem dan sinh kinh te xa hoi va co so ha tang tren dia ban cap tinh
+VBHN33_BNNMT/D6	Điều 6. Đánh giá hiện trạng công tác phòng, chống thiên tai	vbhn33 bnnmt d6 dieu 6 danh gia hien trang cong tac phong chong thien tai
+VBHN33_BNNMT/D7	Điều 7. Xác định, đánh giá rủi ro thiên tai	vbhn33 bnnmt d7 dieu 7 xac dinh danh gia rui ro thien tai
+VBHN33_BNNMT/D8	Điều 8. Nội dung, biện pháp phòng, chống thiên tai	vbhn33 bnnmt d8 dieu 8 noi dung bien phap phong chong thien tai
+VBHN33_BNNMT/D9	Điều 9. Nguồn lực, tiến độ hằng năm và 05 năm để thực hiện kế hoạch phòng, chống thiên tai	vbhn33 bnnmt d9 dieu 9 nguon luc tien do hang nam va 05 nam de thuc hien ke hoach phong chong thien tai
+VBHN33_BNNMT/D10	Điều 10. Trách nhiệm của tổ chức, cá nhân trong việc thực hiện, kiểm tra, theo dõi việc thực hiện kế hoạch phòng, chống thiên tai	vbhn33 bnnmt d10 dieu 10 trach nhiem cua to chuc ca nhan trong viec thuc hien kiem tra theo doi viec thuc hien ke hoach phong chong thien tai
+VBHN33_BNNMT/D17	Điều 17. Nội dung kế hoạch phòng, chống thiên tai cấp xã	vbhn33 bnnmt d17 dieu 17 noi dung ke hoach phong chong thien tai cap xa
+VBHN33_BNNMT/D18	Điều 18. Đặc điểm dân sinh, kinh tế - xã hội, cơ sở hạ tầng trên địa bàn cấp xã	vbhn33 bnnmt d18 dieu 18 dac diem dan sinh kinh te xa hoi co so ha tang tren dia ban cap xa
+VBHN33_BNNMT/D19	Điều 19. Đánh giá hiện trạng công tác phòng, chống thiên tai cấp xã	vbhn33 bnnmt d19 dieu 19 danh gia hien trang cong tac phong chong thien tai cap xa
+VBHN33_BNNMT/D20	Điều 20. Nội dung và biện pháp phòng, chống thiên tai	vbhn33 bnnmt d20 dieu 20 noi dung va bien phap phong chong thien tai
+VBHN33_BNNMT/D20a	Điều 20a. Đề xuất nhu cầu về nguồn lực thực hiện kế hoạch phòng, chống thiên tai cấp xã	vbhn33 bnnmt d20a dieu 20a de xuat nhu cau ve nguon luc thuc hien ke hoach phong chong thien tai cap xa
+VBHN33_BNNMT/D21	Điều 21. Trách nhiệm tổ chức thực hiện kế hoạch phòng, chống thiên tai	vbhn33 bnnmt d21 dieu 21 trach nhiem to chuc thuc hien ke hoach phong chong thien tai
+VBHN33_BNNMT/D22	Điều 22. Trách nhiệm và nguồn kinh phí xây dựng, cập nhật kế hoạch phòng, chống thiên tai các cấp ở địa phương	vbhn33 bnnmt d22 dieu 22 trach nhiem va nguon kinh phi xay dung cap nhat ke hoach phong chong thien tai cac cap o dia phuong
+VBHN33_BNNMT/D23	Điều 23. Báo cáo kết quả thực hiện kế hoạch phòng, chống thiên tai	vbhn33 bnnmt d23 dieu 23 bao cao ket qua thuc hien ke hoach phong chong thien tai
+VBHN33_BNNMT/D24	Điều 24. Quy định chuyển tiếp	vbhn33 bnnmt d24 dieu 24 quy dinh chuyen tiep
+VBHN33_BNNMT/D25	Điều 25. Hiệu lực thi hành	vbhn33 bnnmt d25 dieu 25 hieu luc thi hanh
+VBHN33_BNNMT/PLI	Phụ lục I. ĐÁNH GIÁ CẤP ĐỘ RỦI RO THIÊN TAI	vbhn33 bnnmt pli phu luc i danh gia cap do rui ro thien tai
+VBHN33_BNNMT/PLII	Phụ lục II. MỘT SỐ BIỆN PHÁP CỤ THỂ VỚI LOẠI HÌNH THIÊN TAI	vbhn33 bnnmt plii phu luc ii mot so bien phap cu the voi loai hinh thien tai
+VBHN33_BNNMT/PLIII	Phụ lục III. BIỆN PHÁP CƠ BẢN PHÒNG, CHỐNG THIÊN TAI CẤP TỈNH	vbhn33 bnnmt pliii phu luc iii bien phap co ban phong chong thien tai cap tinh
+VBHN33_BNNMT/PLIV	Phụ lục IV. BIỆN PHÁP CƠ BẢN PHÒNG, CHỐNG THIÊN TAI CẤP XÃ	vbhn33 bnnmt pliv phu luc iv bien phap co ban phong chong thien tai cap xa
+VBHN33_BNNMT/PLV	Phụ lục V. MẪU BÁO CÁO KẾT QUẢ THỰC HIỆN CÁC NHIỆM VỤ, CHƯƠNG TRÌNH, ĐỀ ÁN, DỰ ÁN TẠI KẾ HOẠCH PHÒNG, CHỐNG THIÊN TAI CÁC CẤP	vbhn33 bnnmt plv phu luc v mau bao cao ket qua thuc hien cac nhiem vu chuong trinh de an du an tai ke hoach phong chong thien tai cac cap
 VBHN34/D1	Điều 1. Phạm vi điều chỉnh	vbhn34 d1 dieu 1 pham vi dieu chinh
 VBHN34/D2	Điều 2. Giải thích từ ngữ	vbhn34 d2 dieu 2 giai thich tu ngu
 VBHN34/D3	Điều 3. Áp dụng Luật Lưu trữ và pháp luật có liên quan	vbhn34 d3 dieu 3 ap dung luat luu tru va phap luat co lien quan
@@ -3458,7 +3691,7 @@ VBHN34/D14	Điều 14. Xác định giá trị tài liệu	vbhn34 d14 dieu 14 xa
 VBHN34/D15	Điều 15. Thời hạn lưu trữ hồ sơ, tài liệu	vbhn34 d15 dieu 15 thoi han luu tru ho so tai lieu
 VBHN34/D16	Điều 16. Hủy tài liệu lưu trữ	vbhn34 d16 dieu 16 huy tai lieu luu tru
 VBHN34/D17	Điều 17. Thời hạn, yêu cầu và hồ sơ, tài liệu nộp vào lưu trữ	vbhn34 d17 dieu 17 thoi han yeu cau va ho so tai lieu nop vao luu tru
-VBHN34/D18	Điều 18. Cơ quan, tổ chức nộp hồ sơ, tài liệu vào lưu trữ lịch sử của	vbhn34 d18 dieu 18 co quan to chuc nop ho so tai lieu vao luu tru lich su cua
+VBHN34/D18	Điều 18. Cơ quan, tổ chức nộp hồ sơ, tài liệu vào lưu trữ lịch sử của Nhà nước	vbhn34 d18 dieu 18 co quan to chuc nop ho so tai lieu vao luu tru lich su cua nha nuoc
 VBHN34/D19	Điều 19. Quyền và trách nhiệm của cơ quan, tổ chức trong việc thu nộp hồ sơ, tài liệu vào lưu trữ lịch sử	vbhn34 d19 dieu 19 quyen va trach nhiem cua co quan to chuc trong viec thu nop ho so tai lieu vao luu tru lich su
 VBHN34/D20	Điều 20. Yêu cầu bảo quản, thống kê tài liệu lưu trữ	vbhn34 d20 dieu 20 yeu cau bao quan thong ke tai lieu luu tru
 VBHN34/D21	Điều 21. Kho lưu trữ chuyên dụng	vbhn34 d21 dieu 21 kho luu tru chuyen dung
@@ -3506,6 +3739,18 @@ VBHN34/D62	Điều 62. Hợp tác quốc tế về lưu trữ	vbhn34 d62 dieu 62
 VBHN34/D63	Điều 63. Sửa đổi, bổ sung một số điều của các luật có liên quan	vbhn34 d63 dieu 63 sua doi bo sung mot so dieu cua cac luat co lien quan
 VBHN34/D64	Điều 64. Hiệu lực thi hành	vbhn34 d64 dieu 64 hieu luc thi hanh
 VBHN34/D65	Điều 65. Quy định chuyển tiếp	vbhn34 d65 dieu 65 quy dinh chuyen tiep
+VBHN34_BNNMT/D1	Điều 1. Phạm vi điều chỉnh	vbhn34 bnnmt d1 dieu 1 pham vi dieu chinh
+VBHN34_BNNMT/D2	Điều 2. Đối tượng áp dụng	vbhn34 bnnmt d2 dieu 2 doi tuong ap dung
+VBHN34_BNNMT/D3	Điều 3. Giải thích từ ngữ	vbhn34 bnnmt d3 dieu 3 giai thich tu ngu
+VBHN34_BNNMT/D4	Điều 4. Nguyên tắc bảo đảm yêu cầu phòng, chống thiên tai trong quản lý, vận hành, sử dụng các khu khai thác khoáng sản, khai thác tài nguyên thiên nhiên khác, đô thị, du lịch, công nghiệp, di tích lịch sử; điểm du lịch; điểm dân cư nông thôn và công trình.	vbhn34 bnnmt d4 dieu 4 nguyen tac bao dam yeu cau phong chong thien tai trong quan ly van hanh su dung cac khu khai thac khoang san khai thac tai nguyen thien nhien khac do thi du lich cong nghiep di tich lich su diem du lich diem dan cu nong thon va cong trinh
+VBHN34_BNNMT/D5	Điều 5. Nội dung bảo đảm yêu cầu phòng, chống thiên tai trong quản lý, vận hành, sử dụng các khu khai thác khoáng sản, khai thác tài nguyên thiên nhiên khác, đô thị, du lịch, công nghiệp, di tích lịch sử; điểm du lịch; điểm dân cư nông thôn và công trình	vbhn34 bnnmt d5 dieu 5 noi dung bao dam yeu cau phong chong thien tai trong quan ly van hanh su dung cac khu khai thac khoang san khai thac tai nguyen thien nhien khac do thi du lich cong nghiep di tich lich su diem du lich diem dan cu nong thon va cong trinh
+VBHN34_BNNMT/D6	Điều 6. Trách nhiệm bảo đảm yêu cầu phòng, chống thiên tai	vbhn34 bnnmt d6 dieu 6 trach nhiem bao dam yeu cau phong chong thien tai
+VBHN34_BNNMT/D7	Điều 7. Bảo đảm yêu cầu phòng, chống thiên tai đối với việc quản lý công trình phòng, chống sạt lở bờ sông, bờ biển	vbhn34 bnnmt d7 dieu 7 bao dam yeu cau phong chong thien tai doi voi viec quan ly cong trinh phong chong sat lo bo song bo bien
+VBHN34_BNNMT/D8	Điều 8. Bảo đảm yêu cầu phòng, chống thiên tai đối với việc quản lý, vận hành và sử dụng công trình đê điều	vbhn34 bnnmt d8 dieu 8 bao dam yeu cau phong chong thien tai doi voi viec quan ly van hanh va su dung cong trinh de dieu
+VBHN34_BNNMT/D9	Điều 9. Bảo đảm yêu cầu phòng, chống thiên tai đối với việc quản lý, khai thác, vận hành công trình đập, hồ chứa nước thủy lợi, công trình chống úng, chống hạn và chống xâm nhập mặn.	vbhn34 bnnmt d9 dieu 9 bao dam yeu cau phong chong thien tai doi voi viec quan ly khai thac van hanh cong trinh dap ho chua nuoc thuy loi cong trinh chong ung chong han va chong xam nhap man
+VBHN34_BNNMT/D10	Điều 10. Bảo đảm yêu cầu phòng chống thiên tai đối với việc quản lý, vận hành, sử dụng khu neo đậu tránh trú bão cho tàu cá	vbhn34 bnnmt d10 dieu 10 bao dam yeu cau phong chong thien tai doi voi viec quan ly van hanh su dung khu neo dau tranh tru bao cho tau ca
+VBHN34_BNNMT/D11	Điều 11. (được bãi bỏ)	vbhn34 bnnmt d11 dieu 11 duoc bai bo
+VBHN34_BNNMT/D12	Điều 12. Hiệu lực thi hành	vbhn34 bnnmt d12 dieu 12 hieu luc thi hanh
 VBHN36/D1	Điều 1. Phạm vi điều chỉnh	vbhn36 d1 dieu 1 pham vi dieu chinh
 VBHN36/D2	Điều 2. Giải thích từ ngữ	vbhn36 d2 dieu 2 giai thich tu ngu
 VBHN36/D3	Điều 3. Áp dụng Luật Đấu thầu trong trường hợp có quy định khác với điều ước quốc tế, thỏa thuận vay nước ngoài	vbhn36 d3 dieu 3 ap dung luat dau thau trong truong hop co quy dinh khac voi dieu uoc quoc te thoa thuan vay nuoc ngoai
@@ -3652,6 +3897,73 @@ VBHN36/D143	Điều 143. Sửa đổi, bổ sung một số điều của Nghị
 VBHN36/D144	Điều 144. Quy định chuyển tiếp	vbhn36 d144 dieu 144 quy dinh chuyen tiep
 VBHN36/D145	Điều 145. Hiệu lực thi hành	vbhn36 d145 dieu 145 hieu luc thi hanh
 VBHN36/D146	Điều 146. Trách nhiệm thi hành	vbhn36 d146 dieu 146 trach nhiem thi hanh
+VBHN36_BNNMT/D1	Điều 1. Phạm vi điều chỉnh	vbhn36 bnnmt d1 dieu 1 pham vi dieu chinh
+VBHN36_BNNMT/D2	Điều 2. Đối tượng áp dụng	vbhn36 bnnmt d2 dieu 2 doi tuong ap dung
+VBHN36_BNNMT/D3	Điều 3. Giải thích từ ngữ	vbhn36 bnnmt d3 dieu 3 giai thich tu ngu
+VBHN36_BNNMT/D4	Điều 4. Chi phí lập, thẩm định, phê duyệt và điều chỉnh quy hoạch	vbhn36 bnnmt d4 dieu 4 chi phi lap tham dinh phe duyet va dieu chinh quy hoach
+VBHN36_BNNMT/D5	Điều 5. Quy trình lập, thẩm định, phê duyệt quy hoạch	vbhn36 bnnmt d5 dieu 5 quy trinh lap tham dinh phe duyet quy hoach
+VBHN36_BNNMT/D6	Điều 6. Nhiệm vụ lập quy hoạch	vbhn36 bnnmt d6 dieu 6 nhiem vu lap quy hoach
+VBHN36_BNNMT/D7	Điều 7. Thẩm định nhiệm vụ lập quy hoạch	vbhn36 bnnmt d7 dieu 7 tham dinh nhiem vu lap quy hoach
+VBHN36_BNNMT/D8	Điều 8. Phê duyệt nhiệm vụ lập quy hoạch	vbhn36 bnnmt d8 dieu 8 phe duyet nhiem vu lap quy hoach
+VBHN36_BNNMT/D9	Điều 9. (được bãi bỏ)	vbhn36 bnnmt d9 dieu 9 duoc bai bo
+VBHN36_BNNMT/D10	Điều 10. Nguyên tắc và nội dung quy hoạch	vbhn36 bnnmt d10 dieu 10 nguyen tac va noi dung quy hoach
+VBHN36_BNNMT/D11	Điều 11. Lấy ý kiến về quy hoạch	vbhn36 bnnmt d11 dieu 11 lay y kien ve quy hoach
+VBHN36_BNNMT/D12	Điều 12. Hội đồng thẩm định quy hoạch	vbhn36 bnnmt d12 dieu 12 hoi dong tham dinh quy hoach
+VBHN36_BNNMT/D13	Điều 13. Hồ sơ trình thẩm định quy hoạch	vbhn36 bnnmt d13 dieu 13 ho so trinh tham dinh quy hoach
+VBHN36_BNNMT/D14	Điều 14. Nội dung thẩm định quy hoạch	vbhn36 bnnmt d14 dieu 14 noi dung tham dinh quy hoach
+VBHN36_BNNMT/D15	Điều 15. Thẩm định quy hoạch	vbhn36 bnnmt d15 dieu 15 tham dinh quy hoach
+VBHN36_BNNMT/D16	Điều 16. Phê duyệt quy hoạch	vbhn36 bnnmt d16 dieu 16 phe duyet quy hoach
+VBHN36_BNNMT/D17	Điều 17. Thẩm quyền điều chỉnh quy hoạch	vbhn36 bnnmt d17 dieu 17 tham quyen dieu chinh quy hoach
+VBHN36_BNNMT/D18	Điều 18. Căn cứ điều chỉnh quy hoạch	vbhn36 bnnmt d18 dieu 18 can cu dieu chinh quy hoach
+VBHN36_BNNMT/D19	Điều 19. Trình tự, thủ tục điều chỉnh quy hoạch	vbhn36 bnnmt d19 dieu 19 trinh tu thu tuc dieu chinh quy hoach
+VBHN36_BNNMT/D20	Điều 20. Bộ Nông nghiệp và Môi trường	vbhn36 bnnmt d20 dieu 20 bo nong nghiep va moi truong
+VBHN36_BNNMT/D21	Điều 21. Các bộ, cơ quan ngang bộ	vbhn36 bnnmt d21 dieu 21 cac bo co quan ngang bo
+VBHN36_BNNMT/D22	Điều 22. Ủy ban nhân dân cấp tỉnh	vbhn36 bnnmt d22 dieu 22 uy ban nhan dan cap tinh
+VBHN36_BNNMT/D23	Điều 23. Hiệu lực thi hành	vbhn36 bnnmt d23 dieu 23 hieu luc thi hanh
+VBHN36_BNNMT/D24	Điều 24. Trách nhiệm thi hành	vbhn36 bnnmt d24 dieu 24 trach nhiem thi hanh
+VBHN37_BNNMT/D1	Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng	vbhn37 bnnmt d1 dieu 1 pham vi dieu chinh va doi tuong ap dung
+VBHN37_BNNMT/D2	Điều 2. Phân loại và phân cấp đê theo Điều 4 của Luật Đê điều được quy định như sau:	vbhn37 bnnmt d2 dieu 2 phan loai va phan cap de theo dieu 4 cua luat de dieu duoc quy dinh nhu sau
+VBHN37_BNNMT/D3	Điều 3. Chính sách của nhà nước trong lĩnh vực đê điều theo Điều 6	vbhn37 bnnmt d3 dieu 3 chinh sach cua nha nuoc trong linh vuc de dieu theo dieu 6
+VBHN37_BNNMT/D4	Điều 4. (được bãi bỏ)	vbhn37 bnnmt d4 dieu 4 duoc bai bo
+VBHN37_BNNMT/D5	Điều 5. Sử dụng bãi sông, bãi nổi hoặc cù lao nơi chưa có công trình xây dựng theo điểm c khoản 3 Điều 26 của Luật Đê điều được quy định như sau:	vbhn37 bnnmt d5 dieu 5 su dung bai song bai noi hoac cu lao noi chua co cong trinh xay dung theo diem c khoan 3 dieu 26 cua luat de dieu duoc quy dinh nhu sau
+VBHN37_BNNMT/D6	Điều 6. Quy định chi tiết khoản 2, khoản 4 Điều 27 của Luật Đê điều như sau:	vbhn37 bnnmt d6 dieu 6 quy dinh chi tiet khoan 2 khoan 4 dieu 27 cua luat de dieu nhu sau
+VBHN37_BNNMT/D7	Điều 7. Cơ cấu tổ chức của lực lượng chuyên trách quản lý đê điều theo khoản 2 Điều 37 của Luật Đê điều được quy định như sau:	vbhn37 bnnmt d7 dieu 7 co cau to chuc cua luc luong chuyen trach quan ly de dieu theo khoan 2 dieu 37 cua luat de dieu duoc quy dinh nhu sau
+VBHN37_BNNMT/D8	Điều 8. Chế độ, chính sách đối với lực lượng chuyên trách quản lý đê điều theo khoản 2 Điều 37 của Luật Đê điều được quy định như sau:	vbhn37 bnnmt d8 dieu 8 che do chinh sach doi voi luc luong chuyen trach quan ly de dieu theo khoan 2 dieu 37 cua luat de dieu duoc quy dinh nhu sau
+VBHN37_BNNMT/D9	Điều 9. (được bãi bỏ)	vbhn37 bnnmt d9 dieu 9 duoc bai bo
+VBHN37_BNNMT/D10	Điều 10. Xử lý vi phạm pháp luật về đê điều theo Điều 46 của Luật Đê điều được quy định như sau:	vbhn37 bnnmt d10 dieu 10 xu ly vi pham phap luat ve de dieu theo dieu 46 cua luat de dieu duoc quy dinh nhu sau
+VBHN37_BNNMT/D11	Điều 11. Hiệu lực thi hành	vbhn37 bnnmt d11 dieu 11 hieu luc thi hanh
+VBHN37_BNNMT/PL1	Phụ lục 1. QUY ĐỊNH VỀ PHÙ HIỆU, CẤP HIỆU, THẺ VÀ SẮC PHỤC CỦA LỰC LƯỢNG CHUYÊN TRÁCH QUẢN LÝ ĐÊ ĐIỀU	vbhn37 bnnmt pl1 phu luc 1 quy dinh ve phu hieu cap hieu the va sac phuc cua luc luong chuyen trach quan ly de dieu
+VBHN42_BNNMT/D1	Điều 1. Phạm vi điều chỉnh	vbhn42 bnnmt d1 dieu 1 pham vi dieu chinh
+VBHN42_BNNMT/D2	Điều 2. Đối tượng áp dụng	vbhn42 bnnmt d2 dieu 2 doi tuong ap dung
+VBHN42_BNNMT/D3	Điều 3. Quy định về việc chấp thuận	vbhn42 bnnmt d3 dieu 3 quy dinh ve viec chap thuan
+VBHN42_BNNMT/D4	Điều 4. Quy định về việc lấy ý kiến	vbhn42 bnnmt d4 dieu 4 quy dinh ve viec lay y kien
+VBHN42_BNNMT/D5	Điều 5. Hiệu lực thi hành	vbhn42 bnnmt d5 dieu 5 hieu luc thi hanh
+VBHN44_BNNMT/D1	Điều 1. Phạm vi điều chỉnh	vbhn44 bnnmt d1 dieu 1 pham vi dieu chinh
+VBHN44_BNNMT/D2	Điều 2. Đối tượng áp dụng	vbhn44 bnnmt d2 dieu 2 doi tuong ap dung
+VBHN44_BNNMT/D3	Điều 3. Quy trình lập kế hoạch duy tu, bảo dưỡng đê điều từ nguồn ngân sách trung ương	vbhn44 bnnmt d3 dieu 3 quy trinh lap ke hoach duy tu bao duong de dieu tu nguon ngan sach trung uong
+VBHN44_BNNMT/D4	Điều 4. Quy trình thực hiện kế hoạch duy tu, bảo dưỡng đê điều từ nguồn ngân sách trung ương	vbhn44 bnnmt d4 dieu 4 quy trinh thuc hien ke hoach duy tu bao duong de dieu tu nguon ngan sach trung uong
+VBHN44_BNNMT/D5	Điều 5. Xử lý khẩn cấp (cấp bách) sự cố đê điều từ nguồn ngân sách trung ương	vbhn44 bnnmt d5 dieu 5 xu ly khan cap cap bach su co de dieu tu nguon ngan sach trung uong
+VBHN44_BNNMT/D6	Điều 6. Kế hoạch duy tu, bảo dưỡng đê điều và xử lý khẩn cấp (cấp bách) sự cố đê điều từ nguồn ngân sách địa phương	vbhn44 bnnmt d6 dieu 6 ke hoach duy tu bao duong de dieu va xu ly khan cap cap bach su co de dieu tu nguon ngan sach dia phuong
+VBHN44_BNNMT/D7	Điều 7. Hiệu lực thi hành	vbhn44 bnnmt d7 dieu 7 hieu luc thi hanh
+VBHN44_BNNMT/PLI	Phụ lục I. BẢNG TỔNG HỢP KẾ HOẠCH DUY TU, BẢO DƯỠNG ĐÊ ĐIỀU	vbhn44 bnnmt pli phu luc i bang tong hop ke hoach duy tu bao duong de dieu
+VBHN44_BNNMT/PLII	Phụ lục II. THÀNH PHẦN HỒ SƠ BÁO CÁO SỰ CỐ ĐÊ ĐIỀU	vbhn44 bnnmt plii phu luc ii thanh phan ho so bao cao su co de dieu
+VBHN44_BNNMT/PLIII	Phụ lục III. THÀNH PHẦN HỒ SƠ PHƯƠNG ÁN (DỰ ÁN) XỬ LÝ KHẨN CẤP (CẤP BÁCH) SỰ CỐ ĐÊ ĐIỀU	vbhn44 bnnmt pliii phu luc iii thanh phan ho so phuong an du an xu ly khan cap cap bach su co de dieu
+VBHN45_BNNMT/D1	Điều 1. Phạm vi điều chỉnh	vbhn45 bnnmt d1 dieu 1 pham vi dieu chinh
+VBHN45_BNNMT/D2	Điều 2. Đối tượng áp dụng	vbhn45 bnnmt d2 dieu 2 doi tuong ap dung
+VBHN45_BNNMT/D3	Điều 3. Giải thích từ ngữ	vbhn45 bnnmt d3 dieu 3 giai thich tu ngu
+VBHN45_BNNMT/D4	Điều 4. Cấp đê đặc biệt	vbhn45 bnnmt d4 dieu 4 cap de dac biet
+VBHN45_BNNMT/D5	Điều 5. Phân cấp đê sông	vbhn45 bnnmt d5 dieu 5 phan cap de song
+VBHN45_BNNMT/D6	Điều 6. Phân cấp đê biển và đê cửa sông	vbhn45 bnnmt d6 dieu 6 phan cap de bien va de cua song
+VBHN45_BNNMT/D7	Điều 7. Phân cấp đê bao và đê chuyên dùng	vbhn45 bnnmt d7 dieu 7 phan cap de bao va de chuyen dung
+VBHN45_BNNMT/D8	Điều 8. Phân cấp đê bối	vbhn45 bnnmt d8 dieu 8 phan cap de boi
+VBHN45_BNNMT/D9	Điều 9. Điều chỉnh tăng, giảm cấp đê	vbhn45 bnnmt d9 dieu 9 dieu chinh tang giam cap de
+VBHN45_BNNMT/D10	Điều 10. Xác định ranh giới đê sông, đê cửa sông, đê biển	vbhn45 bnnmt d10 dieu 10 xac dinh ranh gioi de song de cua song de bien
+VBHN45_BNNMT/D11	Điều 11. Trách nhiệm thực hiện quy định về phân cấp đê	vbhn45 bnnmt d11 dieu 11 trach nhiem thuc hien quy dinh ve phan cap de
+VBHN45_BNNMT/D12	Điều 12. Nguyên tắc quy định tải trọng cho phép đối với xe cơ giới đi trên đê	vbhn45 bnnmt d12 dieu 12 nguyen tac quy dinh tai trong cho phep doi voi xe co gioi di tren de
+VBHN45_BNNMT/D13	Điều 13. Tải trọng cho phép đối với xe cơ giới đi trên đê	vbhn45 bnnmt d13 dieu 13 tai trong cho phep doi voi xe co gioi di tren de
+VBHN45_BNNMT/D14	Điều 14. Trách nhiệm thực hiện quy định về tải trọng cho phép đối với xe cơ giới đi trên đê	vbhn45 bnnmt d14 dieu 14 trach nhiem thuc hien quy dinh ve tai trong cho phep doi voi xe co gioi di tren de
+VBHN45_BNNMT/D15	Điều 15. Hiệu lực thi hành	vbhn45 bnnmt d15 dieu 15 hieu luc thi hanh
+VBHN45_BNNMT/D16	Điều 16. Trách nhiệm thi hành	vbhn45 bnnmt d16 dieu 16 trach nhiem thi hanh
 VBHN60_BTC/D1	Điều 1. Phạm vi điều chỉnh	vbhn60 btc d1 dieu 1 pham vi dieu chinh
 VBHN60_BTC/D2	Điều 2. Đối tượng áp dụng	vbhn60 btc d2 dieu 2 doi tuong ap dung
 VBHN60_BTC/D3	Điều 3. Hình thức xử phạt và biện pháp khắc phục hậu quả	vbhn60 btc d3 dieu 3 hinh thuc xu phat va bien phap khac phuc hau qua
@@ -3929,7 +4241,7 @@ VBHN85/D38	Điều 38. Nguyên tắc hợp tác quốc tế trong phòng, chốn
 VBHN85/D39	Điều 39. Nội dung hợp tác quốc tế về phòng, chống thiên tai	vbhn85 d39 dieu 39 noi dung hop tac quoc te ve phong chong thien tai
 VBHN85/D39a	Điều 39a. Khoa học và công nghệ trong phòng, chống thiên tai?	vbhn85 d39a dieu 39a khoa hoc va cong nghe trong phong chong thien tai
 VBHN85/D40	Điều 40. Cơ quan đầu mối và cơ quan có thẩm quyền hợp tác quốc tế về phòng, chống thiên tai	vbhn85 d40 dieu 40 co quan dau moi va co quan co tham quyen hop tac quoc te ve phong chong thien tai
-VBHN85/D41	Điều 41. Quyền và nghĩa vụ của tổ chức, cá nhân nước ngoài, tổ chức quốc tế tham gia hoạt động ứng phó và khắc phục hậu quả thiên tai tại	vbhn85 d41 dieu 41 quyen va nghia vu cua to chuc ca nhan nuoc ngoai to chuc quoc te tham gia hoat dong ung pho va khac phuc hau qua thien tai tai
+VBHN85/D41	Điều 41. Quyền và nghĩa vụ của tổ chức, cá nhân nước ngoài, tổ chức quốc tế tham gia hoạt động ứng phó và khắc phục hậu quả thiên tai tại Việt Nam	vbhn85 d41 dieu 41 quyen va nghia vu cua to chuc ca nhan nuoc ngoai to chuc quoc te tham gia hoat dong ung pho va khac phuc hau qua thien tai tai viet nam
 VBHN85/D42	Điều 42. Trách nhiệm quản lý nhà nước của Chính phủ, bộ và cơ quan ngang bộ	vbhn85 d42 dieu 42 trach nhiem quan ly nha nuoc cua chinh phu bo va co quan ngang bo
 VBHN85/D43	Điều 43. Trách nhiệm của Ủy ban nhân dân các cấp	vbhn85 d43 dieu 43 trach nhiem cua uy ban nhan dan cac cap
 VBHN85/D44	Điều 44. (được bãi bỏ)	vbhn85 d44 dieu 44 duoc bai bo
@@ -3960,14 +4272,14 @@ VBHN89/PLIV~dm	Phụ lục IV. Phụ lục IV	vbhn89 pliv dm phu luc iv phu luc 
 VBHN89/PLV~dm	Phụ lục V. Phụ lục V	vbhn89 plv dm phu luc v phu luc v
 VBHN89/PLVI~dm	Phụ lục VI. Phụ lục VI	vbhn89 plvi dm phu luc vi phu luc vi
 VBHN89/PLVII~dm	Phụ lục VII. Phụ lục VII	vbhn89 plvii dm phu luc vii phu luc vii
-VBHN89/PLI	Phụ lục I. Phụ lục I	vbhn89 pli phu luc i phu luc i
-VBHN89/PLII	Phụ lục II. Phụ lục II	vbhn89 plii phu luc ii phu luc ii
-VBHN89/PLIII	Phụ lục III. Phụ lục III	vbhn89 pliii phu luc iii phu luc iii
-VBHN89/PLIV	Phụ lục IV. Phụ lục IV	vbhn89 pliv phu luc iv phu luc iv
-VBHN89/PLV	Phụ lục V. Phụ lục V	vbhn89 plv phu luc v phu luc v
-VBHN89/PLVI	Phụ lục VI. Phụ lục VI	vbhn89 plvi phu luc vi phu luc vi
-VBHN89/PLVII	Phụ lục VII. Phụ lục VII	vbhn89 plvii phu luc vii phu luc vii
-VBHN89/PLVIII	Phụ lục VIII. Phụ lục VIII	vbhn89 plviii phu luc viii phu luc viii
+VBHN89/PLI	Phụ lục I. PHƯƠNG PHÁP XÁC ĐỊNH SƠ BỘ TỔNG MỨC ĐẦU TƯ XÂY DỰNG, TỔNG MỨC ĐẦU TƯ XÂY DỰNG	vbhn89 pli phu luc i phuong phap xac dinh so bo tong muc dau tu xay dung tong muc dau tu xay dung
+VBHN89/PLII	Phụ lục II. PHƯƠNG PHÁP XÁC ĐỊNH DỰ TOÁN XÂY DỰNG	vbhn89 plii phu luc ii phuong phap xac dinh du toan xay dung
+VBHN89/PLIII	Phụ lục III. PHƯƠNG PHÁP XÁC ĐỊNH CHI PHÍ XÂY DỰNG	vbhn89 pliii phu luc iii phuong phap xac dinh chi phi xay dung
+VBHN89/PLIV	Phụ lục IV. PHƯƠNG PHÁP XÁC ĐỊNH GIÁ CÔNG TÁC XÂY DỰNG VÀ GIÁ NHÓM CÔNG TÁC XÂY DỰNG	vbhn89 pliv phu luc iv phuong phap xac dinh gia cong tac xay dung va gia nhom cong tac xay dung
+VBHN89/PLV	Phụ lục V. PHƯƠNG PHÁP XÁC ĐỊNH DỰ TOÁN CHI PHÍ KHẢO SÁT XÂY DỰNG VÀ CHI PHÍ THÍ NGHIỆM CHUYÊN NGÀNH XÂY DỰNG	vbhn89 plv phu luc v phuong phap xac dinh du toan chi phi khao sat xay dung va chi phi thi nghiem chuyen nganh xay dung
+VBHN89/PLVI	Phụ lục VI. PHƯƠNG PHÁP XÁC ĐỊNH DỰ TOÁN CHI PHÍ TƯ VẤN	vbhn89 plvi phu luc vi phuong phap xac dinh du toan chi phi tu van
+VBHN89/PLVII	Phụ lục VII. MẪU CÔNG BỐ GIÁ VẬT LIỆU XÂY DỰNG, GIÁ NHÂN CÔNG XÂY DỰNG, GIÁ CA MÁY VÀ THIẾT BỊ THI CÔNG	vbhn89 plvii phu luc vii mau cong bo gia vat lieu xay dung gia nhan cong xay dung gia ca may va thiet bi thi cong
+VBHN89/PLVIII	Phụ lục VIII. MẪU BÁO CÁO THẨM TRA, THẨM ĐỊNH TỔNG MỨC ĐẦU TƯ, DỰ TOÁN XÂY DỰNG CÔNG TRÌNH	vbhn89 plviii phu luc viii mau bao cao tham tra tham dinh tong muc dau tu du toan xay dung cong trinh
 VBHN91/D1	Điều 1. Phạm vi điều chỉnh	vbhn91 d1 dieu 1 pham vi dieu chinh
 VBHN91/D2	Điều 2. Đối tượng áp dụng	vbhn91 d2 dieu 2 doi tuong ap dung
 VBHN91/D3	Điều 3. Giải thích từ ngữ	vbhn91 d3 dieu 3 giai thich tu ngu
@@ -4044,10 +4356,10 @@ VBHN91/D73	Điều 73. Trách nhiệm thi hành	vbhn91 d73 dieu 73 trach nhiem t
 VBHN91/D74	Điều 74. (được bãi bỏ)	vbhn91 d74 dieu 74 duoc bai bo
 VBHN91/D75	Điều 75. Hiệu lực thi hành	vbhn91 d75 dieu 75 hieu luc thi hanh
 VBHN91/D76	Điều 76. Điều khoản chuyển tiếp	vbhn91 d76 dieu 76 dieu khoan chuyen tiep
-VBHN91/PLI	Phụ lục I. Phụ lục I	vbhn91 pli phu luc i phu luc i
-VBHN91/PLII	Phụ lục II. Phụ lục II	vbhn91 plii phu luc ii phu luc ii
-VBHN91/PLIII	Phụ lục III. Phụ lục III	vbhn91 pliii phu luc iii phu luc iii
-VBHN91/PLIV	Phụ lục IV. Phụ lục IV	vbhn91 pliv phu luc iv phu luc iv
+VBHN91/PLI	Phụ lục I. MẪU TỜ TRÌNH VÀ CÁC VĂN BẢN TRONG QUY TRÌNH THỰC HIỆN THẨM ĐỊNH BÁO CÁO NGHIÊN CỨU KHẢ THI, THIẾT KẾ XÂY DỰNG TRIỂN KHAI SAU KHI DỰ ÁN ĐƯỢC PHÊ DUYỆT	vbhn91 pli phu luc i mau to trinh va cac van ban trong quy trinh thuc hien tham dinh bao cao nghien cuu kha thi thiet ke xay dung trien khai sau khi du an duoc phe duyet
+VBHN91/PLII	Phụ lục II. MẪU CÁC VĂN BẢN TRONG QUY TRÌNH CẤP GIẤY PHÉP XÂY DỰNG	vbhn91 plii phu luc ii mau cac van ban trong quy trinh cap giay phep xay dung
+VBHN91/PLIII	Phụ lục III. PHÂN LOẠI DỰ ÁN ĐẦU TƯ XÂY DỰNG THEO CÔNG NĂNG PHỤC VỤ VÀ TÍNH CHẤT CHUYÊN NGÀNH CỦA CÔNG TRÌNH	vbhn91 pliii phu luc iii phan loai du an dau tu xay dung theo cong nang phuc vu va tinh chat chuyen nganh cua cong trinh
+VBHN91/PLIV	Phụ lục IV. DANH MỤC CÔNG TRÌNH ẢNH HƯỞNG LỚN ĐẾN AN TOÀN, LỢI ÍCH CỘNG ĐỒNG	vbhn91 pliv phu luc iv danh muc cong trinh anh huong lon den an toan loi ich cong dong
 VBHN97/D1	Điều 1. Phạm vi điều chỉnh	vbhn97 d1 dieu 1 pham vi dieu chinh
 VBHN97/D2	Điều 2. Đối tượng áp dụng	vbhn97 d2 dieu 2 doi tuong ap dung
 VBHN97/D3	Điều 3. Giải thích từ ngữ	vbhn97 d3 dieu 3 giai thich tu ngu

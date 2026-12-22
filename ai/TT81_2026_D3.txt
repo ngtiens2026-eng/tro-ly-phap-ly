@@ -1,0 +1,11 @@
+MÃ: TT81_2026/D3
+VĂN BẢN: Thông tư quy định chế độ, quy trình bảo trì tài sản kết cấu hạ tầng thủy lợi — Thông tư 81/2026/TT-BNNMT; ban hành 11/12/2026; hiệu lực từ 01/02/2027
+Điều 3. Giải thích từ ngữ
+1. Kiểm tra là việc xem xét bằng trực quan hoặc sử dụng thiết bị chuyên dụng để phát hiện các dấu hiệu hư hỏng nhằm đánh giá hiện trạng của công trình, máy móc, thiết bị.
+2. Quan trắc là hoạt động theo dõi, đo đạc, ghi nhận sự biến đổi về hình học, biến dạng, chuyển dịch và các thông số kỹ thuật khác của công trình, máy móc, thiết bị và môi trường xung quanh theo thời gian.
+3. Kiểm định xây dựng là hoạt động kiểm tra, đánh giá chất lượng hoặc nguyên nhân hư hỏng và các thông số kỹ thuật khác của công trình, máy móc, thiết bị hoặc bộ phận công trình thông qua khảo sát, quan trắc, thí nghiệm kết hợp tính toán, phân tích.
+4. Bảo dưỡng là hoạt động đơn giản, phải làm hằng ngày hoặc thường xuyên, sử dụng lao động, vật liệu để duy trì sự hoạt động bình thường của công trình và máy móc, thiết bị.
+5. Sửa chữa thường xuyên là công việc có tính chất thường xuyên hằng năm, khắc phục những hư hỏng công trình và máy móc, thiết bị nhằm chống xuống cấp, không dẫn đến hư hỏng lớn hơn, bảo đảm hoạt động bình thường của tài sản kết cấu hạ tầng thủy lợi.
+6. Sửa chữa định kỳ là hoạt động sửa chữa hư hỏng, cải tạo, bổ sung hoặc thay thế bộ phận công trình, hạng mục công trình, thiết bị lắp đặt vào công trình bị hư hỏng được thực hiện định kỳ theo quy định của quy trình bảo trì và trên cơ sở đánh giá thực trạng công trình hằng năm.
+7. Sửa chữa đột xuất là hoạt động được thực hiện khi bộ phận công trình, hạng mục công trình, thiết bị lắp đặt vào công trình bị hư hỏng do chịu tác động đột xuất như gió, bão, lũ lụt, động đất, va đập, cháy và những tác động đột xuất khác hoặc khi bộ phận công trình, hạng mục công trình, thiết bị lắp đặt vào công trình có biểu hiện xuống cấp ảnh hưởng đến an toàn sử dụng, vận hành, khai thác công trình.
+8. Quy trình bảo trì là tài liệu quy định về trình tự, nội dung và chỉ dẫn thực hiện các công việc bảo trì cho công trình và máy móc, thiết bị.

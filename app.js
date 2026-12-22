@@ -127,7 +127,12 @@
       return link;
     }
     function unitTitle(unit, code) {
-      const prefix = [levels.get(unit.cap) || "", unit.so].filter(Boolean).join(" ");
+      let so = unit.so;
+      if (unit.cap === "phu_luc") {
+        if (/^phụ lục/i.test(unit.tieu_de || "")) return unit.tieu_de;
+        if (/^phụ lục\.?$/i.test(String(unit.noi_dung || "").split("\n", 1)[0].trim())) so = "";   // bản gốc không đánh số phụ lục
+      }
+      const prefix = [levels.get(unit.cap) || "", so].filter(Boolean).join(" ");
       return [prefix, unit.tieu_de].filter(Boolean).join(". ") || code;
     }
     function badge(label) {
@@ -587,7 +592,7 @@
         const u0 = units.get(target), k0 = lead && u0 && u0.cap === "diem" && u0.cha ? units.get(u0.cha) : null;
         if (k0 && k0.cap === "khoan" && k0.noi_dung) {   // điểm: kèm câu dẫn của khoản
           p.append(k0.so ? k0.so + ". " : "");
-          appendContent(p, k0.noi_dung, u0.cha);
+          noiDungVaBang(p, k0.noi_dung, u0.cha);
           p.append("\n   " + (u0.so ? u0.so + ") " : ""));
         }
         const walk = (c, d) => {
@@ -597,7 +602,7 @@
           if (u.noi_dung) {
             if (any) p.append("\n");
             p.append("  ".repeat(Math.max(0, d - 1)) + lbl);
-            appendContent(p, u.noi_dung, c);
+            noiDungVaBang(p, u.noi_dung, c);
             any = true;
           }
           for (const k of children.get(c) || []) walk(k, d + 1);
@@ -1095,6 +1100,45 @@
       }
       hitText(container, text.slice(end), code);
     }
+
+    // 22/12/2026: các dòng "a | b | c" liền nhau -> bảng thật. Chỉ canh cột khi chắc chắn (cùng số ô, hoặc thiếu đúng ô STT / ô cuối);
+    // bảng có ô gộp phức tạp thì giữ nguyên từng dòng để không đặt số nhầm cột.
+    function hangBang(lines) {
+      const R = lines.map(l => l.split("|").map(x => x.trim())), n = R[0].length;
+      if (n < 2 || R.some(r => r.length > n)) return null;
+      for (const r of R) {
+        if (r.length === n) continue;
+        const ngan = r[0].length <= 5 && !r[0].startsWith("-");
+        if (ngan) while (r.length < n) r.push("");          // "2 | Đập, hồ chứa nước"
+        else if (r.length === n - 1) r.unshift("");         // "- Cấp I | 50 | 2"
+        else return null;
+      }
+      return R;
+    }
+    function noiDungVaBang(container, text, code) {
+      if (!text || !text.includes(" | ")) return appendContent(container, text, code);
+      const L = text.split("\n"), doan = [];
+      for (const l of L) {
+        const b = l.includes(" | "), cuoi = doan[doan.length - 1];
+        if (cuoi && cuoi.b === b) cuoi.l.push(l); else doan.push({b, l: [l]});
+      }
+      doan.forEach((d, i) => {
+        const R = d.b && d.l.length > 1 ? hangBang(d.l) : null;
+        if (!R) { appendContent(container, d.l.join("\n") + (i < doan.length - 1 && !(doan[i + 1].b && doan[i + 1].l.length > 1 && hangBang(doan[i + 1].l)) ? "\n" : ""), code); return; }
+        const khung = el("span", undefined, "bang-khung"), bang = el("table", undefined, "bang-vb");
+        R.forEach((r, h) => {
+          const tr = el("tr");
+          r.forEach((o, c) => {
+            const td = el(h ? "td" : "th");
+            if (h && /^[≥≤<>\d][\d.,\s÷–%≥≤<>-]*$/.test(o)) td.className = "so";
+            appendContent(td, o, code);
+            tr.append(td);
+          });
+          bang.append(tr);
+        });
+        khung.append(bang); container.append(khung);
+      });
+    }
     function unitNode(code) {
       const unit = units.get(code), wrapper = el("section", undefined, "unit");
       if (["khoan", "diem"].includes(unit.cap)) wrapper.classList.add(unit.cap);
@@ -1128,7 +1172,7 @@
         const prefix = unit.so ? `${unit.so}${unit.cap === "diem" ? ")" : "."} ` : "";
         hitText(paragraph, prefix + (unit.tieu_de ? unit.tieu_de + " " : ""), code);
       }
-      appendContent(paragraph, unit.noi_dung || "", code);
+      noiDungVaBang(paragraph, unit.noi_dung || "", code);
       const boEdge = (incoming.get(code) || []).filter(e => e.loai === "bai_bo");   /* 17/12/2026: bãi bỏ chưa tới ngày hiệu lực thì ghi "bị bãi bỏ từ …" */
       if (boEdge.length) {
         const sau = boEdge.every(e => e.hieu_luc_tu && e.hieu_luc_tu > today);

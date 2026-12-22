@@ -6,4 +6,4 @@ Việc nạo vét, khơi thông luồng để mở mới, cải tạo, nâng c�
 2. Trường hợp phạm vi cần nạo vét nằm sát phía bờ bị sạt lở hoặc có nguy cơ sạt lở thì phải xem xét, điều chỉnh luồng phù hợp để hạn chế nguy cơ sạt lở bờ sông.
 3. Trường hợp đang thực hiện việc nạo vét mà có hiện tượng sạt lở bờ thì phải tạm dừng việc nạo vét, đồng thời báo cáo ngay cho chính quyền địa phương và Sở Nông nghiệp và Môi trường nơi có hoạt động nạo vét để chủ trì, phối hợp với các cơ quan có liên quan kiểm tra, xác định nguyên nhân, mức độ tác động tới lòng, bờ, bãi sông, báo cáo Ủy ban nhân dân cấp tỉnh xem xét, quyết định.
 LIÊN KẾT (đã ghi trong hệ thống):
-- khoản 3 Điều 63 Văn bản hợp nhất 08/VBHN-BNNMT bị thay / bỏ cụm từ bởi điểm c khoản 43 Điều 1 Nghị định 23/2026/NĐ-CP (từ 17/01/2026) [Máy bắt]
+- khoản 3 Điều 63 Văn bản hợp nhất 08/VBHN-BNNMT bị thay / bỏ cụm từ bởi điểm c khoản 43 Điều 1 Nghị định 23/2026/NĐ-CP (từ 17/01/2026) [Đã xác minh]

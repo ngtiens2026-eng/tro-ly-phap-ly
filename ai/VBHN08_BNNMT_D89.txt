@@ -13,4 +13,4 @@ Việc giám sát hoạt động khai thác nước mặt đối với công tr�
    a) Đối với thông số quan trắc để giám sát trực tuyến, không quá 15 phút 01 lần;
    b) Đối với thông số quan trắc để giám sát định kỳ: cập nhật số liệu về Hệ thống thông tin cơ sở, dữ liệu tài nguyên nước quốc gia được thực hiện theo chế độ quan trắc và cung cấp thông tin theo quy định của pháp luật về an toàn đập, hồ chứa; trường hợp hồ chứa thuộc phạm vi điều chỉnh của quy trình vận hành liên hồ chứa quan trắc theo quy định của quy trình vận hành liên hồ chứa. Khi có dự báo, cảnh báo bão khẩn cấp, áp thấp nhiệt đới gần bờ hoặc các hình thế thời tiết khác gây mưa lũ thực hiện cung cấp số liệu vận hành theo yêu cầu của cơ quan quản lý nhà nước về tài nguyên nước.
 LIÊN KẾT (đã ghi trong hệ thống):
-- Điều 89 Văn bản hợp nhất 08/VBHN-BNNMT được sửa đổi bởi khoản 37 Điều 1 Nghị định 23/2026/NĐ-CP (từ 17/01/2026) [Máy bắt]
+- Điều 89 Văn bản hợp nhất 08/VBHN-BNNMT được sửa đổi bởi khoản 37 Điều 1 Nghị định 23/2026/NĐ-CP (từ 17/01/2026) [Đã xác minh]

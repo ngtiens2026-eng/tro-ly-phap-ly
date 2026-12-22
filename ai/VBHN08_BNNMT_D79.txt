@@ -4,3 +4,5 @@ VĂN BẢN: Nghị định quy định chi tiết thi hành một số điều c
 1. Việc xây dựng cơ sở dữ liệu tài nguyên nước quốc gia phải đảm bảo cập nhật đầy đủ, chính xác, có tính pháp lý các thông tin, dữ liệu về tài nguyên nước của cơ quan quản lý nhà nước, của tổ chức, cá nhân có liên quan.
 2. Việc cập nhật cơ sở dữ liệu tài nguyên nước quốc gia phải được thực hiện thường xuyên, kịp thời, đảm bảo tính pháp lý, chính xác.
 3. Việc cập nhật cơ sở dữ liệu tài nguyên nước thực hiện theo quy định kỹ thuật của Bộ trưởng Bộ Nông nghiệp và Môi trường .
+LIÊN KẾT (đã ghi trong hệ thống):
+- khoản 3 Điều 79 Văn bản hợp nhất 08/VBHN-BNNMT bị thay / bỏ cụm từ bởi điểm b khoản 43 Điều 1 Nghị định 23/2026/NĐ-CP (từ 17/01/2026) [Đã xác minh]

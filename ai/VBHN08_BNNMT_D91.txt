@@ -10,4 +10,4 @@ Việc giám sát hoạt động khai thác nước mặt đối với công tr�
    a) Đối với thông số lưu lượng khai thác quy định tại điểm a khoản 1 Điều này, phải cập nhật hằng ngày (trước 10 giờ sáng ngày hôm sau) số liệu lưu lượng và thời gian khai thác tương ứng trong ngày vào Hệ thống thông tin, cơ sở dữ liệu tài nguyên nước quốc gia;
    b) Đối với thông số chất lượng nước trong quá trình khai thác quy định tại điểm b khoản 1 Điều này, thực hiện cập nhật số liệu vào hệ thống thông tin, cơ sở dữ liệu tài nguyên nước quốc gia không quá 05 ngày làm việc kể từ ngày có kết quả phân tích. Vị trí, thông số, tần suất quan trắc chất lượng nước phục vụ giám sát thực hiện theo quy định của giấy phép khai thác, sử dụng nước mặt (nếu có).
 LIÊN KẾT (đã ghi trong hệ thống):
-- điểm a khoản 1 Điều 91 Văn bản hợp nhất 08/VBHN-BNNMT được sửa đổi bởi khoản 39 Điều 1 Nghị định 23/2026/NĐ-CP (từ 17/01/2026) [Máy bắt]
+- điểm a khoản 1 Điều 91 Văn bản hợp nhất 08/VBHN-BNNMT được sửa đổi bởi khoản 39 Điều 1 Nghị định 23/2026/NĐ-CP (từ 17/01/2026) [Đã xác minh]

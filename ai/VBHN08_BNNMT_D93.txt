@@ -6,4 +6,4 @@ Việc giám sát hoạt động khai thác nước biển đối với công tr
 2. Hình thức giám sát: thực hiện quan trắc để giám sát định kỳ đối với các thông số quy định tại khoản 1 Điều này; khuyến khích thực hiện quan trắc tự động để giám sát trực tuyến đối với thông số quy định tại khoản 1 Điều này.
 3. Chế độ quan trắc để giám sát: cập nhật hằng ngày (trước 10 giờ sáng ngày hôm sau) số liệu tổng lượng nước khai thác trong ngày vào Hệ thống thông tin, cơ sở dữ liệu tài nguyên nước quốc gia.
 LIÊN KẾT (đã ghi trong hệ thống):
-- khoản 2 Điều 93 Văn bản hợp nhất 08/VBHN-BNNMT bị thay / bỏ cụm từ bởi điểm m khoản 44 Điều 1 Nghị định 23/2026/NĐ-CP (từ 17/01/2026) [Máy bắt]
+- khoản 2 Điều 93 Văn bản hợp nhất 08/VBHN-BNNMT bị thay / bỏ cụm từ bởi điểm m khoản 44 Điều 1 Nghị định 23/2026/NĐ-CP (từ 17/01/2026) [Đã xác minh]
