@@ -3,7 +3,7 @@ VĂN BẢN: Luật Phòng, chống thiên tai (hợp nhất đến Luật 146/20
 Điều 26. Các biện pháp cơ bản ứng phó thiên tai
 Căn cứ vào loại thiên tai, cấp độ rủi ro thiên tai xảy ra, Ban chỉ đạo Phòng thủ dân sự quốc gia; ban chỉ huy phòng thủ dân sự Bộ, cơ quan ngang Bộ: ban chỉ huy phòng thủ dân sự địa phương quyết định lựa chọn một hoặc một số biện pháp phù hợp sau đây:
 1. Biện pháp cơ bản ứng phó đối với bão, áp thấp nhiệt đới, mưa lớn, lũ, lũ quét, ngập lụt, nước dâng, sạt lở đất do mưa lũ hoặc dòng chảy, sụt lún đất do mưa lũ hoặc dòng chảy được quy định như sau:
-   a) Sơ tán người ra khỏi khu vực nguy hiểm, nơi không bảo đảm an toàn; tập trung triển khai biện pháp bảo đảm an toàn cho người, đặc biệt đối tượng dễ bị tổn thương trong tình huống thiên tai khẩn cấp; 54 Cụm từ “Ban chỉ huy phòng. chống thiên tai và tìm kiếm cứu nạn” được thay thế bằng cụm từ “Ban chỉ huy phòng thủ dân sự” theo quy định tại điểm m khoản 4 Điều 54 của Luật Phòng thủ dân sự số 18/2023/QH15, có hiệu lực kể từ ngày 01 tháng 7 năm 2024. 5S Khoản này được sửa đổi, bổ sung theo quy định tại khoản l5 Điều 1 của Luật số 60/2020/QH14 sửa đổi, bổ sung một số điều của Luật Phòng. chống thiên tai và Luật Đê điều, có hiệu lực kề từ ngày 01 tháng 7 năm 2021. 56 Đoạn mở đầu này được sửa đổi, bổ sung theo quy định tại điểm d khoản 4 Điều 54 của Luật Phòng thủ dân sự số 18/2023/QH15, có hiệu lực kể từ ngày 01 tháng 7 năm 2024.
+   a) Sơ tán người ra khỏi khu vực nguy hiểm, nơi không bảo đảm an toàn; tập trung triển khai biện pháp bảo đảm an toàn cho người, đặc biệt đối tượng dễ bị tổn thương trong tình huống thiên tai khẩn cấp;
    b) Di chuyển tàu thuyền, phương tiện nuôi trồng thuỷ sản trên biển, ven biển, trên sông ra khỏi khu vực nguy hiểm; tổ chức kiểm đếm, hướng dẫn tàu thuyền neo đậu hoặc thực hiện biện pháp khác để bảo đảm an toàn;
    c) Thực hiện biện pháp bảo đảm an toàn đối với nhà cửa, công sở, bệnh viện, trường học, kho tàng, công trình và cơ sở kinh tế, an ninh, quốc phòng:
    d) Chủ động thực hiện biện pháp bảo vệ sản xuất;
@@ -27,4 +27,5 @@ Căn cứ vào loại thiên tai, cấp độ rủi ro thiên tai xảy ra, Ban 
    b) Chủ động sơ tán ra khỏi khu vực chịu ảnh hưởng của sóng thần;
    c) Tổ chức tìm kiếm cứu nạn, cứu chữa người bị thương:
    d) Bố trí nơi ở tạm, hỗ trợ lương thực, thuốc chữa bệnh, nước uống, nhu yếu phẩm khác cho người dân bị ảnh hưởng;
-   đ) Bảo đảm an ninh, trật tự an toàn xã hội, bảo vệ tài sản của Nhà nước và Nhân dân tại khu vực xảy ra thiên tai. 5.5 Đối với nắng nóng, lốc, sét, mưa đá, gió mạnh trên biển, sương mù, cháy rừng do tự nhiên và các loại thiên tai khác thì căn cứ vào dự báo, cảnh báo, tính chất và diễn biến thực tế của từng loại thiên tai, chủ động triển khai biện pháp ứng phó phù hợp với tình huống cụ thể.
+   đ) Bảo đảm an ninh, trật tự an toàn xã hội, bảo vệ tài sản của Nhà nước và Nhân dân tại khu vực xảy ra thiên tai.
+5. Đối với nắng nóng, lốc, sét, mưa đá, gió mạnh trên biển, sương mù, cháy rừng do tự nhiên và các loại thiên tai khác thì căn cứ vào dự báo, cảnh báo, tính chất và diễn biến thực tế của từng loại thiên tai, chủ động triển khai biện pháp ứng phó phù hợp với tình huống cụ thể.

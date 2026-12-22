@@ -747,6 +747,7 @@ ND115_2026/D29	Điều 29. Thẩm quyền và trách nhiệm của các bộ, ng
 ND115_2026/D30	Điều 30. Điều khoản chuyển tiếp	nd115 2026 d30 dieu 30 dieu khoan chuyen tiep
 ND115_2026/D31	Điều 31. Hiệu lực thi hành	nd115 2026 d31 dieu 31 hieu luc thi hanh
 ND115_2026/D32	Điều 32. Trách nhiệm thi hành	nd115 2026 d32 dieu 32 trach nhiem thi hanh
+ND115_2026/PL1	Phụ lục 1. PHỤ LỤC	nd115 2026 pl1 phu luc 1 phu luc
 ND118_2021/D1	Điều 1. Phạm vi điều chỉnh	nd118 2021 d1 dieu 1 pham vi dieu chinh
 ND118_2021/D2	Điều 2. Đối tượng áp dụng	nd118 2021 d2 dieu 2 doi tuong ap dung
 ND118_2021/D3	Điều 3. Đối tượng bị xử phạt vi phạm hành chính	nd118 2021 d3 dieu 3 doi tuong bi xu phat vi pham hanh chinh
@@ -2810,12 +2811,12 @@ VBHN08_BNNMT/D10a	Điều 10a. Nội dung của Quy hoạch tổng hợp tài ng
 VBHN08_BNNMT/D10	Điều 10. Quy định chung về lập, thẩm định, phê duyệt quy hoạch tổng hợp tài nguyên nước và hạ tầng thủy lợi lưu vực sông liên tỉnh	vbhn08 bnnmt d10 dieu 10 quy dinh chung ve lap tham dinh phe duyet quy hoach tong hop tai nguyen nuoc va ha tang thuy loi luu vuc song lien tinh
 VBHN08_BNNMT/D11	Điều 11. Thẩm định đề cương lập quy hoạch	vbhn08 bnnmt d11 dieu 11 tham dinh de cuong lap quy hoach
 VBHN08_BNNMT/D12	Điều 12. Phê duyệt đề cương lập quy hoạch	vbhn08 bnnmt d12 dieu 12 phe duyet de cuong lap quy hoach
-VBHN08_BNNMT/D13	Điều 13. Lập quy hoạch 1 . Căn cứ đề cương lập quy hoạch đã được phê duyệt, cơ quan lập quy hoạch xây dựng các nội dung của quy hoạch tổng hợp tài nguyên nước và hạ tầng thủy lợi lưu vực sông liên tỉnh theo quy định của Nghị định này và hoàn thiện hồ sơ quy hoạch theo quy định tại khoản 2 Điều này.	vbhn08 bnnmt d13 dieu 13 lap quy hoach 1 can cu de cuong lap quy hoach da duoc phe duyet co quan lap quy hoach xay dung cac noi dung cua quy hoach tong hop tai nguyen nuoc va ha tang thuy loi luu vuc song lien tinh theo quy dinh cua nghi dinh nay va hoan thien ho so quy hoach theo quy dinh tai khoan 2 dieu nay
+VBHN08_BNNMT/D13	Điều 13. Lập quy hoạch	vbhn08 bnnmt d13 dieu 13 lap quy hoach
 VBHN08_BNNMT/D14	Điều 14. Lấy ý kiến về quy hoạch	vbhn08 bnnmt d14 dieu 14 lay y kien ve quy hoach
 VBHN08_BNNMT/D15	Điều 15. Hội đồng thẩm định quy hoạch	vbhn08 bnnmt d15 dieu 15 hoi dong tham dinh quy hoach
 VBHN08_BNNMT/D16	Điều 16. Nội dung thẩm định quy hoạch	vbhn08 bnnmt d16 dieu 16 noi dung tham dinh quy hoach
 VBHN08_BNNMT/D17	Điều 17. Tổ chức thẩm định quy hoạch	vbhn08 bnnmt d17 dieu 17 to chuc tham dinh quy hoach
-VBHN08_BNNMT/D18	Điều 18. Phê duyệt quy hoạch 1 . Bộ trưởng Bộ Nông nghiệp và Môi trường phê duyệt quy hoạch tổng hợp tài nguyên nước và hạ tầng thủy lợi lưu vực sông liên tỉnh.	vbhn08 bnnmt d18 dieu 18 phe duyet quy hoach 1 bo truong bo nong nghiep va moi truong phe duyet quy hoach tong hop tai nguyen nuoc va ha tang thuy loi luu vuc song lien tinh
+VBHN08_BNNMT/D18	Điều 18. Phê duyệt quy hoạch	vbhn08 bnnmt d18 dieu 18 phe duyet quy hoach
 VBHN08_BNNMT/D19	Điều 19. Trình tự, thủ tục, điều chỉnh quy hoạch tổng hợp tài nguyên nước và hạ tầng thuỷ lợi lưu vực sông liên tỉnh	vbhn08 bnnmt d19 dieu 19 trinh tu thu tuc dieu chinh quy hoach tong hop tai nguyen nuoc va ha tang thuy loi luu vuc song lien tinh
 VBHN08_BNNMT/D20	Điều 20. Danh mục lưu vực sông liên tỉnh phải lập quy hoạch	vbhn08 bnnmt d20 dieu 20 danh muc luu vuc song lien tinh phai lap quy hoach
 VBHN08_BNNMT/D21	Điều 21. Nguồn nước phải lập hành lang bảo vệ	vbhn08 bnnmt d21 dieu 21 nguon nuoc phai lap hanh lang bao ve
@@ -3647,7 +3648,6 @@ VBHN36/D139	Điều 139. Thành phần, trách nhiệm và hoạt động của 
 VBHN36/D140	Điều 140. Xử lý tình huống trong đấu thầu qua mạng và không qua mạng	vbhn36 d140 dieu 140 xu ly tinh huong trong dau thau qua mang va khong qua mang
 VBHN36/D141	Điều 141. Quản lý nhà thầu	vbhn36 d141 dieu 141 quan ly nha thau
 VBHN36/D142	Điều 142. Người có thẩm quyền đối với các dự án thành phần, tiểu dự án	vbhn36 d142 dieu 142 nguoi co tham quyen doi voi cac du an thanh phan tieu du an
-VBHN36/D28~2	Điều 28. Điều khoản thi hành	vbhn36 d28 2 dieu 28 dieu khoan thi hanh
 VBHN36/D143	Điều 143. Sửa đổi, bổ sung một số điều của Nghị định số 32/2019/NĐ-CP ngày 10 tháng 4 năm 2019 của Chính phủ quy định giao nhiệm vụ, đặt hàng hoặc đấu thầu cung cấp sản phẩm, dịch vụ công sử dụng ngân sách nhà nước từ nguồn kinh phí chi thường xuyên (đã được sửa đổi, bổ sung một số điều theo Nghị định số 111/2025/NĐ-CP ngày 22 tháng 5 năm 2025 của Chính phủ)	vbhn36 d143 dieu 143 sua doi bo sung mot so dieu cua nghi dinh so 32 2019 nd cp ngay 10 thang 4 nam 2019 cua chinh phu quy dinh giao nhiem vu dat hang hoac dau thau cung cap san pham dich vu cong su dung ngan sach nha nuoc tu nguon kinh phi chi thuong xuyen da duoc sua doi bo sung mot so dieu theo nghi dinh so 111 2025 nd cp ngay 22 thang 5 nam 2025 cua chinh phu
 VBHN36/D144	Điều 144. Quy định chuyển tiếp	vbhn36 d144 dieu 144 quy dinh chuyen tiep
 VBHN36/D145	Điều 145. Hiệu lực thi hành	vbhn36 d145 dieu 145 hieu luc thi hanh
@@ -3895,10 +3895,10 @@ VBHN85/D6	Điều 6. Nguồn nhân lực cho phòng, chống thiên tai?	vbhn85 
 VBHN85/D7	Điều 7. Vật tư, phương tiện, trang thiết bị, hệ thống thông tin, nhu yếu phẩm cho hoạt động phòng, chống thiên tai	vbhn85 d7 dieu 7 vat tu phuong tien trang thiet bi he thong thong tin nhu yeu pham cho hoat dong phong chong thien tai
 VBHN85/D8	Điều 8. Nguồn tài chính cho phòng, chống thiên tai	vbhn85 d8 dieu 8 nguon tai chinh cho phong chong thien tai
 VBHN85/D9	Điều 9. Ngân sách nhà nước cho phòng, chống thiên tai!	vbhn85 d9 dieu 9 ngan sach nha nuoc cho phong chong thien tai
-VBHN85/D10	Điều 10. Quỹ phòng, chống thiên tai 1.1 Quỹ phòng, chống thiên tai là quỹ tài chính nhà nước ngoài ngân sách bao gồm Quỹ phòng, chống thiên tai trung ương do Bộ Nông nghiệp và Môi trường !* quản lý và Quỹ phòng, chống thiên tai cấp tỉnh do Ủy ban nhân dân cấp tỉnh quản lý. 2.15 Nguồn tài chính của Quỹ phòng, chống thiên tai được quy định như sau:	vbhn85 d10 dieu 10 quy phong chong thien tai 1 1 quy phong chong thien tai la quy tai chinh nha nuoc ngoai ngan sach bao gom quy phong chong thien tai trung uong do bo nong nghiep va moi truong quan ly va quy phong chong thien tai cap tinh do uy ban nhan dan cap tinh quan ly 2 15 nguon tai chinh cua quy phong chong thien tai duoc quy dinh nhu sau
+VBHN85/D10	Điều 10. Quỹ phòng, chống thiên tai	vbhn85 d10 dieu 10 quy phong chong thien tai
 VBHN85/D11	Điều 11. Nguồn đóng góp tự nguyện cho phòng, chống thiên tai	vbhn85 d11 dieu 11 nguon dong gop tu nguyen cho phong chong thien tai
 VBHN85/D12	Điều 12. Các hành vi bị cấm	vbhn85 d12 dieu 12 cac hanh vi bi cam
-VBHN85/D13	Điều 13. Nội dung phòng ngừa thiên tai 1.18 Điều tra cơ bản, xây dựng, phê duyệt và thực hiện chiến lược, kế hoạch phòng, chống thiên tai. ¿Ã Lồng ghép nội dung phòng, chống thiên tai vào quy hoạch, kế hoạch phát triển kinh tế - xã hội của cả nước, của địa phương và quy hoạch, kế hoạch phát triển ngành.	vbhn85 d13 dieu 13 noi dung phong ngua thien tai 1 18 dieu tra co ban xay dung phe duyet va thuc hien chien luoc ke hoach phong chong thien tai a long ghep noi dung phong chong thien tai vao quy hoach ke hoach phat trien kinh te xa hoi cua ca nuoc cua dia phuong va quy hoach ke hoach phat trien nganh
+VBHN85/D13	Điều 13. Nội dung phòng ngừa thiên tai	vbhn85 d13 dieu 13 noi dung phong ngua thien tai
 VBHN85/D13a	Điều 13a. Điều tra cơ bản phòng, chống thiên tai?!	vbhn85 d13a dieu 13a dieu tra co ban phong chong thien tai
 VBHN85/D14	Điều 14. Chiến lược quốc gia về phòng, chống thiên tai	vbhn85 d14 dieu 14 chien luoc quoc gia ve phong chong thien tai
 VBHN85/D15	Điều 15. Kế hoạch phòng, chống thiên tai	vbhn85 d15 dieu 15 ke hoach phong chong thien tai

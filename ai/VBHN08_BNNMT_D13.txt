@@ -1,7 +1,7 @@
 MÃ: VBHN08_BNNMT/D13
 VĂN BẢN: Nghị định quy định chi tiết thi hành một số điều của Luật Tài nguyên nước (NĐ 53/2024 hợp nhất NĐ 23/2026) — Văn bản hợp nhất 08/VBHN-BNNMT; ban hành 02/02/2026; hiệu lực từ 01/07/2024
-Điều 13. Lập quy hoạch 1 . Căn cứ đề cương lập quy hoạch đã được phê duyệt, cơ quan lập quy hoạch xây dựng các nội dung của quy hoạch tổng hợp tài nguyên nước và hạ tầng thủy lợi lưu vực sông liên tỉnh theo quy định của Nghị định này và hoàn thiện hồ sơ quy hoạch theo quy định tại khoản 2 Điều này.
-Cơ quan lập quy hoạch có trách nhiệm tổ chức lập báo cáo đánh giá môi trường chiến lược theo quy định của pháp luật về bảo vệ môi trường. Báo cáo đánh giá môi trường chiến lược phải được lập, thẩm định đồng thời với quá trình lập, thẩm định quy hoạch.
+Điều 13. Lập quy hoạch
+1. Căn cứ đề cương lập quy hoạch đã được phê duyệt, cơ quan lập quy hoạch xây dựng các nội dung của quy hoạch tổng hợp tài nguyên nước và hạ tầng thủy lợi lưu vực sông liên tỉnh theo quy định của Nghị định này và hoàn thiện hồ sơ quy hoạch theo quy định tại khoản 2 Điều này. Cơ quan lập quy hoạch có trách nhiệm tổ chức lập báo cáo đánh giá môi trường chiến lược theo quy định của pháp luật về bảo vệ môi trường. Báo cáo đánh giá môi trường chiến lược phải được lập, thẩm định đồng thời với quá trình lập, thẩm định quy hoạch.
 2. Hồ sơ quy hoạch bao gồm:
    a) Báo cáo tổng hợp quy hoạch;
    b) Báo cáo tóm tắt;
@@ -12,7 +12,7 @@ Cơ quan lập quy hoạch có trách nhiệm tổ chức lập báo cáo đánh
    g) Các tài liệu khác có liên quan (nếu có);
    h) Báo cáo đánh giá môi trường chiến lược .
 LIÊN KẾT (đã ghi trong hệ thống):
-- Điều 13 Văn bản hợp nhất 08/VBHN-BNNMT được sửa đổi bởi khoản 6 Điều 1 Nghị định 23/2026/NĐ-CP (từ 17/01/2026) [Máy bắt · trỏ cấp trên]
+- khoản 1 Điều 13 Văn bản hợp nhất 08/VBHN-BNNMT được sửa đổi bởi khoản 6 Điều 1 Nghị định 23/2026/NĐ-CP (từ 17/01/2026) [Máy bắt]
 - điểm e khoản 2 Điều 13 Văn bản hợp nhất 08/VBHN-BNNMT bị thay / bỏ cụm từ bởi điểm e khoản 43 Điều 1 Nghị định 23/2026/NĐ-CP (từ 17/01/2026) [Máy bắt]
 - điểm đ khoản 2 Điều 13 Văn bản hợp nhất 08/VBHN-BNNMT bị thay / bỏ cụm từ bởi điểm k khoản 44 Điều 1 Nghị định 23/2026/NĐ-CP (từ 17/01/2026) [Máy bắt]
 - điểm h khoản 2 Điều 13 Văn bản hợp nhất 08/VBHN-BNNMT bị thay / bỏ cụm từ bởi điểm k khoản 44 Điều 1 Nghị định 23/2026/NĐ-CP (từ 17/01/2026) [Máy bắt]

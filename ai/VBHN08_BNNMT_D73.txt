@@ -6,5 +6,5 @@ Kết quả hạch toán tài nguyên nước được thể hiện qua các ch�
 2. Tổng lượng nước khai thác, sử dụng và xả nước thải vào nguồn nước.
 3. Mức sử dụng nước thực tế cho sinh hoạt, cho từng ngành kinh tế.
 4. Tải lượng chất ô nhiễm xả vào nguồn nước phân theo các ngành kinh tế.
-5. Hiệu suất sử dụng nước theo ngành kinh tế, theo phạm vi hạch toán, địa phương (đồng/m ); hiệu suất sử dụng nước gia tăng giữa các kỳ hạch toán (đồng/m ).
-6. Giá trị đóng góp của tài nguyên nước cho phát triển kinh tế - xã hội theo phạm vi hạch toán, địa phương (m /đồng); giá trị gia tăng của tài nguyên nước giữa các kỳ hạch toán (m /đồng).
+5. Hiệu suất sử dụng nước theo ngành kinh tế, theo phạm vi hạch toán, địa phương (đồng/m³); hiệu suất sử dụng nước gia tăng giữa các kỳ hạch toán (đồng/m³).
+6. Giá trị đóng góp của tài nguyên nước cho phát triển kinh tế - xã hội theo phạm vi hạch toán, địa phương (m³/đồng); giá trị gia tăng của tài nguyên nước giữa các kỳ hạch toán (m³/đồng).
