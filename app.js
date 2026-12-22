@@ -681,8 +681,10 @@
     // "điểm a, b khoản 2 Điều 5", "khoản 1 và khoản 2 Điều này", "khoản 3" (trong cùng Điều) — mỗi số một link riêng.
     // 20/12/2026 (tối): đọc cả chuỗi như bộ trích lkdk.doc_vi_tri — điểm chờ khoản kế tiếp, khoản chờ Điều kế tiếp;
     // cho phép trộn "điểm c khoản 2, khoản 3, điểm d khoản 6 Điều 64", "khoản 2, điểm a khoản 3 Điều 68" và nhóm ngăn bằng ";".
-    const REF_KW = /(?<![\p{L}\p{N}_])(?:các\s+)?(điểm|khoản|điều)\s+(này|\d+[a-zđ]?|[a-zđ])(?![\p{L}\p{N}_])/iuy;
-    const REF_START = /(?<![\p{L}\p{N}_])(?:các\s+)?(?:điểm|khoản|điều)\s+(?:này|\d+[a-zđ]?|[a-zđ])(?![\p{L}\p{N}_])/giu;
+    const REF_KW = /(?<![\p{L}\p{N}_])(?:các\s+)?(điểm|khoản|điều)\s+(này|\d+[a-zđ]?|[a-zđư]\d{0,2})(?![\p{L}\p{N}_])/iuy;
+    // 22/12/2026 (anh Tiến, NĐ 217 Điều 17 khoản 4): văn bản gốc in thiếu chữ "điểm" — "quy định tại a, b, c, d, đ và g khoản 3 Điều này"
+    const REF_BARE = String.raw`(?<=(?:tại|theo|thuộc)\s)[a-zđư](?=(?:(?:\s*,\s*|\s+(?:và|hoặc)\s+)[a-zđư](?![\p{L}\p{N}_]))*\s+khoản\s+(?:\d|này))`;
+    const REF_START = new RegExp(String.raw`(?<![\p{L}\p{N}_])(?:các\s+)?(?:điểm|khoản|điều)\s+(?:này|\d+[a-zđ]?|[a-zđư]\d{0,2})(?![\p{L}\p{N}_])|` + REF_BARE, "giu");
     const REF_LV = { "điểm": 0, "khoản": 1, "điều": 2 };
     function refChain(text, at) {
       const toks = [];
@@ -690,30 +692,35 @@
       for (;;) {
         let sep = "";
         if (toks.length) {
-          const m = /(\s*;\s*(?:(?:và|hoặc)\s+)?|\s*,\s*(?:(?:và|hoặc)\s+)?|\s+(?:và|hoặc)\s+|\s+)/iuy;
+          const m = /(\s*;\s*(?:(?:và|hoặc)\s+)?|\s*,\s*(?:(?:và|hoặc)\s+)?|\s+(?:và|hoặc)\s+|\s+của\s+(?=(?:các\s+)?(?:khoản|điều)\s)|\s+)/iuy;
           m.lastIndex = pos;
           const r = m.exec(text);
           if (!r) break;
           sep = r[0];
           // 20/12/2026 (Codex + Antigravity): xuống dòng không có dấu nối (",", ";", "và") hoặc gặp tiêu đề "Điều N." → dừng
-          if (sep.includes("\n") && (!/[,;]|(?:^|\s)(?:và|hoặc)\s/iu.test(sep) || /^Điều\s+\d+[a-zđ]?\.\s/u.test(text.slice(pos)))) break;
+          if (sep.includes("\n") && (!/[,;]|(?:^|\s)(?:và|hoặc)\s/iu.test(sep) || /^Điều\s+\d+[a-zđ]?\.\s/u.test(text.slice(m.lastIndex)))) break;
           if (sep.includes(";") && toks[toks.length - 1].lv !== 2) break;
           pos = m.lastIndex;
         }
         REF_KW.lastIndex = pos;
         const k = REF_KW.exec(text);
         if (k) {
-          const lv = REF_LV[k[1].toLocaleLowerCase("vi")], v = k[2].toLocaleLowerCase("vi");
-          if (lv === 0 ? !/^(?:[a-zđ]|này)$/u.test(v) : !/^(?:\d+[a-zđ]?|này)$/u.test(v)) break;
-          if (toks.length && !sep.trim() && lv <= toks[toks.length - 1].lv) break;   // "Điều 5 khoản 2": cụm khác
+          const lv = REF_LV[k[1].toLocaleLowerCase("vi")], v0 = k[2].toLocaleLowerCase("vi"), v = lv === 0 && v0 === "1" ? "l" : v0;   // "điểm 1 khoản 9": bản quét đọc l thành 1
+          if (lv === 0 ? !/^(?:[a-zđư]\d{0,2}|này)$/u.test(v) : !/^(?:\d+[a-zđ]?|này)$/u.test(v)) break;
+          if (toks.length && /^\s*(?:của\s+)?$/iu.test(sep) && lv <= toks[toks.length - 1].lv) break;   // "Điều 5 khoản 2": cụm khác
           toks.push({ lv, v, s: k.index, e: REF_KW.lastIndex });
           pos = REF_KW.lastIndex;
           continue;
         }
-        if (toks.length && /,|(?:^|\s)(?:và|hoặc)\s/iu.test(sep)) {
+        if (!toks.length) {   // "tại a, b và c khoản 3": thiếu chữ "điểm"
+          toks.push({ lv: 0, v: text[at].toLocaleLowerCase("vi"), s: at, e: at + 1 });
+          pos = at + 1;
+          continue;
+        }
+        if (/,|(?:^|\s)(?:và|hoặc)\s/iu.test(sep)) {
           const lv = toks[toks.length - 1].lv;
           // 20/12/2026: "Điều 5, 10 ngày", "Điều 5, 30% giá trị" — số trần là số đo, không phải số Điều
-          const bare = (lv === 0 ? /([a-zđ])(?![\p{L}\p{N}_])/iuy : /(\d+[a-zđ]?)(?![\p{L}\p{N}_])(?!\s*(?:%|[.\/]\d|ngày|tháng|năm|đồng|triệu|tỷ|lần|người|giờ|phút|ha\b|km|cm|mm|kg|tấn|m[23²³]?(?![\p{L}])))/iuy);
+          const bare = (lv === 0 ? /([a-zđư]\d{0,2})(?![\p{L}\p{N}_])/iuy : /(\d+[a-zđ]?)(?![\p{L}\p{N}_])(?!\s*(?:%|[.\/]\d|(?:ngày|tháng|năm|đồng(?!\s+thời)|triệu|tỷ(?!\s+lệ)|lần(?!\s+lượt)|người|giờ|phút|mét|ha|km|cm|mm|kg|tấn|m[23²³]?)(?![\p{L}])))/iuy);
           bare.lastIndex = pos;
           const r = bare.exec(text);
           if (r) { toks.push({ lv, v: r[1].toLocaleLowerCase("vi"), s: r.index, e: bare.lastIndex }); pos = bare.lastIndex; continue; }
@@ -728,9 +735,10 @@
       let pts = [], cls = [], cur = [];
       const closeClause = (k) => { for (const t of pts) cur.push({ tok: t, k, p: t.v, kind: "p" }); pts = []; };
       const closeArt = (a, dTok) => {
-        if (pts.length) closeClause(self.clause);
+        if (pts.length) closeClause(!dTok || dTok.v === "này" ? self.clause : "");   // "điểm a Điều 5": không mượn khoản của Điều đang đọc
         for (const x of cur) x.a = a;
         if (dTok) cur.push({ tok: dTok, a, k: "", p: "", kind: "d", self: dTok.v === "này" });
+        cur.noArt = !dTok;
         cur.own = !dTok || dTok.v === "này";   // nhóm khép bằng Điều hiện hành → dẫn chiếu trong chính văn bản
         groups.push(cur); cur = []; cls = [];
       };
@@ -750,13 +758,221 @@
       if (pts.length || cur.length) closeArt(self.article, null);
       return groups;
     }
+    /* 22/12/2026 (anh Tiến: "vẫn còn lỗi"): trước đây chỉ dẫn chiếu có trong bảng liên kết (bắt theo chữ "tại …") mới thành link.
+       Nay đọc thẳng câu chữ: tên văn bản đứng sau dẫn chiếu quyết định văn bản đích; không nêu tên → chính văn bản;
+       không chắc (tên lạ, trong ngoặc trích, văn bản không có trong kho) → để chữ thường, KHÔNG đoán. */
+    const TEN_SAU = /^\s*(?:của\s+)?(Bộ luật|Luật|Nghị định|Thông tư|Nghị quyết|Quyết định|Pháp lệnh|Hiến pháp|Công văn|Chỉ thị|Văn bản|Quy chế|Quy định|Quy chuẩn|Tiêu chuẩn|Điều lệ|Hiệp định|Nghị định thư|Hợp đồng|Mẫu|Phụ lục|Phần|Chương|Mục)(?![\p{L}])/u;
+    const NOI_TIEP = /^(?:(?:mục|phụ lục|chương|mẫu(?:\s+số)?)\s+(?:\d+|[IVX]+)(?![\p{L}\p{N}])|\s*[,;]\s*|\s+|(?:và|hoặc|đến|các|của|tên)(?=\s)|\([^()]*\)|(?:điểm|khoản|điều)\s+(?:này|\d+[a-zđ]?|[a-zđư]\d{0,2})(?![\p{L}\p{N}_])|(?:\d+[a-zđ]?|[a-zđư]\d{0,2})(?=\s*[,;]|\s+(?:và|hoặc|điểm|khoản|điều)(?![\p{L}])))/iu;
+    const LOAI_SUA = new Set(["sua_doi", "bo_sung", "bai_bo", "thay_cum_tu", "thay_phu_luc"]);
+    const LENH_SUA = /^\s*(?:\d+[a-zđ]?\.|[a-zđ]\d?\))?\s*(?:Sửa đổi|Bổ sung|Bãi bỏ|Bỏ|Thay thế|Thay|Đính chính)(?![\p{L}])/u;
+    const goc2hn = new Map(documents.filter(d => d.hop_nhat_cua).map(d => [d.hop_nhat_cua, d.id]));
+    let soVB = null, tenLuat = null;
+    function napTenVB() {
+      soVB = new Map(); tenLuat = [];
+      const chuan = x => String(x).replace(/\s+/g, "").toUpperCase();
+      for (const d of documents) for (const so of [d.so_hieu, ...(d.so_hieu_khac || [])]) {
+        if (!so) continue;
+        const k = chuan(so), cu = soVB.get(k);
+        soVB.set(k, cu && cu !== d.id ? "?" : d.id);   // một số hiệu trùng hai văn bản → không đoán
+      }
+      for (const d of documents) {
+        if (d.vai === "hop_nhat") continue;
+        const ds = [...(d.ten_khac || [])];
+        if (d.loai === "Luật") {
+          let t = d.ten.replace(/\s*\(.*$/, "").trim();
+          if (!/^Luật\s/.test(t)) t = "Luật " + t;
+          if (!/^Luật sửa đổi/i.test(t)) ds.push(t);
+        } else if (d.loai === "Văn bản hợp nhất" && /^Luật\s/.test(d.ten) && !ds.length) ds.push(d.ten.replace(/\s*\(.*$/, "").trim());   // bản hợp nhất đứng thay luật gốc
+        for (const t of ds) if (/^Luật\s/.test(t)) tenLuat.push({ t: t.toLocaleLowerCase("vi"), d });
+      }
+      tenLuat.sort((a, b) => b.t.length - a.t.length);
+    }
+    // Trả về undefined: không nêu tên văn bản · null: có nêu nhưng không xác định được · "LA": số hiệu không có trong kho · "THIS" · mã văn bản
+    function vanBanSau(tail, code) {
+      const m = TEN_SAU.exec(tail);
+      if (!m) return /^\s+của\s/u.test(tail) ? null : undefined;
+      if (!soVB) napTenVB();
+      let s = tail.slice(m[0].length - m[1].length).replace(/\s+/g, " ");
+      if (/^(?:Bộ luật|Luật|Nghị định|Thông tư|Nghị quyết|Quyết định|Quy định|Quy chế)\s+này(?![\p{L}])/u.test(s)) return "THIS";
+      if (!/^(?:Bộ luật|Luật|Nghị định|Thông tư|Nghị quyết|Quyết định)$/.test(m[1])) return null;
+      const so = /^[^,;:.“”()\d]{0,120}?(?:số\s+)?(\d+\/(?:\d{4}\/)?[A-ZĐ][A-ZĐ\d]*(?:-\s?[A-ZĐ\d]+)*)/u.exec(s);
+      const khacTen = so && /(?:Luật|Nghị định|Thông tư|Nghị quyết|Quyết định|được|tại|theo)(?![\p{L}])/u.test(so[0].slice(m[1].length).replace(/^\s*sửa đổi.*/u, "")) || so && /(?:Luật|Nghị định|Thông tư|Nghị quyết|Quyết định)(?![\p{L}])/u.test(so[0].slice(m[1].length).replace(/^\s*sửa đổi.*/u, ""));
+      if (so && !khacTen) { const id = soVB.get(so[1].replace(/\s+/g, "").toUpperCase()); return id && id !== "?" ? id : id ? null : "LA"; }
+      if (m[1] !== "Luật") return null;
+      if (/^Luật(?:\s*$|\s*[.,;:)(]|\s+(?:được|về|và|thì|để|quy định|này|như|trong|phải|có|là)(?![\p{L}]))/u.test(s)) {   // "Điều 40 của Luật": luật mà nghị định này quy định chi tiết
+        const t = docs.get(owner(code))?.ten || "", i = t.search(/Luật\s+\p{Lu}/u);
+        if (i < 0 || !/quy định chi tiết|hướng dẫn/i.test(t)) return null;
+        s = t.slice(i).replace(/\s*\(.*$/, "");
+      }
+      const low = s.toLocaleLowerCase("vi"), hit = tenLuat.find(x => low.startsWith(x.t) && !/^[\p{L}\p{N}]/u.test(low.slice(x.t.length)));
+      if (!hit) return null;
+      const sau = low.slice(hit.t.length);
+      if (/^ (?:công|dân sự|theo phương thức)(?![\p{L}])/u.test(sau)) return null;   // tên luật khác dài hơn
+      const nam = /^ (?:năm |số )?(\d{4})/u.exec(sau)?.[1], self = docs.get(owner(code));
+      const ung = tenLuat.filter(x => x.t === hit.t).map(x => x.d).filter(d => {
+        const namBH = [d.so_hieu, ...(d.so_hieu_khac || [])].map(x => /\/(\d{4})\//.exec(x)?.[1]).filter(Boolean);
+        if (nam) return namBH.includes(nam);
+        return self && (d.hieu_luc || "") <= (self.hieu_luc || "");   // luật đang áp dụng khi văn bản dẫn có hiệu lực
+      }).sort((a, b) => (b.hieu_luc || "").localeCompare(a.hieu_luc || ""));
+      return ung.length ? ung[0].id : null;
+    }
+    // Văn bản bị sửa mà Điều này đang sửa đổi (lấy từ các liên kết sửa đổi của cả Điều), kèm Điều / khoản đích nếu duy nhất
+    const nhoSua = new Map();
+    function dangSua(code) {
+      if (nhoSua.has(code)) return nhoSua.get(code);
+      const chuoi = [];
+      for (let c = code; c && units.has(c); c = units.get(c).cha) { chuoi.push(c); if (units.get(c).cap === "dieu") break; }
+      const veGoc = id => docs.get(id)?.hop_nhat_cua || id;
+      let kq = null;
+      const xet = ds => {
+        const es = ds.filter(e => LOAI_SUA.has(e.loai) && !e.dich_ma.startsWith("NGOAI:") && docs.has(owner(e.dich_ma)) && owner(e.dich_ma) !== owner(code));
+        const vb = new Set(es.map(e => veGoc(owner(e.dich_ma))));
+        if (vb.size !== 1) return vb.size ? false : null;
+        const p = es.map(e => referenceParts(e.dich_ma)).filter(Boolean);
+        const mot = f => { const x = new Set(p.map(f)); return p.length === es.length && x.size === 1 ? [...x][0] : ""; };
+        return { doc: [...vb][0], article: mot(x => x.article), clause: mot(x => x.article + "/" + x.clause).split("/")[1] || "" };
+      };
+      for (const c of chuoi) { const x = xet(outgoing.get(c) || []); if (x !== null) { kq = x; break; } }
+      if (kq === null && chuoi.length) {
+        const ca = [], di = c => { ca.push(...(outgoing.get(c) || [])); for (const k of children.get(c) || []) di(k); };
+        di(chuoi[chuoi.length - 1]);
+        kq = xet(ca);
+        if (kq) kq = { doc: kq.doc, article: "", clause: "" };
+      }
+      const lenh = chuoi.some(c => { const u = units.get(c); return LENH_SUA.test(u.noi_dung || "") || LENH_SUA.test(u.tieu_de || ""); });
+      const ra = { base: kq || null, lenh };
+      nhoSua.set(code, ra);
+      return ra;
+    }
+    function maTrongVB(id, a, k, p, uuTienHN) {
+      const duoi = "/D" + a + (k ? "/K" + k : "") + (p ? "/" + p : ""), hn = goc2hn.get(id);
+      for (const v of uuTienHN ? [hn, id] : [id, hn]) if (v && units.has(v + duoi)) return v + duoi;
+      return null;
+    }
+    // Bối cảnh của một dẫn chiếu tại vị trí pos: đang trong ngoặc trích / câu chỉ thị sửa đổi hay lời văn thường
+    function boiCanh(text, pos, code, self) {
+      const truoc = text.slice(0, pos);
+      let sau = 0, mo = -1;
+      for (let i = 0; i < truoc.length; i++) {
+        if (truoc[i] === "“") { if (!sau++) mo = i; } else if (truoc[i] === "”") sau = Math.max(0, sau - 1);
+      }
+      if (!sau && (truoc.match(/"/g) || []).length % 2) { sau = 1; mo = truoc.lastIndexOf('"'); }   // ngoặc kép thẳng
+      const { base, lenh } = dangSua(code);
+      if (!sau && !lenh) return { doc: owner(code), article: self.article, clause: self.clause, thuong: true };
+      if (!base) return { doc: null, trich: !!sau, thuong: false };
+      const c = { doc: base.doc, article: base.article, clause: base.clause, trich: !!sau, thuong: false };
+      if (sau) {
+        const q = truoc.slice(mo + 1);
+        const d = [...q.matchAll(/(?:^|\n)\s*“?Điều\s+(\d+[a-zđ]?)\.\s/gu)].pop();
+        if (d) { c.article = d[1].toLowerCase(); c.clause = ""; }
+        const k = [...(d ? q.slice(d.index + 1) : q).matchAll(/(?:^|\n)\s*“?(\d+[a-zđ]?)\.\s/gu)].pop();
+        if (k) c.clause = k[1].toLowerCase();
+      }
+      return c;
+    }
+    // Tên văn bản đứng sau cả chuỗi dẫn chiếu; danh sách bị ngắt (ngoặc, "đến", ";") thì đọc tới cuối danh sách
+    function duoiChuoi(text, cuoi, code) {
+      // xuống dòng giữa câu (bản PDF) thì nối; dòng sau mở mục mới ("Điều 6…", "2. …", "b) …", "- …") thì dừng
+      let tail = text.slice(cuoi, cuoi + 700).split(/\n(?=\s*(?:Điều\s+\d|Khoản\s|Điểm\s|\d+\.|[a-zđ]\d?\)|[-–•]))/u)[0].replace(/\n/g, " "), vb = vanBanSau(tail, code), coDieu = false, dieuDau = "";
+      const donVi = /^\s*(?:%|[.\/]\d|(?:triệu|tỷ(?!\s+lệ)|đồng(?!\s+thời)|ngày|tháng|lần(?!\s+lượt))(?![\p{L}]))/iu.test(tail);
+      if (vb === undefined) {   // danh sách còn tiếp sau ngoặc / dấu ";" / "đến": tên văn bản nằm cuối danh sách
+        for (let r; tail && (r = NOI_TIEP.exec(tail)); ) {
+          if (/^(?:điều|khoản)\s+[\dn]/iu.test(r[0])) coDieu = true;
+          dieuDau = dieuDau || /^điều\s+(\S+)/iu.exec(r[0])?.[1].toLocaleLowerCase("vi") || "";
+          tail = tail.slice(r[0].length);
+          if (/^(?:của\s+)?(?:Bộ luật|Luật|Nghị định|Thông tư|Nghị quyết|Quyết định)(?![\p{L}])/u.test(tail)) { vb = vanBanSau(" " + tail, code); break; }
+        }
+      }
+      return { vb, coDieu, donVi, dieuDau };
+    }
+    // "Nghị định này quy định chi tiết … Luật X, gồm: khoản 5 Điều 6 …" → Luật X, không phải văn bản đang đọc
+    function theoLuatNeu(text, pos, code) {
+      const tim = t => {
+        t = t.replace(/\n/g, " ");
+        const i = Math.max(...["quy định chi tiết", "hướng dẫn", "thi hành"].map(w => t.toLocaleLowerCase("vi").lastIndexOf(w)));
+        if (i < 0) return undefined;
+        for (const m of t.slice(i).matchAll(/(?<![\p{L}])(?:Luật|Nghị định|Thông tư)(?![\p{L}])(?!\s+này)/gu)) return vanBanSau(" " + t.slice(i + m.index), code);
+        return null;
+      };
+      const cau = text.slice(0, pos).split(/\.\s|\n/).pop();
+      if (cau.trim()) return /(?:gồm|sau đây|sau)\s*:|:/u.test(cau) ? tim(cau) ?? undefined : undefined;
+      if (text.slice(0, pos).trim() || !/^\p{Lu}/u.test(text.slice(pos))) return undefined;
+      for (let c = units.get(code)?.cha; c && units.get(c); c = units.get(c).cha) {   // mục liệt kê mở đầu bằng "Khoản 5 Điều 6 về …"
+        const u = units.get(c);
+        if (/:\s*$/.test(u.noi_dung || "")) return tim(u.noi_dung) ?? null;
+        if (u.cap === "dieu") break;
+      }
+      return undefined;
+    }
+    function docDanChieu(text, g, code, self, { vb, coDieu, donVi, dieuDau }) {
+      // Điền x.t cho những mục trong nhóm mà bảng liên kết chưa có
+      if (donVi || vb === "LA") return;
+      const cho = g.noArt && coDieu && !g.some(x => x.self);   // "khoản 5; điểm g khoản 6; khoản 9 Điều 16 của Luật …": Điều nêu ở cuối danh sách
+      if (cho && (!dieuDau || g.some(x => x.kind === "p" && !x.cl))) return;
+      const bc = boiCanh(text, g[0].tok.s, code, self), dau = g[0].tok.s;
+      const dNay = g.some(x => x.kind === "d" && x.self) || g.some(x => x.kind === "k" && x.self);
+      let doc, a = g[0].a, uuHN = false;
+      if (cho && dieuDau !== "này") {
+        a = dieuDau; uuHN = !!bc.trich;
+        doc = vb === undefined ? (bc.thuong && !self.article ? null : bc.doc) : vb === "THIS" ? (bc.trich ? bc.doc : owner(code)) : vb;
+      } else if (dNay || g.noArt) {   // "Điều này", "khoản này", hoặc chỉ nêu điểm / khoản
+        if (vb && vb !== "THIS" && !dNay) return;
+        if (vb === null && !dNay) return;
+        doc = bc.doc; a = bc.article; uuHN = !!bc.trich;
+        if (vb === "THIS" && !bc.trich) { doc = owner(code); a = self.article; }
+      } else if (vb === undefined) {
+        doc = bc.doc; uuHN = !!bc.trich;
+        if (bc.thuong) {
+          if (!self.article) return;   // trong Phụ lục / biểu mẫu: "Điều 4" là của mẫu, không phải của văn bản
+          const luat = theoLuatNeu(text, dau, code);
+          if (luat !== undefined) doc = luat === "THIS" ? owner(code) : luat === "LA" ? null : luat;
+        } else if (!bc.trich) {   // câu chỉ thị: tên văn bản có thể nằm xa hơn trong cùng dòng
+          const con = text.slice(dau).split("\n")[0].split("“")[0].split(/\.\s/)[0], m = /\s(?=(?:Luật|Nghị định|Thông tư)\s(?:[^,;“”]{0,60}?\s)?số\s+\d)/u.exec(con);
+          if (m) { const v = vanBanSau(con.slice(m.index), code); if (v !== doc) doc = v && docs.has(v) ? v : null; }
+        }
+      }
+      else if (vb === "THIS") { doc = bc.trich ? bc.doc : owner(code); uuHN = !!bc.trich; }
+      else doc = vb;
+      if (!doc || !a) return;
+      const thuong = bc.thuong || doc === owner(code);
+      for (const x of g) {
+        if (x.t || x.self) continue;
+        let k = x.k;
+        if (!thuong && (x.kind === "k" && x.self || x.kind === "p" && (x.cl ? x.cl.self : true))) k = bc.clause;
+        if (x.kind === "k" && !k || x.kind === "p" && !k && g.own) continue;
+        let t = maTrongVB(doc, a, k, x.p, uuHN);
+        if (!t && x.kind === "p") {   // bản nguồn không tách điểm: mở cả khoản
+          const kh = maTrongVB(doc, a, k, "", uuHN);
+          if (kh && !(children.get(kh) || []).length) t = kh;
+        }
+        if (t && t !== code) x.t = t;
+      }
+    }
+    // "Phụ lục II ban hành kèm theo Nghị định này" → mở Phụ lục
+    const LA_MA = ["", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII", "XIII", "XIV", "XV", "XVI", "XVII", "XVIII", "XIX", "XX"];
+    function danPhuLuc(text, code, pieces) {
+      for (const m of text.matchAll(/(?<![\p{L}])Phụ lục\s+(?:số\s+)?([IVX]+|\d{1,2})(?![\p{L}\p{N}\/.-]*[\p{L}\p{N}])/gu)) {
+        const dau = text.slice(0, m.index);
+        if (!dau.trim() || /\n\s*$/.test(dau)) continue;   // tiêu đề phụ lục
+        let tail = text.slice(m.index + m[0].length, m.index + m[0].length + 300);
+        tail = tail.replace(/^(?:\s*(?:,|và|hoặc|đến)\s*(?:(?:các\s+)?Phụ lục\s+(?:số\s+)?)?(?:[IVX]+|\d{1,2})(?![\p{L}\p{N}]))+/u, "")
+          .replace(/\n/g, " ").replace(/^\s*,?\s*(?:được\s+)?(?:ban hành\s+)?(?:kèm theo|kèm)\s+(?=\p{Lu})/u, " ");
+        const vb = vanBanSau(tail, code), bc = boiCanh(text, m.index, code, {});
+        const doc = vb === "THIS" ? (bc.trich ? bc.doc : owner(code)) : vb === undefined ? bc.doc : vb;
+        if (!doc || doc === "LA") continue;
+        const n = /^\d/.test(m[1]) ? +m[1] : LA_MA.indexOf(m[1]);
+        const hn = goc2hn.get(doc);
+        for (const v of bc.trich ? [hn, doc] : [doc, hn]) {
+          const t = v && [m[1], LA_MA[n], n > 0 ? String(n) : ""].map(x => x && `${v}/PL${x}`).find(x => x && units.has(x));
+          if (!t) continue;
+          if (t !== code && !code.startsWith(t + "/")) pieces.push({ s: m.index, e: m.index + m[0].length, t });
+          break;
+        }
+      }
+    }
     function appendContent(container, text, code) {
       if (!text) return;
       const references = outgoing.get(code) || [];
-      if (!references.length) {
-        hitText(container, text, code);
-        return;
-      }
       const targets = new Map();
       for (const edge of references) {
         if (edge.dich_ma.startsWith("NGOAI:")) continue;
@@ -771,11 +987,13 @@
       let consumed = 0;
       for (const st of text.matchAll(REF_START)) {
         if (st.index < consumed) continue;
+        if (/^Điều\s+\d+[a-zđ]?\.\s/u.test(text.slice(st.index, st.index + 40)) && /(?:^|\n)\s*[“"]?$/u.test(text.slice(0, st.index))) continue;   // tiêu đề "Điều 4. …"
         const toks = refChain(text, st.index);
         if (!toks.length) continue;
         consumed = toks[toks.length - 1].e;
+        const sau = duoiChuoi(text, consumed, code);
         for (const g of refGroups(toks, self)) {
-          if (!g.length || !g[0].a) continue;
+          if (!g.length) continue;
           const hasSub = g.some(x => x.kind !== "d");
           const pick = (x, doc) => {
             const opts = targets.get(refKey(x.a, x.k, x.p));
@@ -792,12 +1010,18 @@
           for (const x of g) for (const o of targets.get(refKey(x.a, x.k, x.p)) || []) {
             const dv = owner(o), w = vote.get(dv) || new Set(); w.add(x); vote.set(dv, w);
           }
-          if (!vote.size) continue;
           const ranked = [...vote].sort((p, q) => q[1].size - p[1].size ||
             (docs.get(p[0])?.vai === "hop_nhat") - (docs.get(q[0])?.vai === "hop_nhat"));
           // 20/12/2026 (Codex + Antigravity): "khoản 1 Điều này", "khoản 3" (không nêu Điều) → chỉ chính văn bản
-          const doc = g.own && vote.has(owner(code)) ? owner(code) : ranked[0][0];
-          for (const x of g) x.t = pick(x, doc);
+          let doc = !vote.size ? "" : g.own ? (vote.has(owner(code)) ? owner(code) : "") : ranked[0][0];
+          if (doc) for (const x of g) x.t = pick(x, doc);
+          // 22/12/2026: câu chữ nêu rõ văn bản khác với bảng liên kết ("khoản 2 Điều 19 của Luật …" mà bảng nối nhầm Nghị định cùng số Điều) → theo câu chữ
+          const bcg = sau.vb === "THIS" && boiCanh(text, g[0].tok.s, code, self);
+          const ro = !g.own && (bcg ? bcg.trich ? bcg.doc : owner(code) : sau.vb);
+          if ((ro || !g.own && ro === null) && doc && (docs.get(ro)?.hop_nhat_cua || ro) !== (docs.get(doc)?.hop_nhat_cua || doc)) { doc = ""; for (const x of g) x.t = null; }
+          if (g.some(x => !x.t)) docDanChieu(text, g, code, self, sau);
+          if (!g.some(x => x.t)) continue;
+          doc = doc || owner(g.find(x => x.t).t);
           const nP = g.filter(x => x.kind === "p").length, nK = g.filter(x => x.kind === "k").length;
           const d = g.find(x => x.kind === "d");
           // Một đường dẫn đơn (điểm c khoản 1 Điều 3 / khoản 4 Điều 23 / khoản 1 Điều này) → cả cụm một link
@@ -813,6 +1037,7 @@
           }
         }
       }
+      danPhuLuc(text, code, pieces);
       pieces.sort((x, y) => x.s - y.s);
       let end = 0;
       for (const pc of pieces) {
