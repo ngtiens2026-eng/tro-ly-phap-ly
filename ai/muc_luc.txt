@@ -1040,6 +1040,7 @@ ND193/D28	Điều 28. Nhiệm vụ của chủ đầu tư, ban quản lý dự �
 ND193/D29	Điều 29. Xử lý chuyển tiếp	nd193 d29 dieu 29 xu ly chuyen tiep
 ND193/D30	Điều 30. Tổ chức thực hiện	nd193 d30 dieu 30 to chuc thuc hien
 ND193/D31	Điều 31. Hiệu lực thi hành	nd193 d31 dieu 31 hieu luc thi hanh
+ND193/PL1	Phụ lục 1. Phụ lục	nd193 pl1 phu luc 1 phu luc
 ND200_2025/D52	Điều 52. Thay thế, bãi bỏ một số điểm, khoản, điều của các Nghị định có liên quan đến phòng thủ dân sự	nd200 2025 d52 dieu 52 thay the bai bo mot so diem khoan dieu cua cac nghi dinh co lien quan den phong thu dan su
 ND206/D1	Điều 1. Phạm vi điều chỉnh	nd206 d1 dieu 1 pham vi dieu chinh
 ND206/D2	Điều 2. Đối tượng áp dụng	nd206 d2 dieu 2 doi tuong ap dung
@@ -1197,6 +1198,7 @@ ND210/D31	Điều 31. Thanh lý hợp đồng xây dựng	nd210 d31 dieu 31 than
 ND210/D32	Điều 32. Hiệu lực thi hành	nd210 d32 dieu 32 hieu luc thi hanh
 ND210/D33	Điều 33. Xử lý chuyển tiếp	nd210 d33 dieu 33 xu ly chuyen tiep
 ND210/D34	Điều 34. Tổ chức thực hiện	nd210 d34 dieu 34 to chuc thuc hien
+ND210/PL1	Phụ lục 1. PHƯƠNG PHÁP ĐIỀU CHỈNH ĐƠN GIÁ VÀ GIÁ HỢP ĐỒNG XÂY DỰNG	nd210 pl1 phu luc 1 phuong phap dieu chinh don gia va gia hop dong xay dung
 ND212/D1	Điều 1. Phạm vi điều chỉnh	nd212 d1 dieu 1 pham vi dieu chinh
 ND212/D2	Điều 2. Đối tượng áp dụng	nd212 d2 dieu 2 doi tuong ap dung
 ND212/D3	Điều 3. Giải thích từ ngữ	nd212 d3 dieu 3 giai thich tu ngu
@@ -2452,6 +2454,7 @@ ND74_2026/D30	Điều 30. Cơ sở dữ liệu về tài sản kết cấu hạ 
 ND74_2026/D31	Điều 31. Xử lý chuyển tiếp	nd74 2026 d31 dieu 31 xu ly chuyen tiep
 ND74_2026/D32	Điều 32. Hiệu lực thi hành	nd74 2026 d32 dieu 32 hieu luc thi hanh
 ND74_2026/D33	Điều 33. Điều khoản thi hành	nd74 2026 d33 dieu 33 dieu khoan thi hanh
+ND74_2026/PL1	Phụ lục 1. CÁC BIỂU MẪU	nd74 2026 pl1 phu luc 1 cac bieu mau
 ND77_2018/D1	Điều 1. Phạm vi điều chỉnh	nd77 2018 d1 dieu 1 pham vi dieu chinh
 ND77_2018/D2	Điều 2. Đối tượng áp dụng	nd77 2018 d2 dieu 2 doi tuong ap dung
 ND77_2018/D3	Điều 3. Giải thích từ ngữ	nd77 2018 d3 dieu 3 giai thich tu ngu
@@ -2606,6 +2609,7 @@ TT32/D5	Điều 5. Trình tự thực hiện và thông báo kết luận giám 
 TT32/D6	Điều 6. Quan trắc phục vụ công tác bảo trì đối với công trình xây dựng thuộc thẩm quyền quản lý của Bộ Xây dựng	tt32 d6 dieu 6 quan trac phuc vu cong tac bao tri doi voi cong trinh xay dung thuoc tham quyen quan ly cua bo xay dung
 TT32/D7	Điều 7. Nội dung báo cáo và công bố công trình hết thời hạn sử dụng theo thiết kế	tt32 d7 dieu 7 noi dung bao cao va cong bo cong trinh het thoi han su dung theo thiet ke
 TT32/D8	Điều 8. Hiệu lực thi hành	tt32 d8 dieu 8 hieu luc thi hanh
+TT32/PL1	Phụ lục 1. CÔNG TRÌNH DÂN DỤNG; CÔNG TRÌNH SẢN XUẤT VẬT LIỆU, SẢN PHẨM XÂY DỰNG, CÔNG TRÌNH CÔNG NGHIỆP NHẸ; CÔNG TRÌNH HẠ TÀNG KỸ THUẬT PHẢI QUAN TRẮC TRONG QUÁ TRÌNH KHAI THÁC, SỬ DỤNG	tt32 pl1 phu luc 1 cong trinh dan dung cong trinh san xuat vat lieu san pham xay dung cong trinh cong nghiep nhe cong trinh ha tang ky thuat phai quan trac trong qua trinh khai thac su dung
 TT33/D1	Điều 1. Phạm vi điều chỉnh	tt33 d1 dieu 1 pham vi dieu chinh
 TT33/D2	Điều 2. Đối tượng áp dụng	tt33 d2 dieu 2 doi tuong ap dung
 TT33/D3	Điều 3. Giải thích từ ngữ	tt33 d3 dieu 3 giai thich tu ngu
@@ -3044,7 +3048,11 @@ VBHN118/D32	Điều 32. Trách nhiệm của Ủy ban nhân dân cấp tỉnh	vb
 VBHN118/D33	Điều 33. Quy định chuyển tiếp	vbhn118 d33 dieu 33 quy dinh chuyen tiep
 VBHN118/D34	Điều 34. Hiệu lực thi hành	vbhn118 d34 dieu 34 hieu luc thi hanh
 VBHN118/D35	Điều 35. Trách nhiệm thi hành	vbhn118 d35 dieu 35 trach nhiem thi hanh
-VBHN118/PL1	Phụ lục 1. PHỤ LỤC	vbhn118 pl1 phu luc 1 phu luc
+VBHN118/PLI	Phụ lục I. PHƯƠNG ÁN ỨNG PHÓ THIÊN TAI CHO CÔNG TRÌNH, VÙNG HẠ DU ĐẬP TRONG QUÁ TRÌNH THI CÔNG	vbhn118 pli phu luc i phuong an ung pho thien tai cho cong trinh vung ha du dap trong qua trinh thi cong
+VBHN118/PLII	Phụ lục II. MẪU TỜ KHAI ĐĂNG KÝ AN TOÀN ĐẬP, HỒ CHỨA THỦY LỢI	vbhn118 plii phu luc ii mau to khai dang ky an toan dap ho chua thuy loi
+VBHN118/PLIII	Phụ lục III. ĐỀ CƯƠNG NHIỆM VỤ, DỰ TOÁN KIỂM ĐỊNH AN TOÀN ĐẬP, HỒ CHỨA THỦY LỢI	vbhn118 pliii phu luc iii de cuong nhiem vu du toan kiem dinh an toan dap ho chua thuy loi
+VBHN118/PLIV	Phụ lục IV. BÁO CÁO KẾT QUẢ KIỂM ĐỊNH AN TOÀN ĐẬP, HỒ CHỨA THỦY LỢI	vbhn118 pliv phu luc iv bao cao ket qua kiem dinh an toan dap ho chua thuy loi
+VBHN118/PLV	Phụ lục V. PHƯƠNG ÁN ỨNG PHÓ VỚI TÌNH HUỐNG KHẨN CẤP ĐẬP, HỒ CHỨA THỦY LỢI	vbhn118 plv phu luc v phuong an ung pho voi tinh huong khan cap dap ho chua thuy loi
 VBHN132/D1	Điều 1. Phạm vi điều chỉnh	vbhn132 d1 dieu 1 pham vi dieu chinh
 VBHN132/D2	Điều 2. Giải thích từ ngữ	vbhn132 d2 dieu 2 giai thich tu ngu
 VBHN132/D3	Điều 3. Nguyên tắc hoạt động phòng thủ dân sự	vbhn132 d3 dieu 3 nguyen tac hoat dong phong thu dan su
@@ -3529,6 +3537,8 @@ VBHN171/D138	Điều 138. Các biện pháp thay thế xử lý vi phạm hành 
 VBHN171/D139	Điều 139. Nhắc nhở	vbhn171 d139 dieu 139 nhac nho
 VBHN171/D140	Điều 140. Quản lý tại gia đình	vbhn171 d140 dieu 140 quan ly tai gia dinh
 VBHN171/D140a	Điều 140a. Giáo dục dựa vào cộng đồng	vbhn171 d140a dieu 140a giao duc dua vao cong dong
+VBHN171/D141	Điều 141. Hiệu lực thi hành	vbhn171 d141 dieu 141 hieu luc thi hanh
+VBHN171/D142	Điều 142. (được bãi bỏ)	vbhn171 d142 dieu 142 duoc bai bo
 VBHN25/D1	Điều 1. Phạm vi điều chỉnh	vbhn25 d1 dieu 1 pham vi dieu chinh
 VBHN25/D2	Điều 2. Đối tượng áp dụng	vbhn25 d2 dieu 2 doi tuong ap dung
 VBHN25/D3	Điều 3. Áp dụng Luật Giá và pháp luật có liên quan	vbhn25 d3 dieu 3 ap dung luat gia va phap luat co lien quan

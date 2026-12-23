@@ -44,9 +44,66 @@
     let activeDoc = "", activeCode = "", mounted = null;
     let pendingJump = "", generation = 0, anchor = null, searchTimer = 0;
 
+    // 23/12/2026: công thức trong kho ghi bằng ký hiệu _{chỉ số dưới} ^{chỉ số trên} \\frac{tử}{mẫu}.
+    const coCT = t => typeof t === "string" && (t.includes("_{") || t.includes("^{") || t.includes("\\frac{"));
+    function ngoacCT(t, i) {          // t[i] === "{" -> vị trí dấu "}" đóng, -1 nếu hỏng
+      for (let k = i, n = 0; k < t.length; k++) {
+        if (t[k] === "{") n++;
+        else if (t[k] === "}" && !--n) return k;
+      }
+      return -1;
+    }
+    function tachCT(t) {              // -> [chuỗi | {s, d, t} | {tu, mau}]
+      const ra = []; let chu = "", i = 0;
+      const xa = () => { if (chu) ra.push(chu); chu = ""; };
+      while (i < t.length) {
+        if (t.startsWith("\\frac{", i)) {
+          const a = ngoacCT(t, i + 5), b = a > 0 && t[a + 1] === "{" ? ngoacCT(t, a + 1) : -1;
+          if (b > 0) { xa(); ra.push({ tu: t.slice(i + 6, a), mau: t.slice(a + 2, b) }); i = b + 1; continue; }
+        } else if ((t[i] === "_" || t[i] === "^") && t[i + 1] === "{") {
+          const o = { d: "", t: "" }; let k = i, z;
+          while ((t[k] === "_" && !o.d || t[k] === "^" && !o.t) && t[k + 1] === "{" && (z = ngoacCT(t, k + 1)) > 0) { o[t[k] === "_" ? "d" : "t"] = t.slice(k + 2, z); k = z + 1; }
+          if (k > i) {
+            if (/[∑∏]$/.test(chu)) { o.s = chu.slice(-1); chu = chu.slice(0, -1); }
+            xa(); ra.push(o); i = k; continue;
+          }
+        }
+        chu += t[i++];
+      }
+      xa();
+      return ra;
+    }
+    function boCT(t) {                // chữ thường, cho nơi không vẽ được (tìm kiếm, chép, sơ đồ)
+      if (!coCT(t)) return t;
+      const s = x => boCT(x), noi = x => { const k = s(x); return /\s/.test(k) ? " " + k : k; };
+      const goi = x => /^[\p{L}\p{N}]+$/u.test(x) ? x : `(${x})`;
+      return tachCT(t).map(o => typeof o === "string" ? o : o.tu !== undefined ? `${goi(s(o.tu))} / ${goi(s(o.mau))}`
+        : o.s ? o.s + (o.d || o.t ? ` (${s(o.d)}${o.t ? " đến " + s(o.t) : ""})` : "")
+        : noi(o.d) + (/^(?:\d+|[tT])$/.test(o.t) ? "^" + o.t : noi(o.t))).join("");
+    }
+    function veCT(t) {
+      const f = document.createDocumentFragment();
+      if (!coCT(t)) { f.append(t); return f; }
+      const nut = (the, lop, x) => { const e = document.createElement(the); if (lop) e.className = lop; e.append(typeof x === "string" ? veCT(x) : x); return e; };
+      for (const o of tachCT(t)) {
+        if (typeof o === "string") f.append(o);
+        else if (o.tu !== undefined) { const p = nut("span", "ct-ps", nut("span", "", o.tu)); p.append(nut("span", "", o.mau)); f.append(p); }
+        else if (o.s) { const p = nut("span", "ct-tong", nut("small", "", o.t)); p.append(nut("i", "", o.s), nut("small", "", o.d)); f.append(p); }
+        else if (o.t && o.d) { const p = nut("span", "ct-cs", nut("span", "", o.t)); p.append(nut("span", "", o.d)); f.append(p); }
+        else f.append(o.t ? nut("sup", "ct-tren", o.t) : nut("sub", "ct-duoi", o.d));
+      }
+      return f;
+    }
+    function veCTNut(goc) {           // vẽ công thức trong khung đã có sẵn chữ (câu trả lời AI)
+      if (!coCT(goc.textContent)) return;
+      const w = document.createTreeWalker(goc, NodeFilter.SHOW_TEXT), ds = [];
+      while (w.nextNode()) if (coCT(w.currentNode.data)) ds.push(w.currentNode);
+      for (const n of ds) n.replaceWith(veCT(n.data));
+    }
+    Object.assign(window, { boCT, veCT });
     function el(tag, text, cls) {
       const node = document.createElement(tag);
-      if (text !== undefined && text !== null) node.textContent = text;
+      if (text !== undefined && text !== null) node.textContent = boCT(text);
       if (cls) node.className = cls;
       return node;
     }
@@ -681,10 +738,11 @@
     function hitText(container, text, code) {
       if (!text) return;
       if (!incoming.has(code) || inDialogText) {
-        container.append(text);
+        container.append(veCT(text));
         return;
       }
-      const hit = el("span", text, "hit " + tnMau(code));
+      const hit = el("span", null, "hit " + tnMau(code));
+      hit.append(veCT(text));
       hit.tabIndex = 0;
       hit.setAttribute("role", "button");
       hit.setAttribute("aria-haspopup", "dialog");
@@ -1015,6 +1073,19 @@
     }
     function appendContent(container, text, code) {
       if (!text) return;
+      // 23/12/2026: phân số có dẫn chiếu bên trong ("… theo Điều 10 Thông tư này" ở tử số) → vẽ khung trước, gắn link trong từng phần
+      const psO = text.includes("\\frac{") ? tachCT(text).findIndex(o => o.tu !== undefined && /(?:điều|khoản|điểm|phụ lục)\s/iu.test(o.tu + " " + o.mau)) : -1;
+      if (psO >= 0) {
+        const o = tachCT(text)[psO], tho = "\\frac{" + o.tu + "}{" + o.mau + "}", v = text.indexOf(tho);
+        appendContent(container, text.slice(0, v), code);
+        const ps = el("span", null, "ct-ps"), tu = el("span"), mau = el("span");
+        appendContent(tu, o.tu, code);
+        appendContent(mau, o.mau, code);
+        ps.append(tu, mau);
+        container.append(ps);
+        appendContent(container, text.slice(v + tho.length), code);
+        return;
+      }
       const references = outgoing.get(code) || [];
       const targets = new Map();
       for (const edge of references) {
@@ -1260,8 +1331,31 @@
       // Attendre que le texte sous la cible permette de la placer sous la barre.
       const room = document.documentElement.scrollHeight - (scrollY + node.getBoundingClientRect().top);
       if (!done && room < innerHeight) return;
+      const code = pendingJump;
       pendingJump = "";
       jump(node);
+      if (doanTim?.code === code) toiDoan(node, doanTim.d);
+      doanTim = null;
+    }
+    // 23/12/2026: bấm kết quả tìm trong phụ lục → cuộn tới đúng đoạn và tô nền đoạn đó
+    let doanTim = null;
+    function toiDoan(node, d) {
+      const chu = x => x.toLowerCase().normalize("NFC").replace(/[^\p{L}\p{N}]+/gu, "");
+      const w = document.createTreeWalker(node, NodeFilter.SHOW_TEXT), vt = [];
+      let day = "";
+      while (w.nextNode()) {
+        const n = w.currentNode;
+        for (let i = 0; i < n.data.length; i++) { const c = chu(n.data[i]); if (c) { day += c; for (let k = 0; k < c.length; k++) vt.push([n, i]); } }
+      }
+      const khoa = chu(boCT(d));
+      let i = -1, dai = 0;
+      for (const L of [khoa.length, 60, 30, 16]) if (L <= khoa.length && (i = day.indexOf(khoa.slice(0, L))) >= 0) { dai = L; break; }
+      if (i < 0) return;
+      const rg = document.createRange(), cuoi = vt[i + dai - 1];
+      rg.setStart(...vt[i]);
+      rg.setEnd(cuoi[0], cuoi[1] + 1);
+      window.scrollTo(0, scrollY + rg.getBoundingClientRect().top - innerHeight * .3);
+      if (window.Highlight && CSS.highlights) CSS.highlights.set("doan-tim", new Highlight(rg));
     }
     function mountDocument(doc) {
       const token = generation;
@@ -1341,20 +1435,21 @@
     }));
     const unitSearch = new Map();
     function searchText(code, unit) {
-      if (!unitSearch.has(code)) unitSearch.set(code, fold([code, unit.tieu_de, unit.noi_dung].join(" ")));
+      if (!unitSearch.has(code)) unitSearch.set(code, fold([code, unit.tieu_de, boCT(unit.noi_dung)].join(" ")));
       return unitSearch.get(code);
     }
     /* Tìm theo âm tiết + xếp hạng: khớp nguyên âm tiết, bỏ từ đệm, tính tiêu đề Điều chứa khoản,
        ưu tiên cụm liền nhau, văn bản đang hiệu lực, bản hợp nhất. */
     const STOP = new Set("của về và các được thế nào như là gì có không những một này đó khi thì với cho tại trong hay bị phải cần bao nhiêu ra sao".split(" "));   /* so khi còn dấu: "thì" ≠ "thi công" */
     let rankIx = null;
+    const khoDf = new Map();   // số đoạn chứa từng từ: gõ tiếp không phải đếm lại
     function syl(value) { return " " + fold(value).replace(/[^a-z0-9]+/g, " ").trim() + " "; }
     function buildRankIx() {
       const today = new Date(Date.now() + 7 * 36e5).toISOString().slice(0, 10), docs = new Map(documents.map(d => [d.id, d]));
       const hasVbhn = new Set(documents.filter(d => d.hop_nhat_cua).map(d => d.hop_nhat_cua));
       rankIx = [];
       for (const [code, unit] of units) {
-        if (!["dieu", "khoan", "diem", "toan_van"].includes(unit.cap)) continue;
+        if (!["dieu", "khoan", "diem", "toan_van", "phu_luc"].includes(unit.cap)) continue;
         let art = unit, guard = 0;
         while (art && art.cap !== "dieu" && art.cha && guard++ < 6) art = units.get(art.cha);
         const doc = docs.get(unit.id_vb) || {};
@@ -1366,8 +1461,14 @@
         /* 20/12/2026: Điều/khoản đã bị bãi bỏ (ban_hien_hanh "(được bãi bỏ)") xếp xuống dưới */
         for (let x = unit, g = 0; x && g < 6; x = units.get(x.cha), g++)
           if (/^\((?:được |đã )?bãi bỏ|không còn nội dung/i.test(x.ban_hien_hanh || "")) { adj -= 12; break; }
+        /* 23/12/2026: phụ lục dài hàng trăm đoạn → chấm điểm từng đoạn, kết quả mở đúng đoạn */
+        if (unit.cap === "phu_luc") {
+          const a = syl(unitTitle(unit, code));
+          for (const d of (unit.noi_dung || "").split("\n")) if (d.length > 11) rankIx.push({code, d, t: syl(boCT(d)), h: " ", a, adj: adj - 1, n: 0});
+          continue;
+        }
         adj += {dieu: 2, khoan: 2, diem: 1, toan_van: 0}[unit.cap];
-        rankIx.push({code, t: syl(unit.tieu_de + " " + unit.noi_dung), h: syl(unit.tieu_de),
+        rankIx.push({code, t: syl(unit.tieu_de + " " + boCT(unit.noi_dung)), h: syl(unit.tieu_de),
           a: art && art !== unit ? syl(art.tieu_de) : " ", adj, n: (unit.noi_dung || "").length});
       }
     }
@@ -1380,7 +1481,7 @@
       const pairs = words.slice(1).map((w, i) => ` ${words[i]} ${w} `), phrase = ` ${words.join(" ")} `;
       const out = [], pats = words.map((w, i) => i === words.length - 1 ? ` ${w}` : ` ${w} `);   /* từ cuối: cho gõ dở */
       /* trọng số từ hiếm (phạt, lấn chiếm) cao hơn từ phổ biến (công trình, xây dựng) */
-      const wt = pats.map(p => { let df = 0; for (const r of rankIx) if (r.t.includes(p)) df++;
+      const wt = pats.map(p => { let df = khoDf.get(p); if (df === undefined) { df = 0; for (const r of rankIx) if (r.t.includes(p)) df++; khoDf.set(p, df); }
         return 1 + Math.log((rankIx.length + 1) / (df + 1)); });
       const wAvg = wt.reduce((x, y) => x + y, 0) / (wt.length || 1);
       for (const r of rankIx) {
@@ -1395,9 +1496,35 @@
         if (words.length > 1 && r.t.includes(phrase)) s += 30;
         if (words.length > 1 && r.h.includes(phrase)) s += 20;
         for (const w of words) if (r.h.includes(` ${w} `)) s += 2;
-        out.push([r.code, s]);
+        out.push([r.code, s, r.d]);
       }
-      return out.sort((x, y) => y[1] - x[1]);
+      out.sort((x, y) => y[1] - x[1]);
+      /* 23/12/2026: chấm lại nhóm đầu bảng theo chữ CÓ DẤU — "giá" không được khớp "quốc gia"; thưởng cụm liền nhau,
+         cụm nằm ở tiêu đề, cụm lặp nhiều lần; đoạn dài mà chỉ nhặt được chữ rời thì trừ */
+      const goi = keep.length ? keep : goc, coDau = goi.some(w => fold(w) !== w), tron = coDau ? chuCum : syl;
+      const tuD = goi.map(w => tron(w).trim()), cum = " " + tuD.join(" "), cuoi = tuD.length - 1;
+      const co1 = (t, i) => t.includes(i === cuoi ? " " + tuD[i] : ` ${tuD[i]} `);
+      for (const o of out.slice(0, 1500)) {
+        const u = units.get(o[0]);
+        const t = o[2] ? tron(boCT(o[2])) : coDau ? chuCumCua(o[0]) : syl((u.tieu_de || "") + " " + boCT(u.noi_dung || ""));
+        let td = o[2] ? unitTitle(u, o[0]) : "";
+        for (let x = o[2] ? null : u, g = 0; x && g < 6; x = units.get(x.cha), g++) if (x.cap === "dieu") { td = x.tieu_de; break; }
+        td = tron(td);
+        if (coDau) for (let i = 0; i <= cuoi; i++) if (!co1(t, i) && !co1(td, i)) o[1] -= 14 * (wt[i] || 1) / wAvg;
+        if (cuoi < 1) continue;
+        let day = 1, nay = 1, thieu = 0;
+        for (let i = 1; i <= cuoi; i++) {
+          if (t.includes(` ${tuD[i - 1]} ${tuD[i]}` + (i === cuoi ? "" : " "))) day = Math.max(day, ++nay); else { nay = 1; thieu++; }
+        }
+        o[1] += 5 * (day - 1) - 4 * thieu;
+        if (td.includes(cum)) o[1] += 14;
+        const lan = t.split(cum).length - 1;
+        if (lan > 1) o[1] += 3 * Math.min(lan - 1, 4);
+        if (!lan) o[1] -= Math.min(t.length, 6000) / 500;
+      }
+      out.sort((x, y) => y[1] - x[1]);
+      const co = new Set();                          /* mỗi phụ lục giữ đoạn điểm cao nhất */
+      return out.filter(o => !o[2] || !co.has(o[0]) && co.add(o[0]));
     }
     setTimeout(() => (window.requestIdleCallback || (f => f()))(() => { if (!rankIx) buildRankIx(); }), 2500);   /* dựng sẵn chỉ mục cho lần tìm đầu */
     function docMatches(doc, term) {
@@ -1432,7 +1559,7 @@
     const khoCum = new Map();   // chữ đã chuẩn hoá của từng đơn vị: gõ tiếp không phải tính lại
     const chuCumCua = code => {
       let t = khoCum.get(code);
-      if (t === undefined) { const u = units.get(code); khoCum.set(code, t = chuCum((u.tieu_de || "") + " " + (u.noi_dung || ""))); }
+      if (t === undefined) { const u = units.get(code); khoCum.set(code, t = chuCum((u.tieu_de || "") + " " + boCT(u.noi_dung || ""))); }
       return t;
     };
     function timCum(cums, ngoai) {   // ngoai: phần gõ ngoài ngoặc kép, dùng để thu hẹp (vd Điều 37, tên văn bản)
@@ -1458,7 +1585,7 @@
       const raw = input.value.trim(), query = fold(raw);
       results.replaceChildren();
       if (!query) { hideResults(); return; }
-      const found = new Map();
+      const found = new Map(), doanCua = new Map();
       const cums = [...raw.matchAll(/["“”]([^"“”]*)["“”]/g)].map(m => m[1]).filter(c => chuCum(c).trim());
       const ngoaiCum = raw.replace(/["“”][^"“”]*["“”]?/g, " ").trim();
       let soCum = 0;
@@ -1470,7 +1597,7 @@
         const trung = timCum(cums, ngoaiCum);
         soCum = trung.length;
         for (const code of trung.slice(0, 40)) {
-          const unit = units.get(code), t = (unit.tieu_de ? unit.tieu_de + ". " : "") + (unit.noi_dung || ""), i = Math.max(0, t.normalize("NFC").search(mauCum));
+          const unit = units.get(code), t = (unit.tieu_de ? unit.tieu_de + ". " : "") + boCT(unit.noi_dung || ""), i = Math.max(0, t.normalize("NFC").search(mauCum));
           found.set(code, `${refName(code)} — ${i > 30 ? "…" : ""}${t.slice(i > 30 ? i - 30 : 0, i + 90).replace(/\n/g, " ")}…`);
         }
       } else if (article || clause) {
@@ -1499,14 +1626,22 @@
           if (ws.every((w, i) => text.includes(i === ws.length - 1 ? ` ${w}` : ` ${w} `))) found.set(doc.id, `${docName(doc)} — ${doc.ten}`);
         }
         const loc = locTim.loai || locTim.tt;
-        for (const [code] of (loc ? rankUnits(raw).filter(([c]) => hopLoc(docs.get(owner(c)))) : rankUnits(raw)).slice(0, Math.max(0, 41 - found.size))) {
-          const unit = units.get(code), excerpt = unit.tieu_de || unit.noi_dung || "";
+        for (const [code, , doan] of (loc ? rankUnits(raw).filter(([c]) => hopLoc(docs.get(owner(c)))) : rankUnits(raw)).slice(0, Math.max(0, 41 - found.size))) {
+          const unit = units.get(code), excerpt = doan ? boCT(doan).replace(/ \| /g, " · ") : unit.tieu_de || boCT(unit.noi_dung) || "";
+          if (doan) doanCua.set(code, doan);
           found.set(code, `${refName(code)}${excerpt ? " — " + excerpt.slice(0, 90) : ""}${excerpt.length > 90 ? "…" : ""}`);
         }
       }
       results.append(thanhLoc());
       if (cums.length) results.append(el("p", `Đúng cụm từ: ${soCum} chỗ${soCum > 40 ? ", hiện 40 chỗ đầu. Gõ thêm số hiệu, Điều hoặc chọn bộ lọc để thu hẹp" : ""}`, "muted"));
-      for (const [code, label] of [...found].slice(0, 40)) results.append(routeLink(code, label));
+      for (const [code, label] of [...found].slice(0, 40)) {
+        const a = routeLink(code, label), d = doanCua.get(code);
+        if (d) a.addEventListener("click", () => {
+          doanTim = { code, d };
+          if (a.hash === location.hash && mounted) { pendingJump = code; tryJump(true); }
+        });
+        results.append(a);
+      }
       if (!found.size) results.append(el("p", locTim.loai || locTim.tt ? "Không có kết quả với bộ lọc đang chọn. Thử bỏ bớt bộ lọc." : "Không tìm thấy kết quả trong dữ liệu đã nhúng.", "muted"));
       if (found.size > 40) results.append(el("p", "Đang hiện 40 kết quả đầu. Nhập thêm từ khóa để thu hẹp.", "muted"));
       results.hidden = false;
@@ -1886,7 +2021,7 @@
     function tnChuRieng(unit) {
       if (!unit) return "";
       return [unit.tieu_de, unit.noi_dung]
-        .filter(chu => typeof chu === "string" && chu !== "").join("\n");
+        .filter(chu => typeof chu === "string" && chu !== "").map(boCT).join("\n");
     }
 
     // Khóa so sánh: chữ không dấu thanh + chuỗi dấu thanh theo thứ tự. Nhờ vậy "hóa"/"hoá", "m3"/"m³",
@@ -2312,7 +2447,7 @@
 
     function tnVanBanDonVi(ma) {
       const unit = units.get(ma);
-      const noiDung = typeof unit.noi_dung === "string" ? unit.noi_dung : "";
+      const noiDung = typeof unit.noi_dung === "string" ? boCT(unit.noi_dung) : "";
       const tieuDe = typeof unit.tieu_de === "string" ? unit.tieu_de : "";
       if (unit.cap === "khoan" || unit.cap === "diem") {
         const dau = unit.so ? `${unit.so}${unit.cap === "diem" ? ")" : "."}` : "";
@@ -2704,7 +2839,7 @@
       return null;
     }
     function tnChuDieu(ma) {
-      return [unitTitle(units.get(ma), ma), ...[ma, ...tnMaCon(ma)].map((c, i) => i ? tnVanBanDonVi(c) : (units.get(c).noi_dung || ""))].filter(Boolean).join("\n");
+      return [unitTitle(units.get(ma), ma), ...[ma, ...tnMaCon(ma)].map((c, i) => i ? tnVanBanDonVi(c) : boCT(units.get(c).noi_dung || ""))].filter(Boolean).join("\n");
     }
     function tnBoTu(chu) { return new Set(fold(chu).split(/[^a-z0-9]+/).filter(w => w.length > 1)); }
     function tnGiong(a, b) {
@@ -3128,7 +3263,7 @@ function parseRequest(text, docId) {
 }
 
 function mmCut(value, limit) {
-  const text = String(value ?? "").trim();
+  const text = window.boCT(String(value ?? "")).trim();
   if (text.length <= limit) return text;
   const start = text.slice(0, limit);
   const boundary = start.search(/\s+\S*$/u);
@@ -3445,7 +3580,7 @@ function mmBuild(request) {
 function mmNode(tag, className, text) {
   const node = document.createElement(tag);
   if (className) node.className = className;
-  if (text != null) node.textContent = text;
+  if (text != null) node.append(window.veCT(String(text)));
   return node;
 }
 
@@ -3641,7 +3776,7 @@ function mmRender(model) {
 function mmRich(container, text) {
   for (const [i, part] of String(text).split("**").entries()) {
     if (!part) continue;
-    container.append(i % 2 ? mmNode("b", "", part) : document.createTextNode(part));
+    container.append(i % 2 ? mmNode("b", "", part) : window.veCT(part));
   }
 }
 const mmSampleP = (window.claude && typeof window.claude.use === "function")
@@ -4499,6 +4634,7 @@ if (document.readyState === "loading") {
           }
         }
         else b.innerHTML = m.content ? md(m.content) : '<span class="ai-wait ai-dots">Đang tra kho văn bản và soạn câu trả lời</span>';
+        if (m.role !== "user") veCTNut(b);
         box.append(b);
         if (m.role !== "user") {
           if (m.ma && m.ma.length) {

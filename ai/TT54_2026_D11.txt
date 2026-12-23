@@ -6,7 +6,7 @@ VĂN BẢN: Chế độ quản lý, tính hao mòn, khấu hao tài sản kết 
    b) Đối với tài sản kết cấu hạ tầng thủy lợi chỉ trích khấu hao thì mức khấu hao được thực hiện theo quy định về trích khấu hao tài sản cố định áp dụng cho doanh nghiệp.
    c) Đối với tài sản kết cấu hạ tầng thủy lợi vừa thực hiện tính hao mòn, vừa thực hiện trích khấu hao thì mức hao mòn, khấu hao hằng tháng của từng tài sản kết cấu hạ tầng thủy lợi được tính như sau:
    c1) Mức khấu hao bằng (=) chi phí khấu hao được tính (kết cấu) vào giá sản phẩm, dịch vụ thủy lợi trong thời gian trích khấu hao của tài sản kết cấu hạ tầng thủy lợi.
-   c2) Mức hao mòn được tính theo công thức như sau: Mức hao mòn = (Mức hao mòn tính theo điểm a khoản này ÷ 12 tháng) - Mức khấu hao quy định tại điểm c1
+   c2) Mức hao mòn được tính theo công thức như sau: Mức hao mòn = \frac{Mức hao mòn tính theo điểm a khoản này}{12 tháng} - Mức khấu hao quy định tại điểm c1
 2. Số hao mòn lũy kế, số khấu hao đã trích:
    a) Đối với tài sản kết cấu hạ tầng thủy lợi chỉ tính hao mòn thì số hao mòn tài sản lũy kế được tính theo công thức: Số hao mòn tài sản lũy kế đến ngày 31 tháng 12 năm (n) = Số hao mòn tài sản lũy kế đến ngày 31 tháng 12 năm (n-1) + Số hao mòn tài sản tăng trong năm (n) - Số hao mòn tài sản giảm trong năm (n)
    b) Đối với tài sản kết cấu hạ tầng thủy lợi chỉ trích khấu hao thì số khấu hao đã trích được thực hiện theo quy định về trích khấu hao tài sản cố định áp dụng cho doanh nghiệp.
