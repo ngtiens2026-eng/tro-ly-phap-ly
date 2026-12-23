@@ -1126,16 +1126,40 @@
         const R = d.b && d.l.length > 1 ? hangBang(d.l) : null;
         if (!R) { appendContent(container, d.l.join("\n") + (i < doan.length - 1 && !(doan[i + 1].b && doan[i + 1].l.length > 1 && hangBang(doan[i + 1].l)) ? "\n" : ""), code); return; }
         const khung = el("span", undefined, "bang-khung"), bang = el("table", undefined, "bang-vb");
+        // tiêu đề nhiều tầng: hàng dưới trống ô đầu và có chữ ở cột mà các hàng trên bỏ trống (ô gộp ngang) -> cũng là tiêu đề
+        const N = R[0].length, dau = el("thead"), than = el("tbody");
+        let soDau = 1;
+        if (R[0][0] && R[0].filter(Boolean).length > 1)
+          while (soDau < 3 && R.length > soDau + 1 && !R[soDau][0] && R[soDau].some((x, c) => x && !R.slice(0, soDau).some(r => r[c]))) soDau++;
+        const o_ = R.slice(0, soDau).map(() => Array(N).fill(0));          // ô tiêu đề đã bị ô khác phủ (số hiệu ô phủ)
+        let so = 0;
+        if (N > 5) bang.style.minWidth = N * 84 + "px";
         R.forEach((r, h) => {
           const tr = el("tr");
+          // hàng chỉ có tên nhóm (kèm STT hoặc không) trong bảng từ 3 cột: trải ô chữ hết bề ngang
+          const co = r.map((o, c) => o ? c : -1).filter(c => c >= 0), cc = co[co.length - 1];
+          const nhom = N > 2 && h >= soDau && (co.length === 1 || co.length === 2 && co[0] === 0 && cc === 1 && r[0].length <= 8 && N > 4) && r[cc].length > 12;
           r.forEach((o, c) => {
-            const td = el(h ? "td" : "th");
-            if (h && /^[≥≤<>\d][\d.,\s÷–%≥≤<>-]*$/.test(o)) td.className = "so";
-            appendContent(td, o, code);
+            if (h < soDau ? o_[h][c] : nhom && c > cc) return;
+            const td = el(h < soDau ? "th" : "td");
+            if (h < soDau) {
+              const tren = h ? o_[h - 1][c] : 0; let n = 1, k = 1; so++;
+              if (o) while (c + n < N && !r[c + n] && !o_[h][c + n] && (h ? o_[h - 1][c + n] === tren : 1)
+                && (soDau === 1 || R.slice(h + 1, soDau).some(x => x[c + n]))) n++;
+              while (h + k < soDau && R[h + k].slice(c, c + n).every(x => !x)) k++;
+              for (let i = h; i < h + k; i++) for (let j = c; j < c + n; j++) o_[i][j] = so;
+              if (n > 1) td.colSpan = n;
+              if (k > 1) td.rowSpan = k;
+            } else if (nhom && c === cc) td.colSpan = N - c;
+            else if (/^[≥≤<>\d][\d.,\s÷–%≥≤<>-]*$/.test(o)) td.className = "so";
+            if (nhom && c === cc) { const g = el("span", undefined, "ten-nhom"); appendContent(g, o, code); td.append(g); }
+            else appendContent(td, o, code);
             tr.append(td);
           });
-          bang.append(tr);
+          (h < soDau ? dau : than).append(tr);
         });
+        bang.append(dau, than);
+        if (R.length > 14) khung.classList.add("dai");      // bảng dài: cuộn trong khung, ghim hàng tiêu đề để khỏi nhầm cột
         khung.append(bang); container.append(khung);
       });
     }

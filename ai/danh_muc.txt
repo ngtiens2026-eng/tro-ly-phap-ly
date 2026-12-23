@@ -70,6 +70,8 @@ TT45_2024 | Thông tư 45/2024/TT-BTC | Phương pháp định giá chung đối
 ND32_2019 | Nghị định 32/2019/NĐ-CP | Giao nhiệm vụ, đặt hàng hoặc đấu thầu cung cấp sản phẩm, dịch vụ công sử dụng ngân sách nhà nước từ nguồn kinh phí chi thường xuyên | hiệu lực 01/06/2019 | giá–tài chính
 ND60_2021 | Nghị định 60/2021/NĐ-CP | Cơ chế tự chủ tài chính của đơn vị sự nghiệp công lập | hiệu lực 15/08/2021 | giá–tài chính
 ND111_2025 | Nghị định 111/2025/NĐ-CP | Sửa đổi, bổ sung Nghị định 60/2021/NĐ-CP về cơ chế tự chủ tài chính của đơn vị sự nghiệp công lập | hiệu lực 07/07/2025 | văn bản sửa đổi | giá–tài chính
+ND299_2026 | Nghị định 299/2026/NĐ-CP | Tổ chức đơn vị sự nghiệp công lập (thay NĐ 120/2020, NĐ 283/2025) | hiệu lực 28/07/2026 | giá–tài chính
+TT56_2026 | Thông tư 56/2026/TT-BNNMT | Tiêu chí phân loại; tiêu chí, điều kiện thành lập, tổ chức lại, giải thể đơn vị sự nghiệp công lập ngành nông nghiệp và môi trường | hiệu lực 08/01/2027 | giá–tài chính, thủy lợi
 ND373_2026 | Nghị định 373/2026/NĐ-CP | Chuyển đơn vị sự nghiệp công lập thành doanh nghiệp (thay NĐ 150/2020) | hiệu lực 30/09/2026 | giá–tài chính
 VBHN97 | Văn bản hợp nhất 97/VBHN-VPQH | Luật Quản lý, sử dụng tài sản công (hợp nhất đến Luật 90/2025/QH15) | hiệu lực 01/01/2018 | giá–tài chính, thủy lợi
 VBHN85 | Văn bản hợp nhất 85/VBHN-VPQH | Luật Phòng, chống thiên tai (hợp nhất đến Luật 146/2025/QH15) | hiệu lực 01/05/2014 | thủy lợi

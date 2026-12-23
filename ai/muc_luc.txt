@@ -1598,6 +1598,37 @@ ND290_2025/D42	Điều 42. Thẩm quyền lập biên bản vi phạm hành chí
 ND290_2025/D43	Điều 43. Trách nhiệm của các cơ quan, tổ chức, cá nhân có liên quan trong việc đình chỉ hoạt động có thời hạn	nd290 2025 d43 dieu 43 trach nhiem cua cac co quan to chuc ca nhan co lien quan trong viec dinh chi hoat dong co thoi han
 ND290_2025/D44	Điều 44. Quy định chuyển tiếp	nd290 2025 d44 dieu 44 quy dinh chuyen tiep
 ND290_2025/D45	Điều 45. Hiệu lực thi hành	nd290 2025 d45 dieu 45 hieu luc thi hanh
+ND299_2026/D1	Điều 1. Phạm vi điều chỉnh	nd299 2026 d1 dieu 1 pham vi dieu chinh
+ND299_2026/D2	Điều 2. Đối tượng áp dụng	nd299 2026 d2 dieu 2 doi tuong ap dung
+ND299_2026/D3	Điều 3. Giải thích từ ngữ	nd299 2026 d3 dieu 3 giai thich tu ngu
+ND299_2026/D4	Điều 4. Nguyên tắc thành lập, tổ chức lại, giải thể, chuyển giao đơn vị sự nghiệp công lập	nd299 2026 d4 dieu 4 nguyen tac thanh lap to chuc lai giai the chuyen giao don vi su nghiep cong lap
+ND299_2026/D5	Điều 5. Điều kiện thành lập, tổ chức lại, giải thể đơn vị sự nghiệp công lập	nd299 2026 d5 dieu 5 dieu kien thanh lap to chuc lai giai the don vi su nghiep cong lap
+ND299_2026/D6	Điều 6. Tự chủ về tổ chức bộ máy	nd299 2026 d6 dieu 6 tu chu ve to chuc bo may
+ND299_2026/D7	Điều 7. Phân loại đơn vị sự nghiệp công lập	nd299 2026 d7 dieu 7 phan loai don vi su nghiep cong lap
+ND299_2026/D8	Điều 8. Xếp hạng đơn vị sự nghiệp công lập	nd299 2026 d8 dieu 8 xep hang don vi su nghiep cong lap
+ND299_2026/D9	Điều 9. Đề án thành lập	nd299 2026 d9 dieu 9 de an thanh lap
+ND299_2026/D10	Điều 10. Tờ trình thành lập	nd299 2026 d10 dieu 10 to trinh thanh lap
+ND299_2026/D11	Điều 11. Lấy ý kiến tham gia của các cơ quan, tổ chức liên quan	nd299 2026 d11 dieu 11 lay y kien tham gia cua cac co quan to chuc lien quan
+ND299_2026/D12	Điều 12. Hồ sơ thẩm định, thành lập	nd299 2026 d12 dieu 12 ho so tham dinh thanh lap
+ND299_2026/D13	Điều 13. Trình tự gửi và tiếp nhận hồ sơ thành lập	nd299 2026 d13 dieu 13 trinh tu gui va tiep nhan ho so thanh lap
+ND299_2026/D14	Điều 14. Thẩm định thành lập đơn vị sự nghiệp công lập	nd299 2026 d14 dieu 14 tham dinh thanh lap don vi su nghiep cong lap
+ND299_2026/D15	Điều 15. Quyết định thành lập	nd299 2026 d15 dieu 15 quyet dinh thanh lap
+ND299_2026/D16	Điều 16. Xử lý hồ sơ và thời hạn giải quyết việc thành lập	nd299 2026 d16 dieu 16 xu ly ho so va thoi han giai quyet viec thanh lap
+ND299_2026/D17	Điều 17. Đề án, tờ trình tổ chức lại đơn vị sự nghiệp công lập	nd299 2026 d17 dieu 17 de an to trinh to chuc lai don vi su nghiep cong lap
+ND299_2026/D18	Điều 18. Đề án, tờ trình giải thể đơn vị sự nghiệp công lập	nd299 2026 d18 dieu 18 de an to trinh giai the don vi su nghiep cong lap
+ND299_2026/D19	Điều 19. Hồ sơ và trình tự, thủ tục giải quyết việc tổ chức lại, giải thể đơn vị sự nghiệp công lập	nd299 2026 d19 dieu 19 ho so va trinh tu thu tuc giai quyet viec to chuc lai giai the don vi su nghiep cong lap
+ND299_2026/D20	Điều 20. Chuyển giao đơn vị sự nghiệp công lập	nd299 2026 d20 dieu 20 chuyen giao don vi su nghiep cong lap
+ND299_2026/D21	Điều 21. Thẩm quyền của Chính phủ, Thủ tướng Chính phủ	nd299 2026 d21 dieu 21 tham quyen cua chinh phu thu tuong chinh phu
+ND299_2026/D22	Điều 22. Thẩm quyền và trách nhiệm của Bộ trưởng bộ quản lý ngành, lĩnh vực	nd299 2026 d22 dieu 22 tham quyen va trach nhiem cua bo truong bo quan ly nganh linh vuc
+ND299_2026/D23	Điều 23. Thẩm quyền và trách nhiệm của Bộ trưởng, Thủ trưởng cơ quan ngang bộ	nd299 2026 d23 dieu 23 tham quyen va trach nhiem cua bo truong thu truong co quan ngang bo
+ND299_2026/D24	Điều 24. Thẩm quyền của Bộ trưởng Bộ Tài chính	nd299 2026 d24 dieu 24 tham quyen cua bo truong bo tai chinh
+ND299_2026/D25	Điều 25. Thẩm quyền và trách nhiệm của Bộ trưởng Bộ Nội vụ	nd299 2026 d25 dieu 25 tham quyen va trach nhiem cua bo truong bo noi vu
+ND299_2026/D26	Điều 26. Thẩm quyền và trách nhiệm của Ủy ban nhân dân cấp tỉnh, Chủ tịch Ủy ban nhân dân cấp tỉnh, Ủy ban nhân dân cấp xã, Chủ tịch Ủy ban nhân dân cấp xã	nd299 2026 d26 dieu 26 tham quyen va trach nhiem cua uy ban nhan dan cap tinh chu tich uy ban nhan dan cap tinh uy ban nhan dan cap xa chu tich uy ban nhan dan cap xa
+ND299_2026/D27	Điều 27. Thẩm quyền và trách nhiệm của Thủ trưởng đơn vị sự nghiệp công lập	nd299 2026 d27 dieu 27 tham quyen va trach nhiem cua thu truong don vi su nghiep cong lap
+ND299_2026/D28	Điều 28. Chế độ cung cấp thông tin, báo cáo về đơn vị sự nghiệp công lập	nd299 2026 d28 dieu 28 che do cung cap thong tin bao cao ve don vi su nghiep cong lap
+ND299_2026/D29	Điều 29. Quy định chuyển tiếp	nd299 2026 d29 dieu 29 quy dinh chuyen tiep
+ND299_2026/D30	Điều 30. Áp dụng quy định của Nghị định này đối với các đối tượng khác	nd299 2026 d30 dieu 30 ap dung quy dinh cua nghi dinh nay doi voi cac doi tuong khac
+ND299_2026/D31	Điều 31. Hiệu lực và trách nhiệm thi hành	nd299 2026 d31 dieu 31 hieu luc va trach nhiem thi hanh
 ND30_2020/D1	Điều 1. Phạm vi điều chỉnh	nd30 2020 d1 dieu 1 pham vi dieu chinh
 ND30_2020/D2	Điều 2. Đối tượng áp dụng	nd30 2020 d2 dieu 2 doi tuong ap dung
 ND30_2020/D3	Điều 3. Giải thích từ ngữ	nd30 2020 d3 dieu 3 giai thich tu ngu
@@ -2593,8 +2624,7 @@ TT34/D3	Điều 3. Áp dụng cấp công trình trong quản lý các hoạt đ
 TT34/D4	Điều 4. Hiệu lực thi hành	tt34 d4 dieu 4 hieu luc thi hanh
 TT34/D5	Điều 5. Điều khoản chuyển tiếp	tt34 d5 dieu 5 dieu khoan chuyen tiep
 TT34/PLI	Phụ lục I. PHÂN CẤP CÔNG TRÌNH XÂY DỰNG THEO MỨC ĐỘ QUAN TRỌNG HOẶC QUY MÔ CÔNG SUẤT	tt34 pli phu luc i phan cap cong trinh xay dung theo muc do quan trong hoac quy mo cong suat
-TT34/PLII	Phụ lục II. Phụ lục II.	tt34 plii phu luc ii phu luc ii
-TT34/PLII~2	Phụ lục II. PHÂN CẤP CÔNG TRÌNH XÂY DỰNG THEO QUY MÔ KẾT CẤU	tt34 plii 2 phu luc ii phan cap cong trinh xay dung theo quy mo ket cau
+TT34/PLII	Phụ lục II. PHÂN CẤP CÔNG TRÌNH XÂY DỰNG THEO QUY MÔ KẾT CẤU	tt34 plii phu luc ii phan cap cong trinh xay dung theo quy mo ket cau
 TT34/PLIII	Phụ lục III. VÍ DỤ XÁC ĐỊNH CẤP CÔNG TRÌNH VÀ ÁP DỤNG CẤP CÔNG TRÌNH TRONG QUẢN LÝ HOẠT ĐỘNG XÂY DỰNG	tt34 pliii phu luc iii vi du xac dinh cap cong trinh va ap dung cap cong trinh trong quan ly hoat dong xay dung
 TT36/D1	Điều 1. Phạm vi điều chỉnh	tt36 d1 dieu 1 pham vi dieu chinh
 TT36/D2	Điều 2. Đối tượng áp dụng	tt36 d2 dieu 2 doi tuong ap dung
@@ -2612,11 +2642,6 @@ TT36/D13	Điều 13. Chỉ số giá xây dựng	tt36 d13 dieu 13 chi so gia xay
 TT36/D14	Điều 14. Xác định chi phí tư vấn xây dựng	tt36 d14 dieu 14 xac dinh chi phi tu van xay dung
 TT36/D15	Điều 15. Kiểm tra việc quản lý chi phí đầu tư xây dựng	tt36 d15 dieu 15 kiem tra viec quan ly chi phi dau tu xay dung
 TT36/D16	Điều 16. Hiệu lực thi hành	tt36 d16 dieu 16 hieu luc thi hanh
-TT36/PLI~dm	Phụ lục I. Phụ lục I	tt36 pli dm phu luc i phu luc i
-TT36/PLIV~dm	Phụ lục IV. Phụ lục IV	tt36 pliv dm phu luc iv phu luc iv
-TT36/PLV~dm	Phụ lục V. Phụ lục V	tt36 plv dm phu luc v phu luc v
-TT36/PLVII~dm	Phụ lục VII. Phụ lục VII	tt36 plvii dm phu luc vii phu luc vii
-TT36/PLVIII~dm	Phụ lục VIII. Phụ lục VIII	tt36 plviii dm phu luc viii phu luc viii
 TT36/PLI	Phụ lục I. PHƯƠNG PHÁP XÁC ĐỊNH SƠ BỘ TỔNG MỨC ĐẦU TƯ XÂY DỰNG, TỔNG MỨC ĐẦU TƯ XÂY DỰNG	tt36 pli phu luc i phuong phap xac dinh so bo tong muc dau tu xay dung tong muc dau tu xay dung
 TT36/PLII	Phụ lục II. PHƯƠNG PHÁP XÁC ĐỊNH DỰ TOÁN XÂY DỰNG	tt36 plii phu luc ii phuong phap xac dinh du toan xay dung
 TT36/PLIII	Phụ lục III. PHƯƠNG PHÁP XÁC ĐỊNH CHI PHÍ XÂY DỰNG	tt36 pliii phu luc iii phuong phap xac dinh chi phi xay dung
@@ -2729,6 +2754,17 @@ TT54_2026/D14	Điều 14. Mẫu báo cáo kê khai lần đầu và báo cáo k�
 TT54_2026/D15	Điều 15. Mẫu báo cáo tình hình quản lý, sử dụng và khai thác tài sản kết cấu hạ tầng thủy lợi	tt54 2026 d15 dieu 15 mau bao cao tinh hinh quan ly su dung va khai thac tai san ket cau ha tang thuy loi
 TT54_2026/D16	Điều 16. Điều khoản chuyển tiếp	tt54 2026 d16 dieu 16 dieu khoan chuyen tiep
 TT54_2026/D17	Điều 17. Hiệu lực và trách nhiệm thi hành	tt54 2026 d17 dieu 17 hieu luc va trach nhiem thi hanh
+TT56_2026/D1	Điều 1. Phạm vi điều chỉnh	tt56 2026 d1 dieu 1 pham vi dieu chinh
+TT56_2026/D2	Điều 2. Đối tượng áp dụng	tt56 2026 d2 dieu 2 doi tuong ap dung
+TT56_2026/D3	Điều 3. Nguyên tắc thành lập, tổ chức lại, giải thể đơn vị sự nghiệp công lập thuộc ngành, lĩnh vực nông nghiệp và môi trường	tt56 2026 d3 dieu 3 nguyen tac thanh lap to chuc lai giai the don vi su nghiep cong lap thuoc nganh linh vuc nong nghiep va moi truong
+TT56_2026/D4	Điều 4. Tiêu chí phân loại đơn vị sự nghiệp công lập thuộc ngành, lĩnh vực nông nghiệp và môi trường	tt56 2026 d4 dieu 4 tieu chi phan loai don vi su nghiep cong lap thuoc nganh linh vuc nong nghiep va moi truong
+TT56_2026/D5	Điều 5. Tiêu chí phân loại đơn vị sự nghiệp công lập hỗ trợ thực hiện các nhiệm vụ quản lý nhà nước thuộc ngành, lĩnh vực nông nghiệp và môi trường	tt56 2026 d5 dieu 5 tieu chi phan loai don vi su nghiep cong lap ho tro thuc hien cac nhiem vu quan ly nha nuoc thuoc nganh linh vuc nong nghiep va moi truong
+TT56_2026/D6	Điều 6. Tiêu chí, điều kiện thành lập đơn vị sự nghiệp công lập	tt56 2026 d6 dieu 6 tieu chi dieu kien thanh lap don vi su nghiep cong lap
+TT56_2026/D7	Điều 7. Tiêu chí, điều kiện tổ chức lại đơn vị sự nghiệp công lập	tt56 2026 d7 dieu 7 tieu chi dieu kien to chuc lai don vi su nghiep cong lap
+TT56_2026/D8	Điều 8. Tiêu chí, điều kiện giải thể đơn vị sự nghiệp công lập	tt56 2026 d8 dieu 8 tieu chi dieu kien giai the don vi su nghiep cong lap
+TT56_2026/D9	Điều 9. Hiệu lực thi hành	tt56 2026 d9 dieu 9 hieu luc thi hanh
+TT56_2026/D10	Điều 10. Điều khoản chuyển tiếp	tt56 2026 d10 dieu 10 dieu khoan chuyen tiep
+TT56_2026/D11	Điều 11. Trách nhiệm thi hành	tt56 2026 d11 dieu 11 trach nhiem thi hanh
 TT59_2026/D1	Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng	tt59 2026 d1 dieu 1 pham vi dieu chinh va doi tuong ap dung
 TT59_2026/D2	Điều 2. Giải thích từ ngữ	tt59 2026 d2 dieu 2 giai thich tu ngu
 TT59_2026/D3	Điều 3. Nguyên tắc thống kê, đánh giá thiệt hại	tt59 2026 d3 dieu 3 nguyen tac thong ke danh gia thiet hai
@@ -2971,7 +3007,7 @@ VBHN08_BNNMT/D95	Điều 95. Trách nhiệm thực hiện	vbhn08 bnnmt d95 dieu 
 VBHN08_BNNMT/D96	Điều 96. Sửa đổi, bổ sung một số Nghị định có liên quan đến tài nguyên nước	vbhn08 bnnmt d96 dieu 96 sua doi bo sung mot so nghi dinh co lien quan den tai nguyen nuoc
 VBHN08_BNNMT/D97	Điều 97. Quy định chuyển tiếp	vbhn08 bnnmt d97 dieu 97 quy dinh chuyen tiep
 VBHN08_BNNMT/D98	Điều 98. Hiệu lực thi hành	vbhn08 bnnmt d98 dieu 98 hieu luc thi hanh
-VBHN08_BNNMT/PLI	Phụ lục I. QUY ĐỊNH TỶ LỆ BẢN ĐỒ ĐỐI VỚI QUY HOẠCH TỔNG HỢP TÀI NGUYÊN NƯỚC VÀ HẠ TẦNG THỦY LỢI LƯU VỰC SÔNG LIÊN TỈNH	vbhn08 bnnmt pli phu luc i quy dinh ty le ban do doi voi quy hoach tong hop tai nguyen nuoc va ha tang thuy loi luu vuc song lien tinh
+VBHN08_BNNMT/PLI	Phụ lục I. QUY ĐỊNH TỶ LỆ BẢN ĐỒ ĐỐI VỚI QUY HOẠCH TỔNG HỢP TÀI NGUYÊN NƯỚC VÀ HẠ TÂǸG THỦY LỢI LƯU VỰC | | 219 SÔNG LIÊN TỈNH | |	vbhn08 bnnmt pli phu luc i quy dinh ty le ban do doi voi quy hoach tong hop tai nguyen nuoc va ha tang thuy loi luu vuc 219 song lien tinh
 VBHN08_BNNMT/PLII	Phụ lục II. MẪU QUY ĐỊNH VIỆC CHUYỂN NƯỚC LƯU VỰC SÔNG	vbhn08 bnnmt plii phu luc ii mau quy dinh viec chuyen nuoc luu vuc song
 VBHN118/D1	Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng	vbhn118 d1 dieu 1 pham vi dieu chinh va doi tuong ap dung
 VBHN118/D2	Điều 2. Giải thích từ ngữ	vbhn118 d2 dieu 2 giai thich tu ngu
@@ -4203,22 +4239,22 @@ VBHN85/D2	Điều 2. Đối tượng áp dụng	vbhn85 d2 dieu 2 doi tuong ap du
 VBHN85/D3	Điều 3. Giải thích từ ngữ	vbhn85 d3 dieu 3 giai thich tu ngu
 VBHN85/D4	Điều 4. Nguyên tắc cơ bản trong phòng, chống thiên tai	vbhn85 d4 dieu 4 nguyen tac co ban trong phong chong thien tai
 VBHN85/D5	Điều 5. Chính sách của Nhà nước trong phòng, chống thiên tai	vbhn85 d5 dieu 5 chinh sach cua nha nuoc trong phong chong thien tai
-VBHN85/D6	Điều 6. Nguồn nhân lực cho phòng, chống thiên tai?	vbhn85 d6 dieu 6 nguon nhan luc cho phong chong thien tai
+VBHN85/D6	Điều 6. Nguồn nhân lực cho phòng, chống thiên tai	vbhn85 d6 dieu 6 nguon nhan luc cho phong chong thien tai
 VBHN85/D7	Điều 7. Vật tư, phương tiện, trang thiết bị, hệ thống thông tin, nhu yếu phẩm cho hoạt động phòng, chống thiên tai	vbhn85 d7 dieu 7 vat tu phuong tien trang thiet bi he thong thong tin nhu yeu pham cho hoat dong phong chong thien tai
 VBHN85/D8	Điều 8. Nguồn tài chính cho phòng, chống thiên tai	vbhn85 d8 dieu 8 nguon tai chinh cho phong chong thien tai
-VBHN85/D9	Điều 9. Ngân sách nhà nước cho phòng, chống thiên tai!	vbhn85 d9 dieu 9 ngan sach nha nuoc cho phong chong thien tai
+VBHN85/D9	Điều 9. Ngân sách nhà nước cho phòng, chống thiên tai	vbhn85 d9 dieu 9 ngan sach nha nuoc cho phong chong thien tai
 VBHN85/D10	Điều 10. Quỹ phòng, chống thiên tai	vbhn85 d10 dieu 10 quy phong chong thien tai
 VBHN85/D11	Điều 11. Nguồn đóng góp tự nguyện cho phòng, chống thiên tai	vbhn85 d11 dieu 11 nguon dong gop tu nguyen cho phong chong thien tai
 VBHN85/D12	Điều 12. Các hành vi bị cấm	vbhn85 d12 dieu 12 cac hanh vi bi cam
 VBHN85/D13	Điều 13. Nội dung phòng ngừa thiên tai	vbhn85 d13 dieu 13 noi dung phong ngua thien tai
-VBHN85/D13a	Điều 13a. Điều tra cơ bản phòng, chống thiên tai?!	vbhn85 d13a dieu 13a dieu tra co ban phong chong thien tai
+VBHN85/D13a	Điều 13a. Điều tra cơ bản phòng, chống thiên tai	vbhn85 d13a dieu 13a dieu tra co ban phong chong thien tai
 VBHN85/D14	Điều 14. Chiến lược quốc gia về phòng, chống thiên tai	vbhn85 d14 dieu 14 chien luoc quoc gia ve phong chong thien tai
 VBHN85/D15	Điều 15. Kế hoạch phòng, chống thiên tai	vbhn85 d15 dieu 15 ke hoach phong chong thien tai
 VBHN85/D16	Điều 16. Lồng ghép nội dung phòng, chống thiên tai vào quy hoạch, kế hoạch phát triển ngành, kinh tế - xã hội	vbhn85 d16 dieu 16 long ghep noi dung phong chong thien tai vao quy hoach ke hoach phat trien nganh kinh te xa hoi
 VBHN85/D17	Điều 17. Xác định, đánh giá, phân vùng rủi ro thiên tai; theo dõi, giám sát thiên tai	vbhn85 d17 dieu 17 xac dinh danh gia phan vung rui ro thien tai theo doi giam sat thien tai
 VBHN85/D18	Điều 18. Cấp độ rủi ro thiên tai	vbhn85 d18 dieu 18 cap do rui ro thien tai
-VBHN85/D18a	Điều 18a. Bảo đảm yêu cầu phòng, chống thiên tai đối với việc quản lý, vận hành, sử dụng công trình?	vbhn85 d18a dieu 18a bao dam yeu cau phong chong thien tai doi voi viec quan ly van hanh su dung cong trinh
-VBHN85/D19	Điều 19. Bảo đảm yêu cầu phòng, chống thiên tai đối với việc đầu tư xây dựng mới hoặc cải tạo, chỉnh trang khu đô thị; điểm du lịch, khu du lịch; khu công nghiệp; điểm dân cư nông thôn; e công trình phòng, chống thiên tai, giao thông, điện lực và công trình hạ tầng kỹ thuật khác?	vbhn85 d19 dieu 19 bao dam yeu cau phong chong thien tai doi voi viec dau tu xay dung moi hoac cai tao chinh trang khu do thi diem du lich khu du lich khu cong nghiep diem dan cu nong thon e cong trinh phong chong thien tai giao thong dien luc va cong trinh ha tang ky thuat khac
+VBHN85/D18a	Điều 18a. Bảo đảm yêu cầu phòng, chống thiên tai đối với việc quản lý, vận hành, sử dụng công trình	vbhn85 d18a dieu 18a bao dam yeu cau phong chong thien tai doi voi viec quan ly van hanh su dung cong trinh
+VBHN85/D19	Điều 19. Bảo đảm yêu cầu phòng, chống thiên tai đối với việc đầu tư xây dựng mới hoặc cải tạo, chỉnh trang khu đô thị; điểm du lịch, khu du lịch; khu công nghiệp; điểm dân cư nông thôn; công trình phòng, chống thiên tai, giao thông, điện lực và công trình hạ tầng kỹ thuật khác	vbhn85 d19 dieu 19 bao dam yeu cau phong chong thien tai doi voi viec dau tu xay dung moi hoac cai tao chinh trang khu do thi diem du lich khu du lich khu cong nghiep diem dan cu nong thon cong trinh phong chong thien tai giao thong dien luc va cong trinh ha tang ky thuat khac
 VBHN85/D20	Điều 20. Xây dựng và bảo vệ công trình phòng, chống thiên tai và công trình kết hợp phòng, chống thiên tai	vbhn85 d20 dieu 20 xay dung va bao ve cong trinh phong chong thien tai va cong trinh ket hop phong chong thien tai
 VBHN85/D21	Điều 21. Thông tin, truyền thông và giáo dục về phòng, chống thiên tai	vbhn85 d21 dieu 21 thong tin truyen thong va giao duc ve phong chong thien tai
 VBHN85/D22	Điều 22. Phương án ứng phó thiên tai	vbhn85 d22 dieu 22 phuong an ung pho thien tai
@@ -4235,11 +4271,11 @@ VBHN85/D32	Điều 32. Hình thức, đối tượng và nguồn lực cứu tr�
 VBHN85/D33	Điều 33. Huy động, quyên góp và phân bổ nguồn lực cứu trợ, hỗ trợ	vbhn85 d33 dieu 33 huy dong quyen gop va phan bo nguon luc cuu tro ho tro
 VBHN85/D34	Điều 34. Quyền và nghĩa vụ của hộ gia đình, cá nhân	vbhn85 d34 dieu 34 quyen va nghia vu cua ho gia dinh ca nhan
 VBHN85/D35	Điều 35. Quyền và nghĩa vụ của tổ chức kinh tế	vbhn85 d35 dieu 35 quyen va nghia vu cua to chuc kinh te
-VBHN85/D36	Điều 36. Quyền và nghĩa vụ của cơ quan, { tổ chức chính trị - xã hội, tổ chức chính trị xã hội - nghề nghiệp, tổ chức xã hội, tổ chức xã hội - nghề nghiệp	vbhn85 d36 dieu 36 quyen va nghia vu cua co quan to chuc chinh tri xa hoi to chuc chinh tri xa hoi nghe nghiep to chuc xa hoi to chuc xa hoi nghe nghiep
+VBHN85/D36	Điều 36. Quyền và nghĩa vụ của cơ quan, tổ chức chính trị - xã hội, tổ chức chính trị xã hội - nghề nghiệp, tổ chức xã hội, tổ chức xã hội - nghề nghiệp	vbhn85 d36 dieu 36 quyen va nghia vu cua co quan to chuc chinh tri xa hoi to chuc chinh tri xa hoi nghe nghiep to chuc xa hoi to chuc xa hoi nghe nghiep
 VBHN85/D37	Điều 37. Quyền và nghĩa vụ của tổ chức nước ngoài, tổ chức quốc tế đang hoạt động tại Việt Nam	vbhn85 d37 dieu 37 quyen va nghia vu cua to chuc nuoc ngoai to chuc quoc te dang hoat dong tai viet nam
 VBHN85/D38	Điều 38. Nguyên tắc hợp tác quốc tế trong phòng, chống thiên tai	vbhn85 d38 dieu 38 nguyen tac hop tac quoc te trong phong chong thien tai
 VBHN85/D39	Điều 39. Nội dung hợp tác quốc tế về phòng, chống thiên tai	vbhn85 d39 dieu 39 noi dung hop tac quoc te ve phong chong thien tai
-VBHN85/D39a	Điều 39a. Khoa học và công nghệ trong phòng, chống thiên tai?	vbhn85 d39a dieu 39a khoa hoc va cong nghe trong phong chong thien tai
+VBHN85/D39a	Điều 39a. Khoa học và công nghệ trong phòng, chống thiên tai	vbhn85 d39a dieu 39a khoa hoc va cong nghe trong phong chong thien tai
 VBHN85/D40	Điều 40. Cơ quan đầu mối và cơ quan có thẩm quyền hợp tác quốc tế về phòng, chống thiên tai	vbhn85 d40 dieu 40 co quan dau moi va co quan co tham quyen hop tac quoc te ve phong chong thien tai
 VBHN85/D41	Điều 41. Quyền và nghĩa vụ của tổ chức, cá nhân nước ngoài, tổ chức quốc tế tham gia hoạt động ứng phó và khắc phục hậu quả thiên tai tại Việt Nam	vbhn85 d41 dieu 41 quyen va nghia vu cua to chuc ca nhan nuoc ngoai to chuc quoc te tham gia hoat dong ung pho va khac phuc hau qua thien tai tai viet nam
 VBHN85/D42	Điều 42. Trách nhiệm quản lý nhà nước của Chính phủ, bộ và cơ quan ngang bộ	vbhn85 d42 dieu 42 trach nhiem quan ly nha nuoc cua chinh phu bo va co quan ngang bo
@@ -4265,13 +4301,6 @@ VBHN89/D13	Điều 13. Chỉ số giá xây dựng	vbhn89 d13 dieu 13 chi so gia
 VBHN89/D14	Điều 14. Xác định chi phí tư vấn xây dựng	vbhn89 d14 dieu 14 xac dinh chi phi tu van xay dung
 VBHN89/D15	Điều 15. Kiểm tra việc quản lý chi phí đầu tư xây dựng	vbhn89 d15 dieu 15 kiem tra viec quan ly chi phi dau tu xay dung
 VBHN89/D16	Điều 16. Hiệu lực thi hành	vbhn89 d16 dieu 16 hieu luc thi hanh
-VBHN89/PLI~dm	Phụ lục I. Phụ lục I	vbhn89 pli dm phu luc i phu luc i
-VBHN89/PLII~dm	Phụ lục II. Phụ lục II	vbhn89 plii dm phu luc ii phu luc ii
-VBHN89/PLIII~dm	Phụ lục III. Phụ lục III	vbhn89 pliii dm phu luc iii phu luc iii
-VBHN89/PLIV~dm	Phụ lục IV. Phụ lục IV	vbhn89 pliv dm phu luc iv phu luc iv
-VBHN89/PLV~dm	Phụ lục V. Phụ lục V	vbhn89 plv dm phu luc v phu luc v
-VBHN89/PLVI~dm	Phụ lục VI. Phụ lục VI	vbhn89 plvi dm phu luc vi phu luc vi
-VBHN89/PLVII~dm	Phụ lục VII. Phụ lục VII	vbhn89 plvii dm phu luc vii phu luc vii
 VBHN89/PLI	Phụ lục I. PHƯƠNG PHÁP XÁC ĐỊNH SƠ BỘ TỔNG MỨC ĐẦU TƯ XÂY DỰNG, TỔNG MỨC ĐẦU TƯ XÂY DỰNG	vbhn89 pli phu luc i phuong phap xac dinh so bo tong muc dau tu xay dung tong muc dau tu xay dung
 VBHN89/PLII	Phụ lục II. PHƯƠNG PHÁP XÁC ĐỊNH DỰ TOÁN XÂY DỰNG	vbhn89 plii phu luc ii phuong phap xac dinh du toan xay dung
 VBHN89/PLIII	Phụ lục III. PHƯƠNG PHÁP XÁC ĐỊNH CHI PHÍ XÂY DỰNG	vbhn89 pliii phu luc iii phuong phap xac dinh chi phi xay dung

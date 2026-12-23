@@ -4,6 +4,6 @@ VĂN BẢN: Luật Phòng, chống thiên tai (hợp nhất đến Luật 146/20
 1. Rủi ro thiên tai được phân thành các cấp độ. Cấp độ rủi ro thiên tai là cơ sở cho việc cảnh báo, chỉ đạo, chỉ huy, ứng phó và khắc phục hậu quả thiên tai.
 2. Tiêu chí phân cấp độ rủi ro thiên tai bao gồm:
    a) Cường độ hoặc mức độ nguy hiểm của thiên tai;
-   b) Phạm vi ảnh hưởng:
+   b) Phạm vi ảnh hưởng;
    c) Khả năng gây thiệt hại đến tính mạng, tài sản, công trình hạ tầng và môi trường.
 3. Thủ tướng Chính phủ quy định chi tiết về cấp độ rủi ro thiên tai.
