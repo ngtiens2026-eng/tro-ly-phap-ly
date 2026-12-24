@@ -63,7 +63,7 @@ ND53_2026 | Nghị định 53/2026/NĐ-CP | Sửa đổi, bổ sung các nghị 
 ND178_2026 | Nghị định 178/2026/NĐ-CP | Quản lý, sử dụng và khai thác tài sản kết cấu hạ tầng do Nhà nước đầu tư, quản lý (gồm kết cấu hạ tầng đê điều) | hiệu lực 06/07/2026 | thủy lợi
 TT151_2026 | Thông tư 151/2026/TT-BTC | Chế độ quản lý, tính hao mòn, khấu hao tài sản kết cấu hạ tầng (gồm kết cấu hạ tầng đê điều) | hiệu lực 24/11/2026 | thủy lợi
 TT37_2026 | Thông tư 37/2026/TT-BNNMT | Ban hành Định mức dự toán chuyên ngành xây dựng công trình thủy lợi và đê điều (thay TT 04/2025/TT-BNNMT) | hiệu lực 01/09/2026 | thủy lợi
-VBHN25 | Văn bản hợp nhất 25/VBHN-VPQH | Luật Giá (hợp nhất đến Luật 140/2025/QH15) | hiệu lực 01/07/2024 | giá–tài chính
+VBHN25 | Văn bản hợp nhất 209/VBHN-VPQH | Luật Giá (hợp nhất đến Luật 44/2026/QH16) | hiệu lực 01/07/2024 | giá–tài chính
 ND85_2024 | Nghị định 85/2024/NĐ-CP | Quy định chi tiết một số điều của Luật Giá | hiệu lực 10/07/2024 | giá–tài chính
 ND128_2026 | Nghị định 128/2026/NĐ-CP | Sửa đổi, bổ sung một số điều của Nghị định 85/2024/NĐ-CP quy định chi tiết Luật Giá | hiệu lực 06/04/2026 | văn bản sửa đổi | giá–tài chính
 TT45_2024 | Thông tư 45/2024/TT-BTC | Phương pháp định giá chung đối với hàng hóa, dịch vụ do Nhà nước định giá | hiệu lực 01/07/2024 | giá–tài chính
@@ -75,7 +75,7 @@ TT56_2026 | Thông tư 56/2026/TT-BNNMT | Tiêu chí phân loại; tiêu chí, �
 ND373_2026 | Nghị định 373/2026/NĐ-CP | Chuyển đơn vị sự nghiệp công lập thành doanh nghiệp (thay NĐ 150/2020) | hiệu lực 30/09/2026 | giá–tài chính
 VBHN97 | Văn bản hợp nhất 97/VBHN-VPQH | Luật Quản lý, sử dụng tài sản công (hợp nhất đến Luật 90/2025/QH15) | hiệu lực 01/01/2018 | giá–tài chính, thủy lợi
 VBHN85 | Văn bản hợp nhất 85/VBHN-VPQH | Luật Phòng, chống thiên tai (hợp nhất đến Luật 146/2025/QH15) | hiệu lực 01/05/2014 | thủy lợi
-VBHN150 | Văn bản hợp nhất 150/VBHN-VPQH | Luật Tài nguyên nước (hợp nhất đến Luật 21/2026/QH16) | hiệu lực 01/07/2024 | tài nguyên nước, thủy lợi
+VBHN150 | Văn bản hợp nhất 207/VBHN-VPQH | Luật Tài nguyên nước (hợp nhất đến Luật 46/2026/QH16) | hiệu lực 01/07/2024 | tài nguyên nước, thủy lợi
 VBHN08_BNNMT | Văn bản hợp nhất 08/VBHN-BNNMT | Nghị định quy định chi tiết thi hành một số điều của Luật Tài nguyên nước (NĐ 53/2024 hợp nhất NĐ 23/2026) | hiệu lực 01/07/2024 | tài nguyên nước
 ND54_2024 | Nghị định 54/2024/NĐ-CP | Quy định việc hành nghề khoan nước dưới đất, kê khai, đăng ký, cấp phép, dịch vụ tài nguyên nước và tiền cấp quyền khai thác tài nguyên nước | hiệu lực 01/07/2024 | tài nguyên nước
 ND23_2026 | Nghị định 23/2026/NĐ-CP | Sửa đổi, bổ sung một số điều của các nghị định trong lĩnh vực tài nguyên nước | hiệu lực 17/01/2026 | văn bản sửa đổi | tài nguyên nước
@@ -119,3 +119,16 @@ TT10_2026 | Thông tư 10/2026/TT-BNNMT | Thông tư sửa đổi các Thông t�
 TT59_2026 | Thông tư 59/2026/TT-BNNMT | Thông tư hướng dẫn thống kê, đánh giá thiệt hại do thiên tai gây ra | hiệu lực 11/01/2027 | thủy lợi
 TT80_2026 | Thông tư 80/2026/TT-BNNMT | Thông tư sửa đổi, bổ sung một số điều của các thông tư trong lĩnh vực nông nghiệp và môi trường (có sửa TT 04/2021 về đê điều) | hiệu lực 01/01/2027 | văn bản sửa đổi | thủy lợi
 TT81_2026 | Thông tư 81/2026/TT-BNNMT | Thông tư quy định chế độ, quy trình bảo trì tài sản kết cấu hạ tầng thủy lợi | hiệu lực 01/02/2027 | thủy lợi
+ND37_2026 | Nghị định 37/2026/NĐ-CP | Quy định chi tiết Luật Chất lượng sản phẩm, hàng hóa | hiệu lực 23/01/2026 | xây dựng
+TT14_2026 | Thông tư 14/2026/TT-BKHCN | Công bố hợp chuẩn, công bố hợp quy và phương thức đánh giá sự phù hợp | hiệu lực 25/05/2026 | xây dựng
+ND105_2025 | Nghị định 105/2025/NĐ-CP | Quy định chi tiết Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ | hiệu lực 01/07/2025 | xây dựng
+ND108_2024 | Nghị định 108/2024/NĐ-CP | Quản lý, sử dụng, khai thác nhà, đất là tài sản công không sử dụng vào mục đích để ở giao tổ chức quản lý, kinh doanh nhà địa phương | hiệu lực 15/10/2024 | thủy lợi
+ND03_2025 | Nghị định 03/2025/NĐ-CP | Sắp xếp lại, xử lý tài sản công là nhà, đất | hiệu lực 01/01/2025 | thủy lợi
+ND77_2025 | Nghị định 77/2025/NĐ-CP | Thẩm quyền, thủ tục xác lập quyền sở hữu toàn dân về tài sản và xử lý tài sản được xác lập | hiệu lực 01/04/2025 | thủy lợi
+ND169_2025 | Nghị định 169/2025/NĐ-CP | Hoạt động khoa học, công nghệ, đổi mới sáng tạo và sản phẩm, dịch vụ về dữ liệu | hiệu lực 01/07/2025 | xây dựng
+ND166_2017 | Nghị định 166/2017/NĐ-CP | Tiêu chuẩn, định mức và chế độ quản lý, sử dụng tài sản công của cơ quan Việt Nam ở nước ngoài | hiệu lực 01/01/2018 | thủy lợi
+ND171_2024 | Nghị định 171/2024/NĐ-CP | Sửa đổi, bổ sung Nghị định 166/2017/NĐ-CP | hiệu lực 01/01/2025 | văn bản sửa đổi | thủy lợi
+ND104_2026 | Nghị định 104/2026/NĐ-CP | Lập dự toán, quản lý, sử dụng và quyết toán chi thường xuyên để mua sắm, sửa chữa, cải tạo, nâng cấp tài sản | hiệu lực 31/03/2026 | hợp đồng–quyết toán, thủy lợi
+TT178_2026 | Thông tư 178/2026/TT-BTC | Kinh phí duy tu, bảo dưỡng đê điều | hiệu lực 01/02/2027 | thủy lợi
+TT85_2026_BNNMT | Thông tư 85/2026/TT-BNNMT | Chức năng, nhiệm vụ, quyền hạn cơ quan chuyên môn về nông nghiệp và môi trường thuộc UBND cấp tỉnh, cấp xã | hiệu lực 03/02/2027 | thủy lợi
+L52_2026 | Luật 52/2026/QH16 | Sửa đổi Bộ luật Lao động, Luật Lưu trữ và một số luật | hiệu lực 01/03/2027 | văn bản sửa đổi | văn thư–lưu trữ

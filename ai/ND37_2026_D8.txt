@@ -1,0 +1,13 @@
+MÃ: ND37_2026/D8
+VĂN BẢN: Quy định chi tiết Luật Chất lượng sản phẩm, hàng hóa — Nghị định 37/2026/NĐ-CP; ban hành 23/01/2026; hiệu lực từ 23/01/2026
+Điều 8. Xây dựng nền tảng số để quản lý hạ tầng chất lượng quốc gia
+1. Chính phủ giao Bộ Khoa học và Công nghệ xây dựng, vận hành, duy trì nền tảng số thống nhất để phục vụ quản lý nhà nước, doanh nghiệp, người tiêu dùng và quản lý hạ tầng chất lượng quốc gia, bao gồm các khối chức năng:
+   a) Phục vụ việc xây dựng tiêu chuẩn, quy chuẩn kỹ thuật; cơ sở dữ liệu về tiêu chuẩn, quy chuẩn kỹ thuật;
+   b) Phục vụ việc đăng ký, chỉ định, quản lý tổ chức đánh giá sự phù hợp, tổ chức công nhận; hoạt động đánh giá sự phù hợp; hoạt động công nhận; hoạt động công bố hợp chuẩn, hợp quy;
+   c) Phục vụ việc đăng ký, chỉ định, quản lý tổ chức kiểm định, hiệu chuẩn, thử nghiệm phương tiện đo, chuẩn đo lường;
+   d) Phục vụ quản lý hệ thống nhân lực trong lĩnh vực tiêu chuẩn đo lường chất lượng bao gồm cả kiểm soát viên chất lượng, đội ngũ chuyên gia tư vấn, chuyên gia đánh giá, thử nghiệm viên, giám định viên, kiểm định viên đo lường;
+   đ) Phục vụ quản lý về mã số, mã vạch, nhãn điện tử, truy xuất nguồn gốc, hộ chiếu số của sản phẩm, hàng hóa, giải thưởng chất lượng sản phẩm, hàng hóa;
+   e) Phục vụ việc quản lý hoạt động kiểm tra, giám sát, cảnh báo quốc tế;
+   g) Hệ thống giám sát chất lượng sản phẩm, hàng hóa quốc gia.
+2. Nền tảng số bảo đảm việc kết nối, chia sẻ, thống kê, báo cáo định kỳ và đột xuất, bảo đảm đầy đủ, kịp thời, chính xác để phục vụ công tác kiểm tra, cảnh báo và quản lý chất lượng trên phạm vi toàn quốc.
+3. Kinh phí xây dựng, vận hành, duy trì, nâng cấp hạ tầng chất lượng quốc gia từ nguồn ngân sách nhà nước dành cho hoạt động khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số.

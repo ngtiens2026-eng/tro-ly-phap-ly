@@ -1,5 +1,5 @@
 MÃ: VBHN150/D7
-VĂN BẢN: Luật Tài nguyên nước (hợp nhất đến Luật 21/2026/QH16) — Văn bản hợp nhất 150/VBHN-VPQH; ban hành 30/09/2026; hiệu lực từ 01/07/2024
+VĂN BẢN: Luật Tài nguyên nước (hợp nhất đến Luật 46/2026/QH16) — Văn bản hợp nhất 207/VBHN-VPQH; ban hành 01/12/2026; hiệu lực từ 01/07/2024
 Điều 7. Hệ thống thông tin, cơ sở dữ liệu tài nguyên nước quốc gia
 1. Thông tin, dữ liệu về tài nguyên nước bao gồm:
    a) Số lượng, chất lượng nước;
@@ -19,5 +19,5 @@ VĂN BẢN: Luật Tài nguyên nước (hợp nhất đến Luật 21/2026/QH16
 8. Khuyến khích tổ chức, cá nhân chia sẻ, cập nhật thông tin, dữ liệu về tài nguyên nước do mình thực hiện vào Hệ thống thông tin, cơ sở dữ liệu tài nguyên nước quốc gia và ưu tiên các tổ chức, cá nhân đó trong khai thác, sử dụng thông tin, dữ liệu của Hệ thống thông tin, cơ sở dữ liệu tài nguyên nước quốc gia.
 9. Chính phủ quy định chi tiết Điều này.
 LIÊN KẾT (đã ghi trong hệ thống):
-- điểm a khoản 3 Điều 7 Văn bản hợp nhất 150/VBHN-VPQH bị thay / bỏ cụm từ bởi khoản 10 Điều 43 văn bản số 116/2025/QH15 (chưa có trong kho) (từ 01/07/2026) [Đã xác minh]
-- khoản 5 Điều 7 Văn bản hợp nhất 150/VBHN-VPQH bị thay / bỏ cụm từ bởi điểm b khoản 11 Điều 10 Luật 146/2025/QH15 (từ 01/01/2026) [Đã xác minh]
+- điểm a khoản 3 Điều 7 Văn bản hợp nhất 207/VBHN-VPQH bị thay / bỏ cụm từ bởi khoản 10 Điều 43 văn bản số 116/2025/QH15 (chưa có trong kho) (từ 01/07/2026) [Đã xác minh]
+- khoản 5 Điều 7 Văn bản hợp nhất 207/VBHN-VPQH bị thay / bỏ cụm từ bởi điểm b khoản 11 Điều 10 Luật 146/2025/QH15 (từ 01/01/2026) [Đã xác minh]

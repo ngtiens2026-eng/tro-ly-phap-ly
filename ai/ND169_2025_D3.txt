@@ -1,0 +1,8 @@
+MÃ: ND169_2025/D3
+VĂN BẢN: Hoạt động khoa học, công nghệ, đổi mới sáng tạo và sản phẩm, dịch vụ về dữ liệu — Nghị định 169/2025/NĐ-CP; ban hành 30/06/2025; hiệu lực từ 01/07/2025
+Điều 3. Giải thích từ ngữ
+Trong Nghị định này, các từ ngữ dưới đây được hiểu như sau:
+1. Sản phẩm, dịch vụ về dữ liệu là sản phẩm, dịch vụ được tạo thành từ dữ liệu hoặc sử dụng dữ liệu là nguồn tài nguyên chính để phát triển, ứng dụng, giao dịch.
+2. Hoạt động thử nghiệm có kiểm soát trong xây dựng, phát triển, bảo vệ, quản trị, xử lý, sử dụng dữ liệu (sau đây viết gọn là hoạt động thử nghiệm có kiểm soát) là việc cơ quan nhà nước cho phép tổ chức, cá nhân thử nghiệm có kiểm soát đối với sản phẩm, dịch vụ về dữ liệu mà chưa có quy định của pháp luật hoặc pháp luật quy định chưa đầy đủ.
+3. Rủi ro trong hoạt động thử nghiệm có kiểm soát là những yếu tố không chắc chắn hoặc bất định có thể gây ra các tác động tiêu cực, làm gián đoạn hoặc ảnh hưởng đến quá trình thực hiện, kết quả đạt được hoặc khả năng ứng dụng của các dự án và sáng kiến hoặc có tác động tiêu cực đến môi trường, an toàn thông tin.
+4. Hoạt động khoa học, công nghệ và đổi mới sáng tạo trong xây dựng, phát triển, bảo vệ, quản trị, xử lý, sử dụng dữ liệu (sau đây viết gọn là hoạt động khoa học, công nghệ, đổi mới sáng tạo về dữ liệu) là hoạt động nghiên cứu cơ bản, nghiên cứu ứng dụng, triển khai thực nghiệm, sản xuất thử nghiệm, ứng dụng công nghệ, tạo ra các sản phẩm, dịch vụ về dữ liệu, phát huy sáng kiến hoặc hoạt động sáng tạo khác nhằm phát triển khoa học, công nghệ trong xây dựng, phát triển, bảo vệ, quản trị, xử lý, sử dụng dữ liệu và tạo ra giá trị kinh tế gia tăng, mang lại hiệu quả kinh tế - xã hội.

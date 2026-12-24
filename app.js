@@ -186,6 +186,7 @@
     function unitTitle(unit, code) {
       let so = unit.so;
       if (unit.cap === "phu_luc") {
+        if (unit.nhan) return [unit.nhan, unit.tieu_de].filter(Boolean).join(". ");   // 24/12/2026: mẫu biểu kèm tệp gốc
         if (/^phụ lục/i.test(unit.tieu_de || "")) return unit.tieu_de;
         if (/^phụ lục\.?$/i.test(String(unit.noi_dung || "").split("\n", 1)[0].trim())) so = "";   // bản gốc không đánh số phụ lục
       }
@@ -1071,6 +1072,34 @@
         }
       }
     }
+    // 24/12/2026: "Mẫu số 2A", "Mẫu số 03/DT-QLDA" → mở mẫu kèm theo thông tư
+    let mauTheoVB = null;
+    const chuanMau = x => x.toUpperCase().replace(/[\s.]/g, "").replace("–", "-").replace(/^0+(?=\d)/, "");
+    function danMau(text, code, pieces) {
+      if (!text.includes("ẫu số") || /\/PLM/.test(code)) return;
+      if (!mauTheoVB) {
+        mauTheoVB = new Map();
+        for (const [ma, u] of units) if (u.nhan && ma.includes("/PLM")) {
+          const o = mauTheoVB.get(u.id_vb) || new Map(); mauTheoVB.set(u.id_vb, o);
+          if (ma === "TT79/PLM1") for (const x of ["1A", "1B", "2A", "2B", "2C"]) o.set(x, ma);
+          else o.set(chuanMau(u.nhan.replace(/^Mẫu số\s*/, "")), ma);
+        }
+      }
+      for (const m of text.matchAll(/(?<!\p{L})Mẫu số\s+(\d{1,2}(?:\(i\))?(?:\.?QĐ)?\/(?:DT|QĐ|QT)\s*[-–]\s*QLDA|\d{1,2}(?:\.\d)?[A-I]?(?![\p{L}\p{N}\/]))/gu)) {
+        if (/^0[3-9][A-I]/.test(m[1])) continue;            // "Mẫu số 04A" = biểu mẫu con bên trong hồ sơ mời thầu
+        const tail = text.slice(m.index + m[0].length, m.index + m[0].length + 400).replace(/\n/g, " ")
+          .replace(/^(?:\s*(?:,|và|hoặc|đến)\s*(?:(?:các\s+)?[Mm]ẫu số\s+)?\d{1,2}(?:\.\d)?[A-I]?(?![\p{L}\p{N}]))+/u, "")
+          .replace(/^\s*,?\s*(?:được\s+)?(?:ban hành\s+)?(?:kèm theo|kèm)\s+(?=\p{Lu})/u, " ");
+        const vb = vanBanSau(tail, code), bc = boiCanh(text, m.index, code, {});
+        const doc = vb === "THIS" ? (bc.trich ? bc.doc : owner(code)) : vb === undefined ? bc.doc || owner(code) : vb;
+        const ds = mauTheoVB.get(doc), t = ds?.get(chuanMau(m[1]));
+        if (t) pieces.push({ s: m.index, e: m.index + m[0].length, t });
+        if (!ds) continue;
+        const nua = /(?:\s*(?:,|và|hoặc)\s*)(\d{1,2}(?:\.\d)?[A-I])(?![\p{L}\p{N}\/])/uy;      // "Mẫu số 3A, 3B, 4A và 4B" → từng mẫu một link
+        nua.lastIndex = m.index + m[0].length;
+        for (let k; (k = nua.exec(text));) { const t2 = ds.get(chuanMau(k[1])); if (t2) pieces.push({ s: nua.lastIndex - k[1].length, e: nua.lastIndex, t: t2 }); }
+      }
+    }
     function appendContent(container, text, code) {
       if (!text) return;
       // 23/12/2026: phân số có dẫn chiếu bên trong ("… theo Điều 10 Thông tư này" ở tử số) → vẽ khung trước, gắn link trong từng phần
@@ -1152,6 +1181,7 @@
         }
       }
       danPhuLuc(text, code, pieces);
+      danMau(text, code, pieces);
       pieces.sort((x, y) => x.s - y.s);
       let end = 0;
       for (const pc of pieces) {
@@ -1234,6 +1264,25 @@
         khung.append(bang); container.append(khung);
       });
     }
+    // 24/12/2026: mẫu biểu, phụ lục có tệp gốc → nút mở / tải; mẫu đã bị thông tư sau sửa → lưu ý ngay đầu mẫu
+    function hopTep(unit, code) {
+      const hop = el("div", undefined, "hop-tep");
+      if (unit.luu_y) {
+        const ly = el("div", undefined, "luu-y"), ul = el("ul");
+        for (const t of unit.luu_y) { const li = el("li"); appendContent(li, t, code); ul.append(li); }
+        ly.append(el("b", "Lưu ý khi dùng"), ul); hop.append(ly);
+      }
+      const nut = el("div", undefined, "nut-tep");
+      for (const t of unit.tep || []) {
+        const a = el("a", `${/pdf$/.test(t.tep) ? "📄" : /xlsx?$/.test(t.tep) ? "📊" : "📝"} ${t.nhan} (${t.kb >= 1024 ? (t.kb / 1024).toFixed(1).replace(".", ",") + " MB" : t.kb + " KB"})`);
+        a.href = (location.protocol === "file:" ? "https://ngtiens2026-eng.github.io/tro-ly-phap-ly/" : "") + t.tep.split("/").map(encodeURIComponent).join("/");
+        a.target = "_blank"; a.rel = "noopener";
+        if (!/pdf$/.test(t.tep)) a.download = t.tep.split("/").pop();
+        nut.append(a);
+      }
+      hop.append(nut);
+      return hop;
+    }
     function unitNode(code) {
       const unit = units.get(code), wrapper = el("section", undefined, "unit");
       if (["khoan", "diem"].includes(unit.cap)) wrapper.classList.add(unit.cap);
@@ -1262,6 +1311,7 @@
         }
         wrapper.append(heading);
       }
+      if (unit.luu_y || unit.tep) wrapper.append(hopTep(unit, code));
       const paragraph = el("p");
       if (small) {
         const prefix = unit.so ? `${unit.so}${unit.cap === "diem" ? ")" : "."} ` : "";
@@ -1464,7 +1514,8 @@
         /* 23/12/2026: phụ lục dài hàng trăm đoạn → chấm điểm từng đoạn, kết quả mở đúng đoạn */
         if (unit.cap === "phu_luc") {
           const a = syl(unitTitle(unit, code));
-          for (const d of (unit.noi_dung || "").split("\n")) if (d.length > 11) rankIx.push({code, d, t: syl(boCT(d)), h: " ", a, adj: adj - 1, n: 0});
+          if (unit.tep) { const d = `Mẫu: ${unit.nhan || ""}. ${unit.tieu_de || ""}`, c = syl(d.replace("E-HSMT", "E-HSMT hồ sơ mời thầu").replace("E-HSDT", "E-HSDT hồ sơ dự thầu")); rankIx.push({code, d, t: c, h: c, a: " ", adj: 0, n: 0, m: true, ten: true}); }
+          for (const d of (unit.noi_dung || "").split("\n")) if (d.length > 11) rankIx.push({code, d, t: syl(boCT(d)), h: " ", a, adj: adj - 1, n: 0, m: code.includes("/PLM")});
           continue;
         }
         adj += {dieu: 2, khoan: 2, diem: 1, toan_van: 0}[unit.cap];
@@ -1484,6 +1535,7 @@
       const wt = pats.map(p => { let df = khoDf.get(p); if (df === undefined) { df = 0; for (const r of rankIx) if (r.t.includes(p)) df++; khoDf.set(p, df); }
         return 1 + Math.log((rankIx.length + 1) / (df + 1)); });
       const wAvg = wt.reduce((x, y) => x + y, 0) / (wt.length || 1);
+      const timMau = words.some(w => fold(w) === "mau");
       for (const r of rankIx) {
         let hit = 0, own = 0, base = 0;
         for (let i = 0; i < pats.length; i++) {
@@ -1491,7 +1543,7 @@
           else if (r.a.includes(pats[i])) { hit++; base += 7 * wt[i] / wAvg; }
         }
         if (hit < need || !own) continue;
-        let s = base + r.adj - Math.floor(Math.min(r.n, 4000) / 1000) * 0.5;
+        let s = base + r.adj - Math.floor(Math.min(r.n, 4000) / 1000) * 0.5 - (r.m && !timMau ? 12 : 0) + (r.ten && timMau ? 14 : 0);      // mẫu biểu chỉ lên đầu khi hỏi "mẫu"
         for (const p of pairs) s += r.t.includes(p) ? 6 : r.a.includes(p) ? 3 : 0;
         if (words.length > 1 && r.t.includes(phrase)) s += 30;
         if (words.length > 1 && r.h.includes(phrase)) s += 20;

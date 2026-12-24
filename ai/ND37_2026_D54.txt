@@ -1,0 +1,8 @@
+MÃ: ND37_2026/D54
+VĂN BẢN: Quy định chi tiết Luật Chất lượng sản phẩm, hàng hóa — Nghị định 37/2026/NĐ-CP; ban hành 23/01/2026; hiệu lực từ 23/01/2026
+Điều 54. Hướng dẫn kê khai nhãn điện tử trên hệ thống nhãn điện tử quốc gia
+1. Trường hợp tổ chức, cá nhân kê khai nhãn điện tử trên hệ thống nhãn điện tử quốc gia thì thực hiện theo các bước sau:
+   a) Bước 1: Tổ chức, cá nhân truy cập vào hệ thống nhãn điện tử quốc gia tại địa chỉ https://elabel.gov.vn để đăng ký tài khoản;
+   b) Bước 2: Tổ chức, cá nhân đăng nhập và kê khai nhãn điện tử trên hệ thống nhãn điện tử quốc gia. Tổ chức, cá nhân thực hiện kê khai, bổ sung các trường thông tin theo quy định của Nghị định này và các quy định khác có liên quan;
+   c) Bước 3: Quản lý nhãn điện tử Sau khi tổ chức, cá nhân kê khai và gửi thông tin, hệ thống khởi tạo vật mang dữ liệu để tổ chức, cá nhân sử dụng. Tổ chức, cá nhân chịu trách nhiệm ghi nhãn hàng hóa có thể cập nhật, bổ sung những nội dung của nhãn điện tử tại các trường bổ sung trên hệ thống nhãn điện tử quốc gia.
+2. Nhãn điện tử có giá trị trong suốt vòng đời sản phẩm, hàng hóa.

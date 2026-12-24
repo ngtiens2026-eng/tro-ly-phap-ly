@@ -1,0 +1,12 @@
+MÃ: ND169_2025/D33
+VĂN BẢN: Hoạt động khoa học, công nghệ, đổi mới sáng tạo và sản phẩm, dịch vụ về dữ liệu — Nghị định 169/2025/NĐ-CP; ban hành 30/06/2025; hiệu lực từ 01/07/2025
+Điều 33. Cung cấp sản phẩm, dịch vụ dữ liệu lên sàn dữ liệu để giao dịch
+1. Các sản phẩm, dịch vụ dữ liệu của tổ chức, cá nhân trên sàn dữ liệu hoạt động theo cơ chế thị trường, được hỗ trợ định giá bởi tổ chức cung cấp dịch vụ sàn dữ liệu hoặc các tổ chức khác có chức năng định giá theo nhu cầu.
+2. Cơ quan nhà nước cung cấp sản phẩm, dịch vụ dữ liệu thu phí/giá theo quy định pháp luật; lựa chọn sàn dữ liệu để cung cấp sản phẩm, dịch vụ; tổ chức đấu giá dữ liệu với giá khởi điểm không thấp hơn phí đầu vào cho sản phẩm, dịch vụ dữ liệu.
+3. Các sản phẩm, dịch vụ dữ liệu trên sàn dữ liệu bảo đảm xác thực nguồn gốc dữ liệu; tổ chức cung cấp dịch vụ sàn dữ liệu hoặc tổ chức khác có chức năng xác thực nguồn gốc dữ liệu có trách nhiệm thực hiện xác thực nguồn gốc dữ liệu.
+4. Tổ chức, cá nhân chịu trách nhiệm về sản phẩm, dịch vụ cung cấp lên sàn dữ liệu; tổ chức cung cấp dịch vụ sàn dữ liệu có trách nhiệm thẩm định các sản phẩm, dịch vụ dữ liệu bảo đảm tuân thủ theo quy định pháp luật.
+5. Các cơ quan, tổ chức, doanh nghiệp cung cấp sản phẩm, dịch vụ về dữ liệu phải thực hiện thông qua sàn dữ liệu trừ các trường hợp pháp luật có quy định khác.
+6. Dữ liệu không được phép giao dịch bao gồm:
+   a) Dữ liệu thuộc danh mục dữ liệu cốt lõi, dữ liệu quan trọng;
+   b) Dữ liệu không được chủ thể dữ liệu đồng ý, trừ trường hợp pháp luật có quy định khác;
+   c) Dữ liệu khác bị cấm giao dịch theo quy định của pháp luật.

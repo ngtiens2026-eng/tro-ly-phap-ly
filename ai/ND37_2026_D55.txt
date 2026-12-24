@@ -1,0 +1,13 @@
+MÃ: ND37_2026/D55
+VĂN BẢN: Quy định chi tiết Luật Chất lượng sản phẩm, hàng hóa — Nghị định 37/2026/NĐ-CP; ban hành 23/01/2026; hiệu lực từ 23/01/2026
+Điều 55. Hướng dẫn kỹ thuật đối với nhãn điện tử
+1. Nhãn điện tử phải được thiết lập và trình bày dưới dạng mã hóa bằng vật mang dữ liệu có thể quét được và bảo đảm truy cập được bằng thiết bị thông dụng của người tiêu dùng. Nội dung nhãn điện tử phải đáp ứng yêu cầu sau:
+   a) Đồng nhất với nội dung trên nhãn vật lý và các tài liệu liên quan;
+   b) Thể hiện rõ các nội dung bắt buộc theo quy định tại Điều 42 Nghị định này;
+   c) Có khả năng cập nhật, truy xuất nguồn gốc, lưu trữ lịch sử thay đổi thông tin (nếu có).
+2. Định dạng, giao diện và cấu trúc dữ liệu trong nhãn điện tử phải tuân thủ tiêu chuẩn ISO/IEC 18975, hoặc các tiêu chuẩn quốc gia, tiêu chuẩn quốc tế tương đương được chấp nhận.
+3. Nhãn điện tử phải được gắn trực tiếp trên hàng hóa hoặc bao bì sản phẩm, ở vị trí dễ quan sát, không bị che khuất, không dễ bong tróc, trầy xước trong điều kiện lưu thông bình thường, và phải có hướng dẫn rõ ràng để người tiêu dùng truy cập thông tin.
+4. Trường hợp tổ chức, cá nhân áp dụng hệ thống truy xuất nguồn gốc, thông tin truy xuất khuyến khích được tích hợp vào nhãn điện tử, bảo đảm:
+   a) Tính toàn vẹn, minh bạch của chuỗi thông tin;
+   b) Khả năng liên thông với Cơ sở dữ liệu nhãn điện tử quốc gia.
+5. Trường hợp tổ chức, cá nhân áp dụng công nghệ chuỗi khối (blockchain) hoặc hệ thống xác thực độc lập, thông tin tích hợp vào nhãn điện tử phải bảo đảm khả năng kiểm chứng độc lập, minh bạch và khách quan.

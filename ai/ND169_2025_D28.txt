@@ -1,0 +1,15 @@
+MÃ: ND169_2025/D28
+VĂN BẢN: Hoạt động khoa học, công nghệ, đổi mới sáng tạo và sản phẩm, dịch vụ về dữ liệu — Nghị định 169/2025/NĐ-CP; ban hành 30/06/2025; hiệu lực từ 01/07/2025
+Điều 28. Quản lý sản phẩm, dịch vụ phân tích, tổng hợp dữ liệu
+1. Tổ chức cung cấp sản phẩm, dịch vụ phân tích, tổng hợp dữ liệu sau đây phải được cấp Giấy chứng nhận đủ điều kiện kinh doanh sản phẩm, dịch vụ phân tích, tổng hợp dữ liệu bao gồm:
+   a) Sản phẩm, dịch vụ phân tích, tổng hợp dữ liệu thuộc nhóm cấp độ 3, cấp độ 4 trong hệ thống thông tin của cơ quan nhà nước. Tổ chức cung cấp sản phẩm, dịch vụ phân tích, tổng hợp dữ liệu có thể gây nguy hại đến quốc phòng, an ninh quốc gia, trật tự, an toàn xã hội, sức khỏe của cộng đồng;
+   b) Cung cấp các sản phẩm, dịch vụ phân tích, tổng hợp dữ liệu có kết nối, chia sẻ với cơ sở dữ liệu quốc gia, cơ sở dữ liệu chuyên ngành;
+   c) Sản phẩm, dịch vụ phân tích, tổng hợp dữ liệu có sử dụng dữ liệu cốt lõi, dữ liệu quan trọng.
+2. Tổ chức cung cấp sản phẩm, dịch vụ phân tích, tổng hợp dữ liệu không thuộc khoản 1 Điều này gửi thông báo về Bộ Công an khi thực hiện cung cấp sản phẩm, dịch vụ phân tích, tổng hợp dữ liệu và được đề nghị Bộ Công an thẩm định, đánh giá để hưởng ưu đãi đối với sản phẩm, dịch vụ đó như các doanh nghiệp hoạt động trong lĩnh vực công nghệ cao, đổi mới sáng tạo, khởi nghiệp sáng tạo, công nghiệp công nghệ số; chính sách ưu đãi phát triển hoạt động khoa học, công nghệ và đổi mới sáng tạo về dữ liệu bao gồm:
+   a) Trợ lý ảo, hệ thống trí tuệ nhân tạo tạo sinh, hệ thống phân tích các nội dung tự động về video, hình ảnh, tin tức, bài viết và các sản phẩm, dịch vụ tương tự khác có tương tác trực tiếp đến bên sử dụng dịch vụ, có nguy cơ gợi ý, định hướng bên sử dụng dịch vụ đến các nội dung sai lệch;
+   b) Các sản phẩm, dịch vụ phân tích, tổng hợp các dữ liệu nhạy cảm của cá nhân có quy mô dữ liệu từ 01 triệu cá nhân trở lên;
+   c) Các sản phẩm, dịch vụ phân tích, tổng hợp cấp độ 3, cấp độ 4, thực hiện tự động trong các hệ thống công nghiệp, sản xuất chiếm 20% cơ cấu sử dụng trong ngành công nghiệp, sản xuất đó trở lên;
+   d) Đạt quy mô nhất định về dữ liệu phục vụ huấn luyện mô hình phân tích, tổng hợp dữ liệu 10 TB dữ liệu trở lên.
+3. Sản phẩm, dịch vụ phân tích, tổng hợp dữ liệu tại Nghị định này không bao gồm việc cung cấp sản phẩm, dịch vụ phân tích, tổng hợp dữ liệu trong nội bộ tổ chức và các sản phẩm, dịch vụ đã được quy định tại các văn bản quy phạm pháp luật khác.
+LIÊN KẾT (đã ghi trong hệ thống):
+- khoản 1 Điều 28 Nghị định 169/2025/NĐ-CP bị bãi bỏ bởi khoản 1 Điều 9 Nghị định 347/2026/NĐ-CP (từ 15/09/2026) [Máy bắt]

@@ -1,0 +1,11 @@
+MÃ: ND37_2026/D53
+VĂN BẢN: Quy định chi tiết Luật Chất lượng sản phẩm, hàng hóa — Nghị định 37/2026/NĐ-CP; ban hành 23/01/2026; hiệu lực từ 23/01/2026
+Điều 53. Nội dung ghi trong nhãn điện tử
+1. Đối với hàng hóa có mức độ rủi ro thấp, tổ chức, cá nhân chịu trách nhiệm ghi nhãn hàng hóa có thể sử dụng nhãn điện tử để thể hiện toàn bộ các nội dung bắt buộc được quy định tại khoản 1 Điều 42 Nghị định này.
+2. Đối với hàng hóa có mức độ rủi ro trung bình, mức độ rủi ro cao, tổ chức, cá nhân bắt buộc phải thể hiện các nội dung sau trên nhãn vật lý:
+   a) Tên hàng hóa;
+   b) Tên và địa chỉ của tổ chức, cá nhân chịu trách nhiệm về hàng hóa;
+   c) Xuất xứ hàng hóa. Trường hợp không xác định được xuất xứ thì ghi nơi thực hiện công đoạn cuối cùng để hoàn thiện hàng hóa theo quy định tại khoản 3 Điều 47 Nghị định này;
+   d) Thông tin cảnh báo;
+   đ) Các nội dung bắt buộc khác có thể được thể hiện bằng nhãn điện tử.
+3. Tổ chức, cá nhân sử dụng nhãn điện tử có trách nhiệm bảo đảm việc lưu trữ toàn bộ nội dung nhãn điện tử đã công bố trong thời gian tối thiểu là 12 tháng kể từ thời điểm sản phẩm hết hạn sử dụng. Trường hợp hàng hóa không có hạn sử dụng, thời hạn lưu trữ toàn bộ nội dung nhãn điện tử đã công bố dựa trên tính toán của tổ chức, cá nhân sử dụng nhãn điện tử. Nội dung lưu trữ phải bảo đảm truy xuất được lịch sử thay đổi (nếu có) và sẵn sàng cung cấp cho cơ quan có thẩm quyền khi được yêu cầu. Trường hợp hệ thống không truy cập được hoặc thông tin sai lệch, tổ chức, cá nhân phải chịu trách nhiệm theo quy định của pháp luật.

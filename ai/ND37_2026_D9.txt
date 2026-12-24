@@ -1,0 +1,12 @@
+MÃ: ND37_2026/D9
+VĂN BẢN: Quy định chi tiết Luật Chất lượng sản phẩm, hàng hóa — Nghị định 37/2026/NĐ-CP; ban hành 23/01/2026; hiệu lực từ 23/01/2026
+Điều 9. Hệ thống giám sát chất lượng sản phẩm, hàng hóa quốc gia
+1. Hệ thống giám sát chất lượng sản phẩm, hàng hóa quốc gia là một cấu phần của nền tảng số để quản lý hạ tầng chất lượng quốc gia, dựa trên các thông tin về:
+   a) Tiêu chuẩn, quy chuẩn kỹ thuật; kết quả kiểm định, hiệu chuẩn; kết quả đánh giá sự phù hợp, kiểm tra chất lượng; cảnh báo rủi ro;
+   b) Phản ánh, khiếu nại của người tiêu dùng, tổ chức xã hội tham gia bảo vệ quyền lợi người tiêu dùng, tổ chức xã hội nghề nghiệp, tổ chức và doanh nghiệp;
+   c) Dữ liệu mã số, mã vạch, truy xuất nguồn gốc, nhãn điện tử và hộ chiếu số của sản phẩm.
+2. Các bên liên quan (doanh nghiệp, người dân, cơ quan quản lý) thực hiện việc truy cập thông tin, phản hồi trên hệ thống giám sát chất lượng sản phẩm, hàng hóa quốc gia, góp phần minh bạch và phòng ngừa vi phạm về chất lượng sản phẩm, hàng hóa.
+3. Cơ chế vận hành hệ thống giám sát chất lượng sản phẩm, hàng hóa quốc gia phải bảo đảm chất lượng dữ liệu, kết nối dữ liệu tự động, cập nhật theo thời gian thực, phục vụ cảnh báo sớm và hỗ trợ thanh tra, kiểm tra chất lượng sản phẩm, hàng hóa.
+4. Việc cảnh báo rủi ro được thực hiện trên cơ sở phân tích dữ liệu lớn (Big Data), tích hợp cảnh báo từ trong nước và quốc tế, áp dụng trí tuệ nhân tạo (AI) để phát hiện sản phẩm, hàng hóa có dấu hiệu vi phạm hoặc nguy cơ không bảo đảm chất lượng.
+5. Cơ quan quản lý nhà nước thiết lập hệ thống tiếp nhận phản ánh, khiếu nại, tố cáo qua nền tảng điện tử, kết nối trực tiếp với hệ thống giám sát chất lượng sản phẩm, hàng hóa quốc gia.
+6. Phản ánh, cảnh báo được xác minh, xử lý theo quy trình minh bạch, có phản hồi công khai kết quả đến tổ chức, cá nhân gửi thông tin.

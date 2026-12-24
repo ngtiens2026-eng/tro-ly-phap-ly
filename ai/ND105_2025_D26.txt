@@ -1,0 +1,9 @@
+MÃ: ND105_2025/D26
+VĂN BẢN: Quy định chi tiết Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ — Nghị định 105/2025/NĐ-CP; ban hành 15/05/2025; hiệu lực từ 01/07/2025
+Điều 26. Khai báo, cập nhật dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ
+1. Cơ sở quy định tại Phụ lục I kèm theo Nghị định này có trách nhiệm khai báo, cập nhật thông tin của cơ sở quy định tại điểm a khoản 3 Điều 24 của Nghị định này vào phần mềm khai báo của hệ thống Cơ sở dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ và truyền tin báo cháy theo hướng dẫn của Cục Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ, Bộ Công an và chịu trách nhiệm về tính chính xác của thông tin đã khai báo.
+2. Khai báo dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ của cơ sở:
+   a) Việc khai báo lần đầu được thực hiện trong thời gian không quá 03 ngày từ ngày cơ sở hoàn thành việc trang bị, kết nối thiết bị truyền tin báo cháy với hệ thống Cơ sở dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ và truyền tin báo cháy;
+   b) Trường hợp cơ sở có thay đổi thông tin so với thông tin đã khai báo trước đó thì trong thời gian không quá 03 ngày phải hoàn thành việc cập nhật những thông tin thay đổi vào hệ thống Cơ sở dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ và truyền tin báo cháy;
+   c) Đối với thông tin, dữ liệu liên quan đến phòng cháy, chữa cháy, cứu nạn, cứu hộ đã được kết nối, chia sẻ từ hệ thống dữ liệu của các cơ quan quản lý nhà nước chuyên ngành khác thì không phải khai báo, cập nhật.
+3. Lực lượng Cảnh sát phòng cháy, chữa cháy, cứu nạn, cứu hộ có trách nhiệm khai báo, cập nhật thông tin dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ quy định tại điểm b khoản 3 Điều 24 của Nghị định này vào phần mềm khai báo của hệ thống Cơ sở dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ và truyền tin báo cháy theo hướng dẫn của Cục Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ, Bộ Công an.

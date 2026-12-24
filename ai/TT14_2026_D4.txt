@@ -1,0 +1,14 @@
+MÃ: TT14_2026/D4
+VĂN BẢN: Công bố hợp chuẩn, công bố hợp quy và phương thức đánh giá sự phù hợp — Thông tư 14/2026/TT-BKHCN; ban hành 09/04/2026; hiệu lực từ 25/05/2026
+Điều 4. Dấu hợp chuẩn, dấu hợp quy
+1. Dấu hợp chuẩn và sử dụng dấu hợp chuẩn Hình dạng, kết cấu, cách thể hiện và sử dụng dấu hợp chuẩn cấp cho đối tượng được chứng nhận hợp chuẩn do tổ chức chứng nhận quy định và phải đáp ứng những yêu cầu cơ bản sau đây:
+   a) Bảo đảm rõ ràng, không gây nhầm lẫn với các dấu khác;
+   b) Phải thể hiện đầy đủ số hiệu của tiêu chuẩn tương ứng hoặc có biện pháp bảo đảm truy xuất thông tin về số hiệu của tiêu chuẩn dùng làm căn cứ chứng nhận hợp chuẩn. Việc sử dụng dấu hợp chuẩn theo hướng dẫn tại TCVN ISO/IEC 17030. Trường hợp tổ chức, cá nhân công bố hợp chuẩn trên cơ sở kết quả tự đánh giá thì không được sử dụng dấu hợp chuẩn.
+2. Dấu hợp quy và sử dụng dấu hợp quy
+   a) Dấu hợp quy có hình dạng, kích thước theo quy định tại Phụ lục I Thông tư này, được sử dụng cho đối tượng được chứng nhận hợp quy;
+   b) Dấu hợp quy được sử dụng trực tiếp trên sản phẩm, hàng hóa, trên bao bì, trong tài liệu kỹ thuật hoặc trên nhãn sản phẩm, hàng hóa;
+   c) Dấu hợp quy được thể hiện ở vị trí dễ thấy, dễ đọc, phải bảo đảm không dễ tẩy xóa và không thể bóc ra gắn lại;
+   d) Dấu hợp quy có thể được phóng to hoặc thu nhỏ nhưng phải bảo đảm đúng tỷ lệ kích thước cơ bản theo quy định tại Phụ lục I Thông tư này và nhận biết được bằng mắt thường;
+   đ) Dấu hợp quy phải được thiết kế và thể hiện cùng một màu, dễ nhận biết;
+   e) Trường hợp sản phẩm, hàng hóa là đối tượng được điều chỉnh bởi nhiều quy chuẩn kỹ thuật khác nhau, dấu hợp quy chỉ được sử dụng khi sản phẩm, hàng hóa đã phù hợp với các quy chuẩn kỹ thuật tương ứng;
+   g) Trường hợp tổ chức, cá nhân sử dụng nhãn điện tử của sản phẩm thì dấu hợp quy phải được thể hiện trong nhãn điện tử của sản phẩm. Các quy định tại điểm b, điểm c khoản này không bắt buộc áp dụng trong trường hợp tổ chức, cá nhân sử dụng nhãn điện tử.

@@ -1,0 +1,18 @@
+MÃ: ND37_2026/D32
+VĂN BẢN: Quy định chi tiết Luật Chất lượng sản phẩm, hàng hóa — Nghị định 37/2026/NĐ-CP; ban hành 23/01/2026; hiệu lực từ 23/01/2026
+Điều 32. Hộ chiếu số của sản phẩm và nhãn điện tử hàng hóa
+1. Nội dung tối thiểu của hộ chiếu số của sản phẩm bao gồm:
+   a) Tên sản phẩm, mã số định danh sản phẩm toàn cầu (GTIN);
+   b) Tên, địa chỉ, mã số định danh của tổ chức, cá nhân sản xuất, nhập khẩu, kinh doanh sản phẩm, hàng hóa;
+   c) Thông tin về xuất xứ của sản phẩm hoặc nơi thực hiện công đoạn cuối cùng để hoàn thiện hàng hóa;
+   d) Thông tin về truy xuất nguồn gốc sản phẩm, hàng hóa;
+   đ) Các chứng nhận hợp chuẩn, hợp quy, chứng nhận chất lượng (nếu có);
+   e) Ngày sản xuất, hạn sử dụng (nếu có);
+   g) Các cảnh báo an toàn (nếu có);
+   h) Các thông tin khác phục vụ quản lý chất lượng sản phẩm, hàng hóa theo yêu cầu của cơ quan quản lý nhà nước.
+2. Yêu cầu đối với hộ chiếu số sản phẩm:
+   a) Được thiết lập dưới dạng dữ liệu điện tử, sản phẩm được gắn với mã định danh duy nhất;
+   b) Thông tin kê khai phải trung thực, đầy đủ, cập nhật kịp thời;
+   c) Bảo đảm khả năng truy cập và kết nối cơ sở dữ liệu truy xuất nguồn gốc với Cổng thông tin truy xuất nguồn gốc sản phẩm, hàng hóa quốc gia.
+3. Tổ chức, cá nhân sản xuất, kinh doanh có quyền quyết định lựa chọn ghi nhãn điện tử hàng hóa. Việc ghi nhãn điện tử hàng hóa thực hiện theo quy định tại Chương IV Nghị định này.
+4. Tổ chức, cá nhân sản xuất, kinh doanh có thể sử dụng hộ chiếu số của sản phẩm thay thế cho nhãn điện tử trong trường hợp hộ chiếu số của sản phẩm có đầy đủ các nội dung ghi nhãn bắt buộc trên nhãn điện tử theo quy định tại Nghị định này.

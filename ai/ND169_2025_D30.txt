@@ -1,0 +1,6 @@
+MÃ: ND169_2025/D30
+VĂN BẢN: Hoạt động khoa học, công nghệ, đổi mới sáng tạo và sản phẩm, dịch vụ về dữ liệu — Nghị định 169/2025/NĐ-CP; ban hành 30/06/2025; hiệu lực từ 01/07/2025
+Điều 30. Các tiêu chí thẩm định sản phẩm, dịch vụ phân tích, tổng hợp dữ liệu
+1. Thẩm định nguồn dữ liệu để phân tích, tổng hợp đúng quy định của pháp luật.
+2. Thẩm định mô hình, công thức phân tích, tổng hợp dữ liệu không tác động, định hướng người dùng ảnh hưởng đến an ninh, quốc phòng, trật tự an toàn xã hội, an toàn của các hệ thống công nghiệp, hệ thống thông tin quan trọng quốc gia, sức khỏe cộng đồng, giao thông, môi trường, tư pháp, công cộng.
+3. Thẩm định về độ chính xác của mô hình phân tích, tổng hợp dữ liệu.

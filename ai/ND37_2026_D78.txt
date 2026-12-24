@@ -1,0 +1,10 @@
+MÃ: ND37_2026/D78
+VĂN BẢN: Quy định chi tiết Luật Chất lượng sản phẩm, hàng hóa — Nghị định 37/2026/NĐ-CP; ban hành 23/01/2026; hiệu lực từ 23/01/2026
+Điều 78. Ứng dụng công nghệ, khai thác cơ sở dữ liệu quốc gia trong kiểm tra và khảo sát chất lượng sản phẩm, hàng hóa
+1. Cơ quan kiểm tra chất lượng sản phẩm, hàng hóa tại trung ương và địa phương có trách nhiệm:
+   a) Khuyến khích sử dụng công nghệ tiên tiến như trí tuệ nhân tạo (AI) để phân tích dữ liệu, dự báo rủi ro và Internet vạn vật (IoT), công nghệ chuỗi khối (Blockchain) để thu thập, trao đổi dữ liệu tự động nhằm hỗ trợ kiểm tra hậu kiểm tự động và khảo sát chất lượng sản phẩm, hàng hóa lưu thông trên thị trường;
+   b) Khai thác, cập nhật, chia sẻ dữ liệu kiểm tra, khảo sát chất lượng sản phẩm, hàng hóa với Cơ sở dữ liệu quốc gia về tiêu chuẩn, đo lường, chất lượng theo hướng dẫn của Bộ Khoa học và Công nghệ;
+   c) Tăng cường thực hiện kiểm tra trên nền tảng số nhằm nâng cao hiệu quả kiểm tra, giám sát chất lượng sản phẩm, hàng hóa.
+2. Bộ Khoa học và Công nghệ có trách nhiệm:
+   a) Xây dựng, vận hành, quản lý, cập nhật và bảo đảm khả năng kết nối, chia sẻ dữ liệu giữa Cơ sở dữ liệu quốc gia về tiêu chuẩn, đo lường, chất lượng với các cơ quan kiểm tra chất lượng sản phẩm, hàng hóa ở trung ương và địa phương;
+   b) Hướng dẫn, đào tạo, hỗ trợ cơ quan kiểm tra các cấp trong việc ứng dụng công nghệ, khai thác dữ liệu quốc gia phục vụ kiểm tra và khảo sát chất lượng sản phẩm, hàng hóa; đào tạo, tập huấn cho lực lượng kiểm tra, thanh tra sử dụng hệ thống giám sát chất lượng sản phẩm, hàng hóa quốc gia.

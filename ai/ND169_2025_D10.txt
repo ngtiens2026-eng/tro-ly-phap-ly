@@ -1,0 +1,5 @@
+MÃ: ND169_2025/D10
+VĂN BẢN: Hoạt động khoa học, công nghệ, đổi mới sáng tạo và sản phẩm, dịch vụ về dữ liệu — Nghị định 169/2025/NĐ-CP; ban hành 30/06/2025; hiệu lực từ 01/07/2025
+Điều 10. Phạm vi thử nghiệm có kiểm soát
+1. Không gian thử nghiệm bao gồm: không gian vật lý (máy chủ vật lý), không gian mạng (sử dụng mạng cục bộ (LAN), mạng diện rộng (WAN), mạng Internet và các dịch vụ đám mây), không gian địa lý (triển khai tại địa điểm của tổ chức, cá nhân chủ trì thử nghiệm, triển khai tại địa điểm đã được đơn vị chủ quản dữ liệu hoặc Bộ Công an phê duyệt).
+2. Thời hạn thực hiện thử nghiệm có kiểm soát không quá 02 năm theo phương án được thẩm định, có thể được gia hạn 01 lần không quá thời gian thử nghiệm đã được phê duyệt.

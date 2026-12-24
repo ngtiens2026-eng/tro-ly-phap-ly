@@ -17,6 +17,12 @@ L24/D1	Điều 1. Sửa đổi, bổ sung một số điều của Luật Đầu
 L24/D2	Điều 2. Điều khoản thi hành	l24 d2 dieu 2 dieu khoan thi hanh
 L24/D3	Điều 3. Điều khoản chuyển tiếp	l24 d3 dieu 3 dieu khoan chuyen tiep
 L35_2018/D14	Điều 14. Sửa đổi, bổ sung một số điều của Luật Thủy lợi	l35 2018 d14 dieu 14 sua doi bo sung mot so dieu cua luat thuy loi
+L52_2026/D1	Điều 1. Sửa đổi, bổ sung một số điều của Bộ luật Lao động	l52 2026 d1 dieu 1 sua doi bo sung mot so dieu cua bo luat lao dong
+L52_2026/D2	Điều 2. Sửa đổi, bổ sung một số điều của Luật Lưu trữ	l52 2026 d2 dieu 2 sua doi bo sung mot so dieu cua luat luu tru
+L52_2026/D3	Điều 3. Sửa đổi, bổ sung một số điều của Luật Bình đẳng giới	l52 2026 d3 dieu 3 sua doi bo sung mot so dieu cua luat binh dang gioi
+L52_2026/D4	Điều 4. Sửa đổi, bổ sung một số điều của Luật Hoạt động chữ thập đỏ	l52 2026 d4 dieu 4 sua doi bo sung mot so dieu cua luat hoat dong chu thap do
+L52_2026/D5	Điều 5. Sửa đổi, bổ sung một số điều của Luật Việc làm	l52 2026 d5 dieu 5 sua doi bo sung mot so dieu cua luat viec lam
+L52_2026/D6	Điều 6. Điều khoản thi hành	l52 2026 d6 dieu 6 dieu khoan thi hanh
 L57/D1	Điều 1. Sửa đổi, bổ sung một số điều của Luật Quy hoạch	l57 d1 dieu 1 sua doi bo sung mot so dieu cua luat quy hoach
 L57/D2	Điều 2. Sửa đổi, bổ sung một số điều của Luật Đầu tư	l57 d2 dieu 2 sua doi bo sung mot so dieu cua luat dau tu
 L57/D3	Điều 3. Sửa đổi, bổ sung một số điều của Luật Đầu tư theo phương thức đối tác công tư	l57 d3 dieu 3 sua doi bo sung mot so dieu cua luat dau tu theo phuong thuc doi tac cong tu
@@ -631,6 +637,152 @@ ND03_2022/D48	Điều 48. Thi hành một số biện pháp khắc phục hậu 
 ND03_2022/D49	Điều 49. Hiệu lực thi hành	nd03 2022 d49 dieu 49 hieu luc thi hanh
 ND03_2022/D50	Điều 50. Điều khoản chuyển tiếp	nd03 2022 d50 dieu 50 dieu khoan chuyen tiep
 ND03_2022/D51	Điều 51. Trách nhiệm thi hành	nd03 2022 d51 dieu 51 trach nhiem thi hanh
+ND03_2025/D1	Điều 1. Phạm vi điều chỉnh	nd03 2025 d1 dieu 1 pham vi dieu chinh
+ND03_2025/D2	Điều 2. Đối tượng áp dụng	nd03 2025 d2 dieu 2 doi tuong ap dung
+ND03_2025/D3	Điều 3. Nhà, đất không thực hiện sắp xếp lại, xử lý	nd03 2025 d3 dieu 3 nha dat khong thuc hien sap xep lai xu ly
+ND03_2025/D4	Điều 4. Phương án sắp xếp lại, xử lý nhà, đất	nd03 2025 d4 dieu 4 phuong an sap xep lai xu ly nha dat
+ND03_2025/D5	Điều 5. Báo cáo kê khai, đề xuất, tổng hợp đề xuất phương án sắp xếp lại, xử lý nhà, đất	nd03 2025 d5 dieu 5 bao cao ke khai de xuat tong hop de xuat phuong an sap xep lai xu ly nha dat
+ND03_2025/D6	Điều 6. Kiểm tra hiện trạng, lập phương án, phê duyệt phương án sắp xếp lại, xử lý nhà, đất đối với nhà, đất do cơ quan, tổ chức, đơn vị thuộc trung ương quản lý	nd03 2025 d6 dieu 6 kiem tra hien trang lap phuong an phe duyet phuong an sap xep lai xu ly nha dat doi voi nha dat do co quan to chuc don vi thuoc trung uong quan ly
+ND03_2025/D7	Điều 7. Kiểm tra hiện trạng, lập, phê duyệt phương án sắp xếp lại, xử lý nhà, đất đối với nhà, đất do cơ quan, tổ chức, đơn vị thuộc địa phương quản lý	nd03 2025 d7 dieu 7 kiem tra hien trang lap phe duyet phuong an sap xep lai xu ly nha dat doi voi nha dat do co quan to chuc don vi thuoc dia phuong quan ly
+ND03_2025/D8	Điều 8. Thẩm quyền phê duyệt phương án sắp xếp lại, xử lý nhà, đất	nd03 2025 d8 dieu 8 tham quyen phe duyet phuong an sap xep lai xu ly nha dat
+ND03_2025/D9	Điều 9. Hình thức sắp xếp lại, xử lý nhà, đất	nd03 2025 d9 dieu 9 hinh thuc sap xep lai xu ly nha dat
+ND03_2025/D10	Điều 10. Giữ lại tiếp tục sử dụng	nd03 2025 d10 dieu 10 giu lai tiep tuc su dung
+ND03_2025/D11	Điều 11. Thu hồi	nd03 2025 d11 dieu 11 thu hoi
+ND03_2025/D12	Điều 12. Điều chuyển	nd03 2025 d12 dieu 12 dieu chuyen
+ND03_2025/D13	Điều 13. Chuyển giao về địa phương quản lý, xử lý	nd03 2025 d13 dieu 13 chuyen giao ve dia phuong quan ly xu ly
+ND03_2025/D14	Điều 14. Tạm giữ lại tiếp tục sử dụng	nd03 2025 d14 dieu 14 tam giu lai tiep tuc su dung
+ND03_2025/D15	Điều 15. Xử lý nhà, đất sử dụng không đúng quy định	nd03 2025 d15 dieu 15 xu ly nha dat su dung khong dung quy dinh
+ND03_2025/D16	Điều 16. Xử lý nhà, đất thuê của tổ chức có chức năng quản lý, kinh doanh nhà địa phương	nd03 2025 d16 dieu 16 xu ly nha dat thue cua to chuc co chuc nang quan ly kinh doanh nha dia phuong
+ND03_2025/D17	Điều 17. Thay đổi phương án sắp xếp lại, xử lý nhà, đất đã được phê duyệt	nd03 2025 d17 dieu 17 thay doi phuong an sap xep lai xu ly nha dat da duoc phe duyet
+ND03_2025/D18	Điều 18. Xử lý chuyển tiếp đối với nhà, đất của cơ quan, tổ chức, đơn vị đang thực hiện sắp xếp lại, xử lý theo quy định của pháp luật về sắp xếp lại, xử lý nhà, đất trước ngày 01 tháng 01 năm 2025 mà đến ngày Nghị định này có hiệu lực thi hành chưa được cơ quan, người có thẩm quyền phê duyệt phương án sắp xếp lại, xử lý	nd03 2025 d18 dieu 18 xu ly chuyen tiep doi voi nha dat cua co quan to chuc don vi dang thuc hien sap xep lai xu ly theo quy dinh cua phap luat ve sap xep lai xu ly nha dat truoc ngay 01 thang 01 nam 2025 ma den ngay nghi dinh nay co hieu luc thi hanh chua duoc co quan nguoi co tham quyen phe duyet phuong an sap xep lai xu ly
+ND03_2025/D19	Điều 19. Xử lý chuyển tiếp đối với nhà, đất của cơ quan, tổ chức, đơn vị đã được phê duyệt phương án sắp xếp lại, xử lý nhà, đất theo quy định của pháp luật về sắp xếp lại, xử lý nhà, đất trước ngày 01 tháng 01 năm 2025 mà đến ngày Nghị định này có hiệu lực thi hành chưa hoàn thành việc thực hiện phương án và nhà, đất đó thuộc phạm vi sắp xếp lại, xử lý theo quy định tại Nghị định này	nd03 2025 d19 dieu 19 xu ly chuyen tiep doi voi nha dat cua co quan to chuc don vi da duoc phe duyet phuong an sap xep lai xu ly nha dat theo quy dinh cua phap luat ve sap xep lai xu ly nha dat truoc ngay 01 thang 01 nam 2025 ma den ngay nghi dinh nay co hieu luc thi hanh chua hoan thanh viec thuc hien phuong an va nha dat do thuoc pham vi sap xep lai xu ly theo quy dinh tai nghi dinh nay
+ND03_2025/D20	Điều 20. Xử lý chuyển tiếp đối với nhà, đất của cơ quan, tổ chức, đơn vị đã được phê duyệt phương án sắp xếp lại, xử lý theo quy định của pháp luật về sắp xếp lại, xử lý nhà, đất trước ngày 01 tháng 01 năm 2025 mà đến ngày Nghị định này có hiệu lực thi hành chưa hoàn thành việc thực hiện phương án và nhà, đất đó không thuộc phạm vi sắp xếp lại, xử lý theo quy định tại Nghị định này	nd03 2025 d20 dieu 20 xu ly chuyen tiep doi voi nha dat cua co quan to chuc don vi da duoc phe duyet phuong an sap xep lai xu ly theo quy dinh cua phap luat ve sap xep lai xu ly nha dat truoc ngay 01 thang 01 nam 2025 ma den ngay nghi dinh nay co hieu luc thi hanh chua hoan thanh viec thuc hien phuong an va nha dat do khong thuoc pham vi sap xep lai xu ly theo quy dinh tai nghi dinh nay
+ND03_2025/D21	Điều 21. Xử lý chuyển tiếp đối với nhà, đất của cơ quan của Đảng, đơn vị sự nghiệp của Đảng	nd03 2025 d21 dieu 21 xu ly chuyen tiep doi voi nha dat cua co quan cua dang don vi su nghiep cua dang
+ND03_2025/D22	Điều 22. Xử lý chuyển tiếp đối với một số trường hợp khác	nd03 2025 d22 dieu 22 xu ly chuyen tiep doi voi mot so truong hop khac
+ND03_2025/D23	Điều 23. Xử lý chuyển tiếp đối với nhà, đất của doanh nghiệp đã được cơ quan, người có thẩm quyền phê duyệt phương án sắp xếp lại và quyết định xử lý theo hình thức thu hồi, chuyển giao về địa phương quản lý, xử lý theo quy định của pháp luật về sắp xếp lại, xử lý nhà, đất trước ngày 01 tháng 01 năm 2025 (bao gồm cả Quyết định số 46/2010/QĐ-TTg ngày 24 tháng 6 năm 2010 của Thủ tướng Chính phủ)	nd03 2025 d23 dieu 23 xu ly chuyen tiep doi voi nha dat cua doanh nghiep da duoc co quan nguoi co tham quyen phe duyet phuong an sap xep lai va quyet dinh xu ly theo hinh thuc thu hoi chuyen giao ve dia phuong quan ly xu ly theo quy dinh cua phap luat ve sap xep lai xu ly nha dat truoc ngay 01 thang 01 nam 2025 bao gom ca quyet dinh so 46 2010 qd ttg ngay 24 thang 6 nam 2010 cua thu tuong chinh phu
+ND03_2025/D24	Điều 24. Xử lý chuyển tiếp đối với nhà, đất của doanh nghiệp đã được cơ quan, người có thẩm quyền phê duyệt phương án sắp xếp lại và quyết định xử lý bán tài sản trên đất, chuyển nhượng quyền sử dụng đất theo quy định của pháp luật về sắp xếp lại, xử lý nhà, đất trước ngày 01 tháng 01 năm 2025 (bao gồm cả Quyết định số 46/2010/QĐ-TTg)	nd03 2025 d24 dieu 24 xu ly chuyen tiep doi voi nha dat cua doanh nghiep da duoc co quan nguoi co tham quyen phe duyet phuong an sap xep lai va quyet dinh xu ly ban tai san tren dat chuyen nhuong quyen su dung dat theo quy dinh cua phap luat ve sap xep lai xu ly nha dat truoc ngay 01 thang 01 nam 2025 bao gom ca quyet dinh so 46 2010 qd ttg
+ND03_2025/D25	Điều 25. Xử lý đối với nhà, đất của doanh nghiệp đã được cơ quan, người có thẩm quyền phê duyệt phương án sắp xếp lại, xử lý nhà, đất ngoài các phương án quy định tại Điều 23, Điều 24 Nghị định này theo quy định của pháp luật về sắp xếp lại, xử lý nhà, đất trước ngày 01 tháng 01 năm 2025 (bao gồm cả Quyết định số 46/2010/QĐ-TTg)	nd03 2025 d25 dieu 25 xu ly doi voi nha dat cua doanh nghiep da duoc co quan nguoi co tham quyen phe duyet phuong an sap xep lai xu ly nha dat ngoai cac phuong an quy dinh tai dieu 23 dieu 24 nghi dinh nay theo quy dinh cua phap luat ve sap xep lai xu ly nha dat truoc ngay 01 thang 01 nam 2025 bao gom ca quyet dinh so 46 2010 qd ttg
+ND03_2025/D26	Điều 26. Hiệu lực thi hành	nd03 2025 d26 dieu 26 hieu luc thi hanh
+ND03_2025/D27	Điều 27. Trách nhiệm thi hành	nd03 2025 d27 dieu 27 trach nhiem thi hanh
+ND03_2025/PL1	Phụ lục 1. Phụ lục	nd03 2025 pl1 phu luc 1 phu luc
+ND104_2026/D1	Điều 1. Phạm vi điều chỉnh	nd104 2026 d1 dieu 1 pham vi dieu chinh
+ND104_2026/D2	Điều 2. Đối tượng áp dụng	nd104 2026 d2 dieu 2 doi tuong ap dung
+ND104_2026/D3	Điều 3. Giải thích từ ngữ	nd104 2026 d3 dieu 3 giai thich tu ngu
+ND104_2026/D4	Điều 4. Nguyên tắc bố trí dự toán, quản lý sử dụng và quyết toán chi thường xuyên	nd104 2026 d4 dieu 4 nguyen tac bo tri du toan quan ly su dung va quyet toan chi thuong xuyen
+ND104_2026/D5	Điều 5. Nguyên tắc sử dụng chi thường xuyên thực hiện nhiệm vụ giải phóng mặt bằng	nd104 2026 d5 dieu 5 nguyen tac su dung chi thuong xuyen thuc hien nhiem vu giai phong mat bang
+ND104_2026/D6	Điều 6. Nội dung, mức chi	nd104 2026 d6 dieu 6 noi dung muc chi
+ND104_2026/D7	Điều 7. Lập dự toán kinh phí	nd104 2026 d7 dieu 7 lap du toan kinh phi
+ND104_2026/D8	Điều 8. Phân bổ, giao dự toán, quản lý, sử dụng kinh phí	nd104 2026 d8 dieu 8 phan bo giao du toan quan ly su dung kinh phi
+ND104_2026/D9	Điều 9. Quyết toán kinh phí	nd104 2026 d9 dieu 9 quyet toan kinh phi
+ND104_2026/D10	Điều 10. Lập, quản lý, sử dụng và quyết toán kinh phí bồi thường khi Nhà nước trưng dụng đất	nd104 2026 d10 dieu 10 lap quan ly su dung va quyet toan kinh phi boi thuong khi nha nuoc trung dung dat
+ND104_2026/D11	Điều 11. Nguyên tắc sử dụng chi thường xuyên thực hiện chuẩn bị, phê duyệt dự án đầu tư công sử dụng vốn ODA, vốn vay ưu đãi của nhà tài trợ nước ngoài	nd104 2026 d11 dieu 11 nguyen tac su dung chi thuong xuyen thuc hien chuan bi phe duyet du an dau tu cong su dung von oda von vay uu dai cua nha tai tro nuoc ngoai
+ND104_2026/D12	Điều 12. Lập dự toán, quản lý, sử dụng và quyết toán kinh phí thực hiện chuẩn bị, phê duyệt dự án đầu tư công sử dụng vốn ODA, vốn vay ưu đãi của nhà tài trợ nước ngoài	nd104 2026 d12 dieu 12 lap du toan quan ly su dung va quyet toan kinh phi thuc hien chuan bi phe duyet du an dau tu cong su dung von oda von vay uu dai cua nha tai tro nuoc ngoai
+ND104_2026/D13	Điều 13. Nguyên tắc bố trí dự toán, quản lý sử dụng và quyết toán chi thường xuyên thực hiện nhiệm vụ lập, thẩm định, phê duyệt báo cáo nghiên cứu tiền khả thi, báo cáo đề xuất chủ trương đầu tư; lập, thẩm định, quyết định đầu tư dự án	nd104 2026 d13 dieu 13 nguyen tac bo tri du toan quan ly su dung va quyet toan chi thuong xuyen thuc hien nhiem vu lap tham dinh phe duyet bao cao nghien cuu tien kha thi bao cao de xuat chu truong dau tu lap tham dinh quyet dinh dau tu du an
+ND104_2026/D14	Điều 14. Lập dự toán nhiệm vụ lập, thẩm định, phê duyệt báo cáo nghiên cứu tiền khả thi, báo cáo đề xuất chủ trương đầu tư; lập, thẩm định, quyết định đầu tư dự án	nd104 2026 d14 dieu 14 lap du toan nhiem vu lap tham dinh phe duyet bao cao nghien cuu tien kha thi bao cao de xuat chu truong dau tu lap tham dinh quyet dinh dau tu du an
+ND104_2026/D15	Điều 15. Quản lý và sử dụng kinh phí thực hiện nhiệm vụ lập, thẩm định, phê duyệt báo cáo nghiên cứu tiền khả thi, báo cáo đề xuất chủ trương đầu tư; lập, thẩm định, quyết định đầu tư dự án	nd104 2026 d15 dieu 15 quan ly va su dung kinh phi thuc hien nhiem vu lap tham dinh phe duyet bao cao nghien cuu tien kha thi bao cao de xuat chu truong dau tu lap tham dinh quyet dinh dau tu du an
+ND104_2026/D16	Điều 16. Quyết toán kinh phí nhiệm vụ lập, thẩm định, phê duyệt báo cáo nghiên cứu tiền khả thi, báo cáo đề xuất chủ trương đầu tư; lập, thẩm định, quyết định đầu tư dự án	nd104 2026 d16 dieu 16 quyet toan kinh phi nhiem vu lap tham dinh phe duyet bao cao nghien cuu tien kha thi bao cao de xuat chu truong dau tu lap tham dinh quyet dinh dau tu du an
+ND104_2026/D17	Điều 17. Lập dự toán kinh phí nhiệm vụ mua sắm, sửa chữa, cải tạo, nâng cấp tài sản, trang thiết bị	nd104 2026 d17 dieu 17 lap du toan kinh phi nhiem vu mua sam sua chua cai tao nang cap tai san trang thiet bi
+ND104_2026/D18	Điều 18. Phân bổ, giao dự toán, quản lý, sử dụng kinh phí mua sắm, sửa chữa, cải tạo, nâng cấp tài sản, trang thiết bị	nd104 2026 d18 dieu 18 phan bo giao du toan quan ly su dung kinh phi mua sam sua chua cai tao nang cap tai san trang thiet bi
+ND104_2026/D19	Điều 19. Quyết toán kinh phí	nd104 2026 d19 dieu 19 quyet toan kinh phi
+ND104_2026/D20	Điều 20. Lập dự toán kinh phí nhiệm vụ sửa chữa, cải tạo, nâng cấp, mở rộng, xây dựng mới hạng mục công trình trong các dự án đã đầu tư xây dựng	nd104 2026 d20 dieu 20 lap du toan kinh phi nhiem vu sua chua cai tao nang cap mo rong xay dung moi hang muc cong trinh trong cac du an da dau tu xay dung
+ND104_2026/D21	Điều 21. Phân bổ, giao dự toán, quản lý, sử dụng kinh phí nhiệm vụ sửa chữa, cải tạo, nâng cấp, mở rộng, xây dựng mới hạng mục công trình trong các dự án đã đầu tư xây dựng	nd104 2026 d21 dieu 21 phan bo giao du toan quan ly su dung kinh phi nhiem vu sua chua cai tao nang cap mo rong xay dung moi hang muc cong trinh trong cac du an da dau tu xay dung
+ND104_2026/D22	Điều 22. Quyết toán kinh phí	nd104 2026 d22 dieu 22 quyet toan kinh phi
+ND104_2026/D23	Điều 23. Nội dung, phạm vi, nguyên tắc sử dụng chi thường xuyên thực hiện hoạt động quy hoạch	nd104 2026 d23 dieu 23 noi dung pham vi nguyen tac su dung chi thuong xuyen thuc hien hoat dong quy hoach
+ND104_2026/D24	Điều 24. Nguồn kinh phí thực hiện	nd104 2026 d24 dieu 24 nguon kinh phi thuc hien
+ND104_2026/D25	Điều 25. Lập dự toán hoạt động quy hoạch	nd104 2026 d25 dieu 25 lap du toan hoat dong quy hoach
+ND104_2026/D26	Điều 26. Quản lý, sử dụng và quyết toán kinh phí thực hiện hoạt động quy hoạch	nd104 2026 d26 dieu 26 quan ly su dung va quyet toan kinh phi thuc hien hoat dong quy hoach
+ND104_2026/D27	Điều 27. Lập dự toán, phân bổ, quản lý, sử dụng và quyết toán kinh phí thực hiện nhiệm vụ thuê hàng hóa, dịch vụ	nd104 2026 d27 dieu 27 lap du toan phan bo quan ly su dung va quyet toan kinh phi thuc hien nhiem vu thue hang hoa dich vu
+ND104_2026/D28	Điều 28. Lập dự toán, phân bổ, quản lý, sử dụng và quyết toán kinh phí thực hiện nhiệm vụ cần thiết khác	nd104 2026 d28 dieu 28 lap du toan phan bo quan ly su dung va quyet toan kinh phi thuc hien nhiem vu can thiet khac
+ND104_2026/D29	Điều 29. Hiệu lực thi hành và tổ chức thực hiện	nd104 2026 d29 dieu 29 hieu luc thi hanh va to chuc thuc hien
+ND104_2026/PL1	Phụ lục 1. Phụ lục	nd104 2026 pl1 phu luc 1 phu luc
+ND105_2025/D1	Điều 1. Phạm vi điều chỉnh	nd105 2025 d1 dieu 1 pham vi dieu chinh
+ND105_2025/D2	Điều 2. Phụ lục	nd105 2025 d2 dieu 2 phu luc
+ND105_2025/D3	Điều 3. Nội quy phòng cháy, chữa cháy, cứu nạn, cứu hộ	nd105 2025 d3 dieu 3 noi quy phong chay chua chay cuu nan cuu ho
+ND105_2025/D4	Điều 4. Hồ sơ về phòng cháy, chữa cháy, cứu nạn, cứu hộ	nd105 2025 d4 dieu 4 ho so ve phong chay chua chay cuu nan cuu ho
+ND105_2025/D5	Điều 5. Yêu cầu về phòng cháy, chữa cháy khi lập, điều chỉnh, phê duyệt quy hoạch đô thị và nông thôn	nd105 2025 d5 dieu 5 yeu cau ve phong chay chua chay khi lap dieu chinh phe duyet quy hoach do thi va nong thon
+ND105_2025/D6	Điều 6. Thẩm định thiết kế về phòng cháy và chữa cháy, kiểm tra công tác nghiệm thu về phòng cháy và chữa cháy của cơ quan chuyên môn về xây dựng	nd105 2025 d6 dieu 6 tham dinh thiet ke ve phong chay va chua chay kiem tra cong tac nghiem thu ve phong chay va chua chay cua co quan chuyen mon ve xay dung
+ND105_2025/D7	Điều 7. Thẩm định thiết kế về phòng cháy và chữa cháy, kiểm tra công tác nghiệm thu về phòng cháy và chữa cháy của cơ quan đăng kiểm	nd105 2025 d7 dieu 7 tham dinh thiet ke ve phong chay va chua chay kiem tra cong tac nghiem thu ve phong chay va chua chay cua co quan dang kiem
+ND105_2025/D8	Điều 8. Thẩm định thiết kế, nghiệm thu về phòng cháy và chữa cháy của người quyết định đầu tư, chủ đầu tư, chủ sở hữu công trình, chủ phương tiện giao thông	nd105 2025 d8 dieu 8 tham dinh thiet ke nghiem thu ve phong chay va chua chay cua nguoi quyet dinh dau tu chu dau tu chu so huu cong trinh chu phuong tien giao thong
+ND105_2025/D9	Điều 9. Thẩm định thiết kế về phòng cháy và chữa cháy của cơ quan Công an	nd105 2025 d9 dieu 9 tham dinh thiet ke ve phong chay va chua chay cua co quan cong an
+ND105_2025/D10	Điều 10. Kiểm tra công tác nghiệm thu về phòng cháy và chữa cháy của cơ quan Công an	nd105 2025 d10 dieu 10 kiem tra cong tac nghiem thu ve phong chay va chua chay cua co quan cong an
+ND105_2025/D11	Điều 11. Trách nhiệm phối hợp trong thẩm định thiết kế về phòng cháy và chữa cháy, kiểm tra công tác nghiệm thu về phòng cháy và chữa cháy	nd105 2025 d11 dieu 11 trach nhiem phoi hop trong tham dinh thiet ke ve phong chay va chua chay kiem tra cong tac nghiem thu ve phong chay va chua chay
+ND105_2025/D12	Điều 12. Trách nhiệm của người quyết định đầu tư, chủ đầu tư, chủ phương tiện, cơ quan, tổ chức, cá nhân trong hoạt động đầu tư xây dựng công trình, sản xuất, lắp ráp, đóng mới, hoán cải phương tiện giao thông	nd105 2025 d12 dieu 12 trach nhiem cua nguoi quyet dinh dau tu chu dau tu chu phuong tien co quan to chuc ca nhan trong hoat dong dau tu xay dung cong trinh san xuat lap rap dong moi hoan cai phuong tien giao thong
+ND105_2025/D13	Điều 13. Nội dung, thẩm quyền kiểm tra về phòng cháy, chữa cháy	nd105 2025 d13 dieu 13 noi dung tham quyen kiem tra ve phong chay chua chay
+ND105_2025/D14	Điều 14. Trình tự, thủ tục kiểm tra về phòng cháy, chữa cháy	nd105 2025 d14 dieu 14 trinh tu thu tuc kiem tra ve phong chay chua chay
+ND105_2025/D15	Điều 15. Nội dung phương án chữa cháy, cứu nạn, cứu hộ, phương án cứu nạn, cứu hộ	nd105 2025 d15 dieu 15 noi dung phuong an chua chay cuu nan cuu ho phuong an cuu nan cuu ho
+ND105_2025/D16	Điều 16. Thực tập phương án chữa cháy, cứu nạn, cứu hộ, phương án cứu nạn, cứu hộ	nd105 2025 d16 dieu 16 thuc tap phuong an chua chay cuu nan cuu ho phuong an cuu nan cuu ho
+ND105_2025/D17	Điều 17. Thủ tục huy động lực lượng, người, phương tiện, tài sản để tham gia chữa cháy, cứu nạn, cứu hộ	nd105 2025 d17 dieu 17 thu tuc huy dong luc luong nguoi phuong tien tai san de tham gia chua chay cuu nan cuu ho
+ND105_2025/D18	Điều 18. Huy động lực lượng, người, phương tiện, tài sản của quân đội tham gia chữa cháy; tổ chức chữa cháy tại công trình lưỡng dụng thuộc phạm vi quản lý của Bộ Quốc phòng	nd105 2025 d18 dieu 18 huy dong luc luong nguoi phuong tien tai san cua quan doi tham gia chua chay to chuc chua chay tai cong trinh luong dung thuoc pham vi quan ly cua bo quoc phong
+ND105_2025/D19	Điều 19. Đầu tư, quản lý, bảo trì, bảo dưỡng trụ nước chữa cháy, điểm, bến để xe chữa cháy, máy bơm chữa cháy lấy nước phục vụ phòng cháy, chữa cháy	nd105 2025 d19 dieu 19 dau tu quan ly bao tri bao duong tru nuoc chua chay diem ben de xe chua chay may bom chua chay lay nuoc phuc vu phong chay chua chay
+ND105_2025/D20	Điều 20. Thành lập, tổ chức, hoạt động và chế độ bảo đảm điều kiện hoạt động đối với lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ cơ sở, lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ chuyên ngành	nd105 2025 d20 dieu 20 thanh lap to chuc hoat dong va che do bao dam dieu kien hoat dong doi voi luc luong phong chay chua chay va cuu nan cuu ho co so luc luong phong chay chua chay va cuu nan cuu ho chuyen nganh
+ND105_2025/D21	Điều 21. Tổ chức, hoạt động, chế độ bảo đảm điều kiện hoạt động đối với lực lượng dân phòng	nd105 2025 d21 dieu 21 to chuc hoat dong che do bao dam dieu kien hoat dong doi voi luc luong dan phong
+ND105_2025/D22	Điều 22. Phòng cháy, chữa cháy, cứu nạn, cứu hộ tình nguyện	nd105 2025 d22 dieu 22 phong chay chua chay cuu nan cuu ho tinh nguyen
+ND105_2025/D23	Điều 23. Cấp phép trước khi lưu thông trên thị trường đối với phương tiện phòng cháy, chữa cháy, cứu nạn, cứu hộ và vật liệu, cấu kiện ngăn cháy, chống cháy	nd105 2025 d23 dieu 23 cap phep truoc khi luu thong tren thi truong doi voi phuong tien phong chay chua chay cuu nan cuu ho va vat lieu cau kien ngan chay chong chay
+ND105_2025/D24	Điều 24. Hệ thống Cơ sở dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ và truyền tin báo cháy	nd105 2025 d24 dieu 24 he thong co so du lieu ve phong chay chua chay cuu nan cuu ho va truyen tin bao chay
+ND105_2025/D25	Điều 25. Đầu tư, quản lý, khai thác, vận hành hệ thống Cơ sở dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ và truyền tin báo cháy	nd105 2025 d25 dieu 25 dau tu quan ly khai thac van hanh he thong co so du lieu ve phong chay chua chay cuu nan cuu ho va truyen tin bao chay
+ND105_2025/D26	Điều 26. Khai báo, cập nhật dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ	nd105 2025 d26 dieu 26 khai bao cap nhat du lieu ve phong chay chua chay cuu nan cuu ho
+ND105_2025/D27	Điều 27. Trách nhiệm, lộ trình trang bị, kết nối thiết bị truyền tin báo cháy với hệ thống Cơ sở dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ và truyền tin báo cháy	nd105 2025 d27 dieu 27 trach nhiem lo trinh trang bi ket noi thiet bi truyen tin bao chay voi he thong co so du lieu ve phong chay chua chay cuu nan cuu ho va truyen tin bao chay
+ND105_2025/D28	Điều 28. Nội dung huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ	nd105 2025 d28 dieu 28 noi dung huan luyen boi duong nghiep vu phong chay chua chay cuu nan cuu ho
+ND105_2025/D29	Điều 29. Thời gian huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ	nd105 2025 d29 dieu 29 thoi gian huan luyen boi duong nghiep vu phong chay chua chay cuu nan cuu ho
+ND105_2025/D30	Điều 30. Tổ chức huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ	nd105 2025 d30 dieu 30 to chuc huan luyen boi duong nghiep vu phong chay chua chay cuu nan cuu ho
+ND105_2025/D31	Điều 31. Chế độ, chính sách cho người tham gia huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ	nd105 2025 d31 dieu 31 che do chinh sach cho nguoi tham gia huan luyen boi duong nghiep vu phong chay chua chay cuu nan cuu ho
+ND105_2025/D32	Điều 32. Bồi dưỡng, hỗ trợ đối với người được huy động, người tham gia chữa cháy, cứu nạn, cứu hộ	nd105 2025 d32 dieu 32 boi duong ho tro doi voi nguoi duoc huy dong nguoi tham gia chua chay cuu nan cuu ho
+ND105_2025/D33	Điều 33. Chế độ, chính sách đối với người được huy động, người tham gia phòng cháy, chữa cháy, cứu nạn, cứu hộ chưa tham gia bảo hiểm y tế, bảo hiểm xã hội mà bị tai nạn, bị thương	nd105 2025 d33 dieu 33 che do chinh sach doi voi nguoi duoc huy dong nguoi tham gia phong chay chua chay cuu nan cuu ho chua tham gia bao hiem y te bao hiem xa hoi ma bi tai nan bi thuong
+ND105_2025/D34	Điều 34. Chế độ, chính sách đối với người được huy động, người tham gia phòng cháy, chữa cháy, cứu nạn, cứu hộ chưa tham gia bảo hiểm xã hội bị chết	nd105 2025 d34 dieu 34 che do chinh sach doi voi nguoi duoc huy dong nguoi tham gia phong chay chua chay cuu nan cuu ho chua tham gia bao hiem xa hoi bi chet
+ND105_2025/D35	Điều 35. Bảo hiểm cháy, nổ bắt buộc	nd105 2025 d35 dieu 35 bao hiem chay no bat buoc
+ND105_2025/D36	Điều 36. Đóng góp tự nguyện, tài trợ bằng tiền, hiện vật của cơ quan, tổ chức, cá nhân trong nước, tổ chức, cá nhân nước ngoài cho hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ	nd105 2025 d36 dieu 36 dong gop tu nguyen tai tro bang tien hien vat cua co quan to chuc ca nhan trong nuoc to chuc ca nhan nuoc ngoai cho hoat dong phong chay chua chay cuu nan cuu ho
+ND105_2025/D37	Điều 37. Hỗ trợ từ Quỹ phòng, chống thiên tai theo quy định của pháp luật về phòng, chống thiên tai cho hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ	nd105 2025 d37 dieu 37 ho tro tu quy phong chong thien tai theo quy dinh cua phap luat ve phong chong thien tai cho hoat dong phong chay chua chay cuu nan cuu ho
+ND105_2025/D38	Điều 38. Ngân sách nhà nước bảo đảm cho hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ	nd105 2025 d38 dieu 38 ngan sach nha nuoc bao dam cho hoat dong phong chay chua chay cuu nan cuu ho
+ND105_2025/D39	Điều 39. Nội dung quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ	nd105 2025 d39 dieu 39 noi dung quan ly nha nuoc ve phong chay chua chay cuu nan cuu ho
+ND105_2025/D40	Điều 40. Trách nhiệm của Bộ Công an	nd105 2025 d40 dieu 40 trach nhiem cua bo cong an
+ND105_2025/D41	Điều 41. Trách nhiệm của các bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ	nd105 2025 d41 dieu 41 trach nhiem cua cac bo co quan ngang bo co quan thuoc chinh phu
+ND105_2025/D42	Điều 42. Trách nhiệm của Ủy ban nhân dân các cấp	nd105 2025 d42 dieu 42 trach nhiem cua uy ban nhan dan cac cap
+ND105_2025/D43	Điều 43. Lộ trình xử lý đối với các cơ sở không bảo đảm yêu cầu về phòng cháy và chữa cháy được đưa vào sử dụng trước ngày Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ có hiệu lực thi hành	nd105 2025 d43 dieu 43 lo trinh xu ly doi voi cac co so khong bao dam yeu cau ve phong chay va chua chay duoc dua vao su dung truoc ngay luat phong chay chua chay va cuu nan cuu ho co hieu luc thi hanh
+ND105_2025/D44	Điều 44. Sửa đổi, bổ sung, bãi bỏ một số điều của Nghị định số 67/2023/NĐ-CP ngày 06 tháng 9 năm 2023 quy định về bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe cơ giới, bảo hiểm cháy, nổ bắt buộc, bảo hiểm bắt buộc trong hoạt động đầu tư xây dựng, Nghị định số 78/2021/NĐ-CP ngày 01 tháng 8 năm 2021 về thành lập và quản lý Quỹ phòng, chống thiên tai, Nghị định số 175/2024/NĐ-CP ngày 30 tháng 12 năm 2024 quy định chi tiết một số điều và biện pháp thi hành Luật Xây dựng về quản lý hoạt động xây dựng, Nghị định số 161/2024/NĐ-CP ngày 18 tháng 12 năm 2024 quy định danh mục hàng hóa nguy hiểm, vận chuyển hàng hóa nguy hiểm và trình tự, thủ tục cấp giấy phép, cấp giấy chứng nhận hoàn thành chương trình tập huấn cho người lái xe hoặc người áp tải vận chuyển hàng hóa nguy hiểm trên đường bộ, Nghị định số 34/2024/NĐ-CP ngày 31 tháng 3 năm 2024 quy định danh mục hàng hoá nguy hiểm, vận chuyển hàng hoá nguy hiểm bằng phương tiện giao thông cơ giới đường bộ và phương tiện thủy nội địa, Nghị định số 65/2018/NĐ-CP ngày 12 tháng 5 năm 2018 quy định chi tiết thi hành một số điều của Luật Đường sắt	nd105 2025 d44 dieu 44 sua doi bo sung bai bo mot so dieu cua nghi dinh so 67 2023 nd cp ngay 06 thang 9 nam 2023 quy dinh ve bao hiem bat buoc trach nhiem dan su cua chu xe co gioi bao hiem chay no bat buoc bao hiem bat buoc trong hoat dong dau tu xay dung nghi dinh so 78 2021 nd cp ngay 01 thang 8 nam 2021 ve thanh lap va quan ly quy phong chong thien tai nghi dinh so 175 2024 nd cp ngay 30 thang 12 nam 2024 quy dinh chi tiet mot so dieu va bien phap thi hanh luat xay dung ve quan ly hoat dong xay dung nghi dinh so 161 2024 nd cp ngay 18 thang 12 nam 2024 quy dinh danh muc hang hoa nguy hiem van chuyen hang hoa nguy hiem va trinh tu thu tuc cap giay phep cap giay chung nhan hoan thanh chuong trinh tap huan cho nguoi lai xe hoac nguoi ap tai van chuyen hang hoa nguy hiem tren duong bo nghi dinh so 34 2024 nd cp ngay 31 thang 3 nam 2024 quy dinh danh muc hang hoa nguy hiem van chuyen hang hoa nguy hiem bang phuong tien giao thong co gioi duong bo va phuong tien thuy noi dia nghi dinh so 65 2018 nd cp ngay 12 thang 5 nam 2018 quy dinh chi tiet thi hanh mot so dieu cua luat duong sat
+ND105_2025/D45	Điều 45. Hiệu lực thi hành	nd105 2025 d45 dieu 45 hieu luc thi hanh
+ND105_2025/D46	Điều 46. Quy định chuyển tiếp	nd105 2025 d46 dieu 46 quy dinh chuyen tiep
+ND105_2025/D47	Điều 47. Trách nhiệm thi hành	nd105 2025 d47 dieu 47 trach nhiem thi hanh
+ND105_2025/PLI	Phụ lục I. DANH MỤC CƠ SỞ THUỘC DIỆN QUẢN LÝ VỀ PHÒNG CHÁY, CHỮA CHÁY	nd105 2025 pli phu luc i danh muc co so thuoc dien quan ly ve phong chay chua chay
+ND105_2025/PLII	Phụ lục II. DANH MỤC CƠ SỞ CÓ NGUY HIỂM VỀ CHÁY, NỔ	nd105 2025 plii phu luc ii danh muc co so co nguy hiem ve chay no
+ND105_2025/PLIII	Phụ lục III. DANH MỤC CÔNG TRÌNH, PHƯƠNG TIỆN GIAO THÔNG THUỘC DIỆN THẨM ĐỊNH THIẾT KẾ VỀ PHÒNG CHÁY VÀ CHỮA CHÁY DO CƠ QUAN QUẢN LÝ CHUYÊN NGÀNH THẨM ĐỊNH	nd105 2025 pliii phu luc iii danh muc cong trinh phuong tien giao thong thuoc dien tham dinh thiet ke ve phong chay va chua chay do co quan quan ly chuyen nganh tham dinh
+ND105_2025/PLIV	Phụ lục IV. DANH MỤC PHƯƠNG TIỆN PHÒNG CHÁY, CHỮA CHÁY, CỨU NẠN, CỨU HỘ VÀ VẬT LIỆU, CẤU KIỆN NGĂN CHÁY, CHỐNG CHÁY	nd105 2025 pliv phu luc iv danh muc phuong tien phong chay chua chay cuu nan cuu ho va vat lieu cau kien ngan chay chong chay
+ND105_2025/PLV	Phụ lục V. DANH MỤC PHƯƠNG TIỆN PHÒNG CHÁY, CHỮA CHÁY, CỨU NẠN, CỨU HỘ VÀ VẬT LIỆU, CẤU KIỆN NGĂN CHÁY, CHỐNG CHÁY THUỘC DIỆN CẤP GIẤY PHÉP LƯU THÔNG	nd105 2025 plv phu luc v danh muc phuong tien phong chay chua chay cuu nan cuu ho va vat lieu cau kien ngan chay chong chay thuoc dien cap giay phep luu thong
+ND105_2025/PLVI	Phụ lục VI. MỨC PHÍ BẢO HIỂM VÀ MỨC KHẤU TRỪ BẢO HIỂM CHÁY, NỔ BẮT BUỘC	nd105 2025 plvi phu luc vi muc phi bao hiem va muc khau tru bao hiem chay no bat buoc
+ND105_2025/PLVII	Phụ lục VII. DANH MỤC CƠ SỞ PHẢI MUA BẢO HIỂM CHÁY, NỔ BẮT BUỘC	nd105 2025 plvii phu luc vii danh muc co so phai mua bao hiem chay no bat buoc
+ND105_2025/PLVIII	Phụ lục VIII. CÁC BIỂU MẪU	nd105 2025 plviii phu luc viii cac bieu mau
+ND108_2024/D1	Điều 1. Phạm vi điều chỉnh	nd108 2024 d1 dieu 1 pham vi dieu chinh
+ND108_2024/D2	Điều 2. Đối tượng áp dụng	nd108 2024 d2 dieu 2 doi tuong ap dung
+ND108_2024/D3	Điều 3. Nguyên tắc quản lý, sử dụng và khai thác nhà, đất giao cho tổ chức quản lý, kinh doanh nhà quản lý, khai thác	nd108 2024 d3 dieu 3 nguyen tac quan ly su dung va khai thac nha dat giao cho to chuc quan ly kinh doanh nha quan ly khai thac
+ND108_2024/D4	Điều 4. Trách nhiệm quản lý đối với nhà, đất giao cho tổ chức quản lý, kinh doanh nhà quản lý, khai thác	nd108 2024 d4 dieu 4 trach nhiem quan ly doi voi nha dat giao cho to chuc quan ly kinh doanh nha quan ly khai thac
+ND108_2024/D5	Điều 5. Quỹ nhà, đất giao cho tổ chức quản lý, kinh doanh nhà để quản lý, khai thác	nd108 2024 d5 dieu 5 quy nha dat giao cho to chuc quan ly kinh doanh nha de quan ly khai thac
+ND108_2024/D6	Điều 6. Thẩm quyền, trình tự, thủ tục giao nhà, đất cho tổ chức quản lý, kinh doanh nhà để quản lý, khai thác	nd108 2024 d6 dieu 6 tham quyen trinh tu thu tuc giao nha dat cho to chuc quan ly kinh doanh nha de quan ly khai thac
+ND108_2024/D7	Điều 7. Hồ sơ quản lý nhà, đất	nd108 2024 d7 dieu 7 ho so quan ly nha dat
+ND108_2024/D8	Điều 8. Kế toán, theo dõi nhà, đất	nd108 2024 d8 dieu 8 ke toan theo doi nha dat
+ND108_2024/D9	Điều 9. Kế hoạch quản lý, khai thác nhà, đất	nd108 2024 d9 dieu 9 ke hoach quan ly khai thac nha dat
+ND108_2024/D10	Điều 10. Phương thức cho thuê nhà	nd108 2024 d10 dieu 10 phuong thuc cho thue nha
+ND108_2024/D11	Điều 11. Diện tích nhà cho thuê	nd108 2024 d11 dieu 11 dien tich nha cho thue
+ND108_2024/D12	Điều 12. Thời hạn cho thuê nhà và gia hạn thời hạn cho thuê nhà	nd108 2024 d12 dieu 12 thoi han cho thue nha va gia han thoi han cho thue nha
+ND108_2024/D13	Điều 13. Bảng giá cho thuê nhà	nd108 2024 d13 dieu 13 bang gia cho thue nha
+ND108_2024/D14	Điều 14. Cho thuê nhà theo phương thức niêm yết giá	nd108 2024 d14 dieu 14 cho thue nha theo phuong thuc niem yet gia
+ND108_2024/D15	Điều 15. Cho thuê nhà theo phương thức đấu giá	nd108 2024 d15 dieu 15 cho thue nha theo phuong thuc dau gia
+ND108_2024/D16	Điều 16. Tiền thuê nhà	nd108 2024 d16 dieu 16 tien thue nha
+ND108_2024/D17	Điều 17. Thu hồi nhà cho thuê	nd108 2024 d17 dieu 17 thu hoi nha cho thue
+ND108_2024/D18	Điều 18. Hợp đồng thuê nhà	nd108 2024 d18 dieu 18 hop dong thue nha
+ND108_2024/D19	Điều 19. Tạm quản lý trong thời gian chờ thực hiện xử lý theo quy định của pháp luật	nd108 2024 d19 dieu 19 tam quan ly trong thoi gian cho thuc hien xu ly theo quy dinh cua phap luat
+ND108_2024/D20	Điều 20. Bố trí nhà, đất cho cơ quan, tổ chức, đơn vị sử dụng tạm thời	nd108 2024 d20 dieu 20 bo tri nha dat cho co quan to chuc don vi su dung tam thoi
+ND108_2024/D21	Điều 21. Bảo trì, cải tạo, sửa chữa, xây dựng mới, nâng cấp, mở rộng nhà, công trình xây dựng gắn liền với đất tại nhà, đất cho thuê	nd108 2024 d21 dieu 21 bao tri cai tao sua chua xay dung moi nang cap mo rong nha cong trinh xay dung gan lien voi dat tai nha dat cho thue
+ND108_2024/D22	Điều 22. Xử lý nhà, đất	nd108 2024 d22 dieu 22 xu ly nha dat
+ND108_2024/D23	Điều 23. Quản lý số tiền thu được từ khai thác nhà, đất	nd108 2024 d23 dieu 23 quan ly so tien thu duoc tu khai thac nha dat
+ND108_2024/D24	Điều 24. Nội dung chi phí quản lý, sử dụng và khai thác nhà, đất trong trường hợp tổ chức quản lý, kinh doanh nhà là đơn vị sự nghiệp công lập	nd108 2024 d24 dieu 24 noi dung chi phi quan ly su dung va khai thac nha dat trong truong hop to chuc quan ly kinh doanh nha la don vi su nghiep cong lap
+ND108_2024/D25	Điều 25. Nội dung chi phí quản lý, sử dụng và khai thác nhà, đất trong trường hợp tổ chức quản lý, kinh doanh nhà là Công ty quản lý, kinh doanh nhà	nd108 2024 d25 dieu 25 noi dung chi phi quan ly su dung va khai thac nha dat trong truong hop to chuc quan ly kinh doanh nha la cong ty quan ly kinh doanh nha
+ND108_2024/D26	Điều 26. Mức chi đối với các nội dung chi phí quản lý, sử dụng và khai thác nhà, đất	nd108 2024 d26 dieu 26 muc chi doi voi cac noi dung chi phi quan ly su dung va khai thac nha dat
+ND108_2024/D27	Điều 27. Lập dự toán, quyết toán thu, chi đối với hoạt động quản lý, sử dụng và khai thác nhà, đất giao cho tổ chức quản lý, kinh doanh nhà	nd108 2024 d27 dieu 27 lap du toan quyet toan thu chi doi voi hoat dong quan ly su dung va khai thac nha dat giao cho to chuc quan ly kinh doanh nha
+ND108_2024/D28	Điều 28. Trách nhiệm của tổ chức quản lý, kinh doanh nhà	nd108 2024 d28 dieu 28 trach nhiem cua to chuc quan ly kinh doanh nha
+ND108_2024/D29	Điều 29. Trách nhiệm của tổ chức, cá nhân thuê nhà	nd108 2024 d29 dieu 29 trach nhiem cua to chuc ca nhan thue nha
+ND108_2024/D30	Điều 30. Trách nhiệm của cơ quan, tổ chức, đơn vị được bố trí nhà, đất sử dụng tạm thời	nd108 2024 d30 dieu 30 trach nhiem cua co quan to chuc don vi duoc bo tri nha dat su dung tam thoi
+ND108_2024/D31	Điều 31. Xử lý chuyển tiếp	nd108 2024 d31 dieu 31 xu ly chuyen tiep
+ND108_2024/D32	Điều 32. Hiệu lực thi hành và trách nhiệm thi hành	nd108 2024 d32 dieu 32 hieu luc thi hanh va trach nhiem thi hanh
+ND108_2024/PL1	Phụ lục 1. Phụ lục	nd108 2024 pl1 phu luc 1 phu luc
 ND111_2025/D1	Điều 1. Sửa đổi, bổ sung một số điều của Nghị định số 60/2021/NĐ-CP ngày 21 tháng 6 năm 2021 của Chính phủ quy định cơ chế tự chủ tài chính của đơn vị sự nghiệp công lập	nd111 2025 d1 dieu 1 sua doi bo sung mot so dieu cua nghi dinh so 60 2021 nd cp ngay 21 thang 6 nam 2021 cua chinh phu quy dinh co che tu chu tai chinh cua don vi su nghiep cong lap
 ND111_2025/D2	Điều 2. Thay thế, bãi bỏ một số quy định của Nghị định số 60/2021/NĐ-CP ngày 21 tháng 6 năm 2021 của Chính phủ quy định cơ chế tự chủ tài chính của đơn vị sự nghiệp công lập	nd111 2025 d2 dieu 2 thay the bai bo mot so quy dinh cua nghi dinh so 60 2021 nd cp ngay 21 thang 6 nam 2021 cua chinh phu quy dinh co che tu chu tai chinh cua don vi su nghiep cong lap
 ND111_2025/D3	Điều 3. Hiệu lực thi hành và tổ chức thực hiện	nd111 2025 d3 dieu 3 hieu luc thi hanh va to chuc thuc hien
@@ -812,7 +964,98 @@ ND132_2026/D4	Điều 4. Sửa đổi, bổ sung Chương IV	nd132 2026 d4 dieu 
 ND132_2026/D5	Điều 5. Hiệu lực thi hành	nd132 2026 d5 dieu 5 hieu luc thi hanh
 ND132_2026/D6	Điều 6. Trách nhiệm thi hành	nd132 2026 d6 dieu 6 trach nhiem thi hanh
 ND165_2026/D94	Điều 94. Hiệu lực thi hành	nd165 2026 d94 dieu 94 hieu luc thi hanh
+ND166_2017/D1	Điều 1. Phạm vi điều chỉnh	nd166 2017 d1 dieu 1 pham vi dieu chinh
+ND166_2017/D2	Điều 2. Đối tượng áp dụng	nd166 2017 d2 dieu 2 doi tuong ap dung
+ND166_2017/D3	Điều 3. Nguồn hình thành tài sản công của cơ quan Việt Nam ở nước ngoài	nd166 2017 d3 dieu 3 nguon hinh thanh tai san cong cua co quan viet nam o nuoc ngoai
+ND166_2017/D4	Điều 4. Giải thích từ ngữ	nd166 2017 d4 dieu 4 giai thich tu ngu
+ND166_2017/D5	Điều 5. Nguyên tắc áp dụng tiêu chuẩn, định mức và quản lý, sử dụng tài sản công của cơ quan Việt Nam ở nước ngoài	nd166 2017 d5 dieu 5 nguyen tac ap dung tieu chuan dinh muc va quan ly su dung tai san cong cua co quan viet nam o nuoc ngoai
+ND166_2017/D5a	Điều 5a. Sắp xếp lại, xử lý tài sản công của cơ quan Việt Nam ở nước ngoài Các cơ quan Việt Nam ở nước ngoài thực hiện rà soát tài sản hiện có bảo đảm tiêu chuẩn, định mức tại Nghị định này; trên cơ sở đó thực hiện như sau:	nd166 2017 d5a dieu 5a sap xep lai xu ly tai san cong cua co quan viet nam o nuoc ngoai cac co quan viet nam o nuoc ngoai thuc hien ra soat tai san hien co bao dam tieu chuan dinh muc tai nghi dinh nay tren co so do thuc hien nhu sau
+ND166_2017/D6	Điều 6. Tiêu chuẩn, định mức sử dụng diện tích làm việc, diện tích nhà ở	nd166 2017 d6 dieu 6 tieu chuan dinh muc su dung dien tich lam viec dien tich nha o
+ND166_2017/D7	Điều 7. Diện tích sử dụng chung trong trụ sở làm việc, cơ sở hoạt động sự nghiệp	nd166 2017 d7 dieu 7 dien tich su dung chung trong tru so lam viec co so hoat dong su nghiep
+ND166_2017/D8	Điều 8. Diện tích chuyên dùng trong trụ sở làm việc, cơ sở hoạt động sự nghiệp, nhà riêng Đại sứ	nd166 2017 d8 dieu 8 dien tich chuyen dung trong tru so lam viec co so hoat dong su nghiep nha rieng dai su
+ND166_2017/D9	Điều 9. Đầu tư xây dựng, mua sắm trụ sở làm việc, cơ sở hoạt động sự nghiệp, nhà ở, nhà riêng Đại sứ	nd166 2017 d9 dieu 9 dau tu xay dung mua sam tru so lam viec co so hoat dong su nghiep nha o nha rieng dai su
+ND166_2017/D10	Điều 10. Thuê trụ sở làm việc, cơ sở hoạt động sự nghiệp, nhà ở, nhà riêng Đại sứ	nd166 2017 d10 dieu 10 thue tru so lam viec co so hoat dong su nghiep nha o nha rieng dai su
+ND166_2017/D11	Điều 11. Khoán kinh phí sử dụng nhà ở	nd166 2017 d11 dieu 11 khoan kinh phi su dung nha o
+ND166_2017/D12	Điều 12. Cải tạo, nâng cấp trụ sở làm việc, cơ sở hoạt động sự nghiệp, nhà ở, nhà riêng Đại sứ	nd166 2017 d12 dieu 12 cai tao nang cap tru so lam viec co so hoat dong su nghiep nha o nha rieng dai su
+ND166_2017/D12a	Điều 12a. Điều chuyển trụ sở làm việc, cơ sở hoạt động sự nghiệp, nhà ở, nhà riêng Đại sứ	nd166 2017 d12a dieu 12a dieu chuyen tru so lam viec co so hoat dong su nghiep nha o nha rieng dai su
+ND166_2017/D13	Điều 13. Bán trụ sở làm việc, cơ sở hoạt động sự nghiệp, nhà ở, nhà riêng Đại sứ	nd166 2017 d13 dieu 13 ban tru so lam viec co so hoat dong su nghiep nha o nha rieng dai su
+ND166_2017/D14	Điều 14. Thanh lý nhà, công trình và tài sản khác thuộc trụ sở làm việc, cơ sở hoạt động sự nghiệp, nhà ở, nhà riêng Đại sứ	nd166 2017 d14 dieu 14 thanh ly nha cong trinh va tai san khac thuoc tru so lam viec co so hoat dong su nghiep nha o nha rieng dai su
+ND166_2017/D15	Điều 15. Sắp xếp lại, xử lý trụ sở làm việc, cơ sở hoạt động sự nghiệp, nhà ở, nhà riêng Đại sứ	nd166 2017 d15 dieu 15 sap xep lai xu ly tru so lam viec co so hoat dong su nghiep nha o nha rieng dai su
+ND166_2017/D15a	Điều 15a. Xác định giá trị tài sản trên đất, giá trị quyền sử dụng đất và điều chỉnh giá trị quyền sử dụng đất Việc xác định, điều chỉnh giá trị quyền sử dụng đất được áp dụng theo thứ tự như sau:	nd166 2017 d15a dieu 15a xac dinh gia tri tai san tren dat gia tri quyen su dung dat va dieu chinh gia tri quyen su dung dat viec xac dinh dieu chinh gia tri quyen su dung dat duoc ap dung theo thu tu nhu sau
+ND166_2017/D16	Điều 16. Tiêu chuẩn, định mức sử dụng xe ô tô của cơ quan đại diện	nd166 2017 d16 dieu 16 tieu chuan dinh muc su dung xe o to cua co quan dai dien
+ND166_2017/D17	Điều 17. Tiêu chuẩn, định mức sử dụng xe ô tô phục vụ công tác chung của cơ quan khác của Việt Nam ở nước ngoài	nd166 2017 d17 dieu 17 tieu chuan dinh muc su dung xe o to phuc vu cong tac chung cua co quan khac cua viet nam o nuoc ngoai
+ND166_2017/D18	Điều 18. Điều chỉnh mức giá xe ô tô	nd166 2017 d18 dieu 18 dieu chinh muc gia xe o to
+ND166_2017/D19	Điều 19. Trang bị phương tiện vận tải khác	nd166 2017 d19 dieu 19 trang bi phuong tien van tai khac
+ND166_2017/D20	Điều 20. Mua sắm xe ô tô và phương tiện vận tải khác	nd166 2017 d20 dieu 20 mua sam xe o to va phuong tien van tai khac
+ND166_2017/D21	Điều 21. Thuê xe ô tô và phương tiện vận tải khác	nd166 2017 d21 dieu 21 thue xe o to va phuong tien van tai khac
+ND166_2017/D22	Điều 22. Bảo dưỡng, sửa chữa xe ô tô và phương tiện vận tải khác	nd166 2017 d22 dieu 22 bao duong sua chua xe o to va phuong tien van tai khac
+ND166_2017/D23	Điều 23. Bán xe ô tô và phương tiện vận tải khác	nd166 2017 d23 dieu 23 ban xe o to va phuong tien van tai khac
+ND166_2017/D24	Điều 24. Thanh lý, thay thế xe ô tô và phương tiện vận tải khác	nd166 2017 d24 dieu 24 thanh ly thay the xe o to va phuong tien van tai khac
+ND166_2017/D25	Điều 25. Tiêu chuẩn, định mức sử dụng máy móc, thiết bị văn phòng phổ biến	nd166 2017 d25 dieu 25 tieu chuan dinh muc su dung may moc thiet bi van phong pho bien
+ND166_2017/D26	Điều 26. Tiêu chuẩn, định mức sử dụng máy móc, thiết bị phục vụ hoạt động chung	nd166 2017 d26 dieu 26 tieu chuan dinh muc su dung may moc thiet bi phuc vu hoat dong chung
+ND166_2017/D27	Điều 27. Tiêu chuẩn, định mức máy móc, thiết bị chuyên dùng	nd166 2017 d27 dieu 27 tieu chuan dinh muc may moc thiet bi chuyen dung
+ND166_2017/D28	Điều 28. Tiêu chuẩn, định mức sử dụng thiết bị sinh hoạt tại nhà ở, nhà riêng Đại sứ	nd166 2017 d28 dieu 28 tieu chuan dinh muc su dung thiet bi sinh hoat tai nha o nha rieng dai su
+ND166_2017/D29	Điều 29. Trang bị tài sản khác	nd166 2017 d29 dieu 29 trang bi tai san khac
+ND166_2017/D30	Điều 30. Mua sắm máy móc, thiết bị và tài sản khác	nd166 2017 d30 dieu 30 mua sam may moc thiet bi va tai san khac
+ND166_2017/D31	Điều 31. Thuê máy móc, thiết bị và tài sản khác	nd166 2017 d31 dieu 31 thue may moc thiet bi va tai san khac
+ND166_2017/D32	Điều 32. Khoán kinh phí sử dụng máy móc, thiết bị văn phòng phổ biến	nd166 2017 d32 dieu 32 khoan kinh phi su dung may moc thiet bi van phong pho bien
+ND166_2017/D33	Điều 33. Thanh lý máy móc, thiết bị và tài sản khác	nd166 2017 d33 dieu 33 thanh ly may moc thiet bi va tai san khac
+ND166_2017/D34	Điều 34. Điều khoản thi hành	nd166 2017 d34 dieu 34 dieu khoan thi hanh
+ND166_2017/D35	Điều 35. Xử lý chuyển tiếp	nd166 2017 d35 dieu 35 xu ly chuyen tiep
+ND166_2017/D36	Điều 36. Trách nhiệm thi hành	nd166 2017 d36 dieu 36 trach nhiem thi hanh
+ND166_2017/PLI	Phụ lục I. TIÊU CHUẨN, ĐỊNH MỨC MÁY MÓC, THIẾT BỊ VĂN PHÒNG PHỔ BIẾN TRANG BỊ CHO CÁN BỘ, CÔNG CHỨC, VIÊN CHỨC, NHÂN VIÊN LÀM VIỆC TẠI CƠ QUAN VIỆT NAM Ở NƯỚC NGOÀI	nd166 2017 pli phu luc i tieu chuan dinh muc may moc thiet bi van phong pho bien trang bi cho can bo cong chuc vien chuc nhan vien lam viec tai co quan viet nam o nuoc ngoai
+ND166_2017/PLII	Phụ lục II. TIÊU CHUẨN, ĐỊNH MỨC THIẾT BỊ SINH HOẠT TẠI CƠ QUAN VIỆT NAM Ở NƯỚC NGOÀI	nd166 2017 plii phu luc ii tieu chuan dinh muc thiet bi sinh hoat tai co quan viet nam o nuoc ngoai
+ND169_2025/D1	Điều 1. Phạm vi điều chỉnh	nd169 2025 d1 dieu 1 pham vi dieu chinh
+ND169_2025/D2	Điều 2. Đối tượng áp dụng	nd169 2025 d2 dieu 2 doi tuong ap dung
+ND169_2025/D3	Điều 3. Giải thích từ ngữ	nd169 2025 d3 dieu 3 giai thich tu ngu
+ND169_2025/D4	Điều 4. Hợp tác quốc tế trong hoạt động khoa học, công nghệ và đổi mới sáng tạo về dữ liệu	nd169 2025 d4 dieu 4 hop tac quoc te trong hoat dong khoa hoc cong nghe va doi moi sang tao ve du lieu
+ND169_2025/D5	Điều 5. Phát triển các hoạt động khoa học, công nghệ và đổi mới sáng tạo về dữ liệu	nd169 2025 d5 dieu 5 phat trien cac hoat dong khoa hoc cong nghe va doi moi sang tao ve du lieu
+ND169_2025/D6	Điều 6. Đào tạo nhân lực, bồi dưỡng nhân tài về khoa học, công nghệ và đổi mới sáng tạo về dữ liệu	nd169 2025 d6 dieu 6 dao tao nhan luc boi duong nhan tai ve khoa hoc cong nghe va doi moi sang tao ve du lieu
+ND169_2025/D7	Điều 7. Chính sách ưu đãi phát triển hoạt động khoa học, công nghệ và đổi mới sáng tạo về dữ liệu	nd169 2025 d7 dieu 7 chinh sach uu dai phat trien hoat dong khoa hoc cong nghe va doi moi sang tao ve du lieu
+ND169_2025/D8	Điều 8. Nguyên tắc thử nghiệm có kiểm soát	nd169 2025 d8 dieu 8 nguyen tac thu nghiem co kiem soat
+ND169_2025/D9	Điều 9. Điều kiện tham gia hoạt động thử nghiệm có kiểm soát	nd169 2025 d9 dieu 9 dieu kien tham gia hoat dong thu nghiem co kiem soat
+ND169_2025/D10	Điều 10. Phạm vi thử nghiệm có kiểm soát	nd169 2025 d10 dieu 10 pham vi thu nghiem co kiem soat
+ND169_2025/D11	Điều 11. Phương án thử nghiệm có kiểm soát trong hoạt động khoa học, công nghệ và đổi mới sáng tạo về dữ liệu	nd169 2025 d11 dieu 11 phuong an thu nghiem co kiem soat trong hoat dong khoa hoc cong nghe va doi moi sang tao ve du lieu
+ND169_2025/D12	Điều 12. Cấp Giấy chứng nhận tham gia hoạt động thử nghiệm có kiểm soát	nd169 2025 d12 dieu 12 cap giay chung nhan tham gia hoat dong thu nghiem co kiem soat
+ND169_2025/D13	Điều 13. Điều chỉnh phương án thử nghiệm có kiểm soát	nd169 2025 d13 dieu 13 dieu chinh phuong an thu nghiem co kiem soat
+ND169_2025/D14	Điều 14. Gia hạn thời gian thử nghiệm có kiểm soát	nd169 2025 d14 dieu 14 gia han thoi gian thu nghiem co kiem soat
+ND169_2025/D15	Điều 15. Thu hồi Giấy chứng nhận tham gia hoạt động thử nghiệm có kiểm soát	nd169 2025 d15 dieu 15 thu hoi giay chung nhan tham gia hoat dong thu nghiem co kiem soat
+ND169_2025/D16	Điều 16. Kết thúc thử nghiệm có kiểm soát	nd169 2025 d16 dieu 16 ket thuc thu nghiem co kiem soat
+ND169_2025/D17	Điều 17. Hoạt động giám sát và kiểm tra quá trình thử nghiệm	nd169 2025 d17 dieu 17 hoat dong giam sat va kiem tra qua trinh thu nghiem
+ND169_2025/D18	Điều 18. Chế độ báo cáo, cung cấp thông tin	nd169 2025 d18 dieu 18 che do bao cao cung cap thong tin
+ND169_2025/D19	Điều 19. Bảo vệ đối tượng sử dụng sản phẩm, dịch vụ từ hoạt động thử nghiệm có kiểm soát	nd169 2025 d19 dieu 19 bao ve doi tuong su dung san pham dich vu tu hoat dong thu nghiem co kiem soat
+ND169_2025/D20	Điều 20. Trách nhiệm của cơ quan cấp Giấy chứng nhận tham gia hoạt động thử nghiệm có kiểm soát	nd169 2025 d20 dieu 20 trach nhiem cua co quan cap giay chung nhan tham gia hoat dong thu nghiem co kiem soat
+ND169_2025/D21	Điều 21. Quyền và trách nhiệm của tổ chức, cá nhân tham gia hoạt động thử nghiệm có kiểm soát	nd169 2025 d21 dieu 21 quyen va trach nhiem cua to chuc ca nhan tham gia hoat dong thu nghiem co kiem soat
+ND169_2025/D22	Điều 22. Miễn trừ trách nhiệm trong hoạt động thử nghiệm có kiểm soát	nd169 2025 d22 dieu 22 mien tru trach nhiem trong hoat dong thu nghiem co kiem soat
+ND169_2025/D23	Điều 23. Sản phẩm, dịch vụ trung gian dữ liệu	nd169 2025 d23 dieu 23 san pham dich vu trung gian du lieu
+ND169_2025/D24	Điều 24. Nội dung hoạt động trung gian dữ liệu	nd169 2025 d24 dieu 24 noi dung hoat dong trung gian du lieu
+ND169_2025/D25	Điều 25. Điều kiện đối với tổ chức cung cấp sản phẩm, dịch vụ trung gian dữ liệu giữa bên sử dụng dịch vụ với cơ quan nhà nước	nd169 2025 d25 dieu 25 dieu kien doi voi to chuc cung cap san pham dich vu trung gian du lieu giua ben su dung dich vu voi co quan nha nuoc
+ND169_2025/D26	Điều 26. Trách nhiệm của tổ chức cung cấp sản phẩm, dịch vụ trung gian dữ liệu	nd169 2025 d26 dieu 26 trach nhiem cua to chuc cung cap san pham dich vu trung gian du lieu
+ND169_2025/D27	Điều 27. Các cấp độ phân tích, tổng hợp dữ liệu	nd169 2025 d27 dieu 27 cac cap do phan tich tong hop du lieu
+ND169_2025/D28	Điều 28. Quản lý sản phẩm, dịch vụ phân tích, tổng hợp dữ liệu	nd169 2025 d28 dieu 28 quan ly san pham dich vu phan tich tong hop du lieu
+ND169_2025/D29	Điều 29. Điều kiện kinh doanh sản phẩm, dịch vụ phân tích, tổng hợp dữ liệu	nd169 2025 d29 dieu 29 dieu kien kinh doanh san pham dich vu phan tich tong hop du lieu
+ND169_2025/D30	Điều 30. Các tiêu chí thẩm định sản phẩm, dịch vụ phân tích, tổng hợp dữ liệu	nd169 2025 d30 dieu 30 cac tieu chi tham dinh san pham dich vu phan tich tong hop du lieu
+ND169_2025/D31	Điều 31. Trách nhiệm của tổ chức kinh doanh, cung cấp sản phẩm, dịch vụ phân tích, tổng hợp dữ liệu	nd169 2025 d31 dieu 31 trach nhiem cua to chuc kinh doanh cung cap san pham dich vu phan tich tong hop du lieu
+ND169_2025/D32	Điều 32. Hoạt động của sàn dữ liệu	nd169 2025 d32 dieu 32 hoat dong cua san du lieu
+ND169_2025/D33	Điều 33. Cung cấp sản phẩm, dịch vụ dữ liệu lên sàn dữ liệu để giao dịch	nd169 2025 d33 dieu 33 cung cap san pham dich vu du lieu len san du lieu de giao dich
+ND169_2025/D34	Điều 34. Điều kiện cấp Giấy chứng nhận đủ điều kiện kinh doanh hoạt động sàn dữ liệu	nd169 2025 d34 dieu 34 dieu kien cap giay chung nhan du dieu kien kinh doanh hoat dong san du lieu
+ND169_2025/D35	Điều 35. Trách nhiệm của tổ chức cung cấp dịch vụ sàn dữ liệu	nd169 2025 d35 dieu 35 trach nhiem cua to chuc cung cap dich vu san du lieu
+ND169_2025/D36	Điều 36. Thẩm quyền cấp Giấy chứng nhận đủ điều kiện kinh doanh hoạt động sàn dữ liệu; Giấy chứng nhận đủ điều kiện kinh doanh sản phẩm, dịch vụ trung gian dữ liệu; Giấy chứng nhận đủ điều kiện kinh doanh sản phẩm, dịch vụ phân tích, tổng hợp dữ liệu; Giấy chứng nhận đủ điều kiện cung cấp sản phẩm, dịch vụ phân tích, tổng hợp dữ liệu	nd169 2025 d36 dieu 36 tham quyen cap giay chung nhan du dieu kien kinh doanh hoat dong san du lieu giay chung nhan du dieu kien kinh doanh san pham dich vu trung gian du lieu giay chung nhan du dieu kien kinh doanh san pham dich vu phan tich tong hop du lieu giay chung nhan du dieu kien cung cap san pham dich vu phan tich tong hop du lieu
+ND169_2025/D37	Điều 37. Hồ sơ, trình tự, thủ tục cấp Giấy chứng nhận đủ điều kiện kinh doanh hoạt động sàn dữ liệu; Giấy chứng nhận đủ điều kiện kinh doanh sản phẩm, dịch vụ trung gian dữ liệu; Giấy chứng nhận đủ điều kiện kinh doanh sản phẩm, dịch vụ phân tích, tổng hợp dữ liệu; Giấy chứng nhận đủ điều kiện cung cấp sản phẩm, dịch vụ phân tích, tổng hợp dữ liệu	nd169 2025 d37 dieu 37 ho so trinh tu thu tuc cap giay chung nhan du dieu kien kinh doanh hoat dong san du lieu giay chung nhan du dieu kien kinh doanh san pham dich vu trung gian du lieu giay chung nhan du dieu kien kinh doanh san pham dich vu phan tich tong hop du lieu giay chung nhan du dieu kien cung cap san pham dich vu phan tich tong hop du lieu
+ND169_2025/D38	Điều 38. Cấp lại, cấp đổi Giấy chứng nhận đủ điều kiện kinh doanh hoạt động sàn dữ liệu; Giấy chứng nhận đủ điều kiện kinh doanh sản phẩm, dịch vụ trung gian dữ liệu; Giấy chứng nhận đủ điều kiện kinh doanh sản phẩm, dịch vụ phân tích, tổng hợp dữ liệu; Giấy chứng nhận đủ điều kiện cung cấp sản phẩm, dịch vụ phân tích, tổng hợp dữ liệu	nd169 2025 d38 dieu 38 cap lai cap doi giay chung nhan du dieu kien kinh doanh hoat dong san du lieu giay chung nhan du dieu kien kinh doanh san pham dich vu trung gian du lieu giay chung nhan du dieu kien kinh doanh san pham dich vu phan tich tong hop du lieu giay chung nhan du dieu kien cung cap san pham dich vu phan tich tong hop du lieu
+ND169_2025/D39	Điều 39. Thu hồi Giấy chứng nhận đủ điều kiện kinh doanh hoạt động sàn dữ liệu; Giấy chứng nhận đủ điều kiện kinh doanh sản phẩm, dịch vụ trung gian dữ liệu; Giấy chứng nhận đủ điều kiện kinh doanh sản phẩm, dịch vụ phân tích, tổng hợp dữ liệu; Giấy chứng nhận đủ điều kiện cung cấp sản phẩm, dịch vụ phân tích, tổng hợp dữ liệu	nd169 2025 d39 dieu 39 thu hoi giay chung nhan du dieu kien kinh doanh hoat dong san du lieu giay chung nhan du dieu kien kinh doanh san pham dich vu trung gian du lieu giay chung nhan du dieu kien kinh doanh san pham dich vu phan tich tong hop du lieu giay chung nhan du dieu kien cung cap san pham dich vu phan tich tong hop du lieu
+ND169_2025/D40	Điều 40. Trách nhiệm của Bộ Công an	nd169 2025 d40 dieu 40 trach nhiem cua bo cong an
+ND169_2025/D41	Điều 41. Trách nhiệm của Bộ Quốc phòng, Bộ Khoa học và Công nghệ, Bộ Tài chính, Bộ Giáo dục và Đào tạo	nd169 2025 d41 dieu 41 trach nhiem cua bo quoc phong bo khoa hoc va cong nghe bo tai chinh bo giao duc va dao tao
+ND169_2025/D42	Điều 42. Trách nhiệm của các bộ khác, cơ quan ngang bộ, cơ quan thuộc Chính phủ, Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương	nd169 2025 d42 dieu 42 trach nhiem cua cac bo khac co quan ngang bo co quan thuoc chinh phu uy ban nhan dan tinh thanh pho truc thuoc trung uong
+ND169_2025/D43	Điều 43. Sửa đổi, bổ sung một số điều của Nghị định số 69/2024/NĐ-CP ngày 25 tháng 6 năm 2024 của Chính phủ quy định về định danh và xác thực điện tử	nd169 2025 d43 dieu 43 sua doi bo sung mot so dieu cua nghi dinh so 69 2024 nd cp ngay 25 thang 6 nam 2024 cua chinh phu quy dinh ve dinh danh va xac thuc dien tu
+ND169_2025/D44	Điều 44. Hiệu lực và trách nhiệm thi hành	nd169 2025 d44 dieu 44 hieu luc va trach nhiem thi hanh
+ND169_2025/PL1	Phụ lục 1. Phụ lục	nd169 2025 pl1 phu luc 1 phu luc
 ND170_2026/D42	Điều 42. Sửa đổi, bổ sung điểm i, n khoản 4 Điều 84 của Nghị định số 214/2025/NĐ-CP ngày 04 tháng 8 năm 2025 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Đấu thầu về lựa chọn nhà thầu như sau:	nd170 2026 d42 dieu 42 sua doi bo sung diem i n khoan 4 dieu 84 cua nghi dinh so 214 2025 nd cp ngay 04 thang 8 nam 2025 cua chinh phu quy dinh chi tiet mot so dieu va bien phap thi hanh luat dau thau ve lua chon nha thau nhu sau
+ND171_2024/D1	Điều 1. Sửa đổi, bổ sung một số điều của Nghị định số 166/2017/NĐ-CP ngày 31 tháng 12 năm 2017 của Chính phủ quy định tiêu chuẩn, định mức và chế độ quản lý, sử dụng tài sản công của cơ quan Việt Nam ở nước ngoài	nd171 2024 d1 dieu 1 sua doi bo sung mot so dieu cua nghi dinh so 166 2017 nd cp ngay 31 thang 12 nam 2017 cua chinh phu quy dinh tieu chuan dinh muc va che do quan ly su dung tai san cong cua co quan viet nam o nuoc ngoai
+ND171_2024/D2	Điều 2. Bổ sung, thay thế, bãi bỏ một số quy định của Nghị định số 166/2017/NĐ-CP ngày 31 tháng 12 năm 2017 của Chính phủ quy định tiêu chuẩn, định mức và chế độ quản lý, sử dụng tài sản công của cơ quan Việt Nam ở nước ngoài	nd171 2024 d2 dieu 2 bo sung thay the bai bo mot so quy dinh cua nghi dinh so 166 2017 nd cp ngay 31 thang 12 nam 2017 cua chinh phu quy dinh tieu chuan dinh muc va che do quan ly su dung tai san cong cua co quan viet nam o nuoc ngoai
+ND171_2024/D3	Điều 3. Điều khoản thi hành	nd171 2024 d3 dieu 3 dieu khoan thi hanh
+ND171_2024/PLI	Phụ lục I. Phụ lục I	nd171 2024 pli phu luc i phu luc i
+ND171_2024/PLII	Phụ lục II. Phụ lục II	nd171 2024 plii phu luc ii phu luc ii
 ND178_2026/D1	Điều 1. Phạm vi điều chỉnh	nd178 2026 d1 dieu 1 pham vi dieu chinh
 ND178_2026/D2	Điều 2. Đối tượng áp dụng	nd178 2026 d2 dieu 2 doi tuong ap dung
 ND178_2026/D3	Điều 3. Giải thích từ ngữ	nd178 2026 d3 dieu 3 giai thich tu ngu
@@ -1669,6 +1912,12 @@ ND30_2020/D35	Điều 35. Trách nhiệm quản lý công tác văn thư	nd30 20
 ND30_2020/D36	Điều 36. Kinh phí cho công tác văn thư	nd30 2020 d36 dieu 36 kinh phi cho cong tac van thu
 ND30_2020/D37	Điều 37. Hiệu lực thi hành	nd30 2020 d37 dieu 37 hieu luc thi hanh
 ND30_2020/D38	Điều 38. Trách nhiệm thi hành	nd30 2020 d38 dieu 38 trach nhiem thi hanh
+ND30_2020/PLI	Phụ lục I. THỂ THỨC, KỸ THUẬT TRÌNH BÀY VĂN BẢN HÀNH CHÍNH VÀ BẢN SAO VĂN BẢN	nd30 2020 pli phu luc i the thuc ky thuat trinh bay van ban hanh chinh va ban sao van ban
+ND30_2020/PLII	Phụ lục II. VIẾT HOA TRONG VĂN BẢN HÀNH CHÍNH	nd30 2020 plii phu luc ii viet hoa trong van ban hanh chinh
+ND30_2020/PLIII	Phụ lục III. BẢNG CHỮ VIẾT TẮT TÊN LOẠI, MẪU TRÌNH BÀY VĂN BẢN HÀNH CHÍNH VÀ BẢN SAO VĂN BẢN	nd30 2020 pliii phu luc iii bang chu viet tat ten loai mau trinh bay van ban hanh chinh va ban sao van ban
+ND30_2020/PLIV	Phụ lục IV. MẪU VỀ QUẢN LÝ VĂN BẢN	nd30 2020 pliv phu luc iv mau ve quan ly van ban
+ND30_2020/PLV	Phụ lục V. LẬP HỒ SƠ VÀ GIAO NỘP HỒ SƠ, TÀI LIỆU VÀO LƯU TRỮ CƠ QUAN	nd30 2020 plv phu luc v lap ho so va giao nop ho so tai lieu vao luu tru co quan
+ND30_2020/PLVI	Phụ lục VI. HỆ THỐNG QUẢN LÝ TÀI LIỆU ĐIỆN TỬ	nd30 2020 plvi phu luc vi he thong quan ly tai lieu dien tu
 ND31_2026/D1	Điều 1. Phạm vi điều chỉnh	nd31 2026 d1 dieu 1 pham vi dieu chinh
 ND31_2026/D2	Điều 2. Đối tượng áp dụng	nd31 2026 d2 dieu 2 doi tuong ap dung
 ND31_2026/D3	Điều 3. Hình thức xử phạt, biện pháp khắc phục hậu quả, thi hành các hình thức xử phạt và biện pháp khắc phục hậu quả	nd31 2026 d3 dieu 3 hinh thuc xu phat bien phap khac phuc hau qua thi hanh cac hinh thuc xu phat va bien phap khac phuc hau qua
@@ -1952,6 +2201,112 @@ ND373_2026/D49	Điều 49. Thực hiện công khai, minh bạch thông tin và 
 ND373_2026/D50	Điều 50. Hiệu lực thi hành	nd373 2026 d50 dieu 50 hieu luc thi hanh
 ND373_2026/D51	Điều 51. Điều khoản chuyển tiếp	nd373 2026 d51 dieu 51 dieu khoan chuyen tiep
 ND373_2026/D52	Điều 52. Trách nhiệm thi hành và tổ chức thực hiện	nd373 2026 d52 dieu 52 trach nhiem thi hanh va to chuc thuc hien
+ND37_2026/D1	Điều 1. Phạm vi điều chỉnh	nd37 2026 d1 dieu 1 pham vi dieu chinh
+ND37_2026/D2	Điều 2. Đối tượng áp dụng	nd37 2026 d2 dieu 2 doi tuong ap dung
+ND37_2026/D3	Điều 3. Giải thích từ ngữ	nd37 2026 d3 dieu 3 giai thich tu ngu
+ND37_2026/D4	Điều 4. Nguyên tắc và phương pháp xác định mức độ rủi ro của sản phẩm, hàng hóa	nd37 2026 d4 dieu 4 nguyen tac va phuong phap xac dinh muc do rui ro cua san pham hang hoa
+ND37_2026/D5	Điều 5. Trình tự và hồ sơ xác định mức độ rủi ro của sản phẩm, hàng hóa	nd37 2026 d5 dieu 5 trinh tu va ho so xac dinh muc do rui ro cua san pham hang hoa
+ND37_2026/D6	Điều 6. Cơ chế phối hợp và chia sẻ dữ liệu giữa các bộ quản lý ngành, lĩnh vực	nd37 2026 d6 dieu 6 co che phoi hop va chia se du lieu giua cac bo quan ly nganh linh vuc
+ND37_2026/D7	Điều 7. Đánh giá hiệu quả hoạt động của hạ tầng chất lượng quốc gia	nd37 2026 d7 dieu 7 danh gia hieu qua hoat dong cua ha tang chat luong quoc gia
+ND37_2026/D8	Điều 8. Xây dựng nền tảng số để quản lý hạ tầng chất lượng quốc gia	nd37 2026 d8 dieu 8 xay dung nen tang so de quan ly ha tang chat luong quoc gia
+ND37_2026/D9	Điều 9. Hệ thống giám sát chất lượng sản phẩm, hàng hóa quốc gia	nd37 2026 d9 dieu 9 he thong giam sat chat luong san pham hang hoa quoc gia
+ND37_2026/D10	Điều 10. Xây dựng, kết nối và chia sẻ dữ liệu trong hệ thống hạ tầng chất lượng quốc gia	nd37 2026 d10 dieu 10 xay dung ket noi va chia se du lieu trong he thong ha tang chat luong quoc gia
+ND37_2026/D11	Điều 11. Đầu tư nguồn lực để phát triển hạ tầng chất lượng quốc gia	nd37 2026 d11 dieu 11 dau tu nguon luc de phat trien ha tang chat luong quoc gia
+ND37_2026/D12	Điều 12. Hỗ trợ nâng cao năng suất, chất lượng sản phẩm, hàng hóa cho doanh nghiệp	nd37 2026 d12 dieu 12 ho tro nang cao nang suat chat luong san pham hang hoa cho doanh nghiep
+ND37_2026/D13	Điều 13. Hoạt động kiểm tra, giám sát	nd37 2026 d13 dieu 13 hoat dong kiem tra giam sat
+ND37_2026/D14	Điều 14. Cơ quan kiểm tra chất lượng sản phẩm, hàng hóa	nd37 2026 d14 dieu 14 co quan kiem tra chat luong san pham hang hoa
+ND37_2026/D15	Điều 15. Phân công trách nhiệm kiểm tra chất lượng sản phẩm, hàng hóa	nd37 2026 d15 dieu 15 phan cong trach nhiem kiem tra chat luong san pham hang hoa
+ND37_2026/D16	Điều 16. Kiểm soát viên chất lượng	nd37 2026 d16 dieu 16 kiem soat vien chat luong
+ND37_2026/D17	Điều 17. Nguồn kinh phí cho hoạt động kiểm tra chất lượng sản phẩm, hàng hóa	nd37 2026 d17 dieu 17 nguon kinh phi cho hoat dong kiem tra chat luong san pham hang hoa
+ND37_2026/D18	Điều 18. Ứng dụng công nghệ số để thu thập, lưu trữ và chia sẻ	nd37 2026 d18 dieu 18 ung dung cong nghe so de thu thap luu tru va chia se
+ND37_2026/D19	Điều 19. Bảo đảm tính bảo mật và bảo vệ quyền lợi tổ chức, cá nhân tiêu dùng	nd37 2026 d19 dieu 19 bao dam tinh bao mat va bao ve quyen loi to chuc ca nhan tieu dung
+ND37_2026/D20	Điều 20. Đánh giá và điều chỉnh chính sách	nd37 2026 d20 dieu 20 danh gia va dieu chinh chinh sach
+ND37_2026/D21	Điều 21. Ứng dụng mã số, mã vạch trong quản lý chất lượng, truy xuất nguồn gốc sản phẩm, hàng hóa	nd37 2026 d21 dieu 21 ung dung ma so ma vach trong quan ly chat luong truy xuat nguon goc san pham hang hoa
+ND37_2026/D22	Điều 22. Nguyên tắc thực hiện truy xuất nguồn gốc	nd37 2026 d22 dieu 22 nguyen tac thuc hien truy xuat nguon goc
+ND37_2026/D23	Điều 23. Quy định hệ thống truy xuất nguồn gốc sản phẩm, hàng hóa bảo đảm kết nối, chia sẻ dữ liệu	nd37 2026 d23 dieu 23 quy dinh he thong truy xuat nguon goc san pham hang hoa bao dam ket noi chia se du lieu
+ND37_2026/D24	Điều 24. Quản lý nhà nước về hoạt động mã số, mã vạch	nd37 2026 d24 dieu 24 quan ly nha nuoc ve hoat dong ma so ma vach
+ND37_2026/D25	Điều 25. Quản lý nhà nước về truy xuất nguồn gốc sản phẩm, hàng hóa	nd37 2026 d25 dieu 25 quan ly nha nuoc ve truy xuat nguon goc san pham hang hoa
+ND37_2026/D26	Điều 26. Trách nhiệm của tổ chức, cá nhân thực hiện truy xuất nguồn gốc sản phẩm, hàng hóa	nd37 2026 d26 dieu 26 trach nhiem cua to chuc ca nhan thuc hien truy xuat nguon goc san pham hang hoa
+ND37_2026/D27	Điều 27. Trách nhiệm của tổ chức, cá nhân cung cấp dịch vụ, giải pháp truy xuất nguồn gốc sản phẩm, hàng hóa	nd37 2026 d27 dieu 27 trach nhiem cua to chuc ca nhan cung cap dich vu giai phap truy xuat nguon goc san pham hang hoa
+ND37_2026/D28	Điều 28. Trách nhiệm của tổ chức, cá nhân sử dụng mã số, mã vạch	nd37 2026 d28 dieu 28 trach nhiem cua to chuc ca nhan su dung ma so ma vach
+ND37_2026/D29	Điều 29. Đăng ký quyền sử dụng mã số, mã vạch	nd37 2026 d29 dieu 29 dang ky quyen su dung ma so ma vach
+ND37_2026/D30	Điều 30. Hình thức nộp hồ sơ	nd37 2026 d30 dieu 30 hinh thuc nop ho so
+ND37_2026/D31	Điều 31. Trình tự, thủ tục cấp quyền sử dụng mã số, mã vạch	nd37 2026 d31 dieu 31 trinh tu thu tuc cap quyen su dung ma so ma vach
+ND37_2026/D32	Điều 32. Hộ chiếu số của sản phẩm và nhãn điện tử hàng hóa	nd37 2026 d32 dieu 32 ho chieu so cua san pham va nhan dien tu hang hoa
+ND37_2026/D33	Điều 33. Quản lý nhà nước về hộ chiếu số của sản phẩm	nd37 2026 d33 dieu 33 quan ly nha nuoc ve ho chieu so cua san pham
+ND37_2026/D34	Điều 34. Trách nhiệm của tổ chức, cá nhân sản xuất, nhập khẩu, kinh doanh hàng hóa sử dụng hộ chiếu số của sản phẩm	nd37 2026 d34 dieu 34 trach nhiem cua to chuc ca nhan san xuat nhap khau kinh doanh hang hoa su dung ho chieu so cua san pham
+ND37_2026/D35	Điều 35. Phạm vi áp dụng, loại trừ về ghi nhãn hàng hóa	nd37 2026 d35 dieu 35 pham vi ap dung loai tru ve ghi nhan hang hoa
+ND37_2026/D36	Điều 36. Vị trí nhãn hàng hóa	nd37 2026 d36 dieu 36 vi tri nhan hang hoa
+ND37_2026/D37	Điều 37. Kích thước nhãn hàng hóa, kích thước của chữ và số trên nhãn	nd37 2026 d37 dieu 37 kich thuoc nhan hang hoa kich thuoc cua chu va so tren nhan
+ND37_2026/D38	Điều 38. Màu sắc của chữ, ký hiệu và hình ảnh trên nhãn hàng hóa	nd37 2026 d38 dieu 38 mau sac cua chu ky hieu va hinh anh tren nhan hang hoa
+ND37_2026/D39	Điều 39. Ngôn ngữ trình bày nhãn hàng hóa	nd37 2026 d39 dieu 39 ngon ngu trinh bay nhan hang hoa
+ND37_2026/D40	Điều 40. Ghi nhãn phụ	nd37 2026 d40 dieu 40 ghi nhan phu
+ND37_2026/D41	Điều 41. Trách nhiệm ghi nhãn hàng hóa	nd37 2026 d41 dieu 41 trach nhiem ghi nhan hang hoa
+ND37_2026/D42	Điều 42. Nội dung bắt buộc phải thể hiện trên nhãn hàng hóa	nd37 2026 d42 dieu 42 noi dung bat buoc phai the hien tren nhan hang hoa
+ND37_2026/D43	Điều 43. Tên hàng hóa	nd37 2026 d43 dieu 43 ten hang hoa
+ND37_2026/D44	Điều 44. Tên và địa chỉ tổ chức, cá nhân chịu trách nhiệm về hàng hóa	nd37 2026 d44 dieu 44 ten va dia chi to chuc ca nhan chiu trach nhiem ve hang hoa
+ND37_2026/D45	Điều 45. Định lượng hàng hóa	nd37 2026 d45 dieu 45 dinh luong hang hoa
+ND37_2026/D46	Điều 46. Ngày sản xuất, hạn sử dụng của hàng hóa	nd37 2026 d46 dieu 46 ngay san xuat han su dung cua hang hoa
+ND37_2026/D47	Điều 47. Xuất xứ hàng hóa	nd37 2026 d47 dieu 47 xuat xu hang hoa
+ND37_2026/D48	Điều 48. Thành phần, thành phần định lượng	nd37 2026 d48 dieu 48 thanh phan thanh phan dinh luong
+ND37_2026/D49	Điều 49. Thông số kỹ thuật, thông tin cảnh báo	nd37 2026 d49 dieu 49 thong so ky thuat thong tin canh bao
+ND37_2026/D50	Điều 50. Các nội dung khác thể hiện trên nhãn hàng hóa	nd37 2026 d50 dieu 50 cac noi dung khac the hien tren nhan hang hoa
+ND37_2026/D51	Điều 51. Các thông tin phải thể hiện đối với hàng hóa có bao bì đóng gói đơn giản	nd37 2026 d51 dieu 51 cac thong tin phai the hien doi voi hang hoa co bao bi dong goi don gian
+ND37_2026/D52	Điều 52. Nguyên tắc ghi nhãn điện tử	nd37 2026 d52 dieu 52 nguyen tac ghi nhan dien tu
+ND37_2026/D53	Điều 53. Nội dung ghi trong nhãn điện tử	nd37 2026 d53 dieu 53 noi dung ghi trong nhan dien tu
+ND37_2026/D54	Điều 54. Hướng dẫn kê khai nhãn điện tử trên hệ thống nhãn điện tử quốc gia	nd37 2026 d54 dieu 54 huong dan ke khai nhan dien tu tren he thong nhan dien tu quoc gia
+ND37_2026/D55	Điều 55. Hướng dẫn kỹ thuật đối với nhãn điện tử	nd37 2026 d55 dieu 55 huong dan ky thuat doi voi nhan dien tu
+ND37_2026/D56	Điều 56. Mục đích	nd37 2026 d56 dieu 56 muc dich
+ND37_2026/D57	Điều 57. Tiêu chí xét thưởng	nd37 2026 d57 dieu 57 tieu chi xet thuong
+ND37_2026/D58	Điều 58. Hình thức giải thưởng	nd37 2026 d58 dieu 58 hinh thuc giai thuong
+ND37_2026/D59	Điều 59. Điều kiện tham dự Giải thưởng chất lượng quốc gia	nd37 2026 d59 dieu 59 dieu kien tham du giai thuong chat luong quoc gia
+ND37_2026/D60	Điều 60. Nguyên tắc xét thưởng	nd37 2026 d60 dieu 60 nguyen tac xet thuong
+ND37_2026/D61	Điều 61. Cơ quan quản lý và điều hành giải thưởng	nd37 2026 d61 dieu 61 co quan quan ly va dieu hanh giai thuong
+ND37_2026/D62	Điều 62. Thủ tục xét tặng	nd37 2026 d62 dieu 62 thu tuc xet tang
+ND37_2026/D63	Điều 63. Kinh phí hoạt động	nd37 2026 d63 dieu 63 kinh phi hoat dong
+ND37_2026/D64	Điều 64. Quyền lợi của tổ chức, doanh nghiệp đạt giải	nd37 2026 d64 dieu 64 quyen loi cua to chuc doanh nghiep dat giai
+ND37_2026/D65	Điều 65. Thu hồi, hủy bỏ kết quả đã trao tặng Giải thưởng chất lượng quốc gia	nd37 2026 d65 dieu 65 thu hoi huy bo ket qua da trao tang giai thuong chat luong quoc gia
+ND37_2026/D66	Điều 66. Bảo đảm chất lượng sản phẩm trong sản xuất trước khi đưa ra thị trường trong nước	nd37 2026 d66 dieu 66 bao dam chat luong san pham trong san xuat truoc khi dua ra thi truong trong nuoc
+ND37_2026/D67	Điều 67. Đánh giá an toàn đối với sản phẩm, hàng hóa mới hoặc lần đầu xuất hiện trên thị trường Việt Nam	nd37 2026 d67 dieu 67 danh gia an toan doi voi san pham hang hoa moi hoac lan dau xuat hien tren thi truong viet nam
+ND37_2026/D68	Điều 68. Bảo đảm chất lượng hàng hóa nhập khẩu trước khi đưa ra thị trường	nd37 2026 d68 dieu 68 bao dam chat luong hang hoa nhap khau truoc khi dua ra thi truong
+ND37_2026/D69	Điều 69. Bảo đảm chất lượng hàng hóa lưu thông trên thị trường	nd37 2026 d69 dieu 69 bao dam chat luong hang hoa luu thong tren thi truong
+ND37_2026/D70	Điều 70. Bảo đảm chất lượng hàng hóa kinh doanh trên nền tảng số phục vụ giao dịch điện tử	nd37 2026 d70 dieu 70 bao dam chat luong hang hoa kinh doanh tren nen tang so phuc vu giao dich dien tu
+ND37_2026/D71	Điều 71. Chỉ định tổ chức đánh giá sự phù hợp và thừa nhận kết quả đánh giá sự phù hợp	nd37 2026 d71 dieu 71 chi dinh to chuc danh gia su phu hop va thua nhan ket qua danh gia su phu hop
+ND37_2026/D72	Điều 72. Điều kiện chỉ định tổ chức đánh giá sự phù hợp	nd37 2026 d72 dieu 72 dieu kien chi dinh to chuc danh gia su phu hop
+ND37_2026/D73	Điều 73. Hồ sơ đăng ký chỉ định	nd37 2026 d73 dieu 73 ho so dang ky chi dinh
+ND37_2026/D74	Điều 74. Hình thức nộp hồ sơ	nd37 2026 d74 dieu 74 hinh thuc nop ho so
+ND37_2026/D75	Điều 75. Trình tự, thủ tục chỉ định	nd37 2026 d75 dieu 75 trinh tu thu tuc chi dinh
+ND37_2026/D76	Điều 76. Thu hồi quyết định chỉ định tổ chức đánh giá sự phù hợp	nd37 2026 d76 dieu 76 thu hoi quyet dinh chi dinh to chuc danh gia su phu hop
+ND37_2026/D77	Điều 77. Trách nhiệm của tổ chức đánh giá sự phù hợp được chỉ định	nd37 2026 d77 dieu 77 trach nhiem cua to chuc danh gia su phu hop duoc chi dinh
+ND37_2026/D78	Điều 78. Ứng dụng công nghệ, khai thác cơ sở dữ liệu quốc gia trong kiểm tra và khảo sát chất lượng sản phẩm, hàng hóa	nd37 2026 d78 dieu 78 ung dung cong nghe khai thac co so du lieu quoc gia trong kiem tra va khao sat chat luong san pham hang hoa
+ND37_2026/D79	Điều 79. Kiểm tra nhà nước về chất lượng sản phẩm trong sản xuất	nd37 2026 d79 dieu 79 kiem tra nha nuoc ve chat luong san pham trong san xuat
+ND37_2026/D80	Điều 80. Thành lập và hoạt động của Đoàn kiểm tra	nd37 2026 d80 dieu 80 thanh lap va hoat dong cua doan kiem tra
+ND37_2026/D81	Điều 81. Trình tự, thủ tục và xử lý vi phạm trong quá trình kiểm tra chất lượng sản phẩm, hàng hóa trong sản xuất	nd37 2026 d81 dieu 81 trinh tu thu tuc va xu ly vi pham trong qua trinh kiem tra chat luong san pham hang hoa trong san xuat
+ND37_2026/D82	Điều 82. Kiểm tra nhà nước về chất lượng hàng hóa nhập khẩu	nd37 2026 d82 dieu 82 kiem tra nha nuoc ve chat luong hang hoa nhap khau
+ND37_2026/D83	Điều 83. Trình tự, thủ tục kiểm tra chất lượng hàng hóa nhập khẩu có mức độ rủi ro cao	nd37 2026 d83 dieu 83 trinh tu thu tuc kiem tra chat luong hang hoa nhap khau co muc do rui ro cao
+ND37_2026/D84	Điều 84. Tăng cường tần suất kiểm tra chất lượng đối với hàng hóa nhập khẩu	nd37 2026 d84 dieu 84 tang cuong tan suat kiem tra chat luong doi voi hang hoa nhap khau
+ND37_2026/D85	Điều 85. Xử lý vi phạm trong quá trình kiểm tra chất lượng hàng hóa nhập khẩu có mức độ rủi ro cao	nd37 2026 d85 dieu 85 xu ly vi pham trong qua trinh kiem tra chat luong hang hoa nhap khau co muc do rui ro cao
+ND37_2026/D86	Điều 86. Miễn, giảm kiểm tra chất lượng hàng hóa nhập khẩu có mức độ rủi ro cao; không phải thực hiện lại việc công bố hợp quy đối với hàng hóa nhập khẩu có mức độ rủi ro trung bình	nd37 2026 d86 dieu 86 mien giam kiem tra chat luong hang hoa nhap khau co muc do rui ro cao khong phai thuc hien lai viec cong bo hop quy doi voi hang hoa nhap khau co muc do rui ro trung binh
+ND37_2026/D87	Điều 87. Kiểm tra nhà nước về chất lượng hàng hóa xuất khẩu và xử lý vi phạm	nd37 2026 d87 dieu 87 kiem tra nha nuoc ve chat luong hang hoa xuat khau va xu ly vi pham
+ND37_2026/D88	Điều 88. Kiểm tra chất lượng hàng hóa lưu thông trên thị trường	nd37 2026 d88 dieu 88 kiem tra chat luong hang hoa luu thong tren thi truong
+ND37_2026/D89	Điều 89. Trình tự, thủ tục kiểm tra và xử lý vi phạm trong quá trình kiểm tra chất lượng hàng hóa lưu thông trên thị trường	nd37 2026 d89 dieu 89 trinh tu thu tuc kiem tra va xu ly vi pham trong qua trinh kiem tra chat luong hang hoa luu thong tren thi truong
+ND37_2026/D90	Điều 90. Trách nhiệm của tổ chức, cá nhân sản xuất, kinh doanh sản phẩm, hàng hóa lưu thông trên thị trường	nd37 2026 d90 dieu 90 trach nhiem cua to chuc ca nhan san xuat kinh doanh san pham hang hoa luu thong tren thi truong
+ND37_2026/D91	Điều 91. Khảo sát chất lượng sản phẩm, hàng hóa	nd37 2026 d91 dieu 91 khao sat chat luong san pham hang hoa
+ND37_2026/D92	Điều 92. Đoàn khảo sát	nd37 2026 d92 dieu 92 doan khao sat
+ND37_2026/D93	Điều 93. Trách nhiệm quản lý nhà nước của Bộ Khoa học và Công nghệ	nd37 2026 d93 dieu 93 trach nhiem quan ly nha nuoc cua bo khoa hoc va cong nghe
+ND37_2026/D94	Điều 94. Trách nhiệm quản lý nhà nước của bộ quản lý ngành, lĩnh vực	nd37 2026 d94 dieu 94 trach nhiem quan ly nha nuoc cua bo quan ly nganh linh vuc
+ND37_2026/D95	Điều 95. Trách nhiệm của Ủy ban nhân dân tỉnh, thành phố	nd37 2026 d95 dieu 95 trach nhiem cua uy ban nhan dan tinh thanh pho
+ND37_2026/D96	Điều 96. Trách nhiệm của cơ quan kiểm tra chất lượng sản phẩm, hàng hóa địa phương	nd37 2026 d96 dieu 96 trach nhiem cua co quan kiem tra chat luong san pham hang hoa dia phuong
+ND37_2026/D97	Điều 97. Hiệu lực thi hành	nd37 2026 d97 dieu 97 hieu luc thi hanh
+ND37_2026/D98	Điều 98. Quy định chuyển tiếp	nd37 2026 d98 dieu 98 quy dinh chuyen tiep
+ND37_2026/D99	Điều 99. Trách nhiệm thi hành	nd37 2026 d99 dieu 99 trach nhiem thi hanh
+ND37_2026/PLI	Phụ lục I. CÁC NỘI DUNG BẮT BUỘC KHÁC PHẢI THỂ HIỆN TRÊN NHÃN HÀNG HÓA THEO TÍNH CHẤT CỦA MỖI LOẠI HÀNG HÓA	nd37 2026 pli phu luc i cac noi dung bat buoc khac phai the hien tren nhan hang hoa theo tinh chat cua moi loai hang hoa
+ND37_2026/PLII	Phụ lục II. QUY ĐỊNH CÁCH GHI ĐỊNH LƯỢNG CỦA HÀNG HÓA	nd37 2026 plii phu luc ii quy dinh cach ghi dinh luong cua hang hoa
+ND37_2026/PLIII	Phụ lục III. QUY ĐỊNH CÁCH GHI NGÀY SẢN XUẤT, HẠN SỬ DỤNG VÀ MỐC THỜI GIAN KHÁC CỦA HÀNG HÓA	nd37 2026 pliii phu luc iii quy dinh cach ghi ngay san xuat han su dung va moc thoi gian khac cua hang hoa
+ND37_2026/PLIV	Phụ lục IV. CÁCH GHI THÀNH PHẦN, THÀNH PHẦN ĐỊNH LƯỢNG CỦA HÀNG HÓA	nd37 2026 pliv phu luc iv cach ghi thanh phan thanh phan dinh luong cua hang hoa
+ND37_2026/PLV	Phụ lục V. CÁCH GHI KHÁC VỀ THÔNG SỐ KỸ THUẬT, THÔNG TIN, CẢNH BÁO VỆ SINH, AN TOÀN CỦA HÀNG HÓA	nd37 2026 plv phu luc v cach ghi khac ve thong so ky thuat thong tin canh bao ve sinh an toan cua hang hoa
+ND37_2026/PLVI	Phụ lục VI. PHƯƠNG PHÁP ĐÁNH GIÁ RỦI RO	nd37 2026 plvi phu luc vi phuong phap danh gia rui ro
+ND37_2026/PLVII	Phụ lục VII. CÁC BIỂU MẪU	nd37 2026 plvii phu luc vii cac bieu mau
 ND402_2026/D1	Điều 1. Sửa đổi, bổ sung khoản 5 Điều 3 như sau:	nd402 2026 d1 dieu 1 sua doi bo sung khoan 5 dieu 3 nhu sau
 ND402_2026/D2	Điều 2. Sửa đổi, bổ sung một số khoản Điều 7 như sau:	nd402 2026 d2 dieu 2 sua doi bo sung mot so khoan dieu 7 nhu sau
 ND402_2026/D3	Điều 3. Sửa đổi, bổ sung một số khoản Điều 12 như sau:	nd402 2026 d3 dieu 3 sua doi bo sung mot so khoan dieu 12 nhu sau
@@ -2469,6 +2824,114 @@ ND77_2018/D11	Điều 11. Trách nhiệm của địa phương	nd77 2018 d11 die
 ND77_2018/D12	Điều 12. Hiệu lực thi hành	nd77 2018 d12 dieu 12 hieu luc thi hanh
 ND77_2018/D13	Điều 13. Trách nhiệm thi hành	nd77 2018 d13 dieu 13 trach nhiem thi hanh
 ND77_2018/PL1	Phụ lục 1. MẪU ĐƠN ĐỀ NGHỊ HỖ TRỢ	nd77 2018 pl1 phu luc 1 mau don de nghi ho tro
+ND77_2025/D1	Điều 1. Phạm vi điều chỉnh	nd77 2025 d1 dieu 1 pham vi dieu chinh
+ND77_2025/D2	Điều 2. Đối tượng áp dụng	nd77 2025 d2 dieu 2 doi tuong ap dung
+ND77_2025/D3	Điều 3. Tài sản được xác lập quyền sở hữu toàn dân	nd77 2025 d3 dieu 3 tai san duoc xac lap quyen so huu toan dan
+ND77_2025/D4	Điều 4. Nguyên tắc xác lập quyền sở hữu toàn dân về tài sản và quản lý, xử lý tài sản được xác lập quyền sở hữu toàn dân	nd77 2025 d4 dieu 4 nguyen tac xac lap quyen so huu toan dan ve tai san va quan ly xu ly tai san duoc xac lap quyen so huu toan dan
+ND77_2025/D5	Điều 5. Đơn vị chủ trì quản lý tài sản	nd77 2025 d5 dieu 5 don vi chu tri quan ly tai san
+ND77_2025/D6	Điều 6. Trách nhiệm của đơn vị chủ trì quản lý tài sản	nd77 2025 d6 dieu 6 trach nhiem cua don vi chu tri quan ly tai san
+ND77_2025/D7	Điều 7. Bảo quản tài sản	nd77 2025 d7 dieu 7 bao quan tai san
+ND77_2025/D8	Điều 8. Hình thức xử lý tài sản	nd77 2025 d8 dieu 8 hinh thuc xu ly tai san
+ND77_2025/D9	Điều 9. Trách nhiệm lập phương án xử lý tài sản	nd77 2025 d9 dieu 9 trach nhiem lap phuong an xu ly tai san
+ND77_2025/D10	Điều 10. Thẩm quyền quyết định phê duyệt phương án xử lý tài sản	nd77 2025 d10 dieu 10 tham quyen quyet dinh phe duyet phuong an xu ly tai san
+ND77_2025/D11	Điều 11. Trình tự, thủ tục lập, phê duyệt phương án xử lý tài sản trong trường hợp cơ quan quản lý tài sản công lập phương án	nd77 2025 d11 dieu 11 trinh tu thu tuc lap phe duyet phuong an xu ly tai san trong truong hop co quan quan ly tai san cong lap phuong an
+ND77_2025/D12	Điều 12. Trình tự, thủ tục lập, phê duyệt phương án xử lý tài sản trong trường hợp đơn vị chủ trì quản lý tài sản lập phương án	nd77 2025 d12 dieu 12 trinh tu thu tuc lap phe duyet phuong an xu ly tai san trong truong hop don vi chu tri quan ly tai san lap phuong an
+ND77_2025/D13	Điều 13. Tổ chức thực hiện phương án xử lý tài sản	nd77 2025 d13 dieu 13 to chuc thuc hien phuong an xu ly tai san
+ND77_2025/D14	Điều 14. Bán tài sản theo hình thức đấu giá	nd77 2025 d14 dieu 14 ban tai san theo hinh thuc dau gia
+ND77_2025/D15	Điều 15. Bán tài sản theo hình thức chỉ định	nd77 2025 d15 dieu 15 ban tai san theo hinh thuc chi dinh
+ND77_2025/D16	Điều 16. Bán tài sản theo hình thức niêm yết giá	nd77 2025 d16 dieu 16 ban tai san theo hinh thuc niem yet gia
+ND77_2025/D17	Điều 17. Bảo quản tài sản	nd77 2025 d17 dieu 17 bao quan tai san
+ND77_2025/D18	Điều 18. Hình thức xử lý tài sản	nd77 2025 d18 dieu 18 hinh thuc xu ly tai san
+ND77_2025/D19	Điều 19. Trách nhiệm lập phương án xử lý tài sản	nd77 2025 d19 dieu 19 trach nhiem lap phuong an xu ly tai san
+ND77_2025/D20	Điều 20. Thẩm quyền quyết định phê duyệt phương án xử lý tài sản	nd77 2025 d20 dieu 20 tham quyen quyet dinh phe duyet phuong an xu ly tai san
+ND77_2025/D21	Điều 21. Trình tự, thủ tục lập, phê duyệt phương án xử lý đối với tài sản là vật chứng vụ án, tài sản của người bị kết án bị tịch thu và đã có quyết định thi hành án của cơ quan có thẩm quyền	nd77 2025 d21 dieu 21 trinh tu thu tuc lap phe duyet phuong an xu ly doi voi tai san la vat chung vu an tai san cua nguoi bi ket an bi tich thu va da co quyet dinh thi hanh an cua co quan co tham quyen
+ND77_2025/D22	Điều 22. Trình tự, thủ tục lập, phê duyệt phương án xử lý đối với tài sản là vật chứng vụ án do cơ quan điều tra, Viện kiểm sát quyết định tịch thu	nd77 2025 d22 dieu 22 trinh tu thu tuc lap phe duyet phuong an xu ly doi voi tai san la vat chung vu an do co quan dieu tra vien kiem sat quyet dinh tich thu
+ND77_2025/D23	Điều 23. Tổ chức thực hiện phương án xử lý tài sản	nd77 2025 d23 dieu 23 to chuc thuc hien phuong an xu ly tai san
+ND77_2025/D24	Điều 24. Bảo quản tài sản	nd77 2025 d24 dieu 24 bao quan tai san
+ND77_2025/D25	Điều 25. Thẩm quyền quyết định xác lập quyền sở hữu toàn dân	nd77 2025 d25 dieu 25 tham quyen quyet dinh xac lap quyen so huu toan dan
+ND77_2025/D26	Điều 26. Trình tự, thủ tục quyết định xác lập quyền sở hữu toàn dân đối với bất động sản vô chủ	nd77 2025 d26 dieu 26 trinh tu thu tuc quyet dinh xac lap quyen so huu toan dan doi voi bat dong san vo chu
+ND77_2025/D27	Điều 27. Trình tự, thủ tục quyết định xác lập quyền sở hữu toàn dân đối với tài sản bị đánh rơi, bỏ quên	nd77 2025 d27 dieu 27 trinh tu thu tuc quyet dinh xac lap quyen so huu toan dan doi voi tai san bi danh roi bo quen
+ND77_2025/D28	Điều 28. Trình tự, thủ tục quyết định xác lập quyền sở hữu toàn dân đối với tài sản là di sản không có người thừa kế	nd77 2025 d28 dieu 28 trinh tu thu tuc quyet dinh xac lap quyen so huu toan dan doi voi tai san la di san khong co nguoi thua ke
+ND77_2025/D29	Điều 29. Hình thức xử lý tài sản	nd77 2025 d29 dieu 29 hinh thuc xu ly tai san
+ND77_2025/D30	Điều 30. Trách nhiệm lập phương án xử lý tài sản	nd77 2025 d30 dieu 30 trach nhiem lap phuong an xu ly tai san
+ND77_2025/D31	Điều 31. Thẩm quyền quyết định phê duyệt phương án xử lý tài sản	nd77 2025 d31 dieu 31 tham quyen quyet dinh phe duyet phuong an xu ly tai san
+ND77_2025/D32	Điều 32. Trình tự, thủ tục lập, phê duyệt phương án xử lý tài sản	nd77 2025 d32 dieu 32 trinh tu thu tuc lap phe duyet phuong an xu ly tai san
+ND77_2025/D33	Điều 33. Tổ chức thực hiện phương án xử lý tài sản	nd77 2025 d33 dieu 33 to chuc thuc hien phuong an xu ly tai san
+ND77_2025/D34	Điều 34. Bảo quản tài sản	nd77 2025 d34 dieu 34 bao quan tai san
+ND77_2025/D35	Điều 35. Thẩm quyền quyết định xác lập quyền sở hữu toàn dân	nd77 2025 d35 dieu 35 tham quyen quyet dinh xac lap quyen so huu toan dan
+ND77_2025/D36	Điều 36. Trình tự, thủ tục quyết định xác lập quyền sở hữu toàn dân đối với tài sản	nd77 2025 d36 dieu 36 trinh tu thu tuc quyet dinh xac lap quyen so huu toan dan doi voi tai san
+ND77_2025/D37	Điều 37. Hình thức xử lý tài sản	nd77 2025 d37 dieu 37 hinh thuc xu ly tai san
+ND77_2025/D38	Điều 38. Trách nhiệm lập phương án xử lý tài sản	nd77 2025 d38 dieu 38 trach nhiem lap phuong an xu ly tai san
+ND77_2025/D39	Điều 39. Thẩm quyền quyết định phê duyệt phương án xử lý tài sản	nd77 2025 d39 dieu 39 tham quyen quyet dinh phe duyet phuong an xu ly tai san
+ND77_2025/D40	Điều 40. Trình tự, thủ tục lập, phê duyệt phương án xử lý tài sản trong trường hợp cơ quan quản lý tài sản công lập phương án xử lý tài sản	nd77 2025 d40 dieu 40 trinh tu thu tuc lap phe duyet phuong an xu ly tai san trong truong hop co quan quan ly tai san cong lap phuong an xu ly tai san
+ND77_2025/D41	Điều 41. Trình tự, thủ tục lập, phê duyệt phương án xử lý tài sản trong trường hợp đơn vị chủ trì quản lý tài sản lập phương án xử lý tài sản	nd77 2025 d41 dieu 41 trinh tu thu tuc lap phe duyet phuong an xu ly tai san trong truong hop don vi chu tri quan ly tai san lap phuong an xu ly tai san
+ND77_2025/D42	Điều 42. Tổ chức thực hiện phương án xử lý tài sản	nd77 2025 d42 dieu 42 to chuc thuc hien phuong an xu ly tai san
+ND77_2025/D43	Điều 43. Thẩm quyền quyết định xác lập quyền sở hữu toàn dân	nd77 2025 d43 dieu 43 tham quyen quyet dinh xac lap quyen so huu toan dan
+ND77_2025/D44	Điều 44. Trình tự, thủ tục quyết định xác lập quyền sở hữu toàn dân đối với tài sản	nd77 2025 d44 dieu 44 trinh tu thu tuc quyet dinh xac lap quyen so huu toan dan doi voi tai san
+ND77_2025/D45	Điều 45. Hình thức xử lý tài sản	nd77 2025 d45 dieu 45 hinh thuc xu ly tai san
+ND77_2025/D46	Điều 46. Trách nhiệm lập phương án xử lý tài sản	nd77 2025 d46 dieu 46 trach nhiem lap phuong an xu ly tai san
+ND77_2025/D47	Điều 47. Thẩm quyền quyết định phê duyệt phương án xử lý tài sản	nd77 2025 d47 dieu 47 tham quyen quyet dinh phe duyet phuong an xu ly tai san
+ND77_2025/D48	Điều 48. Trình tự, thủ tục lập, phê duyệt phương án xử lý tài sản trong trường hợp cơ quan quản lý tài sản công lập phương án xử lý tài sản	nd77 2025 d48 dieu 48 trinh tu thu tuc lap phe duyet phuong an xu ly tai san trong truong hop co quan quan ly tai san cong lap phuong an xu ly tai san
+ND77_2025/D49	Điều 49. Trình tự, thủ tục lập, phê duyệt phương án xử lý tài sản trong trường hợp đơn vị chủ trì quản lý tài sản lập phương án xử lý tài sản	nd77 2025 d49 dieu 49 trinh tu thu tuc lap phe duyet phuong an xu ly tai san trong truong hop don vi chu tri quan ly tai san lap phuong an xu ly tai san
+ND77_2025/D50	Điều 50. Tổ chức thực hiện xử lý tài sản	nd77 2025 d50 dieu 50 to chuc thuc hien xu ly tai san
+ND77_2025/D51	Điều 51. Thẩm quyền quyết định xác lập quyền sở hữu toàn dân	nd77 2025 d51 dieu 51 tham quyen quyet dinh xac lap quyen so huu toan dan
+ND77_2025/D52	Điều 52. Trình tự, thủ tục quyết định xác lập quyền sở hữu toàn dân đối với tài sản	nd77 2025 d52 dieu 52 trinh tu thu tuc quyet dinh xac lap quyen so huu toan dan doi voi tai san
+ND77_2025/D53	Điều 53. Hình thức xử lý tài sản	nd77 2025 d53 dieu 53 hinh thuc xu ly tai san
+ND77_2025/D54	Điều 54. Trách nhiệm lập phương án xử lý tài sản	nd77 2025 d54 dieu 54 trach nhiem lap phuong an xu ly tai san
+ND77_2025/D55	Điều 55. Thẩm quyền quyết định phê duyệt phương án xử lý tài sản	nd77 2025 d55 dieu 55 tham quyen quyet dinh phe duyet phuong an xu ly tai san
+ND77_2025/D56	Điều 56. Trình tự, thủ tục lập, phê duyệt phương án xử lý tài sản trong trường hợp đơn vị chủ trì quản lý tài sản không phải là cơ quan quản lý tài sản công	nd77 2025 d56 dieu 56 trinh tu thu tuc lap phe duyet phuong an xu ly tai san trong truong hop don vi chu tri quan ly tai san khong phai la co quan quan ly tai san cong
+ND77_2025/D57	Điều 57. Trình tự, thủ tục lập, phê duyệt phương án xử lý tài sản trong trường hợp đơn vị chủ trì quản lý tài sản là cơ quan quản lý tài sản công	nd77 2025 d57 dieu 57 trinh tu thu tuc lap phe duyet phuong an xu ly tai san trong truong hop don vi chu tri quan ly tai san la co quan quan ly tai san cong
+ND77_2025/D58	Điều 58. Tổ chức thực hiện phương án xử lý tài sản	nd77 2025 d58 dieu 58 to chuc thuc hien phuong an xu ly tai san
+ND77_2025/D59	Điều 59. Về quản lý, vận hành, bảo trì công trình, hệ thống công trình cơ sở hạ tầng được đầu tư theo phương thức đối tác công tư	nd77 2025 d59 dieu 59 ve quan ly van hanh bao tri cong trinh he thong cong trinh co so ha tang duoc dau tu theo phuong thuc doi tac cong tu
+ND77_2025/D60	Điều 60. Thẩm quyền quyết định xác lập quyền sở hữu toàn dân	nd77 2025 d60 dieu 60 tham quyen quyet dinh xac lap quyen so huu toan dan
+ND77_2025/D61	Điều 61. Trình tự, thủ tục quyết định xác lập quyền sở hữu toàn dân đối với tài sản	nd77 2025 d61 dieu 61 trinh tu thu tuc quyet dinh xac lap quyen so huu toan dan doi voi tai san
+ND77_2025/D62	Điều 62. Hình thức xử lý tài sản	nd77 2025 d62 dieu 62 hinh thuc xu ly tai san
+ND77_2025/D63	Điều 63. Thẩm quyền quyết định phê duyệt phương án xử lý tài sản	nd77 2025 d63 dieu 63 tham quyen quyet dinh phe duyet phuong an xu ly tai san
+ND77_2025/D64	Điều 64. Trách nhiệm lập phương án xử lý tài sản	nd77 2025 d64 dieu 64 trach nhiem lap phuong an xu ly tai san
+ND77_2025/D65	Điều 65. Trình tự, thủ tục lập, phê duyệt phương án xử lý tài sản đối với tài sản được đầu tư theo các Hợp đồng BOT, BLT trong trường hợp đơn vị chủ trì quản lý tài sản không phải là cơ quan quản lý tài sản công	nd77 2025 d65 dieu 65 trinh tu thu tuc lap phe duyet phuong an xu ly tai san doi voi tai san duoc dau tu theo cac hop dong bot blt trong truong hop don vi chu tri quan ly tai san khong phai la co quan quan ly tai san cong
+ND77_2025/D66	Điều 66. Trình tự, thủ tục lập, phê duyệt phương án xử lý tài sản đối với tài sản được đầu tư theo các Hợp đồng BOT, BLT trong trường hợp đơn vị chủ trì quản lý tài sản là cơ quan quản lý tài sản công	nd77 2025 d66 dieu 66 trinh tu thu tuc lap phe duyet phuong an xu ly tai san doi voi tai san duoc dau tu theo cac hop dong bot blt trong truong hop don vi chu tri quan ly tai san la co quan quan ly tai san cong
+ND77_2025/D67	Điều 67. Tổ chức thực hiện phương án xử lý tài sản	nd77 2025 d67 dieu 67 to chuc thuc hien phuong an xu ly tai san
+ND77_2025/D68	Điều 68. Tiếp nhận, xử lý thông tin về tài sản bị chôn, giấu, bị vùi lấp, chìm đắm	nd77 2025 d68 dieu 68 tiep nhan xu ly thong tin ve tai san bi chon giau bi vui lap chim dam
+ND77_2025/D69	Điều 69. Thẩm quyền giao và phê duyệt phương án thăm dò, phương án khai quật, trục vớt tài sản bị chôn, giấu, bị vùi lấp, chìm đắm	nd77 2025 d69 dieu 69 tham quyen giao va phe duyet phuong an tham do phuong an khai quat truc vot tai san bi chon giau bi vui lap chim dam
+ND77_2025/D70	Điều 70. Nội dung phương án thăm dò, phương án khai quật, trục vớt tài sản bị chôn, giấu, bị vùi lấp, chìm đắm	nd77 2025 d70 dieu 70 noi dung phuong an tham do phuong an khai quat truc vot tai san bi chon giau bi vui lap chim dam
+ND77_2025/D71	Điều 71. Tổ chức thăm dò, khai quật, trục vớt tài sản bị chôn, giấu, bị vùi lấp, chìm đắm	nd77 2025 d71 dieu 71 to chuc tham do khai quat truc vot tai san bi chon giau bi vui lap chim dam
+ND77_2025/D72	Điều 72. Tiếp nhận, quản lý và bảo quản tài sản bị chôn, giấu, bị vùi lấp, chìm đắm được tìm thấy	nd77 2025 d72 dieu 72 tiep nhan quan ly va bao quan tai san bi chon giau bi vui lap chim dam duoc tim thay
+ND77_2025/D73	Điều 73. Xác định chủ sở hữu của tài sản bị chôn, giấu, bị vùi lấp, chìm đắm được tìm thấy	nd77 2025 d73 dieu 73 xac dinh chu so huu cua tai san bi chon giau bi vui lap chim dam duoc tim thay
+ND77_2025/D74	Điều 74. Nguyên tắc xử lý tài sản bị chôn, giấu, bị vùi lấp, chìm đắm được tìm thấy	nd77 2025 d74 dieu 74 nguyen tac xu ly tai san bi chon giau bi vui lap chim dam duoc tim thay
+ND77_2025/D75	Điều 75. Trả lại tài sản bị chôn, giấu, bị vùi lấp, chìm đắm được tìm thấy cho chủ sở hữu hợp pháp	nd77 2025 d75 dieu 75 tra lai tai san bi chon giau bi vui lap chim dam duoc tim thay cho chu so huu hop phap
+ND77_2025/D76	Điều 76. Trả tài sản cho tổ chức, cá nhân tìm thấy tài sản bị chôn, giấu, bị vùi lấp, chìm đắm	nd77 2025 d76 dieu 76 tra tai san cho to chuc ca nhan tim thay tai san bi chon giau bi vui lap chim dam
+ND77_2025/D77	Điều 77. Xác lập sở hữu toàn dân đối với tài sản bị chôn, giấu, bị vùi lấp, chìm đắm thuộc về Nhà nước	nd77 2025 d77 dieu 77 xac lap so huu toan dan doi voi tai san bi chon giau bi vui lap chim dam thuoc ve nha nuoc
+ND77_2025/D78	Điều 78. Hình thức xử lý tài sản đối với tài sản bị chôn, giấu, bị vùi lấp, chìm đắm được xác lập sở hữu toàn dân	nd77 2025 d78 dieu 78 hinh thuc xu ly tai san doi voi tai san bi chon giau bi vui lap chim dam duoc xac lap so huu toan dan
+ND77_2025/D79	Điều 79. Trách nhiệm lập phương án xử lý tài sản	nd77 2025 d79 dieu 79 trach nhiem lap phuong an xu ly tai san
+ND77_2025/D80	Điều 80. Thẩm quyền quyết định phê duyệt phương án xử lý tài sản bị chôn, giấu, bị vùi lấp, chìm đắm được xác lập quyền sở hữu toàn dân	nd77 2025 d80 dieu 80 tham quyen quyet dinh phe duyet phuong an xu ly tai san bi chon giau bi vui lap chim dam duoc xac lap quyen so huu toan dan
+ND77_2025/D81	Điều 81. Trình tự, thủ tục lập, phê duyệt phương án xử lý tài sản bị chôn, giấu, bị vùi lấp, chìm đắm được xác lập quyền sở hữu toàn dân	nd77 2025 d81 dieu 81 trinh tu thu tuc lap phe duyet phuong an xu ly tai san bi chon giau bi vui lap chim dam duoc xac lap quyen so huu toan dan
+ND77_2025/D82	Điều 82. Tổ chức thực hiện phương án xử lý tài sản	nd77 2025 d82 dieu 82 to chuc thuc hien phuong an xu ly tai san
+ND77_2025/D83	Điều 83. Các quy định chung về xác định giá	nd77 2025 d83 dieu 83 cac quy dinh chung ve xac dinh gia
+ND77_2025/D84	Điều 84. Xác định giá bán, giá trị tài sản là tang vật, phương tiện vi phạm hành chính bị tịch thu	nd77 2025 d84 dieu 84 xac dinh gia ban gia tri tai san la tang vat phuong tien vi pham hanh chinh bi tich thu
+ND77_2025/D85	Điều 85. Xác định giá trị tài sản là vật chứng vụ án, tài sản của người bị kết án bị tịch thu	nd77 2025 d85 dieu 85 xac dinh gia tri tai san la vat chung vu an tai san cua nguoi bi ket an bi tich thu
+ND77_2025/D86	Điều 86. Xác định giá trị tài sản là bất động sản vô chủ, tài sản bị đánh rơi, bỏ quên, tài sản là di sản không có người thừa kế	nd77 2025 d86 dieu 86 xac dinh gia tri tai san la bat dong san vo chu tai san bi danh roi bo quen tai san la di san khong co nguoi thua ke
+ND77_2025/D87	Điều 87. Xác định giá trị tài sản là hàng hóa tồn đọng thuộc địa bàn hoạt động hải quan	nd77 2025 d87 dieu 87 xac dinh gia tri tai san la hang hoa ton dong thuoc dia ban hoat dong hai quan
+ND77_2025/D88	Điều 88. Xác định giá trị tài sản do chủ sở hữu tự nguyện chuyển giao quyền sở hữu cho Nhà nước Việt Nam	nd77 2025 d88 dieu 88 xac dinh gia tri tai san do chu so huu tu nguyen chuyen giao quyen so huu cho nha nuoc viet nam
+ND77_2025/D89	Điều 89. Xác định giá trị tài sản do doanh nghiệp có vốn đầu tư nước ngoài chuyển giao không bồi hoàn cho Nhà nước Việt Nam	nd77 2025 d89 dieu 89 xac dinh gia tri tai san do doanh nghiep co von dau tu nuoc ngoai chuyen giao khong boi hoan cho nha nuoc viet nam
+ND77_2025/D90	Điều 90. Xác định giá trị tài sản được đầu tư theo phương thức đối tác công tư	nd77 2025 d90 dieu 90 xac dinh gia tri tai san duoc dau tu theo phuong thuc doi tac cong tu
+ND77_2025/D91	Điều 91. Xác định giá trị tài sản bị chôn giấu, bị vùi lấp, chìm đắm	nd77 2025 d91 dieu 91 xac dinh gia tri tai san bi chon giau bi vui lap chim dam
+ND77_2025/D92	Điều 92. Nội dung các khoản chi liên quan đến quản lý, xử lý tài sản được xác lập quyền sở hữu toàn dân	nd77 2025 d92 dieu 92 noi dung cac khoan chi lien quan den quan ly xu ly tai san duoc xac lap quyen so huu toan dan
+ND77_2025/D93	Điều 93. Mức chi	nd77 2025 d93 dieu 93 muc chi
+ND77_2025/D94	Điều 94. Chi thưởng cho tổ chức, cá nhân phát hiện và giao nộp tài sản bị chôn, giấu, bị vùi lấp, chìm đắm	nd77 2025 d94 dieu 94 chi thuong cho to chuc ca nhan phat hien va giao nop tai san bi chon giau bi vui lap chim dam
+ND77_2025/D95	Điều 95. Thanh toán phần giá trị tài sản cho tổ chức, cá nhân phát hiện và giao nộp tài sản bị chôn, giấu, bị vùi lấp, chìm đắm	nd77 2025 d95 dieu 95 thanh toan phan gia tri tai san cho to chuc ca nhan phat hien va giao nop tai san bi chon giau bi vui lap chim dam
+ND77_2025/D96	Điều 96. Nguồn kinh phí	nd77 2025 d96 dieu 96 nguon kinh phi
+ND77_2025/D97	Điều 97. Thanh toán các khoản chi liên quan đến quản lý, xử lý tài sản được xác lập quyền sở hữu toàn dân	nd77 2025 d97 dieu 97 thanh toan cac khoan chi lien quan den quan ly xu ly tai san duoc xac lap quyen so huu toan dan
+ND77_2025/D98	Điều 98. Thanh toán các khoản chi phí có liên quan đến việc tìm kiếm, thăm dò, khai quật, trục vớt, bảo quản, tìm chủ sở hữu tài sản đối với tài sản bị chôn giấu, chìm đắm	nd77 2025 d98 dieu 98 thanh toan cac khoan chi phi co lien quan den viec tim kiem tham do khai quat truc vot bao quan tim chu so huu tai san doi voi tai san bi chon giau chim dam
+ND77_2025/D99	Điều 99. Thanh toán chi thưởng cho tổ chức, cá nhân phát hiện tài sản đối với tài sản chôn, giấu, bị vùi lấp, chìm đắm	nd77 2025 d99 dieu 99 thanh toan chi thuong cho to chuc ca nhan phat hien tai san doi voi tai san chon giau bi vui lap chim dam
+ND77_2025/D100	Điều 100. Thanh toán phần giá trị tài sản cho tổ chức, cá nhân phát hiện tài sản đối với tài sản chôn, giấu, bị vùi lấp, chìm đắm, tài sản bị đánh rơi, bỏ quên	nd77 2025 d100 dieu 100 thanh toan phan gia tri tai san cho to chuc ca nhan phat hien tai san doi voi tai san chon giau bi vui lap chim dam tai san bi danh roi bo quen
+ND77_2025/D101	Điều 101. Quản lý số tiền thu được từ việc xử lý tài sản	nd77 2025 d101 dieu 101 quan ly so tien thu duoc tu viec xu ly tai san
+ND77_2025/D102	Điều 102. Chế độ báo cáo về tài sản được xác lập quyền sở hữu toàn dân	nd77 2025 d102 dieu 102 che do bao cao ve tai san duoc xac lap quyen so huu toan dan
+ND77_2025/D103	Điều 103. Cơ sở dữ liệu về tài sản được xác lập quyền sở hữu toàn dân	nd77 2025 d103 dieu 103 co so du lieu ve tai san duoc xac lap quyen so huu toan dan
+ND77_2025/D104	Điều 104. Điều khoản chuyển tiếp	nd77 2025 d104 dieu 104 dieu khoan chuyen tiep
+ND77_2025/D105	Điều 105. Điều khoản thi hành	nd77 2025 d105 dieu 105 dieu khoan thi hanh
+ND77_2025/D106	Điều 106. Hiệu lực thi hành	nd77 2025 d106 dieu 106 hieu luc thi hanh
+ND77_2025/D107	Điều 107. Trách nhiệm thi hành	nd77 2025 d107 dieu 107 trach nhiem thi hanh
+ND77_2025/PL1	Phụ lục 1. Phụ lục	nd77 2025 pl1 phu luc 1 phu luc
 ND85_2024/D1	Điều 1. Phạm vi điều chỉnh	nd85 2024 d1 dieu 1 pham vi dieu chinh
 ND85_2024/D2	Điều 2. Đối tượng áp dụng	nd85 2024 d2 dieu 2 doi tuong ap dung
 ND85_2024/D3	Điều 3. Giải thích từ ngữ	nd85 2024 d3 dieu 3 giai thich tu ngu
@@ -2578,6 +3041,62 @@ TT134/D4	Điều 4. Cơ quan, tổ chức thực hiện báo cáo tình hình th
 TT134/D5	Điều 5. Thời gian báo cáo tình hình thực hiện hoạt động đấu thầu	tt134 d5 dieu 5 thoi gian bao cao tinh hinh thuc hien hoat dong dau thau
 TT134/D6	Điều 6. Hiệu lực thi hành	tt134 d6 dieu 6 hieu luc thi hanh
 TT134/D7	Điều 7. Quy định chuyển tiếp	tt134 d7 dieu 7 quy dinh chuyen tiep
+TT134/PLM1A	Mẫu số 1A. Hồ sơ yêu cầu gói thầu xây lắp	tt134 plm1a mau so 1a ho so yeu cau goi thau xay lap
+TT134/PLM1B	Mẫu số 1B. Hồ sơ yêu cầu gói thầu mua sắm hàng hóa	tt134 plm1b mau so 1b ho so yeu cau goi thau mua sam hang hoa
+TT134/PLM1C	Mẫu số 1C. Hồ sơ yêu cầu gói thầu dịch vụ phi tư vấn	tt134 plm1c mau so 1c ho so yeu cau goi thau dich vu phi tu van
+TT134/PLM1D	Mẫu số 1D. Hồ sơ yêu cầu gói thầu dịch vụ tư vấn	tt134 plm1d mau so 1d ho so yeu cau goi thau dich vu tu van
+TT134/PLM1E	Mẫu số 1E. Hồ sơ yêu cầu gói thầu EP	tt134 plm1e mau so 1e ho so yeu cau goi thau ep
+TT134/PLM1G	Mẫu số 1G. Hồ sơ yêu cầu gói thầu EC	tt134 plm1g mau so 1g ho so yeu cau goi thau ec
+TT134/PLM1H	Mẫu số 1H. Hồ sơ yêu cầu gói thầu PC	tt134 plm1h mau so 1h ho so yeu cau goi thau pc
+TT134/PLM1I	Mẫu số 1I. Hồ sơ yêu cầu gói thầu EPC	tt134 plm1i mau so 1i ho so yeu cau goi thau epc
+TT134/PLM2A	Mẫu số 2A. Báo cáo đánh giá hồ sơ dự thầu gói thầu dịch vụ phi tư vấn, mua sắm hàng hóa, xây lắp, hỗn hợp, máy đặt, máy mượn áp dụng hình thức đấu thầu rộng rãi, đấu thầu hạn chế không qua mạng theo phương thức một giai đoạn một túi hồ sơ	tt134 plm2a mau so 2a bao cao danh gia ho so du thau goi thau dich vu phi tu van mua sam hang hoa xay lap hon hop may dat may muon ap dung hinh thuc dau thau rong rai dau thau han che khong qua mang theo phuong thuc mot giai doan mot tui ho so
+TT134/PLM2B	Mẫu số 2B. Báo cáo đánh giá hồ sơ dự thầu gói thầu dịch vụ phi tư vấn, mua sắm hàng hóa, xây lắp, hỗn hợp, máy đặt, máy mượn áp dụng hình thức đấu thầu rộng rãi, đấu thầu hạn chế không qua mạng theo phương thức một giai đoạn hai túi hồ sơ	tt134 plm2b mau so 2b bao cao danh gia ho so du thau goi thau dich vu phi tu van mua sam hang hoa xay lap hon hop may dat may muon ap dung hinh thuc dau thau rong rai dau thau han che khong qua mang theo phuong thuc mot giai doan hai tui ho so
+TT134/PLM2C	Mẫu số 2C. Báo cáo đánh giá hồ sơ dự thầu gói thầu dịch vụ tư vấn áp dụng hình thức đấu thầu rộng rãi, đấu thầu hạn chế không qua mạng	tt134 plm2c mau so 2c bao cao danh gia ho so du thau goi thau dich vu tu van ap dung hinh thuc dau thau rong rai dau thau han che khong qua mang
+TT134/PLM3A	Mẫu số 3A. Báo cáo thẩm định hồ sơ mời thầu	tt134 plm3a mau so 3a bao cao tham dinh ho so moi thau
+TT134/PLM3B	Mẫu số 3B. Báo cáo thẩm định danh sách nhà thầu đáp ứng yêu cầu về kỹ thuật cho gói thầu áp dụng phương thức một giai đoạn hai túi hồ sơ, gói thầu áp dụng hình thức chào giá trực tuyến theo quy trình thông thường	tt134 plm3b mau so 3b bao cao tham dinh danh sach nha thau dap ung yeu cau ve ky thuat cho goi thau ap dung phuong thuc mot giai doan hai tui ho so goi thau ap dung hinh thuc chao gia truc tuyen theo quy trinh thong thuong
+TT134/PLM3C	Mẫu số 3C. Báo cáo thẩm định kết quả lựa chọn nhà thầu	tt134 plm3c mau so 3c bao cao tham dinh ket qua lua chon nha thau
+TT134/PLM4.1A	Mẫu số 4.1A. Kế hoạch kiểm tra định kỳ hoạt động đấu thầu	tt134 plm4 1a mau so 4 1a ke hoach kiem tra dinh ky hoat dong dau thau
+TT134/PLM4.1B	Mẫu số 4.1B. Kế hoạch kiểm tra chi tiết	tt134 plm4 1b mau so 4 1b ke hoach kiem tra chi tiet
+TT134/PLM4.2	Mẫu số 4.2. Đề cương báo cáo tình hình thực hiện hoạt động lựa chọn nhà thầu, nhà đầu tư	tt134 plm4 2 mau so 4 2 de cuong bao cao tinh hinh thuc hien hoat dong lua chon nha thau nha dau tu
+TT134/PLM4.3	Mẫu số 4.3. Báo cáo kiểm tra hoạt động lựa chọn nhà thầu, nhà đầu tư	tt134 plm4 3 mau so 4 3 bao cao kiem tra hoat dong lua chon nha thau nha dau tu
+TT134/PLM4.4	Mẫu số 4.4. Kết luận kiểm tra hoạt động lựa chọn nhà thầu, nhà đầu tư	tt134 plm4 4 mau so 4 4 ket luan kiem tra hoat dong lua chon nha thau nha dau tu
+TT134/PLM4.5	Mẫu số 4.5. Báo cáo tình hình thực hiện Kết luận kiểm tra	tt134 plm4 5 mau so 4 5 bao cao tinh hinh thuc hien ket luan kiem tra
+TT134/PLM5.1	Mẫu số 5.1. Báo cáo kết quả giám sát hoạt động đấu thầu	tt134 plm5 1 mau so 5 1 bao cao ket qua giam sat hoat dong dau thau
+TT134/PLM5.2	Mẫu số 5.2. Báo cáo cập nhật thông tin về hoạt động lựa chọn nhà thầu theo quy định tại điểm d khoản 7 Điều 3 Luật Đấu thầu	tt134 plm5 2 mau so 5 2 bao cao cap nhat thong tin ve hoat dong lua chon nha thau theo quy dinh tai diem d khoan 7 dieu 3 luat dau thau
+TT134/PLM6	Mẫu số 6. Báo cáo tình hình thực hiện hoạt động đấu thầu	tt134 plm6 mau so 6 bao cao tinh hinh thuc hien hoat dong dau thau
+TT134/PL1	Phụ lục 1. Biên bản đóng thầu	tt134 pl1 phu luc 1 bien ban dong thau
+TT134/PL2A	Phụ lục 2A. Biên bản mở thầu (đối với gói thầu áp dụng phương thức một giai đoạn một túi hồ sơ)	tt134 pl2a phu luc 2a bien ban mo thau doi voi goi thau ap dung phuong thuc mot giai doan mot tui ho so
+TT134/PL2B	Phụ lục 2B. Biên bản mở hồ sơ đề xuất về kỹ thuật (đối với gói thầu áp dụng phương thức một giai đoạn hai túi hồ sơ)	tt134 pl2b phu luc 2b bien ban mo ho so de xuat ve ky thuat doi voi goi thau ap dung phuong thuc mot giai doan hai tui ho so
+TT134/PL2C	Phụ lục 2C. Biên bản mở hồ sơ đề xuất về tài chính (đối với gói thầu áp dụng phương thức một giai đoạn hai túi hồ sơ)	tt134 pl2c phu luc 2c bien ban mo ho so de xuat ve tai chinh doi voi goi thau ap dung phuong thuc mot giai doan hai tui ho so
+TT134/PL3	Phụ lục 3. Quyết định kiểm tra	tt134 pl3 phu luc 3 quyet dinh kiem tra
+TT134/PL4	Phụ lục 4. Thông báo kiểm tra	tt134 pl4 phu luc 4 thong bao kiem tra
+TT134/PL5	Phụ lục 5. Biên bản công bố Quyết định kiểm tra	tt134 pl5 phu luc 5 bien ban cong bo quyet dinh kiem tra
+TT134/PL6	Phụ lục 6. Thông báo kết thúc kiểm tra trực tiếp	tt134 pl6 phu luc 6 thong bao ket thuc kiem tra truc tiep
+TT134/PL7	Phụ lục 7. Mẫu bản cam kết	tt134 pl7 phu luc 7 mau ban cam ket
+TT134/PL8	Phụ lục 8. Hướng dẫn xây dựng mẫu hồ sơ yêu cầu đối với gói thầu có yêu cầu bảo vệ bí mật nhà nước và gói thầu chỉ định thầu quốc tế	tt134 pl8 phu luc 8 huong dan xay dung mau ho so yeu cau doi voi goi thau co yeu cau bao ve bi mat nha nuoc va goi thau chi dinh thau quoc te
+TT14_2026/D1	Điều 1. Phạm vi điều chỉnh	tt14 2026 d1 dieu 1 pham vi dieu chinh
+TT14_2026/D2	Điều 2. Đối tượng áp dụng	tt14 2026 d2 dieu 2 doi tuong ap dung
+TT14_2026/D3	Điều 3. Giải thích từ ngữ	tt14 2026 d3 dieu 3 giai thich tu ngu
+TT14_2026/D4	Điều 4. Dấu hợp chuẩn, dấu hợp quy	tt14 2026 d4 dieu 4 dau hop chuan dau hop quy
+TT14_2026/D5	Điều 5. Các phương thức chứng nhận	tt14 2026 d5 dieu 5 cac phuong thuc chung nhan
+TT14_2026/D6	Điều 6. Nguyên tắc áp dụng phương thức chứng nhận	tt14 2026 d6 dieu 6 nguyen tac ap dung phuong thuc chung nhan
+TT14_2026/D7	Điều 7. Nguyên tắc công bố hợp chuẩn	tt14 2026 d7 dieu 7 nguyen tac cong bo hop chuan
+TT14_2026/D8	Điều 8. Đánh giá sự phù hợp với tiêu chuẩn	tt14 2026 d8 dieu 8 danh gia su phu hop voi tieu chuan
+TT14_2026/D9	Điều 9. Trình tự công bố hợp chuẩn	tt14 2026 d9 dieu 9 trinh tu cong bo hop chuan
+TT14_2026/D10	Điều 10. Trách nhiệm của tổ chức, cá nhân công bố hợp chuẩn	tt14 2026 d10 dieu 10 trach nhiem cua to chuc ca nhan cong bo hop chuan
+TT14_2026/D11	Điều 11. Nguyên tắc công bố hợp quy	tt14 2026 d11 dieu 11 nguyen tac cong bo hop quy
+TT14_2026/D12	Điều 12. Đánh giá sự phù hợp với quy chuẩn kỹ thuật	tt14 2026 d12 dieu 12 danh gia su phu hop voi quy chuan ky thuat
+TT14_2026/D13	Điều 13. Trình tự công bố hợp quy	tt14 2026 d13 dieu 13 trinh tu cong bo hop quy
+TT14_2026/D14	Điều 14. Trách nhiệm của tổ chức, cá nhân công bố hợp quy	tt14 2026 d14 dieu 14 trach nhiem cua to chuc ca nhan cong bo hop quy
+TT14_2026/D15	Điều 15. Trách nhiệm của các cơ quan quản lý	tt14 2026 d15 dieu 15 trach nhiem cua cac co quan quan ly
+TT14_2026/D16	Điều 16. Điều khoản thi hành 25 5	tt14 2026 d16 dieu 16 dieu khoan thi hanh 25 5
+TT14_2026/D17	Điều 17. Điều khoản chuyển tiếp	tt14 2026 d17 dieu 17 dieu khoan chuyen tiep
+TT14_2026/D18	Điều 18. Tổ chức thực hiện	tt14 2026 d18 dieu 18 to chuc thuc hien
+TT14_2026/PLI	Phụ lục I. Phụ lục I	tt14 2026 pli phu luc i phu luc i
+TT14_2026/PLII	Phụ lục II. NỘI DUNG, TRÌNH TỰ VÀ NGUYÊN TẮC SỬ DỤNG	tt14 2026 plii phu luc ii noi dung trinh tu va nguyen tac su dung
+TT14_2026/PLIII	Phụ lục III. BIỂU MẪU THÔNG BÁO CÔNG BỐ HỢP CHUẨN	tt14 2026 pliii phu luc iii bieu mau thong bao cong bo hop chuan
+TT14_2026/PLIV	Phụ lục IV. Phụ lục IV	tt14 2026 pliv phu luc iv phu luc iv
+TT14_2026/PLV	Phụ lục V. BÁO CÁO TỰ ĐÁNH GIÁ HỢP CHUẨN/HỢP QUY	tt14 2026 plv phu luc v bao cao tu danh gia hop chuan hop quy
 TT151_2026/D1	Điều 1. Phạm vi điều chỉnh	tt151 2026 d1 dieu 1 pham vi dieu chinh
 TT151_2026/D2	Điều 2. Đối tượng áp dụng	tt151 2026 d2 dieu 2 doi tuong ap dung
 TT151_2026/D3	Điều 3. Tài sản kết cấu hạ tầng	tt151 2026 d3 dieu 3 tai san ket cau ha tang
@@ -2601,6 +3120,21 @@ TT168/D4	Điều 4. Lập hồ sơ mời thầu, hồ sơ mời sơ tuyển, h�
 TT168/D5	Điều 5. Yêu cầu hạ tầng kỹ thuật, quy trình, thủ tục lựa chọn nhà thầu	tt168 d5 dieu 5 yeu cau ha tang ky thuat quy trinh thu tuc lua chon nha thau
 TT168/D6	Điều 6. Điều khoản chuyển tiếp	tt168 d6 dieu 6 dieu khoan chuyen tiep
 TT168/D7	Điều 7. Hiệu lực thi hành	tt168 d7 dieu 7 hieu luc thi hanh
+TT168/PLI	Phụ lục I. Mẫu bảo lãnh dự thầu / chứng nhận bảo hiểm bảo lãnh (04A, 04B) – thay trong các Mẫu 3A, 4A, 5A, 11A, 12A của TT 79/2025	tt168 pli phu luc i mau bao lanh du thau chung nhan bao hiem bao lanh 04a 04b thay trong cac mau 3a 4a 5a 11a 12a cua tt 79 2025
+TT168/PLII	Phụ lục II. Mẫu bảo lãnh dự thầu / chứng nhận bảo hiểm bảo lãnh (04A, 04B) – thay trong các Mẫu 3B, 4B, 5B, 7A–10B, 11B, 12B của TT 79/2025	tt168 plii phu luc ii mau bao lanh du thau chung nhan bao hiem bao lanh 04a 04b thay trong cac mau 3b 4b 5b 7a 10b 11b 12b cua tt 79 2025
+TT168/PLIII	Phụ lục III. Mẫu bảo lãnh thực hiện hợp đồng / chứng nhận bảo hiểm bảo lãnh – thay trong các Mẫu 3A đến 12E của TT 79/2025	tt168 pliii phu luc iii mau bao lanh thuc hien hop dong chung nhan bao hiem bao lanh thay trong cac mau 3a den 12e cua tt 79 2025
+TT178_2026/D1	Điều 1. Phạm vi điều chỉnh	tt178 2026 d1 dieu 1 pham vi dieu chinh
+TT178_2026/D2	Điều 2. Đối tượng áp dụng	tt178 2026 d2 dieu 2 doi tuong ap dung
+TT178_2026/D3	Điều 3. Nguồn kinh phí	tt178 2026 d3 dieu 3 nguon kinh phi
+TT178_2026/D4	Điều 4. Nguyên tắc quản lý, sử dụng kinh phí	tt178 2026 d4 dieu 4 nguyen tac quan ly su dung kinh phi
+TT178_2026/D5	Điều 5. Nội dung chi từ nguồn ngân sách trung ương	tt178 2026 d5 dieu 5 noi dung chi tu nguon ngan sach trung uong
+TT178_2026/D6	Điều 6. Nội dung chi từ nguồn ngân sách địa phương	tt178 2026 d6 dieu 6 noi dung chi tu nguon ngan sach dia phuong
+TT178_2026/D7	Điều 7. Mức chi	tt178 2026 d7 dieu 7 muc chi
+TT178_2026/D8	Điều 8. Lập, phân bổ, chấp hành dự toán và quyết toán kinh phí từ nguồn ngân sách trung ương	tt178 2026 d8 dieu 8 lap phan bo chap hanh du toan va quyet toan kinh phi tu nguon ngan sach trung uong
+TT178_2026/D9	Điều 9. Lập, phân bổ, chấp hành dự toán và quyết toán kinh phí từ nguồn ngân sách địa phương	tt178 2026 d9 dieu 9 lap phan bo chap hanh du toan va quyet toan kinh phi tu nguon ngan sach dia phuong
+TT178_2026/D10	Điều 10. Công tác kiểm tra	tt178 2026 d10 dieu 10 cong tac kiem tra
+TT178_2026/D11	Điều 11. Điều khoản chuyển tiếp	tt178 2026 d11 dieu 11 dieu khoan chuyen tiep
+TT178_2026/D12	Điều 12. Hiệu lực thi hành	tt178 2026 d12 dieu 12 hieu luc thi hanh
 TT32/D1	Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng	tt32 d1 dieu 1 pham vi dieu chinh va doi tuong ap dung
 TT32/D2	Điều 2. Kế hoạch tổ chức thí nghiệm	tt32 d2 dieu 2 ke hoach to chuc thi nghiem
 TT32/D3	Điều 3. Quan trắc công trình trong quá trình thi công xây dựng	tt32 d3 dieu 3 quan trac cong trinh trong qua trinh thi cong xay dung
@@ -2668,6 +3202,14 @@ TT37_2026/D1	Điều 1. Ban hành kèm theo Thông tư này Định mức dự t
 TT37_2026/D2	Điều 2. Điều khoản thi hành	tt37 2026 d2 dieu 2 dieu khoan thi hanh
 TT38/D1	Điều 1. Ban hành kèm theo Thông tư này các định mức xây dựng sau:	tt38 d1 dieu 1 ban hanh kem theo thong tu nay cac dinh muc xay dung sau
 TT38/D2	Điều 2. Điều khoản thi hành	tt38 d2 dieu 2 dieu khoan thi hanh
+TT38/PLI	Phụ lục I. ĐỊNH MỨC DỰ TOÁN KHẢO SÁT XÂY DỰNG CÔNG TRÌNH	tt38 pli phu luc i dinh muc du toan khao sat xay dung cong trinh
+TT38/PLII	Phụ lục II. ĐỊNH MỨC DỰ TOÁN XÂY DỰNG CÔNG TRÌNH	tt38 plii phu luc ii dinh muc du toan xay dung cong trinh
+TT38/PLIII	Phụ lục III. ĐỊNH MỨC DỰ TOÁN LẮP ĐẶT HỆ THỐNG KỸ THUẬT CỦA CÔNG TRÌNH	tt38 pliii phu luc iii dinh muc du toan lap dat he thong ky thuat cua cong trinh
+TT38/PLIV	Phụ lục IV. ĐỊNH MỨC DỰ TOÁN LẮP ĐẶT MÁY VÀ THIẾT BỊ CÔNG NGHỆ	tt38 pliv phu luc iv dinh muc du toan lap dat may va thiet bi cong nghe
+TT38/PLV	Phụ lục V. ĐỊNH MỨC DỰ TOÁN THÍ NGHIỆM CHUYÊN NGÀNH XÂY DỰNG	tt38 plv phu luc v dinh muc du toan thi nghiem chuyen nganh xay dung
+TT38/PLVI	Phụ lục VI. ĐỊNH MỨC DỰ TOÁN SỬA CHỮA VÀ BẢO DƯỠNG CÔNG TRÌNH XÂY DỰNG	tt38 plvi phu luc vi dinh muc du toan sua chua va bao duong cong trinh xay dung
+TT38/PLVII	Phụ lục VII. ĐỊNH MỨC SỬ DỤNG VẬT LIỆU XÂY DỰNG	tt38 plvii phu luc vii dinh muc su dung vat lieu xay dung
+TT38/PLVIII	Phụ lục VIII. ĐỊNH MỨC CHI PHÍ QUẢN LÝ DỰ ÁN VÀ TƯ VẤN XÂY DỰNG	tt38 plviii phu luc viii dinh muc chi phi quan ly du an va tu van xay dung
 TT39/D1	Điều 1. Phạm vi điều chỉnh	tt39 d1 dieu 1 pham vi dieu chinh
 TT39/D2	Điều 2. Đối tượng áp dụng	tt39 d2 dieu 2 doi tuong ap dung
 TT39/D3	Điều 3. Nguyên tắc chung để tạo lập, cập nhật, chuẩn hóa, kết nối, chia sẻ dữ liệu, thông tin trong Hệ thống thông tin về hoạt động xây dựng	tt39 d3 dieu 3 nguyen tac chung de tao lap cap nhat chuan hoa ket noi chia se du lieu thong tin trong he thong thong tin ve hoat dong xay dung
@@ -2838,6 +3380,45 @@ TT79/D32	Điều 32. Hợp đồng điện tử	tt79 d32 dieu 32 hop dong dien t
 TT79/D33	Điều 33. Sửa đổi, bổ sung một số điều của Thông tư số 05/2024/TT-BKHĐT ngày 19 tháng 4 năm 2024 của Bộ trưởng Bộ Kế hoạch và Đầu tư quy định về quản lý và sử dụng các chi phí trong lựa chọn nhà thầu, nhà đầu tư trên Hệ thống mạng đấu thầu quốc gia	tt79 d33 dieu 33 sua doi bo sung mot so dieu cua thong tu so 05 2024 tt bkhdt ngay 19 thang 4 nam 2024 cua bo truong bo ke hoach va dau tu quy dinh ve quan ly va su dung cac chi phi trong lua chon nha thau nha dau tu tren he thong mang dau thau quoc gia
 TT79/D34	Điều 34. Điều khoản chuyển tiếp	tt79 d34 dieu 34 dieu khoan chuyen tiep
 TT79/D35	Điều 35. Hiệu lực thi hành	tt79 d35 dieu 35 hieu luc thi hanh
+TT79/PLM1	Mẫu số 01A–02C. Kế hoạch tổng thể lựa chọn nhà thầu, kế hoạch lựa chọn nhà thầu (tờ trình, quyết định phê duyệt)	tt79 plm1 mau so 01a 02c ke hoach tong the lua chon nha thau ke hoach lua chon nha thau to trinh quyet dinh phe duyet
+TT79/PLM3A	Mẫu số 3A. E-HSMT áp dụng hình thức đấu thầu rộng rãi, đấu thầu hạn chế, chào hàng cạnh tranh theo phương thức một giai đoạn một túi hồ sơ (Đối với gói thầu xây lắp)	tt79 plm3a mau so 3a e hsmt ap dung hinh thuc dau thau rong rai dau thau han che chao hang canh tranh theo phuong thuc mot giai doan mot tui ho so doi voi goi thau xay lap
+TT79/PLM3B	Mẫu số 3B. E-HSMT áp dụng hình thức đấu thầu rộng rãi, đấu thầu hạn chế theo phương thức một giai đoạn hai túi hồ sơ (Đối với gói thầu xây lắp)	tt79 plm3b mau so 3b e hsmt ap dung hinh thuc dau thau rong rai dau thau han che theo phuong thuc mot giai doan hai tui ho so doi voi goi thau xay lap
+TT79/PLM3C	Mẫu số 3C. E-HSMST (Đối với gói thầu xây lắp)	tt79 plm3c mau so 3c e hsmst doi voi goi thau xay lap
+TT79/PLM4A	Mẫu số 4A. E-HSMT áp dụng hình thức đấu thầu rộng rãi, đấu thầu hạn chế, chào hàng cạnh tranh theo phương thức một giai đoạn một túi hồ sơ (Đối với gói thầu mua sắm hàng hóa)	tt79 plm4a mau so 4a e hsmt ap dung hinh thuc dau thau rong rai dau thau han che chao hang canh tranh theo phuong thuc mot giai doan mot tui ho so doi voi goi thau mua sam hang hoa
+TT79/PLM4B	Mẫu số 4B. E-HSMT áp dụng hình thức đấu thầu rộng rãi, đấu thầu hạn chế theo phương thức một giai đoạn hai túi hồ sơ (Đối với gói thầu mua sắm hàng hóa)	tt79 plm4b mau so 4b e hsmt ap dung hinh thuc dau thau rong rai dau thau han che theo phuong thuc mot giai doan hai tui ho so doi voi goi thau mua sam hang hoa
+TT79/PLM4C	Mẫu số 4C. E-HSMST (Đối với gói thầu mua sắm hàng hóa)	tt79 plm4c mau so 4c e hsmst doi voi goi thau mua sam hang hoa
+TT79/PLM5A	Mẫu số 5A. E-HSMT áp dụng hình thức đấu thầu rộng rãi, đấu thầu hạn chế, chào hàng cạnh tranh theo phương thức một giai đoạn một túi hồ sơ (Đối với gói thầu dịch vụ phi tư vấn)	tt79 plm5a mau so 5a e hsmt ap dung hinh thuc dau thau rong rai dau thau han che chao hang canh tranh theo phuong thuc mot giai doan mot tui ho so doi voi goi thau dich vu phi tu van
+TT79/PLM5B	Mẫu số 5B. E-HSMT áp dụng hình thức đấu thầu rộng rãi, đấu thầu hạn chế theo phương thức một giai đoạn hai túi hồ sơ (Đối với gói thầu dịch vụ phi tư vấn)	tt79 plm5b mau so 5b e hsmt ap dung hinh thuc dau thau rong rai dau thau han che theo phuong thuc mot giai doan hai tui ho so doi voi goi thau dich vu phi tu van
+TT79/PLM5C	Mẫu số 5C. E-HSMST (Đối với gói thầu dịch vụ phi tư vấn)	tt79 plm5c mau so 5c e hsmst doi voi goi thau dich vu phi tu van
+TT79/PLM6A	Mẫu số 6A. E-HSMT áp dụng hình thức đấu thầu rộng rãi, đấu thầu hạn chế theo phương thức một giai đoạn hai túi hồ sơ (Đối với gói thầu dịch vụ tư vấn)	tt79 plm6a mau so 6a e hsmt ap dung hinh thuc dau thau rong rai dau thau han che theo phuong thuc mot giai doan hai tui ho so doi voi goi thau dich vu tu van
+TT79/PLM6B	Mẫu số 6B. E-HSMQT (Đối với gói thầu dịch vụ tư vấn)	tt79 plm6b mau so 6b e hsmqt doi voi goi thau dich vu tu van
+TT79/PLM6C	Mẫu số 6C. Các biểu mẫu dành cho tư vấn cá nhân (Đối với gói thầu dịch vụ tư vấn)	tt79 plm6c mau so 6c cac bieu mau danh cho tu van ca nhan doi voi goi thau dich vu tu van
+TT79/PLM7A	Mẫu số 7A. E-HSMT áp dụng hình thức đấu thầu rộng rãi, đấu thầu hạn chế theo phương thức một giai đoạn một túi hồ sơ (Đối với gói thầu EP)	tt79 plm7a mau so 7a e hsmt ap dung hinh thuc dau thau rong rai dau thau han che theo phuong thuc mot giai doan mot tui ho so doi voi goi thau ep
+TT79/PLM7B	Mẫu số 7B. E-HSMT áp dụng hình thức đấu thầu rộng rãi, đấu thầu hạn chế theo phương thức một giai đoạn hai túi hồ sơ (Đối với gói thầu EP)	tt79 plm7b mau so 7b e hsmt ap dung hinh thuc dau thau rong rai dau thau han che theo phuong thuc mot giai doan hai tui ho so doi voi goi thau ep
+TT79/PLM7C	Mẫu số 7C. E-HSMST (Đối với gói thầu EP)	tt79 plm7c mau so 7c e hsmst doi voi goi thau ep
+TT79/PLM8A	Mẫu số 8A. E-HSMT áp dụng hình thức đấu thầu rộng rãi, đấu thầu hạn chế theo phương thức một giai đoạn một túi hồ sơ (Đối với gói thầu EC)	tt79 plm8a mau so 8a e hsmt ap dung hinh thuc dau thau rong rai dau thau han che theo phuong thuc mot giai doan mot tui ho so doi voi goi thau ec
+TT79/PLM8B	Mẫu số 8B. E-HSMT áp dụng hình thức đấu thầu rộng rãi, đấu thầu hạn chế theo phương thức một giai đoạn hai túi hồ sơ (Đối với gói thầu EC)	tt79 plm8b mau so 8b e hsmt ap dung hinh thuc dau thau rong rai dau thau han che theo phuong thuc mot giai doan hai tui ho so doi voi goi thau ec
+TT79/PLM8C	Mẫu số 8C. E-HSMST (Đối với gói thầu EC)	tt79 plm8c mau so 8c e hsmst doi voi goi thau ec
+TT79/PLM9A	Mẫu số 9A. E-HSMT áp dụng hình thức đấu thầu rộng rãi, đấu thầu hạn chế, chào hàng cạnh tranh theo phương thức một giai đoạn một túi hồ sơ (Đối với gói thầu PC)	tt79 plm9a mau so 9a e hsmt ap dung hinh thuc dau thau rong rai dau thau han che chao hang canh tranh theo phuong thuc mot giai doan mot tui ho so doi voi goi thau pc
+TT79/PLM9B	Mẫu số 9B. E-HSMT áp dụng hình thức đấu thầu rộng rãi, đấu thầu hạn chế theo phương thức một giai đoạn hai túi hồ sơ (Đối với gói thầu PC)	tt79 plm9b mau so 9b e hsmt ap dung hinh thuc dau thau rong rai dau thau han che theo phuong thuc mot giai doan hai tui ho so doi voi goi thau pc
+TT79/PLM9C	Mẫu số 9C. E-HSMST (Đối với gói thầu PC)	tt79 plm9c mau so 9c e hsmst doi voi goi thau pc
+TT79/PLM10A	Mẫu số 10A. E-HSMT áp dụng hình thức đấu thầu rộng rãi, đấu thầu hạn chế theo phương thức một giai đoạn một túi hồ sơ (Đối với gói thầu EPC)	tt79 plm10a mau so 10a e hsmt ap dung hinh thuc dau thau rong rai dau thau han che theo phuong thuc mot giai doan mot tui ho so doi voi goi thau epc
+TT79/PLM10B	Mẫu số 10B. E-HSMT áp dụng hình thức đấu thầu rộng rãi, đấu thầu hạn chế theo phương thức một giai đoạn hai túi hồ sơ (Đối với gói thầu EPC)	tt79 plm10b mau so 10b e hsmt ap dung hinh thuc dau thau rong rai dau thau han che theo phuong thuc mot giai doan hai tui ho so doi voi goi thau epc
+TT79/PLM10C	Mẫu số 10C. E-HSMST (Đối với gói thầu EPC)	tt79 plm10c mau so 10c e hsmst doi voi goi thau epc
+TT79/PLM11A	Mẫu số 11A. E-HSMT áp dụng hình thức đấu thầu rộng rãi, đấu thầu hạn chế, chào hàng cạnh tranh theo phương thức một giai đoạn một túi hồ sơ (Đối với gói thầu máy đặt, máy mượn)	tt79 plm11a mau so 11a e hsmt ap dung hinh thuc dau thau rong rai dau thau han che chao hang canh tranh theo phuong thuc mot giai doan mot tui ho so doi voi goi thau may dat may muon
+TT79/PLM11B	Mẫu số 11B. E-HSMT áp dụng hình thức đấu thầu rộng rãi, đấu thầu hạn chế theo phương thức một giai đoạn hai túi hồ sơ (Đối với gói thầu máy đặt, máy mượn)	tt79 plm11b mau so 11b e hsmt ap dung hinh thuc dau thau rong rai dau thau han che theo phuong thuc mot giai doan hai tui ho so doi voi goi thau may dat may muon
+TT79/PLM12A	Mẫu số 12A. Hồ sơ mời thầu mua sắm hàng hóa qua mạng một giai đoạn một túi hồ sơ áp dụng hình thức chào giá trực tuyến theo quy trình thông thường (Đối với chào giá trực tuyến)	tt79 plm12a mau so 12a ho so moi thau mua sam hang hoa qua mang mot giai doan mot tui ho so ap dung hinh thuc chao gia truc tuyen theo quy trinh thong thuong doi voi chao gia truc tuyen
+TT79/PLM12B	Mẫu số 12B. Hồ sơ mời thầu dịch vụ phi tư vấn qua mạng một giai đoạn một túi hồ sơ áp dụng hình thức chào giá trực tuyến theo quy trình thông thường (Đối với chào giá trực tuyến)	tt79 plm12b mau so 12b ho so moi thau dich vu phi tu van qua mang mot giai doan mot tui ho so ap dung hinh thuc chao gia truc tuyen theo quy trinh thong thuong doi voi chao gia truc tuyen
+TT79/PLM12C	Mẫu số 12C. Mẫu mời chào giá trực tuyến gói thầu mua sắm hàng hóa theo quy trình rút gọn (Đối với chào giá trực tuyến)	tt79 plm12c mau so 12c mau moi chao gia truc tuyen goi thau mua sam hang hoa theo quy trinh rut gon doi voi chao gia truc tuyen
+TT79/PLM12D	Mẫu số 12D. Mẫu mời chào giá trực tuyến gói thầu dịch vụ phi tư vấn theo quy trình rút gọn (Đối với chào giá trực tuyến)	tt79 plm12d mau so 12d mau moi chao gia truc tuyen goi thau dich vu phi tu van theo quy trinh rut gon doi voi chao gia truc tuyen
+TT79/PLM12E	Mẫu số 12E. Mẫu chào giá trực tuyến gói thầu xây lắp theo quy trình rút gọn (Đối với chào giá trực tuyến)	tt79 plm12e mau so 12e mau chao gia truc tuyen goi thau xay lap theo quy trinh rut gon doi voi chao gia truc tuyen
+TT79/PLM12G	Mẫu số 12G. Mẫu mời chào giá trực tuyến theo quy trình rút gọn trong trường hợp xử lý tình huống theo Điều 140 Nghị định số 214/2025/NĐ-CP ngày 04 tháng 8 năm 2025 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Đấu thầu về lựa chọn nhà thầu (Đối với chào giá trực tuyến)	tt79 plm12g mau so 12g mau moi chao gia truc tuyen theo quy trinh rut gon trong truong hop xu ly tinh huong theo dieu 140 nghi dinh so 214 2025 nd cp ngay 04 thang 8 nam 2025 cua chinh phu quy dinh chi tiet mot so dieu va bien phap thi hanh luat dau thau ve lua chon nha thau doi voi chao gia truc tuyen
+TT79/PLM13	Mẫu số 13. Hồ sơ mua sắm trực tuyến	tt79 plm13 mau so 13 ho so mua sam truc tuyen
+TT79/PLM14A	Mẫu số 14A. Báo cáo đánh giá E-HSDT theo quy trình 01 quy định tại điểm a khoản 1 Điều 30 của Thông tư này cho gói thầu dịch vụ phi tư vấn, mua sắm hàng hóa, xây lắp, EPC, EP, EC, PC, máy đặt, máy mượn, chào giá trực tuyến quy trình thông thường theo phương thức một giai đoạn một túi hồ sơ (Đối với Mẫu báo cáo đánh giá)	tt79 plm14a mau so 14a bao cao danh gia e hsdt theo quy trinh 01 quy dinh tai diem a khoan 1 dieu 30 cua thong tu nay cho goi thau dich vu phi tu van mua sam hang hoa xay lap epc ep ec pc may dat may muon chao gia truc tuyen quy trinh thong thuong theo phuong thuc mot giai doan mot tui ho so doi voi mau bao cao danh gia
+TT79/PLM14B	Mẫu số 14B. Báo cáo đánh giá E-HSDT theo quy trình 02 quy định tại điểm b khoản 1 Điều 30 của Thông tư này cho gói thầu dịch vụ phi tư vấn, mua sắm hàng hóa, máy đặt, máy mượn theo phương thức một giai đoạn một túi hồ sơ (Đối với Mẫu báo cáo đánh giá)	tt79 plm14b mau so 14b bao cao danh gia e hsdt theo quy trinh 02 quy dinh tai diem b khoan 1 dieu 30 cua thong tu nay cho goi thau dich vu phi tu van mua sam hang hoa may dat may muon theo phuong thuc mot giai doan mot tui ho so doi voi mau bao cao danh gia
+TT79/PLM14C	Mẫu số 14C. Báo cáo đánh giá E-HSDT cho gói thầu dịch vụ phi tư vấn, mua sắm hàng hóa, xây lắp, EPC, EP, EC, PC, máy đặt, máy mượn theo phương thức một giai đoạn hai túi hồ sơ (Đối với Mẫu báo cáo đánh giá)	tt79 plm14c mau so 14c bao cao danh gia e hsdt cho goi thau dich vu phi tu van mua sam hang hoa xay lap epc ep ec pc may dat may muon theo phuong thuc mot giai doan hai tui ho so doi voi mau bao cao danh gia
+TT79/PLM14D	Mẫu số 14D. Báo cáo đánh giá E-HSDT cho gói thầu dịch vụ tư vấn theo phương thức một giai đoạn hai túi hồ sơ (Đối với Mẫu báo cáo đánh giá)	tt79 plm14d mau so 14d bao cao danh gia e hsdt cho goi thau dich vu tu van theo phuong thuc mot giai doan hai tui ho so doi voi mau bao cao danh gia
+TT79/PLM15	Các phụ lục. Phụ lục 1A trở đi kèm theo Thông tư 79/2025/TT-BTC	tt79 plm15 cac phu luc phu luc 1a tro di kem theo thong tu 79 2025 tt btc
 TT79_2026/D1	Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng	tt79 2026 d1 dieu 1 pham vi dieu chinh va doi tuong ap dung
 TT79_2026/D2	Điều 2. Nguồn thu và phân chia nguồn thu quản lý dự án giữa chủ đầu tư và BQLDA đối với dự án được giao quản lý	tt79 2026 d2 dieu 2 nguon thu va phan chia nguon thu quan ly du an giua chu dau tu va bqlda doi voi du an duoc giao quan ly
 TT79_2026/D3	Điều 3. Tài khoản giao dịch	tt79 2026 d3 dieu 3 tai khoan giao dich
@@ -2855,6 +3436,15 @@ TT79_2026/D14	Điều 14. Trách nhiệm của các đơn vị liên quan	tt79 2
 TT79_2026/D15	Điều 15. Hiệu lực thi hành	tt79 2026 d15 dieu 15 hieu luc thi hanh
 TT79_2026/D16	Điều 16. Quy định chuyển tiếp	tt79 2026 d16 dieu 16 quy dinh chuyen tiep
 TT79_2026/D17	Điều 17. Tổ chức thực hiện	tt79 2026 d17 dieu 17 to chuc thuc hien
+TT79_2026/PLM1	Mẫu số 01(i)/DT-QLDA. Bảng tính chi phí tư vấn, quản lý dự án	tt79 2026 plm1 mau so 01 i dt qlda bang tinh chi phi tu van quan ly du an
+TT79_2026/PLM2	Mẫu số 02/DT-QLDA. Bảng tính lương năm	tt79 2026 plm2 mau so 02 dt qlda bang tinh luong nam
+TT79_2026/PLM3	Mẫu số 03/DT-QLDA. Dự toán thu, chi quản lý dự án	tt79 2026 plm3 mau so 03 dt qlda du toan thu chi quan ly du an
+TT79_2026/PLM4	Mẫu số 01/QĐ-QLDA. Quyết định phê duyệt dự toán thu, chi năm	tt79 2026 plm4 mau so 01 qd qlda quyet dinh phe duyet du toan thu chi nam
+TT79_2026/PLM5	Mẫu số 02/QĐ-QLDA. Quyết định phê duyệt dự toán thu, chi năm	tt79 2026 plm5 mau so 02 qd qlda quyet dinh phe duyet du toan thu chi nam
+TT79_2026/PLM6	Mẫu số 01/QT-QLDA. Báo cáo quyết toán thu, chi năm	tt79 2026 plm6 mau so 01 qt qlda bao cao quyet toan thu chi nam
+TT79_2026/PLM7	Mẫu số 01.QĐ/QT-QLDA. Quyết định phê duyệt quyết toán thu, chi năm	tt79 2026 plm7 mau so 01 qd qt qlda quyet dinh phe duyet quyet toan thu chi nam
+TT79_2026/PLM8	Mẫu số 02/QT-QLDA. Báo cáo quyết toán thu, chi năm	tt79 2026 plm8 mau so 02 qt qlda bao cao quyet toan thu chi nam
+TT79_2026/PLM9	Mẫu số 02.QĐ/QT-QLDA. Quyết định phê duyệt quyết toán thu, chi năm	tt79 2026 plm9 mau so 02 qd qt qlda quyet dinh phe duyet quyet toan thu chi nam
 TT80_2026/D1	Điều 1. Sửa đổi, bổ sung, bãi bỏ một số quy định của Thông tư số 21/2015/TT-BNNPTNT ngày 08 tháng 6 năm 2015 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn về quản lý thuốc bảo vệ thực vật, được sửa đổi, bổ sung bởi Thông tư số 12/2025/TT-BNNMT và Thông tư số 07/2026/TT-BNNMT	tt80 2026 d1 dieu 1 sua doi bo sung bai bo mot so quy dinh cua thong tu so 21 2015 tt bnnptnt ngay 08 thang 6 nam 2015 cua bo truong bo nong nghiep va phat trien nong thon ve quan ly thuoc bao ve thuc vat duoc sua doi bo sung boi thong tu so 12 2025 tt bnnmt va thong tu so 07 2026 tt bnnmt
 TT80_2026/D2	Điều 2. Sửa đổi, bổ sung khoản 2 Điều 8 của Thông tư số 35/2015/TT-BNNPTNT ngày 14 tháng 10 năm 2015 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn quy định về kiểm dịch thực vật nội địa, được sửa đổi, bổ sung bởi Thông tư số 12/2025/TT-BNNMT	tt80 2026 d2 dieu 2 sua doi bo sung khoan 2 dieu 8 cua thong tu so 35 2015 tt bnnptnt ngay 14 thang 10 nam 2015 cua bo truong bo nong nghiep va phat trien nong thon quy dinh ve kiem dich thuc vat noi dia duoc sua doi bo sung boi thong tu so 12 2025 tt bnnmt
 TT80_2026/D3	Điều 3. Sửa đổi, bổ sung Điều 3 của Thông tư số 12/2018/TT-BNNPTNT ngày 05 tháng 10 năm 2018 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn ban hành Quy chuẩn kỹ thuật quốc gia về chất lượng thuốc bảo vệ thực vật, được sửa đổi, bổ sung bởi Thông tư số 12/2025/TT-BNNMT	tt80 2026 d3 dieu 3 sua doi bo sung dieu 3 cua thong tu so 12 2018 tt bnnptnt ngay 05 thang 10 nam 2018 cua bo truong bo nong nghiep va phat trien nong thon ban hanh quy chuan ky thuat quoc gia ve chat luong thuoc bao ve thuc vat duoc sua doi bo sung boi thong tu so 12 2025 tt bnnmt
@@ -2891,6 +3481,13 @@ TT85/D1	Điều 1. Sửa đổi, bổ sung một số định mức ban hành k�
 TT85/D2	Điều 2. Điều khoản thi hành	tt85 d2 dieu 2 dieu khoan thi hanh
 TT85/D3	Điều 3. Quy định chuyển tiếp	tt85 d3 dieu 3 quy dinh chuyen tiep
 TT85/PLI	Phụ lục I. SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐỊNH MỨC DỰ TOÁN XÂY DỰNG CÔNG TRÌNH BAN HÀNH TẠI PHỤ LỤC II THÔNG TƯ SỐ 38/2026/TT-BXD NGÀY 26/6/2026 CỦA BỘ TRƯỞNG BỘ XÂY DỰNG	tt85 pli phu luc i sua doi bo sung mot so dinh muc du toan xay dung cong trinh ban hanh tai phu luc ii thong tu so 38 2026 tt bxd ngay 26 6 2026 cua bo truong bo xay dung
+TT85_2026_BNNMT/D1	Điều 1. Vị trí, chức năng	tt85 2026 bnnmt d1 dieu 1 vi tri chuc nang
+TT85_2026_BNNMT/D2	Điều 2. Nhiệm vụ và quyền hạn	tt85 2026 bnnmt d2 dieu 2 nhiem vu va quyen han
+TT85_2026_BNNMT/D3	Điều 3. Vị trí và chức năng	tt85 2026 bnnmt d3 dieu 3 vi tri va chuc nang
+TT85_2026_BNNMT/D4	Điều 4. Nhiệm vụ và quyền hạn	tt85 2026 bnnmt d4 dieu 4 nhiem vu va quyen han
+TT85_2026_BNNMT/D5	Điều 5. Điều khoản chuyển tiếp	tt85 2026 bnnmt d5 dieu 5 dieu khoan chuyen tiep
+TT85_2026_BNNMT/D6	Điều 6. Hiệu lực thi hành	tt85 2026 bnnmt d6 dieu 6 hieu luc thi hanh
+TT85_2026_BNNMT/D7	Điều 7. Trách nhiệm thi hành	tt85 2026 bnnmt d7 dieu 7 trach nhiem thi hanh
 VBHN02_BTP/D1	Điều 1. Phạm vi điều chỉnh	vbhn02 btp d1 dieu 1 pham vi dieu chinh
 VBHN02_BTP/D2	Điều 2. Đối tượng áp dụng	vbhn02 btp d2 dieu 2 doi tuong ap dung
 VBHN02_BTP/D3	Điều 3. Quy định thẩm quyền xử phạt vi phạm hành chính trong các lĩnh vực quản lý nhà nước	vbhn02 btp d3 dieu 3 quy dinh tham quyen xu phat vi pham hanh chinh trong cac linh vuc quan ly nha nuoc

@@ -1,0 +1,14 @@
+MÃ: ND169_2025/D9
+VĂN BẢN: Hoạt động khoa học, công nghệ, đổi mới sáng tạo và sản phẩm, dịch vụ về dữ liệu — Nghị định 169/2025/NĐ-CP; ban hành 30/06/2025; hiệu lực từ 01/07/2025
+Điều 9. Điều kiện tham gia hoạt động thử nghiệm có kiểm soát
+Tổ chức, cá nhân được xem xét cấp Giấy chứng nhận tham gia hoạt động thử nghiệm có kiểm soát khi đáp ứng các điều kiện sau:
+1. Tổ chức là pháp nhân được thành lập và hoạt động hợp pháp trên lãnh thổ Việt Nam; không đang trong quá trình chia, tách, hợp nhất, sáp nhập, chuyển đổi, giải thể, phá sản theo quyết định đã được ban hành; đội ngũ cán bộ thực hiện giải pháp thử nghiệm có trình độ chuyên môn về lĩnh vực đảm nhiệm. Người đại diện theo pháp luật của tổ chức đề nghị tham gia hoạt động thử nghiệm có kiểm soát là công dân Việt Nam, thường trú tại Việt Nam và không thuộc một trong các trường hợp sau đây:
+   a) Đã bị cơ quan tiến hành tố tụng khởi tố bị can;
+   b) Đã bị kết án về các tội xâm phạm an ninh quốc gia hoặc các tội khác do lỗi cố ý bị kết án từ 03 năm tù trở lên chưa được xóa án tích; đang trong thời gian được tạm hoãn chấp hành hình phạt tù; đang chấp hành hình phạt cải tạo không giam giữ; đang bị quản chế, cấm cư trú, cấm đảm nhiệm chức vụ, cấm kinh doanh ngành, nghề đầu tư kinh doanh có điều kiện theo quyết định của Tòa án;
+   c) Đã bị xử phạt vi phạm hành chính trong lĩnh vực dữ liệu, an ninh mạng, công nghệ thông tin, giao dịch điện tử và chưa hết thời hạn được coi là chưa bị xử phạt vi phạm hành chính. Đang bị áp dụng các biện pháp xử lý hành chính hoặc đang trong thời gian chờ áp dụng biện pháp xử lý hành chính; đã bị áp dụng các biện pháp xử lý hành chính nhưng chưa đủ thời hạn để được coi là chưa bị áp dụng biện pháp xử lý hành chính.
+2. Cá nhân là công dân Việt Nam, thường trú tại Việt Nam, có trình độ đại học trở lên phù hợp với lĩnh vực tham gia hoạt động thử nghiệm có kiểm soát và không thuộc một trong các trường hợp quy định tại các điểm a, b và c khoản 1 Điều này.
+3. Giải pháp đề nghị tham gia hoạt động thử nghiệm có kiểm soát phải đáp ứng các tiêu chí:
+   a) Có tính đổi mới sáng tạo, đem lại lợi ích, giá trị gia tăng cho người sử dụng dịch vụ tại Việt Nam, đặc biệt là các giải pháp liên quan hoạt động khoa học, công nghệ và đổi mới sáng tạo về dữ liệu;
+   b) Đã thiết kế, xây dựng được khung quản lý rủi ro về quyền riêng tư và an ninh dữ liệu, rủi ro về tài chính, rủi ro về xã hội và đạo đức, rủi ro về an ninh quốc gia; đã xây dựng phương án xử lý, khắc phục các rủi ro xảy ra trong quá trình thử nghiệm;
+   c) Đã được tổ chức, cá nhân tham gia hoạt động thử nghiệm có kiểm soát thực hiện các biện pháp rà soát, đánh giá đầy đủ, trên các khía cạnh hoạt động và chức năng, công dụng, tính hữu ích;
+   d) Có tính khả thi để triển khai ứng dụng sau khi hoàn thành quá trình thử nghiệm.

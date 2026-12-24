@@ -1,0 +1,23 @@
+MÃ: ND169_2025/D34
+VĂN BẢN: Hoạt động khoa học, công nghệ, đổi mới sáng tạo và sản phẩm, dịch vụ về dữ liệu — Nghị định 169/2025/NĐ-CP; ban hành 30/06/2025; hiệu lực từ 01/07/2025
+Điều 34. Điều kiện cấp Giấy chứng nhận đủ điều kiện kinh doanh hoạt động sàn dữ liệu
+Tổ chức cung cấp hoạt động sàn dữ liệu phải đáp ứng các điều kiện sau:
+1. Là đơn vị sự nghiệp công lập, doanh nghiệp nhà nước được thành lập và hoạt động theo pháp luật Việt Nam, đáp ứng các điều kiện quy định tại khoản 2, khoản 3, khoản 4 Điều này.
+2. Điều kiện về nhân sự
+   a) Người đứng đầu tổ chức, người đại diện theo pháp luật của doanh nghiệp có trình độ đại học trở lên, trực tiếp hoạt động quản lý tại các trung tâm dữ liệu, có ít nhất 03 năm kinh nghiệm công tác liên quan đến quản lý dữ liệu và không thuộc một trong các trường hợp quy định tại các điểm a, b và c khoản 1 Điều 9 Nghị định này;
+   b) Có ít nhất 05 người có trình độ đại học trở lên, trong đó có ít nhất 40% làm việc chính thức, 30% có chứng chỉ, chứng nhận hoàn thành khóa học về: khoa học dữ liệu, phân tích dữ liệu, quản lý, quản trị dữ liệu, tư vấn, môi giới, xúc tiến thương mại; quản trị tài sản; thẩm định dữ liệu.
+3. Điều kiện về cơ sở vật chất, trang thiết bị kỹ thuật, quy trình quản lý cung cấp dịch vụ và phương án bảo đảm an ninh, trật tự Có hạ tầng, trang thiết bị sử dụng được đặt tại Việt Nam, được kiểm định an ninh an toàn thông tin theo quy định của pháp luật và có Đề án hoạt động sàn dữ liệu bao gồm các nội dung chính sau:
+   a) Phương án, quy trình hoạt động sàn dữ liệu bao gồm thuyết minh hệ thống công nghệ thông tin;
+   b) Phương án kỹ thuật về giải pháp công nghệ;
+   c) Phương án lưu trữ, bảo đảm tính toàn vẹn dữ liệu, bảo đảm an ninh, an toàn thông tin của hệ thống cung cấp dịch vụ;
+   d) Phương án bảo vệ dữ liệu tổ chức, cá nhân;
+   đ) Phương án bảo đảm an ninh, trật tự;
+   e) Phương án về thanh toán;
+   g) Phương án thẩm định dữ liệu;
+   h) Phương án sử dụng dịch vụ về định danh và xác thực điện tử;
+   i) Phương án phòng cháy và chữa cháy, dự phòng thảm họa và bảo đảm vận hành ổn định, thông suốt;
+   k) Thuyết minh về trang thiết bị kỹ thuật được sử dụng.
+4. Trường hợp tổ chức hoạt động đấu giá dữ liệu thì tổ chức cung cấp dịch vụ sàn dữ liệu phải có giấy phép cung cấp dịch vụ đấu giá tài sản theo quy định của pháp luật.
+LIÊN KẾT (đã ghi trong hệ thống):
+- khoản 4 Điều 34 Nghị định 169/2025/NĐ-CP được sửa đổi bởi khoản 3 Điều 2 Nghị định 347/2026/NĐ-CP (từ 15/09/2026) [Máy bắt]
+- khoản 4 Điều 34 Nghị định 169/2025/NĐ-CP bị bãi bỏ bởi khoản 3 Điều 9 Nghị định 347/2026/NĐ-CP (từ 15/09/2026) [Máy bắt]

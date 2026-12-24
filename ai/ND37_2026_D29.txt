@@ -1,0 +1,12 @@
+MÃ: ND37_2026/D29
+VĂN BẢN: Quy định chi tiết Luật Chất lượng sản phẩm, hàng hóa — Nghị định 37/2026/NĐ-CP; ban hành 23/01/2026; hiệu lực từ 23/01/2026
+Điều 29. Đăng ký quyền sử dụng mã số, mã vạch
+1. Việc cấp quyền sử dụng mã số, mã vạch được thực hiện cho các đối tượng sau:
+   a) Tổ chức, cá nhân sản xuất, kinh doanh, dịch vụ chưa đăng ký sử dụng mã số, mã vạch;
+   b) Tổ chức, cá nhân sản xuất, kinh doanh, dịch vụ đã được cấp quyền sử dụng mã số, mã vạch có nhu cầu đăng ký cấp trong các trường hợp sau: Đã sử dụng hết quỹ mã số được cấp; Bị thu hồi quyền sử dụng mã số, mã vạch nhưng đã đủ điều kiện cấp theo quy định pháp luật; Quyền sử dụng mã số, mã vạch hết thời hạn hiệu lực; Sáp nhập hoặc liên doanh, liên kết hình thành pháp nhân mới.
+   c) Tổ chức, cá nhân sản xuất, kinh doanh, dịch vụ đã được cấp quyền sử dụng mã số, mã vạch và quyền sử dụng mã số, mã vạch còn thời hạn hiệu lực nhưng thay đổi về tên, địa chỉ của tổ chức, cá nhân;
+   d) Tổ chức, cá nhân có nhu cầu dùng lại mã số, mã vạch đã bị thu hồi phải nộp đủ phí còn thiếu tính tới thời điểm đăng ký sử dụng lại.
+2. Tổ chức, cá nhân sản xuất, kinh doanh, dịch vụ đã được cấp quyền sử dụng mã số, mã vạch không thuộc đối tượng điểm b khoản 1 Điều này thì được điều chỉnh thông tin sau khi gửi yêu cầu.
+3. Hồ sơ cấp quyền sử dụng mã số, mã vạch được thực hiện trực tuyến, bao gồm:
+   a) Biểu mẫu điện tử kê khai thông tin đăng ký với các nội dung quy định tại Mẫu số 5 Phụ lục VII Nghị định này. Các nội dung trong biểu mẫu điện tử thực hiện theo các thông tin bắt buộc;
+   b) Sử dụng tài khoản định danh điện tử VNeID của tổ chức, cá nhân sản xuất, kinh doanh đã được xác thực để thực hiện thủ tục cấp mới quyền sử dụng mã số, mã vạch. Trường hợp trên tài khoản VNeID chưa tích hợp các giấy tờ cần thiết như Quyết định thành lập, Giấy chứng nhận đăng ký doanh nghiệp/hộ kinh doanh, Giấy chứng nhận đăng ký đầu tư hoặc tài liệu tương đương, thì người nộp hồ sơ cần cung cấp bản sao điện tử từ sổ gốc hoặc chứng thực bản sao điện tử từ bản chính của các giấy tờ này.

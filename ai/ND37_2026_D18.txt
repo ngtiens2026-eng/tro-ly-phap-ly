@@ -1,0 +1,5 @@
+MÃ: ND37_2026/D18
+VĂN BẢN: Quy định chi tiết Luật Chất lượng sản phẩm, hàng hóa — Nghị định 37/2026/NĐ-CP; ban hành 23/01/2026; hiệu lực từ 23/01/2026
+Điều 18. Ứng dụng công nghệ số để thu thập, lưu trữ và chia sẻ
+1. Khuyến khích tổ chức, cá nhân sản xuất, kinh doanh sử dụng mã số, mã vạch bao gồm mã hóa một chiều, mã hóa hai chiều như mã QR, mã hai chiều dạng ma trận dữ liệu (Datamatrix), công nghệ nhận dạng bằng tần số vô tuyến (RFID), công nghệ giao tiếp trường gần (NFC) và các công nghệ phù hợp khác, ưu tiên kết hợp các công nghệ trí tuệ nhân tạo (AI), dữ liệu lớn (Big Data), Internet vạn vật (IoT) để thu thập, lưu trữ và chia sẻ dữ liệu về chất lượng sản phẩm, hàng hóa trong toàn bộ chuỗi cung ứng.
+2. Bộ Khoa học và Công nghệ ban hành hướng dẫn cung cấp thông tin về chất lượng sản phẩm, hàng hóa để thu thập, lưu trữ và chia sẻ giữa các bộ, cơ quan ngang bộ, địa phương, doanh nghiệp, tổ chức và cá nhân phù hợp với yêu cầu phát triển kinh tế số, kinh tế tuần hoàn và hội nhập quốc tế.

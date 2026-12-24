@@ -1,5 +1,5 @@
 MÃ: VBHN150/D2
-VĂN BẢN: Luật Tài nguyên nước (hợp nhất đến Luật 21/2026/QH16) — Văn bản hợp nhất 150/VBHN-VPQH; ban hành 30/09/2026; hiệu lực từ 01/07/2024
+VĂN BẢN: Luật Tài nguyên nước (hợp nhất đến Luật 46/2026/QH16) — Văn bản hợp nhất 207/VBHN-VPQH; ban hành 01/12/2026; hiệu lực từ 01/07/2024
 Điều 2. Giải thích từ ngữ
 Trong Luật này, các từ ngữ dưới đây được hiểu như sau:
 1. Tài nguyên nước bao gồm nước mặt, nước dưới đất, nước mưa và nước biển.
@@ -23,9 +23,9 @@ Trong Luật này, các từ ngữ dưới đây được hiểu như sau:
 19. Ngưỡng khai thác nước dưới đất là giới hạn cho phép khai thác nước dưới đất nhằm bảo đảm không gây xâm nhập mặn, suy thoái nguồn nước, cạn kiệt nguồn nước, sụt, lún đất, tác động xấu đến nguồn nước và môi trường.
 20. Vùng bảo hộ vệ sinh khu vực lấy nước sinh hoạt là vùng phụ cận vị trí lấy nước sinh hoạt được quy định phải bảo vệ để phòng, chống ô nhiễm nguồn nước sinh hoạt.
 21. Hành lang bảo vệ nguồn nước là phần đất giới hạn dọc theo nguồn nước mặt hoặc bao quanh nguồn nước mặt để bảo vệ nguồn nước, duy trì chức năng nguồn nước.
-22. Phục hồi nguồn nước là biện pháp cải thiện số lượng, chất lượng nước nhằm khôi phục dòng chảy, chức năng nguồn nước, nâng cao giá trị về kinh tế, sinh thái, văn hoá, lịch sử gắn liền với nguồn nước.
+22. Phục hồi nguồn nước là biện pháp cải thiện số lượng, chất lượng nước nhằm khôi phục dòng chảy, chức năng nguồn nước, nâng cao giá trị về kinh tế, sinh thái, văn hóa, lịch sử gắn liền với nguồn nước.
 23. An ninh nguồn nước là việc bảo đảm số lượng, chất lượng nước phục vụ dân sinh trong mọi tình huống, đáp ứng nhu cầu sử dụng nước cho các hoạt động phát triển kinh tế - xã hội, quốc phòng, an ninh, môi trường và giảm thiểu rủi ro, tác hại từ các thảm họa do con người và thiên nhiên gây ra liên quan đến nước.
-24. Khai thác, sử dụng tài nguyên nước là hoạt động khai thác, sử dụng tiềm năng, giá trị của tài nguyên nước để phục vụ dân sinh, phát triển kinh tế - xã hội, môi trường, bảo tồn hoạt động tôn giáo, tín ngưỡng, giá trị văn hoá, đa dạng sinh học.
+24. Khai thác, sử dụng tài nguyên nước là hoạt động khai thác, sử dụng tiềm năng, giá trị của tài nguyên nước để phục vụ dân sinh, phát triển kinh tế - xã hội, môi trường, bảo tồn hoạt động tôn giáo, tín ngưỡng, giá trị văn hóa, đa dạng sinh học.
 25. Vận hành hồ chứa theo thời gian thực là quá trình vận hành điều tiết hồ chứa liên tục, tức thời trên cơ sở tuân thủ quy trình vận hành hồ chứa, cập nhật thông tin, số liệu và dự báo khí tượng thủy văn theo thời gian thực.
 26. Nước thải là nước đã bị thay đổi đặc điểm, tính chất được thải ra từ hoạt động sản xuất, kinh doanh, dịch vụ, sinh hoạt hoặc hoạt động khác.
 27. Tái sử dụng nước là hoạt động sử dụng lại nước thải đạt quy chuẩn kỹ thuật quốc gia phù hợp với mục đích sử dụng nước.

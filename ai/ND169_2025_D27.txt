@@ -1,0 +1,7 @@
+MÃ: ND169_2025/D27
+VĂN BẢN: Hoạt động khoa học, công nghệ, đổi mới sáng tạo và sản phẩm, dịch vụ về dữ liệu — Nghị định 169/2025/NĐ-CP; ban hành 30/06/2025; hiệu lực từ 01/07/2025
+Điều 27. Các cấp độ phân tích, tổng hợp dữ liệu
+1. Cấp độ 1: Việc phân tích, tổng hợp dữ liệu do con người trực tiếp thực hiện, sử dụng thiết bị, phần mềm không tích hợp trí tuệ nhân tạo.
+2. Cấp độ 2: Việc phân tích, tổng hợp dữ liệu do con người trực tiếp thực hiện và có hỗ trợ một phần bởi trí tuệ nhân tạo.
+3. Cấp độ 3: Việc phân tích, tổng hợp dữ liệu thực hiện hoàn toàn bởi trí tuệ nhân tạo, có sự giám sát của con người trong quá trình thực hiện.
+4. Cấp độ 4: Việc phân tích, tổng hợp dữ liệu thực hiện hoàn toàn bởi trí tuệ nhân tạo, không có sự giám sát của con người.

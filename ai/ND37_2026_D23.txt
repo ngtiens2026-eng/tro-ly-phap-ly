@@ -1,0 +1,38 @@
+MÃ: ND37_2026/D23
+VĂN BẢN: Quy định chi tiết Luật Chất lượng sản phẩm, hàng hóa — Nghị định 37/2026/NĐ-CP; ban hành 23/01/2026; hiệu lực từ 23/01/2026
+Điều 23. Quy định hệ thống truy xuất nguồn gốc sản phẩm, hàng hóa bảo đảm kết nối, chia sẻ dữ liệu
+1. Hệ thống truy xuất nguồn gốc sản phẩm, hàng hóa bảo đảm các nguyên tắc sau:
+   a) Nguyên tắc “Chia sẻ dữ liệu”: dữ liệu được chia sẻ giữa các bên tham gia theo một trong các mô hình sau: Một bước trước - một bước sau, tập trung, tích lũy, mạng lưới hoặc phân tán;
+   b) Nguyên tắc “Sẵn có của phần tử dữ liệu chính”: các phần tử dữ liệu chính phải được thu thập, lưu trữ và cập nhật kịp thời trong các báo cáo thông tin chi tiết về các sự kiện quan trọng trong quá trình sản xuất và chuỗi cung ứng;
+   c) Nguyên tắc “Minh bạch”: hệ thống truy xuất nguồn gốc phải đạt yêu cầu về tính minh bạch tối thiểu bằng cách sử dụng dữ liệu tĩnh về khách hàng, bên cung ứng, sản phẩm và các điều kiện sản xuất;
+   d) Nguyên tắc “Sự tham gia đầy đủ các bên truy xuất nguồn gốc”: hệ thống truy xuất nguồn gốc phải có sự tham gia của đầy đủ các bên truy xuất nguồn gốc.
+2. Tổ chức, cá nhân thực hiện truy xuất nguồn gốc sản phẩm, hàng hóa sử dụng mã truy vết sản phẩm, mã truy vết địa điểm bảo đảm phù hợp tiêu chuẩn quốc gia TCVN 13274 Truy xuất nguồn gốc - Hướng dẫn định dạng các mã dùng trong truy vết.
+3. Tổ chức, cá nhân thực hiện truy xuất nguồn gốc sản phẩm, hàng hóa sử dụng vật mang dữ liệu bảo đảm phù hợp tiêu chuẩn quốc gia TCVN 13275 Truy xuất nguồn gốc - Định dạng vật mang dữ liệu.
+4. Hệ thống truy xuất nguồn gốc sản phẩm, hàng hóa do tổ chức, cá nhân sử dụng phải bảo đảm:
+   a) Đầy đủ quá trình truy xuất nguồn gốc theo các quy định trong tiêu chuẩn quốc gia, tiêu chuẩn quốc tế, tiêu chuẩn khu vực, tiêu chuẩn nước ngoài, tiêu chuẩn cơ sở đáp ứng quy định pháp luật về tiêu chuẩn và quy chuẩn kỹ thuật;
+   b) Được công bố hợp chuẩn theo quy định của pháp luật về tiêu chuẩn và quy chuẩn kỹ thuật. Trường hợp có quy chuẩn kỹ thuật quốc gia về hệ thống truy xuất nguồn gốc sản phẩm, hàng hóa, tổ chức, cá nhân phải thực hiện công bố hợp quy theo quy định của pháp luật về tiêu chuẩn và quy chuẩn kỹ thuật.
+5. Dữ liệu truy xuất nguồn gốc của sản phẩm, hàng hóa trong hệ thống truy xuất nguồn gốc bao gồm các thông tin sau:
+   a) Tên sản phẩm, hàng hóa;
+   b) Hình ảnh sản phẩm, hàng hóa;
+   c) Tên đơn vị sản xuất, kinh doanh;
+   d) Địa chỉ đơn vị sản xuất, kinh doanh;
+   đ) Xuất xứ sản phẩm, hàng hóa;
+   e) Các sự kiện theo dõi trọng yếu và thời gian diễn ra sự kiện trong chuỗi cung ứng theo tiêu chuẩn quốc gia TCVN 12850 hoặc tiêu chuẩn về truy xuất nguồn gốc toàn cầu của GS1 (GS1 Global Traceability Standard);
+   g) Thương hiệu, nhãn hiệu, số lô/mẻ hoặc số sê-ri sản phẩm (nếu có);
+   h) Hạn sử dụng của sản phẩm, hàng hóa (nếu có);
+   i) Các tiêu chuẩn quốc gia, quy chuẩn kỹ thuật quốc gia, tiêu chuẩn quốc tế, tiêu chuẩn khu vực, tiêu chuẩn cơ sở được áp dụng.
+6. Hệ thống truy xuất nguồn gốc sản phẩm, hàng hóa để kết nối với Cổng thông tin truy xuất nguồn gốc sản phẩm, hàng hóa quốc gia phải bao gồm tối thiểu các thông tin quy định tại khoản 5 Điều này.
+7. Dữ liệu truy xuất nguồn gốc sản phẩm, hàng hóa để phục vụ tổ chức, cá nhân tiêu dùng tra cứu trên Cổng thông tin truy xuất nguồn gốc sản phẩm, hàng hóa quốc gia, bao gồm tối thiểu các thông tin sau:
+   a) Tên sản phẩm, hàng hóa;
+   b) Hình ảnh sản phẩm, hàng hóa;
+   c) Tên đơn vị sản xuất, kinh doanh;
+   d) Địa chỉ đơn vị sản xuất, kinh doanh;
+   đ) Xuất xứ sản phẩm, hàng hóa;
+   e) Thương hiệu, nhãn hiệu, số lô/mẻ hoặc số sê-ri sản phẩm (nếu có);
+   g) Hạn sử dụng của sản phẩm, hàng hóa (nếu có).
+8. Dữ liệu truy xuất nguồn gốc kết nối, chia sẻ với Cổng thông tin truy xuất nguồn gốc sản phẩm, hàng hóa quốc gia trong các trường hợp sau:
+   a) Sản phẩm, hàng hóa có mức độ rủi ro cao thuộc danh mục và lộ trình truy xuất nguồn gốc bắt buộc do bộ quản lý ngành, lĩnh vực công bố;
+   b) Tổ chức, cá nhân đăng ký kết nối tự nguyện với Cổng thông tin truy xuất nguồn gốc sản phẩm, hàng hóa quốc gia.
+9. Thời gian lưu trữ dữ liệu truy xuất nguồn gốc tối thiểu đối với từng loại sản phẩm, hàng hóa được quy định bởi bộ quản lý ngành, lĩnh vực tương ứng.
+10. Sản phẩm trong từng sự kiện theo dõi trọng yếu được định danh mã truy xuất nguồn gốc để truy xuất thông tin sản phẩm, hàng hóa.
+11. Vật mang dữ liệu để truy xuất nguồn gốc bảo đảm tuân thủ quy định tại khoản 3 Điều này. Thông tin sau khi giải mã bao gồm tối thiểu các thông tin quy định tại khoản 5 Điều này. Thời gian tối thiểu bảo đảm lưu trữ dữ liệu truy xuất nguồn gốc đối với từng loại sản phẩm, hàng hóa thực hiện theo quy định của các bộ quản lý ngành, lĩnh vực.

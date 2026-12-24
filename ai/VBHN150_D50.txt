@@ -1,5 +1,5 @@
 MÃ: VBHN150/D50
-VĂN BẢN: Luật Tài nguyên nước (hợp nhất đến Luật 21/2026/QH16) — Văn bản hợp nhất 150/VBHN-VPQH; ban hành 30/09/2026; hiệu lực từ 01/07/2024
+VĂN BẢN: Luật Tài nguyên nước (hợp nhất đến Luật 46/2026/QH16) — Văn bản hợp nhất 207/VBHN-VPQH; ban hành 01/12/2026; hiệu lực từ 01/07/2024
 Điều 50. Đập, hồ chứa và việc khai thác, sử dụng nước liên quan đến đập, hồ chứa
 1. Việc đầu tư, xây dựng đập, hồ chứa trên sông, suối phải phù hợp với quy hoạch về tài nguyên nước, quy hoạch tỉnh, quy hoạch chi tiết ngành có nội dung khai thác, sử dụng tài nguyên nước và phải bảo đảm đa mục tiêu, chủ động tích trữ nước, điều hòa, phân phối, phục hồi, phát triển nguồn nước.
 2. Việc đầu tư, xây dựng, quản lý, vận hành công trình đập, hồ chứa và quản lý khai thác, sử dụng nguồn nước từ hồ chứa phải bảo đảm an toàn đập, hồ chứa.
@@ -14,7 +14,7 @@ VĂN BẢN: Luật Tài nguyên nước (hợp nhất đến Luật 21/2026/QH16
    b) Tuân thủ theo lệnh điều hành vận hành hồ chứa của cơ quan nhà nước có thẩm quyền trong trường hợp lũ, lụt, hạn hán, thiếu nước, xâm nhập mặn và các trường hợp khẩn cấp khác;
    c) Thực hiện phương án điều hòa, phân phối tài nguyên nước trên lưu vực sông; bố trí dung tích hồ chứa để nâng cao khả năng cắt, giảm lũ và cấp nước cho hạ du, cải tạo, phục hồi nguồn nước theo yêu cầu của cơ quan nhà nước có thẩm quyền;
    d) Thực hiện việc thông báo, cảnh báo để bảo đảm an toàn cho người dân và các hoạt động có liên quan ở khu vực hạ lưu đập, hồ chứa trước khi vận hành xả nước về hạ du theo quy định của pháp luật về quản lý an toàn đập, hồ chứa nước;
-   đ) Quan trắc khí tượng thủy văn, kết nối dữ liệu vào Hệ thống thông tin, cơ sở dữ liệu tài nguyên nước quốc gia và tính toán, dự báo lượng nước đến hồ phục vụ vận hành hồ chứa, liên hồ chứa và điều hòa, phân phối tài nguyên nước theo quy định của pháp luật; thực hiện quan trắc, giám sát khai thác tài nguyên nước theo quy định tại Điều 51của Luật này;
+   đ) Quan trắc khí tượng thủy văn, kết nối dữ liệu vào Hệ thống thông tin, cơ sở dữ liệu tài nguyên nước quốc gia và tính toán, dự báo lượng nước đến hồ phục vụ vận hành hồ chứa, liên hồ chứa và điều hòa, phân phối tài nguyên nước theo quy định của pháp luật; thực hiện quan trắc, giám sát khai thác tài nguyên nước theo quy định tại Điều 51 của Luật này;
    e) Thực hiện chế độ báo cáo và cung cấp thông tin, số liệu theo quy định của Luật này và quy định khác của pháp luật có liên quan;
    g) Xây dựng phương án ứng phó thiên tai và phương án ứng phó với tình huống khẩn cấp theo quy định của pháp luật về phòng, chống thiên tai và quản lý an toàn đập, hồ chứa nước;
    h) Thực hiện việc cắm mốc giới hành lang bảo vệ nguồn nước theo quy định tại Điều 23 của Luật này.
@@ -22,7 +22,7 @@ VĂN BẢN: Luật Tài nguyên nước (hợp nhất đến Luật 21/2026/QH16
 8. Bộ Nông nghiệp và Môi trường chủ trì, phối hợp với Bộ Công Thương nghiên cứu, đề xuất phương án sử dụng một phần dung tích phòng lũ trên mực nước dâng bình thường của hồ chứa lớn, quan trọng để nâng cao khả năng cắt, giảm lũ cho hạ du khi xảy ra các tình huống khẩn cấp, bất thường, trình Thủ tướng Chính phủ quyết định.
 9. Nhà nước đầu tư và khuyến khích tổ chức, cá nhân xây dựng công trình, hồ chứa nhằm bảo vệ, kiểm soát, cải tạo, phục hồi, phát triển nguồn nước, cấp, trữ nước, bổ cập nước dưới đất, chuyển nước cho vùng khan hiếm nước, các đảo có dân sinh sống, vùng bị ảnh hưởng lớn do biến đổi khí hậu, bảo đảm chủ động trữ nước ngọt, điều hòa, phân phối tài nguyên nước nội tỉnh, liên tỉnh.
 LIÊN KẾT (đã ghi trong hệ thống):
-- khoản 1 Điều 50 Văn bản hợp nhất 150/VBHN-VPQH bị thay / bỏ cụm từ bởi điểm h khoản 11 Điều 10 Luật 146/2025/QH15 (từ 01/01/2026) [Đã xác minh]
-- khoản 7 Điều 50 Văn bản hợp nhất 150/VBHN-VPQH bị thay / bỏ cụm từ bởi điểm c khoản 3 Điều 7 Luật 21/2026/QH16 (từ 01/01/2027) [Đã xác minh]
-- khoản 8 Điều 50 Văn bản hợp nhất 150/VBHN-VPQH bị thay / bỏ cụm từ bởi điểm c khoản 11 Điều 10 Luật 146/2025/QH15 (từ 01/01/2026) [Đã xác minh]
-- khoản 8 Điều 50 Văn bản hợp nhất 150/VBHN-VPQH bị thay / bỏ cụm từ bởi điểm i khoản 10 Điều 10 Luật 146/2025/QH15 (từ 01/01/2026) [Đã xác minh]
+- khoản 1 Điều 50 Văn bản hợp nhất 207/VBHN-VPQH bị thay / bỏ cụm từ bởi điểm h khoản 11 Điều 10 Luật 146/2025/QH15 (từ 01/01/2026) [Đã xác minh]
+- khoản 7 Điều 50 Văn bản hợp nhất 207/VBHN-VPQH bị thay / bỏ cụm từ bởi điểm c khoản 3 Điều 7 Luật 21/2026/QH16 (từ 01/01/2027) [Đã xác minh]
+- khoản 8 Điều 50 Văn bản hợp nhất 207/VBHN-VPQH bị thay / bỏ cụm từ bởi điểm c khoản 11 Điều 10 Luật 146/2025/QH15 (từ 01/01/2026) [Đã xác minh]
+- khoản 8 Điều 50 Văn bản hợp nhất 207/VBHN-VPQH bị thay / bỏ cụm từ bởi điểm i khoản 10 Điều 10 Luật 146/2025/QH15 (từ 01/01/2026) [Đã xác minh]
