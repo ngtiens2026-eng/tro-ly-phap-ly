@@ -48,6 +48,7 @@ ND115_2026 | Nghị định 115/2026/NĐ-CP | Giá sản phẩm, dịch vụ th�
 ND77_2018 | Nghị định 77/2018/NĐ-CP | Hỗ trợ phát triển thủy lợi nhỏ, thủy lợi nội đồng và tưới tiên tiến, tiết kiệm nước | hiệu lực 01/07/2018 | thủy lợi
 TT73_2018 | Thông tư 73/2018/TT-BTC | Hướng dẫn sử dụng nguồn tài chính trong quản lý, khai thác công trình thủy lợi sử dụng vốn nhà nước | hiệu lực 01/10/2018 | thủy lợi
 ND114_2018 | Nghị định 114/2018/NĐ-CP | Quản lý an toàn đập, hồ chứa nước | hiệu lực 04/09/2018 | thủy lợi
+NQ12_2026 | Nghị quyết 12/2026/NQ-CP | Thực hiện một số giải pháp cấp bách trong quản lý an toàn đập, hồ chứa nước | hiệu lực 15/05/2026 | thủy lợi
 VBHN118 | Văn bản hợp nhất 118/VBHN-BNNMT | Nghị định 114/2018 an toàn đập, hồ chứa (hợp nhất NĐ 200/2025, 40/2026, 402/2026) | hiệu lực 04/09/2018 | hợp nhất của ND114_2018 (dùng bản này thay văn bản gốc) | thủy lợi
 ND402_2026 | Nghị định 402/2026/NĐ-CP | Sửa đổi, bổ sung Nghị định 114/2018 về quản lý an toàn đập, hồ chứa nước | hiệu lực 20/12/2026 | văn bản sửa đổi | thủy lợi
 ND03_2022 | Nghị định 03/2022/NĐ-CP | Xử phạt vi phạm hành chính lĩnh vực phòng, chống thiên tai; thủy lợi; đê điều | hiệu lực 06/01/2022 | thủy lợi, xử phạt
@@ -100,6 +101,7 @@ L146_2025 | Luật 146/2025/QH15 | Luật sửa đổi, bổ sung một số đi
 L35_2018 | Luật 35/2018/QH14 | Luật sửa đổi, bổ sung một số điều của 37 luật có liên quan đến quy hoạch (Điều 14 sửa Luật Thủy lợi) | hiệu lực 01/01/2019 | văn bản sửa đổi | thủy lợi
 L72_2020 | Luật 72/2020/QH14 | Luật Bảo vệ môi trường (Điều 169 khoản 1–2 sửa Luật Tài nguyên nước, Luật Thủy lợi) | hiệu lực 01/01/2022 | văn bản sửa đổi | thủy lợi
 L59_2020 | Luật 59/2020/QH14 | Luật Doanh nghiệp (Điều 217 thay cụm từ tại Luật Thủy lợi) | hiệu lực 01/01/2021 | văn bản sửa đổi | thủy lợi
+VBHN67 | Văn bản hợp nhất 67/VBHN-VPQH | Luật Doanh nghiệp (hợp nhất đến Luật 76/2025/QH15) | hiệu lực 01/01/2021 | hợp nhất của L59_2020 (dùng bản này thay văn bản gốc) | giá–tài chính
 ND200_2025 | Nghị định 200/2025/NĐ-CP | Quy định chi tiết Luật Phòng thủ dân sự (Điều 52 thay cụm từ tại NĐ 66/2021, 78/2021, 114/2018) | hiệu lực 23/08/2025 | văn bản sửa đổi | thủy lợi
 L133_2025 | Luật 133/2025/QH15 | Luật Công nghệ cao (khoản 3 Điều 25 sửa Luật Đấu thầu) | hiệu lực 01/07/2026 | văn bản sửa đổi | đấu thầu
 ND170_2026 | Nghị định 170/2026/NĐ-CP | Hướng dẫn Luật Thi hành án hình sự (Điều 42 sửa điểm i, n khoản 4 Điều 84 NĐ 214/2025) | hiệu lực 01/07/2026 | văn bản sửa đổi | đấu thầu

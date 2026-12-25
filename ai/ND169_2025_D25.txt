@@ -1,7 +1,7 @@
 MÃ: ND169_2025/D25
 VĂN BẢN: Hoạt động khoa học, công nghệ, đổi mới sáng tạo và sản phẩm, dịch vụ về dữ liệu — Nghị định 169/2025/NĐ-CP; ban hành 30/06/2025; hiệu lực từ 01/07/2025
 Điều 25. Điều kiện đối với tổ chức cung cấp sản phẩm, dịch vụ trung gian dữ liệu giữa bên sử dụng dịch vụ với cơ quan nhà nước
-Tổ chức quy định tại khoản 3 Điều 23 Nghị định này bao gồm đơn vị sự nghiệp, doanh nghiệp được thành lập và hoạt động theo pháp luật Việt Nam, đáp ứng các điều kiện quy định tại khoản 2, khoản 3, khoản 4 Điều này.
+1. Tổ chức quy định tại khoản 3 Điều 23 Nghị định này bao gồm đơn vị sự nghiệp, doanh nghiệp được thành lập và hoạt động theo pháp luật Việt Nam, đáp ứng các điều kiện quy định tại khoản 2, khoản 3, khoản 4 Điều này.
 2. Điều kiện về nhân sự:
    a) Người đứng đầu đơn vị sự nghiệp hoặc người đại diện theo pháp luật của doanh nghiệp là công dân Việt Nam, thường trú tại Việt Nam; có trình độ đại học trở lên, có ít nhất 03 năm kinh nghiệm công tác liên quan đến quản lý dữ liệu và không thuộc một trong các trường hợp quy định tại các điểm a, b và c khoản 1 Điều 9 Nghị định này;
    b) Có ít nhất 05 người có trình độ đại học trở lên và có một trong những chứng chỉ, chứng nhận về khoa học dữ liệu, phân tích dữ liệu, quản lý, quản trị dữ liệu, tư vấn, môi giới, xúc tiến thương mại; quản trị tài sản; thẩm định dữ liệu.

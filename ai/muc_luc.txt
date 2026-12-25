@@ -2962,6 +2962,9 @@ ND85_2024/D27	Điều 27. Sửa đổi, bổ sung, bãi bỏ một số điều,
 ND85_2024/D28	Điều 28. Tổ chức thực hiện	nd85 2024 d28 dieu 28 to chuc thuc hien
 ND85_2024/D29	Điều 29. Điều khoản chuyển tiếp	nd85 2024 d29 dieu 29 dieu khoan chuyen tiep
 ND85_2024/D30	Điều 30. Hiệu lực thi hành	nd85 2024 d30 dieu 30 hieu luc thi hanh
+NQ12_2026/D1	Điều 1. Phạm vi điều chỉnh, đối tượng áp dụng	nq12 2026 d1 dieu 1 pham vi dieu chinh doi tuong ap dung
+NQ12_2026/D2	Điều 2. Vận hành hồ chứa trong tình huống khẩn cấp	nq12 2026 d2 dieu 2 van hanh ho chua trong tinh huong khan cap
+NQ12_2026/D3	Điều 3. Điều khoản thi hành	nq12 2026 d3 dieu 3 dieu khoan thi hanh
 QD1538/D1	Điều 1. Đính chính lỗi kỹ thuật trình bày tại Điều 4, Điều 11, Phụ lục I, Phụ lục II và Phụ lục III Thông tư số 36/2026/TT-BXD ngày 26 tháng 6 năm 2026 của Bộ trưởng Bộ Xây dựng hướng dẫn một số nội dung, phương pháp xác định và quản lý chi phí đầu tư xây dựng.	qd1538 d1 dieu 1 dinh chinh loi ky thuat trinh bay tai dieu 4 dieu 11 phu luc i phu luc ii va phu luc iii thong tu so 36 2026 tt bxd ngay 26 thang 6 nam 2026 cua bo truong bo xay dung huong dan mot so noi dung phuong phap xac dinh va quan ly chi phi dau tu xay dung
 QD1538/D2	Điều 2. Quyết định này có hiệu lực kể từ ngày ký và là một bộ phận không thể tách rời của Thông tư số 36/2026/TT-BXD ngày 26 tháng 6 năm 2026 của Bộ trưởng Bộ Xây dựng hướng dẫn một số nội dung, phương pháp xác định và quản lý chi phí đầu tư xây dựng.	qd1538 d2 dieu 2 quyet dinh nay co hieu luc ke tu ngay ky va la mot bo phan khong the tach roi cua thong tu so 36 2026 tt bxd ngay 26 thang 6 nam 2026 cua bo truong bo xay dung huong dan mot so noi dung phuong phap xac dinh va quan ly chi phi dau tu xay dung
 QD1538/D3	Điều 3. Thủ trưởng các đơn vị thuộc Bộ, các cơ quan, đơn vị, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./.	qd1538 d3 dieu 3 thu truong cac don vi thuoc bo cac co quan don vi to chuc ca nhan co lien quan chiu trach nhiem thi hanh quyet dinh nay
@@ -3481,6 +3484,9 @@ TT85/D1	Điều 1. Sửa đổi, bổ sung một số định mức ban hành k�
 TT85/D2	Điều 2. Điều khoản thi hành	tt85 d2 dieu 2 dieu khoan thi hanh
 TT85/D3	Điều 3. Quy định chuyển tiếp	tt85 d3 dieu 3 quy dinh chuyen tiep
 TT85/PLI	Phụ lục I. SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐỊNH MỨC DỰ TOÁN XÂY DỰNG CÔNG TRÌNH BAN HÀNH TẠI PHỤ LỤC II THÔNG TƯ SỐ 38/2026/TT-BXD NGÀY 26/6/2026 CỦA BỘ TRƯỞNG BỘ XÂY DỰNG	tt85 pli phu luc i sua doi bo sung mot so dinh muc du toan xay dung cong trinh ban hanh tai phu luc ii thong tu so 38 2026 tt bxd ngay 26 6 2026 cua bo truong bo xay dung
+TT85/PLII	Phụ lục II. SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐỊNH MỨC DỰ TOÁN LẮP ĐẶT MÁY VÀ THIẾT BỊ CÔNG NGHỆ BAN HÀNH TẠI PHỤ LỤC IV THÔNG TƯ SỐ 38/2026/TT-BXD NGÀY 26/6/2026 CỦA BỘ TRƯỞNG BỘ XÂY DỰNG	tt85 plii phu luc ii sua doi bo sung mot so dinh muc du toan lap dat may va thiet bi cong nghe ban hanh tai phu luc iv thong tu so 38 2026 tt bxd ngay 26 6 2026 cua bo truong bo xay dung
+TT85/PLIII	Phụ lục III. SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐỊNH MỨC DỰ TOÁN SỬA CHỮA VÀ BẢO DƯỠNG CÔNG TRÌNH XÂY DỰNG BAN HÀNH TẠI PHỤ LỤC VI THÔNG TƯ SỐ 38/2026/TT-BXD NGÀY 26/6/2026 CỦA BỘ TRƯỞNG	tt85 pliii phu luc iii sua doi bo sung mot so dinh muc du toan sua chua va bao duong cong trinh xay dung ban hanh tai phu luc vi thong tu so 38 2026 tt bxd ngay 26 6 2026 cua bo truong
+TT85/PLIV	Phụ lục IV. SỬA ĐỔI, BỔ SUNG ĐỊNH MỨC SỬ DỤNG VẬT LIỆU XÂY DỰNG BAN HÀNH TẠI PHỤ LỤC VII THÔNG TƯ SỐ 38/2026/TT-BXD NGÀY 26/6/2026 CỦA BỘ TRƯỞNG BỘ XÂY DỰNG	tt85 pliv phu luc iv sua doi bo sung dinh muc su dung vat lieu xay dung ban hanh tai phu luc vii thong tu so 38 2026 tt bxd ngay 26 6 2026 cua bo truong bo xay dung
 TT85_2026_BNNMT/D1	Điều 1. Vị trí, chức năng	tt85 2026 bnnmt d1 dieu 1 vi tri chuc nang
 TT85_2026_BNNMT/D2	Điều 2. Nhiệm vụ và quyền hạn	tt85 2026 bnnmt d2 dieu 2 nhiem vu va quyen han
 TT85_2026_BNNMT/D3	Điều 3. Vị trí và chức năng	tt85 2026 bnnmt d3 dieu 3 vi tri va chuc nang
@@ -4689,6 +4695,224 @@ VBHN60_BTC/D79	Điều 79. Thẩm quyền lập biên bản vi phạm hành chí
 VBHN60_BTC/D80	Điều 80. Hiệu lực thi hành	vbhn60 btc d80 dieu 80 hieu luc thi hanh
 VBHN60_BTC/D81	Điều 81. Điều khoản chuyển tiếp	vbhn60 btc d81 dieu 81 dieu khoan chuyen tiep
 VBHN60_BTC/D82	Điều 82. Trách nhiệm thi hành	vbhn60 btc d82 dieu 82 trach nhiem thi hanh
+VBHN67/D1	Điều 1. Phạm vi điều chỉnh	vbhn67 d1 dieu 1 pham vi dieu chinh
+VBHN67/D2	Điều 2. Đối tượng áp dụng	vbhn67 d2 dieu 2 doi tuong ap dung
+VBHN67/D3	Điều 3. Áp dụng Luật Doanh nghiệp và luật khác	vbhn67 d3 dieu 3 ap dung luat doanh nghiep va luat khac
+VBHN67/D4	Điều 4. Giải thích từ ngữ	vbhn67 d4 dieu 4 giai thich tu ngu
+VBHN67/D5	Điều 5. Bảo đảm của Nhà nước đối với doanh nghiệp và chủ sở hữu doanh nghiệp	vbhn67 d5 dieu 5 bao dam cua nha nuoc doi voi doanh nghiep va chu so huu doanh nghiep
+VBHN67/D6	Điều 6. Tổ chức chính trị, tổ chức chính trị - xã hội và tổ chức đại diện người lao động tại cơ sở trong doanh nghiệp	vbhn67 d6 dieu 6 to chuc chinh tri to chuc chinh tri xa hoi va to chuc dai dien nguoi lao dong tai co so trong doanh nghiep
+VBHN67/D7	Điều 7. Quyền của doanh nghiệp	vbhn67 d7 dieu 7 quyen cua doanh nghiep
+VBHN67/D8	Điều 8. Nghĩa vụ của doanh nghiệp	vbhn67 d8 dieu 8 nghia vu cua doanh nghiep
+VBHN67/D9	Điều 9. Quyền và nghĩa vụ của doanh nghiệp cung ứng sản phẩm, dịch vụ công ích	vbhn67 d9 dieu 9 quyen va nghia vu cua doanh nghiep cung ung san pham dich vu cong ich
+VBHN67/D10	Điều 10. Tiêu chí, quyền và nghĩa vụ của doanh nghiệp xã hội	vbhn67 d10 dieu 10 tieu chi quyen va nghia vu cua doanh nghiep xa hoi
+VBHN67/D11	Điều 11. Chế độ lưu giữ tài liệu của doanh nghiệp	vbhn67 d11 dieu 11 che do luu giu tai lieu cua doanh nghiep
+VBHN67/D12	Điều 12. Người đại diện theo pháp luật của doanh nghiệp	vbhn67 d12 dieu 12 nguoi dai dien theo phap luat cua doanh nghiep
+VBHN67/D13	Điều 13. Trách nhiệm của người đại diện theo pháp luật của doanh nghiệp	vbhn67 d13 dieu 13 trach nhiem cua nguoi dai dien theo phap luat cua doanh nghiep
+VBHN67/D14	Điều 14. Người đại diện theo ủy quyền của chủ sở hữu, thành viên, cổ đông công ty là tổ chức	vbhn67 d14 dieu 14 nguoi dai dien theo uy quyen cua chu so huu thanh vien co dong cong ty la to chuc
+VBHN67/D15	Điều 15. Trách nhiệm của người đại diện theo ủy quyền của chủ sở hữu, thành viên, cổ đông công ty là tổ chức	vbhn67 d15 dieu 15 trach nhiem cua nguoi dai dien theo uy quyen cua chu so huu thanh vien co dong cong ty la to chuc
+VBHN67/D16	Điều 16. Các hành vi bị nghiêm cấm	vbhn67 d16 dieu 16 cac hanh vi bi nghiem cam
+VBHN67/D17	Điều 17. Quyền thành lập, góp vốn, mua cổ phần, mua phần vốn góp và quản lý doanh nghiệp	vbhn67 d17 dieu 17 quyen thanh lap gop von mua co phan mua phan von gop va quan ly doanh nghiep
+VBHN67/D18	Điều 18. Hợp đồng trước đăng ký doanh nghiệp	vbhn67 d18 dieu 18 hop dong truoc dang ky doanh nghiep
+VBHN67/D19	Điều 19. Hồ sơ đăng ký doanh nghiệp tư nhân	vbhn67 d19 dieu 19 ho so dang ky doanh nghiep tu nhan
+VBHN67/D20	Điều 20. Hồ sơ đăng ký công ty hợp danh	vbhn67 d20 dieu 20 ho so dang ky cong ty hop danh
+VBHN67/D21	Điều 21. Hồ sơ đăng ký công ty trách nhiệm hữu hạn	vbhn67 d21 dieu 21 ho so dang ky cong ty trach nhiem huu han
+VBHN67/D22	Điều 22. Hồ sơ đăng ký công ty cổ phần	vbhn67 d22 dieu 22 ho so dang ky cong ty co phan
+VBHN67/D23	Điều 23. Nội dung giấy đề nghị đăng ký doanh nghiệp	vbhn67 d23 dieu 23 noi dung giay de nghi dang ky doanh nghiep
+VBHN67/D24	Điều 24. Điều lệ công ty	vbhn67 d24 dieu 24 dieu le cong ty
+VBHN67/D25	Điều 25. Danh sách thành viên công ty trách nhiệm hữu hạn, công ty hợp danh, danh sách cổ đông sáng lập và cổ đông là nhà đầu tư nước ngoài đối với công ty cổ phần, danh sách chủ sở hữu hưởng lợi của doanh nghiệp	vbhn67 d25 dieu 25 danh sach thanh vien cong ty trach nhiem huu han cong ty hop danh danh sach co dong sang lap va co dong la nha dau tu nuoc ngoai doi voi cong ty co phan danh sach chu so huu huong loi cua doanh nghiep
+VBHN67/D26	Điều 26. Trình tự, thủ tục đăng ký doanh nghiệp	vbhn67 d26 dieu 26 trinh tu thu tuc dang ky doanh nghiep
+VBHN67/D27	Điều 27. Cấp Giấy chứng nhận đăng ký doanh nghiệp	vbhn67 d27 dieu 27 cap giay chung nhan dang ky doanh nghiep
+VBHN67/D28	Điều 28. Nội dung Giấy chứng nhận đăng ký doanh nghiệp	vbhn67 d28 dieu 28 noi dung giay chung nhan dang ky doanh nghiep
+VBHN67/D29	Điều 29. Mã số doanh nghiệp	vbhn67 d29 dieu 29 ma so doanh nghiep
+VBHN67/D30	Điều 30. Đăng ký thay đổi nội dung Giấy chứng nhận đăng ký doanh nghiệp	vbhn67 d30 dieu 30 dang ky thay doi noi dung giay chung nhan dang ky doanh nghiep
+VBHN67/D31	Điều 31. Thông báo thay đổi nội dung đăng ký doanh nghiệp	vbhn67 d31 dieu 31 thong bao thay doi noi dung dang ky doanh nghiep
+VBHN67/D32	Điều 32. Công bố nội dung đăng ký doanh nghiệp	vbhn67 d32 dieu 32 cong bo noi dung dang ky doanh nghiep
+VBHN67/D33	Điều 33. Cung cấp thông tin về nội dung đăng ký doanh nghiệp	vbhn67 d33 dieu 33 cung cap thong tin ve noi dung dang ky doanh nghiep
+VBHN67/D34	Điều 34. Tài sản góp vốn	vbhn67 d34 dieu 34 tai san gop von
+VBHN67/D35	Điều 35. Chuyển quyền sở hữu tài sản góp vốn	vbhn67 d35 dieu 35 chuyen quyen so huu tai san gop von
+VBHN67/D36	Điều 36. Định giá tài sản góp vốn	vbhn67 d36 dieu 36 dinh gia tai san gop von
+VBHN67/D37	Điều 37. Tên doanh nghiệp	vbhn67 d37 dieu 37 ten doanh nghiep
+VBHN67/D38	Điều 38. Những điều cấm trong đặt tên doanh nghiệp	vbhn67 d38 dieu 38 nhung dieu cam trong dat ten doanh nghiep
+VBHN67/D39	Điều 39. Tên doanh nghiệp bằng tiếng nước ngoài và tên viết tắt của doanh nghiệp	vbhn67 d39 dieu 39 ten doanh nghiep bang tieng nuoc ngoai va ten viet tat cua doanh nghiep
+VBHN67/D40	Điều 40. Tên chi nhánh, văn phòng đại diện và địa điểm kinh doanh	vbhn67 d40 dieu 40 ten chi nhanh van phong dai dien va dia diem kinh doanh
+VBHN67/D41	Điều 41. Tên trùng và tên gây nhầm lẫn	vbhn67 d41 dieu 41 ten trung va ten gay nham lan
+VBHN67/D42	Điều 42. Trụ sở chính của doanh nghiệp	vbhn67 d42 dieu 42 tru so chinh cua doanh nghiep
+VBHN67/D43	Điều 43. Dấu của doanh nghiệp	vbhn67 d43 dieu 43 dau cua doanh nghiep
+VBHN67/D44	Điều 44. Chi nhánh, văn phòng đại diện và địa điểm kinh doanh của doanh nghiệp	vbhn67 d44 dieu 44 chi nhanh van phong dai dien va dia diem kinh doanh cua doanh nghiep
+VBHN67/D45	Điều 45. Đăng ký hoạt động chi nhánh, văn phòng đại diện của doanh nghiệp; thông báo địa điểm kinh doanh	vbhn67 d45 dieu 45 dang ky hoat dong chi nhanh van phong dai dien cua doanh nghiep thong bao dia diem kinh doanh
+VBHN67/D46	Điều 46. Công ty trách nhiệm hữu hạn hai thành viên trở lên	vbhn67 d46 dieu 46 cong ty trach nhiem huu han hai thanh vien tro len
+VBHN67/D47	Điều 47. Góp vốn thành lập công ty và cấp giấy chứng nhận phần vốn góp	vbhn67 d47 dieu 47 gop von thanh lap cong ty va cap giay chung nhan phan von gop
+VBHN67/D48	Điều 48. Sổ đăng ký thành viên	vbhn67 d48 dieu 48 so dang ky thanh vien
+VBHN67/D49	Điều 49. Quyền của thành viên công ty	vbhn67 d49 dieu 49 quyen cua thanh vien cong ty
+VBHN67/D50	Điều 50. Nghĩa vụ của thành viên công ty	vbhn67 d50 dieu 50 nghia vu cua thanh vien cong ty
+VBHN67/D51	Điều 51. Mua lại phần vốn góp	vbhn67 d51 dieu 51 mua lai phan von gop
+VBHN67/D52	Điều 52. Chuyển nhượng phần vốn góp	vbhn67 d52 dieu 52 chuyen nhuong phan von gop
+VBHN67/D53	Điều 53. Xử lý phần vốn góp trong một số trường hợp đặc biệt	vbhn67 d53 dieu 53 xu ly phan von gop trong mot so truong hop dac biet
+VBHN67/D54	Điều 54. Cơ cấu tổ chức quản lý công ty	vbhn67 d54 dieu 54 co cau to chuc quan ly cong ty
+VBHN67/D55	Điều 55. Hội đồng thành viên	vbhn67 d55 dieu 55 hoi dong thanh vien
+VBHN67/D56	Điều 56. Chủ tịch Hội đồng thành viên	vbhn67 d56 dieu 56 chu tich hoi dong thanh vien
+VBHN67/D57	Điều 57. Triệu tập họp Hội đồng thành viên	vbhn67 d57 dieu 57 trieu tap hop hoi dong thanh vien
+VBHN67/D58	Điều 58. Điều kiện và thể thức tiến hành họp Hội đồng thành viên	vbhn67 d58 dieu 58 dieu kien va the thuc tien hanh hop hoi dong thanh vien
+VBHN67/D59	Điều 59. Nghị quyết, quyết định của Hội đồng thành viên	vbhn67 d59 dieu 59 nghi quyet quyet dinh cua hoi dong thanh vien
+VBHN67/D60	Điều 60. Biên bản họp Hội đồng thành viên	vbhn67 d60 dieu 60 bien ban hop hoi dong thanh vien
+VBHN67/D61	Điều 61. Thủ tục thông qua nghị quyết, quyết định của Hội đồng thành viên theo hình thức lấy ý kiến bằng văn bản	vbhn67 d61 dieu 61 thu tuc thong qua nghi quyet quyet dinh cua hoi dong thanh vien theo hinh thuc lay y kien bang van ban
+VBHN67/D62	Điều 62. Hiệu lực nghị quyết, quyết định của Hội đồng thành viên	vbhn67 d62 dieu 62 hieu luc nghi quyet quyet dinh cua hoi dong thanh vien
+VBHN67/D63	Điều 63. Giám đốc, Tổng giám đốc	vbhn67 d63 dieu 63 giam doc tong giam doc
+VBHN67/D64	Điều 64. Tiêu chuẩn và điều kiện làm Giám đốc, Tổng giám đốc	vbhn67 d64 dieu 64 tieu chuan va dieu kien lam giam doc tong giam doc
+VBHN67/D65	Điều 65. Ban kiểm soát, Kiểm soát viên	vbhn67 d65 dieu 65 ban kiem soat kiem soat vien
+VBHN67/D66	Điều 66. Tiền lương, thù lao, thưởng và lợi ích khác của Chủ tịch Hội đồng thành viên, Giám đốc, Tổng giám đốc và người quản lý khác	vbhn67 d66 dieu 66 tien luong thu lao thuong va loi ich khac cua chu tich hoi dong thanh vien giam doc tong giam doc va nguoi quan ly khac
+VBHN67/D67	Điều 67. Hợp đồng, giao dịch phải được Hội đồng thành viên chấp thuận	vbhn67 d67 dieu 67 hop dong giao dich phai duoc hoi dong thanh vien chap thuan
+VBHN67/D68	Điều 68. Tăng, giảm vốn điều lệ	vbhn67 d68 dieu 68 tang giam von dieu le
+VBHN67/D69	Điều 69. Điều kiện để chia lợi nhuận	vbhn67 d69 dieu 69 dieu kien de chia loi nhuan
+VBHN67/D70	Điều 70. Thu hồi phần vốn góp đã hoàn trả hoặc lợi nhuận đã chia	vbhn67 d70 dieu 70 thu hoi phan von gop da hoan tra hoac loi nhuan da chia
+VBHN67/D71	Điều 71. Trách nhiệm của Chủ tịch Hội đồng thành viên, Giám đốc, Tổng giám đốc và người quản lý khác, người đại diện theo pháp luật, Kiểm soát viên	vbhn67 d71 dieu 71 trach nhiem cua chu tich hoi dong thanh vien giam doc tong giam doc va nguoi quan ly khac nguoi dai dien theo phap luat kiem soat vien
+VBHN67/D72	Điều 72. Khởi kiện người quản lý	vbhn67 d72 dieu 72 khoi kien nguoi quan ly
+VBHN67/D73	Điều 73. Công bố thông tin	vbhn67 d73 dieu 73 cong bo thong tin
+VBHN67/D74	Điều 74. Công ty trách nhiệm hữu hạn một thành viên	vbhn67 d74 dieu 74 cong ty trach nhiem huu han mot thanh vien
+VBHN67/D75	Điều 75. Góp vốn thành lập công ty	vbhn67 d75 dieu 75 gop von thanh lap cong ty
+VBHN67/D76	Điều 76. Quyền của chủ sở hữu công ty	vbhn67 d76 dieu 76 quyen cua chu so huu cong ty
+VBHN67/D77	Điều 77. Nghĩa vụ của chủ sở hữu công ty	vbhn67 d77 dieu 77 nghia vu cua chu so huu cong ty
+VBHN67/D78	Điều 78. Thực hiện quyền của chủ sở hữu công ty trong một số trường hợp đặc biệt	vbhn67 d78 dieu 78 thuc hien quyen cua chu so huu cong ty trong mot so truong hop dac biet
+VBHN67/D79	Điều 79. Cơ cấu tổ chức quản lý của công ty trách nhiệm hữu hạn một thành viên do tổ chức làm chủ sở hữu	vbhn67 d79 dieu 79 co cau to chuc quan ly cua cong ty trach nhiem huu han mot thanh vien do to chuc lam chu so huu
+VBHN67/D80	Điều 80. Hội đồng thành viên	vbhn67 d80 dieu 80 hoi dong thanh vien
+VBHN67/D81	Điều 81. Chủ tịch công ty	vbhn67 d81 dieu 81 chu tich cong ty
+VBHN67/D82	Điều 82. Giám đốc, Tổng giám đốc	vbhn67 d82 dieu 82 giam doc tong giam doc
+VBHN67/D83	Điều 83. Trách nhiệm của thành viên Hội đồng thành viên, Chủ tịch công ty, Giám đốc, Tổng giám đốc và người quản lý khác, Kiểm soát viên	vbhn67 d83 dieu 83 trach nhiem cua thanh vien hoi dong thanh vien chu tich cong ty giam doc tong giam doc va nguoi quan ly khac kiem soat vien
+VBHN67/D84	Điều 84. Tiền lương, thù lao, thưởng và lợi ích khác của người quản lý công ty và Kiểm soát viên	vbhn67 d84 dieu 84 tien luong thu lao thuong va loi ich khac cua nguoi quan ly cong ty va kiem soat vien
+VBHN67/D85	Điều 85. Cơ cấu tổ chức quản lý công ty trách nhiệm hữu hạn một thành viên do cá nhân làm chủ sở hữu	vbhn67 d85 dieu 85 co cau to chuc quan ly cong ty trach nhiem huu han mot thanh vien do ca nhan lam chu so huu
+VBHN67/D86	Điều 86. Hợp đồng, giao dịch của công ty với những người có liên quan	vbhn67 d86 dieu 86 hop dong giao dich cua cong ty voi nhung nguoi co lien quan
+VBHN67/D87	Điều 87. Tăng, giảm vốn điều lệ	vbhn67 d87 dieu 87 tang giam von dieu le
+VBHN67/D88	Điều 88. Doanh nghiệp nhà nước	vbhn67 d88 dieu 88 doanh nghiep nha nuoc
+VBHN67/D89	Điều 89. Áp dụng quy định đối với doanh nghiệp nhà nước	vbhn67 d89 dieu 89 ap dung quy dinh doi voi doanh nghiep nha nuoc
+VBHN67/D90	Điều 90. Cơ cấu tổ chức quản lý	vbhn67 d90 dieu 90 co cau to chuc quan ly
+VBHN67/D91	Điều 91. Hội đồng thành viên	vbhn67 d91 dieu 91 hoi dong thanh vien
+VBHN67/D92	Điều 92. Quyền và nghĩa vụ của Hội đồng thành viên	vbhn67 d92 dieu 92 quyen va nghia vu cua hoi dong thanh vien
+VBHN67/D93	Điều 93. Tiêu chuẩn và điều kiện của thành viên Hội đồng thành viên	vbhn67 d93 dieu 93 tieu chuan va dieu kien cua thanh vien hoi dong thanh vien
+VBHN67/D94	Điều 94. Miễn nhiệm, cách chức thành viên Hội đồng thành viên	vbhn67 d94 dieu 94 mien nhiem cach chuc thanh vien hoi dong thanh vien
+VBHN67/D95	Điều 95. Chủ tịch Hội đồng thành viên	vbhn67 d95 dieu 95 chu tich hoi dong thanh vien
+VBHN67/D96	Điều 96. Quyền và nghĩa vụ của thành viên Hội đồng thành viên	vbhn67 d96 dieu 96 quyen va nghia vu cua thanh vien hoi dong thanh vien
+VBHN67/D97	Điều 97. Trách nhiệm của Chủ tịch và thành viên khác của Hội đồng thành viên	vbhn67 d97 dieu 97 trach nhiem cua chu tich va thanh vien khac cua hoi dong thanh vien
+VBHN67/D98	Điều 98. Chế độ làm việc, điều kiện và thể thức tiến hành họp Hội đồng thành viên	vbhn67 d98 dieu 98 che do lam viec dieu kien va the thuc tien hanh hop hoi dong thanh vien
+VBHN67/D99	Điều 99. Chủ tịch công ty	vbhn67 d99 dieu 99 chu tich cong ty
+VBHN67/D100	Điều 100. Giám đốc, Tổng giám đốc và Phó giám đốc, Phó Tổng giám đốc	vbhn67 d100 dieu 100 giam doc tong giam doc va pho giam doc pho tong giam doc
+VBHN67/D101	Điều 101. Tiêu chuẩn, điều kiện của Giám đốc, Tổng giám đốc	vbhn67 d101 dieu 101 tieu chuan dieu kien cua giam doc tong giam doc
+VBHN67/D102	Điều 102. Miễn nhiệm, cách chức đối với Giám đốc, Tổng giám đốc và người quản lý khác của công ty, Kế toán trưởng	vbhn67 d102 dieu 102 mien nhiem cach chuc doi voi giam doc tong giam doc va nguoi quan ly khac cua cong ty ke toan truong
+VBHN67/D103	Điều 103. Ban kiểm soát, Kiểm soát viên	vbhn67 d103 dieu 103 ban kiem soat kiem soat vien
+VBHN67/D104	Điều 104. Nghĩa vụ của Ban kiểm soát	vbhn67 d104 dieu 104 nghia vu cua ban kiem soat
+VBHN67/D105	Điều 105. Quyền của Ban kiểm soát	vbhn67 d105 dieu 105 quyen cua ban kiem soat
+VBHN67/D106	Điều 106. Chế độ làm việc của Ban kiểm soát	vbhn67 d106 dieu 106 che do lam viec cua ban kiem soat
+VBHN67/D107	Điều 107. Trách nhiệm của Kiểm soát viên	vbhn67 d107 dieu 107 trach nhiem cua kiem soat vien
+VBHN67/D108	Điều 108. Miễn nhiệm, cách chức Trưởng Ban kiểm soát, Kiểm soát viên	vbhn67 d108 dieu 108 mien nhiem cach chuc truong ban kiem soat kiem soat vien
+VBHN67/D109	Điều 109. Công bố thông tin định kỳ	vbhn67 d109 dieu 109 cong bo thong tin dinh ky
+VBHN67/D110	Điều 110. Công bố thông tin bất thường	vbhn67 d110 dieu 110 cong bo thong tin bat thuong
+VBHN67/D111	Điều 111. Công ty cổ phần	vbhn67 d111 dieu 111 cong ty co phan
+VBHN67/D112	Điều 112. Vốn của công ty cổ phần	vbhn67 d112 dieu 112 von cua cong ty co phan
+VBHN67/D113	Điều 113. Thanh toán cổ phần đã đăng ký mua khi đăng ký thành lập doanh nghiệp	vbhn67 d113 dieu 113 thanh toan co phan da dang ky mua khi dang ky thanh lap doanh nghiep
+VBHN67/D114	Điều 114. Các loại cổ phần	vbhn67 d114 dieu 114 cac loai co phan
+VBHN67/D115	Điều 115. Quyền của cổ đông phổ thông	vbhn67 d115 dieu 115 quyen cua co dong pho thong
+VBHN67/D116	Điều 116. Cổ phần ưu đãi biểu quyết và quyền của cổ đông sở hữu cổ phần ưu đãi biểu quyết	vbhn67 d116 dieu 116 co phan uu dai bieu quyet va quyen cua co dong so huu co phan uu dai bieu quyet
+VBHN67/D117	Điều 117. Cổ phần ưu đãi cổ tức và quyền của cổ đông sở hữu cổ phần ưu đãi cổ tức	vbhn67 d117 dieu 117 co phan uu dai co tuc va quyen cua co dong so huu co phan uu dai co tuc
+VBHN67/D118	Điều 118. Cổ phần ưu đãi hoàn lại và quyền của cổ đông sở hữu cổ phần ưu đãi hoàn lại	vbhn67 d118 dieu 118 co phan uu dai hoan lai va quyen cua co dong so huu co phan uu dai hoan lai
+VBHN67/D119	Điều 119. Nghĩa vụ của cổ đông	vbhn67 d119 dieu 119 nghia vu cua co dong
+VBHN67/D120	Điều 120. Cổ phần phổ thông của cổ đông sáng lập	vbhn67 d120 dieu 120 co phan pho thong cua co dong sang lap
+VBHN67/D121	Điều 121. Cổ phiếu	vbhn67 d121 dieu 121 co phieu
+VBHN67/D122	Điều 122. Sổ đăng ký cổ đông	vbhn67 d122 dieu 122 so dang ky co dong
+VBHN67/D123	Điều 123. Chào bán cổ phần	vbhn67 d123 dieu 123 chao ban co phan
+VBHN67/D124	Điều 124. Chào bán cổ phần cho cổ đông hiện hữu	vbhn67 d124 dieu 124 chao ban co phan cho co dong hien huu
+VBHN67/D125	Điều 125. Chào bán cổ phần riêng lẻ	vbhn67 d125 dieu 125 chao ban co phan rieng le
+VBHN67/D126	Điều 126. Bán cổ phần	vbhn67 d126 dieu 126 ban co phan
+VBHN67/D127	Điều 127. Chuyển nhượng cổ phần	vbhn67 d127 dieu 127 chuyen nhuong co phan
+VBHN67/D128	Điều 128. Chào bán trái phiếu riêng lẻ	vbhn67 d128 dieu 128 chao ban trai phieu rieng le
+VBHN67/D129	Điều 129. Trình tự, thủ tục chào bán và chuyển nhượng trái phiếu riêng lẻ	vbhn67 d129 dieu 129 trinh tu thu tuc chao ban va chuyen nhuong trai phieu rieng le
+VBHN67/D130	Điều 130. Quyết định chào bán trái phiếu riêng lẻ	vbhn67 d130 dieu 130 quyet dinh chao ban trai phieu rieng le
+VBHN67/D131	Điều 131. Mua cổ phần, trái phiếu	vbhn67 d131 dieu 131 mua co phan trai phieu
+VBHN67/D132	Điều 132. Mua lại cổ phần theo yêu cầu của cổ đông	vbhn67 d132 dieu 132 mua lai co phan theo yeu cau cua co dong
+VBHN67/D133	Điều 133. Mua lại cổ phần theo quyết định của công ty	vbhn67 d133 dieu 133 mua lai co phan theo quyet dinh cua cong ty
+VBHN67/D134	Điều 134. Điều kiện thanh toán và xử lý các cổ phần được mua lại	vbhn67 d134 dieu 134 dieu kien thanh toan va xu ly cac co phan duoc mua lai
+VBHN67/D135	Điều 135. Trả cổ tức	vbhn67 d135 dieu 135 tra co tuc
+VBHN67/D136	Điều 136. Thu hồi tiền thanh toán cổ phần được mua lại hoặc cổ tức	vbhn67 d136 dieu 136 thu hoi tien thanh toan co phan duoc mua lai hoac co tuc
+VBHN67/D137	Điều 137. Cơ cấu tổ chức quản lý công ty cổ phần	vbhn67 d137 dieu 137 co cau to chuc quan ly cong ty co phan
+VBHN67/D138	Điều 138. Quyền và nghĩa vụ của Đại hội đồng cổ đông	vbhn67 d138 dieu 138 quyen va nghia vu cua dai hoi dong co dong
+VBHN67/D139	Điều 139. Cuộc họp Đại hội đồng cổ đông	vbhn67 d139 dieu 139 cuoc hop dai hoi dong co dong
+VBHN67/D140	Điều 140. Triệu tập họp Đại hội đồng cổ đông	vbhn67 d140 dieu 140 trieu tap hop dai hoi dong co dong
+VBHN67/D141	Điều 141. Danh sách cổ đông có quyền dự họp Đại hội đồng cổ đông	vbhn67 d141 dieu 141 danh sach co dong co quyen du hop dai hoi dong co dong
+VBHN67/D142	Điều 142. Chương trình và nội dung họp Đại hội đồng cổ đông	vbhn67 d142 dieu 142 chuong trinh va noi dung hop dai hoi dong co dong
+VBHN67/D143	Điều 143. Mời họp Đại hội đồng cổ đông	vbhn67 d143 dieu 143 moi hop dai hoi dong co dong
+VBHN67/D144	Điều 144. Thực hiện quyền dự họp Đại hội đồng cổ đông	vbhn67 d144 dieu 144 thuc hien quyen du hop dai hoi dong co dong
+VBHN67/D145	Điều 145. Điều kiện tiến hành họp Đại hội đồng cổ đông	vbhn67 d145 dieu 145 dieu kien tien hanh hop dai hoi dong co dong
+VBHN67/D146	Điều 146. Thể thức tiến hành họp và biểu quyết tại cuộc họp Đại hội đồng cổ đông	vbhn67 d146 dieu 146 the thuc tien hanh hop va bieu quyet tai cuoc hop dai hoi dong co dong
+VBHN67/D147	Điều 147. Hình thức thông qua nghị quyết Đại hội đồng cổ đông	vbhn67 d147 dieu 147 hinh thuc thong qua nghi quyet dai hoi dong co dong
+VBHN67/D148	Điều 148. Điều kiện để nghị quyết Đại hội đồng cổ đông được thông qua	vbhn67 d148 dieu 148 dieu kien de nghi quyet dai hoi dong co dong duoc thong qua
+VBHN67/D149	Điều 149. Thẩm quyền và thể thức lấy ý kiến cổ đông bằng văn bản để thông qua nghị quyết Đại hội đồng cổ đông	vbhn67 d149 dieu 149 tham quyen va the thuc lay y kien co dong bang van ban de thong qua nghi quyet dai hoi dong co dong
+VBHN67/D150	Điều 150. Biên bản họp Đại hội đồng cổ đông	vbhn67 d150 dieu 150 bien ban hop dai hoi dong co dong
+VBHN67/D151	Điều 151. Yêu cầu hủy bỏ nghị quyết Đại hội đồng cổ đông	vbhn67 d151 dieu 151 yeu cau huy bo nghi quyet dai hoi dong co dong
+VBHN67/D152	Điều 152. Hiệu lực của nghị quyết Đại hội đồng cổ đông	vbhn67 d152 dieu 152 hieu luc cua nghi quyet dai hoi dong co dong
+VBHN67/D153	Điều 153. Hội đồng quản trị	vbhn67 d153 dieu 153 hoi dong quan tri
+VBHN67/D154	Điều 154. Nhiệm kỳ và số lượng thành viên Hội đồng quản trị	vbhn67 d154 dieu 154 nhiem ky va so luong thanh vien hoi dong quan tri
+VBHN67/D155	Điều 155. Cơ cấu tổ chức, tiêu chuẩn và điều kiện làm thành viên Hội đồng quản trị	vbhn67 d155 dieu 155 co cau to chuc tieu chuan va dieu kien lam thanh vien hoi dong quan tri
+VBHN67/D156	Điều 156. Chủ tịch Hội đồng quản trị	vbhn67 d156 dieu 156 chu tich hoi dong quan tri
+VBHN67/D157	Điều 157. Cuộc họp Hội đồng quản trị	vbhn67 d157 dieu 157 cuoc hop hoi dong quan tri
+VBHN67/D158	Điều 158. Biên bản họp Hội đồng quản trị	vbhn67 d158 dieu 158 bien ban hop hoi dong quan tri
+VBHN67/D159	Điều 159. Quyền được cung cấp thông tin của thành viên Hội đồng quản trị	vbhn67 d159 dieu 159 quyen duoc cung cap thong tin cua thanh vien hoi dong quan tri
+VBHN67/D160	Điều 160. Miễn nhiệm, bãi nhiệm, thay thế và bổ sung thành viên Hội đồng quản trị	vbhn67 d160 dieu 160 mien nhiem bai nhiem thay the va bo sung thanh vien hoi dong quan tri
+VBHN67/D161	Điều 161. Ủy ban kiểm toán	vbhn67 d161 dieu 161 uy ban kiem toan
+VBHN67/D162	Điều 162. Giám đốc, Tổng giám đốc công ty	vbhn67 d162 dieu 162 giam doc tong giam doc cong ty
+VBHN67/D163	Điều 163. Tiền lương, thù lao, thưởng và lợi ích khác của thành viên Hội đồng quản trị, Giám đốc, Tổng Giám đốc	vbhn67 d163 dieu 163 tien luong thu lao thuong va loi ich khac cua thanh vien hoi dong quan tri giam doc tong giam doc
+VBHN67/D164	Điều 164. Công khai các lợi ích liên quan	vbhn67 d164 dieu 164 cong khai cac loi ich lien quan
+VBHN67/D165	Điều 165. Trách nhiệm của người quản lý công ty	vbhn67 d165 dieu 165 trach nhiem cua nguoi quan ly cong ty
+VBHN67/D166	Điều 166. Quyền khởi kiện đối với thành viên Hội đồng quản trị, Giám đốc, Tổng giám đốc	vbhn67 d166 dieu 166 quyen khoi kien doi voi thanh vien hoi dong quan tri giam doc tong giam doc
+VBHN67/D167	Điều 167. Chấp thuận hợp đồng, giao dịch giữa công ty với người có liên quan	vbhn67 d167 dieu 167 chap thuan hop dong giao dich giua cong ty voi nguoi co lien quan
+VBHN67/D168	Điều 168. Ban kiểm soát	vbhn67 d168 dieu 168 ban kiem soat
+VBHN67/D169	Điều 169. Tiêu chuẩn và điều kiện của Kiểm soát viên	vbhn67 d169 dieu 169 tieu chuan va dieu kien cua kiem soat vien
+VBHN67/D170	Điều 170. Quyền và nghĩa vụ của Ban kiểm soát	vbhn67 d170 dieu 170 quyen va nghia vu cua ban kiem soat
+VBHN67/D171	Điều 171. Quyền được cung cấp thông tin của Ban kiểm soát	vbhn67 d171 dieu 171 quyen duoc cung cap thong tin cua ban kiem soat
+VBHN67/D172	Điều 172. Tiền lương, thù lao, thưởng và lợi ích khác của Kiểm soát viên	vbhn67 d172 dieu 172 tien luong thu lao thuong va loi ich khac cua kiem soat vien
+VBHN67/D173	Điều 173. Trách nhiệm của Kiểm soát viên	vbhn67 d173 dieu 173 trach nhiem cua kiem soat vien
+VBHN67/D174	Điều 174. Miễn nhiệm, bãi nhiệm Kiểm soát viên	vbhn67 d174 dieu 174 mien nhiem bai nhiem kiem soat vien
+VBHN67/D175	Điều 175. Trình báo cáo hằng năm	vbhn67 d175 dieu 175 trinh bao cao hang nam
+VBHN67/D176	Điều 176. Công khai thông tin	vbhn67 d176 dieu 176 cong khai thong tin
+VBHN67/D177	Điều 177. Công ty hợp danh	vbhn67 d177 dieu 177 cong ty hop danh
+VBHN67/D178	Điều 178. Thực hiện góp vốn và cấp giấy chứng nhận phần vốn góp	vbhn67 d178 dieu 178 thuc hien gop von va cap giay chung nhan phan von gop
+VBHN67/D179	Điều 179. Tài sản của công ty hợp danh	vbhn67 d179 dieu 179 tai san cua cong ty hop danh
+VBHN67/D180	Điều 180. Hạn chế quyền đối với thành viên hợp danh	vbhn67 d180 dieu 180 han che quyen doi voi thanh vien hop danh
+VBHN67/D181	Điều 181. Quyền và nghĩa vụ của thành viên hợp danh	vbhn67 d181 dieu 181 quyen va nghia vu cua thanh vien hop danh
+VBHN67/D182	Điều 182. Hội đồng thành viên	vbhn67 d182 dieu 182 hoi dong thanh vien
+VBHN67/D183	Điều 183. Triệu tập họp Hội đồng thành viên	vbhn67 d183 dieu 183 trieu tap hop hoi dong thanh vien
+VBHN67/D184	Điều 184. Điều hành kinh doanh của công ty hợp danh	vbhn67 d184 dieu 184 dieu hanh kinh doanh cua cong ty hop danh
+VBHN67/D185	Điều 185. Chấm dứt tư cách thành viên hợp danh	vbhn67 d185 dieu 185 cham dut tu cach thanh vien hop danh
+VBHN67/D186	Điều 186. Tiếp nhận thành viên mới	vbhn67 d186 dieu 186 tiep nhan thanh vien moi
+VBHN67/D187	Điều 187. Quyền và nghĩa vụ của thành viên góp vốn	vbhn67 d187 dieu 187 quyen va nghia vu cua thanh vien gop von
+VBHN67/D188	Điều 188. Doanh nghiệp tư nhân	vbhn67 d188 dieu 188 doanh nghiep tu nhan
+VBHN67/D189	Điều 189. Vốn đầu tư của chủ doanh nghiệp tư nhân	vbhn67 d189 dieu 189 von dau tu cua chu doanh nghiep tu nhan
+VBHN67/D190	Điều 190. Quản lý doanh nghiệp tư nhân	vbhn67 d190 dieu 190 quan ly doanh nghiep tu nhan
+VBHN67/D191	Điều 191. Cho thuê doanh nghiệp tư nhân	vbhn67 d191 dieu 191 cho thue doanh nghiep tu nhan
+VBHN67/D192	Điều 192. Bán doanh nghiệp tư nhân	vbhn67 d192 dieu 192 ban doanh nghiep tu nhan
+VBHN67/D193	Điều 193. Thực hiện quyền của chủ doanh nghiệp tư nhân trong một số trường hợp đặc biệt	vbhn67 d193 dieu 193 thuc hien quyen cua chu doanh nghiep tu nhan trong mot so truong hop dac biet
+VBHN67/D194	Điều 194. Tập đoàn kinh tế, tổng công ty	vbhn67 d194 dieu 194 tap doan kinh te tong cong ty
+VBHN67/D195	Điều 195. Công ty mẹ, công ty con	vbhn67 d195 dieu 195 cong ty me cong ty con
+VBHN67/D196	Điều 196. Quyền, nghĩa vụ và trách nhiệm của công ty mẹ đối với công ty con	vbhn67 d196 dieu 196 quyen nghia vu va trach nhiem cua cong ty me doi voi cong ty con
+VBHN67/D197	Điều 197. Báo cáo tài chính của công ty mẹ, công ty con	vbhn67 d197 dieu 197 bao cao tai chinh cua cong ty me cong ty con
+VBHN67/D198	Điều 198. Chia công ty	vbhn67 d198 dieu 198 chia cong ty
+VBHN67/D199	Điều 199. Tách công ty	vbhn67 d199 dieu 199 tach cong ty
+VBHN67/D200	Điều 200. Hợp nhất công ty	vbhn67 d200 dieu 200 hop nhat cong ty
+VBHN67/D201	Điều 201. Sáp nhập công ty	vbhn67 d201 dieu 201 sap nhap cong ty
+VBHN67/D202	Điều 202. Chuyển đổi công ty trách nhiệm hữu hạn thành công ty cổ phần	vbhn67 d202 dieu 202 chuyen doi cong ty trach nhiem huu han thanh cong ty co phan
+VBHN67/D203	Điều 203. Chuyển đổi công ty cổ phần thành công ty trách nhiệm hữu hạn một thành viên	vbhn67 d203 dieu 203 chuyen doi cong ty co phan thanh cong ty trach nhiem huu han mot thanh vien
+VBHN67/D204	Điều 204. Chuyển đổi công ty cổ phần thành công ty trách nhiệm hữu hạn hai thành viên trở lên	vbhn67 d204 dieu 204 chuyen doi cong ty co phan thanh cong ty trach nhiem huu han hai thanh vien tro len
+VBHN67/D205	Điều 205. Chuyển đổi doanh nghiệp tư nhân thành công ty trách nhiệm hữu hạn, công ty cổ phần, công ty hợp danh	vbhn67 d205 dieu 205 chuyen doi doanh nghiep tu nhan thanh cong ty trach nhiem huu han cong ty co phan cong ty hop danh
+VBHN67/D206	Điều 206. Tạm ngừng, đình chỉ hoạt động, chấm dứt kinh doanh	vbhn67 d206 dieu 206 tam ngung dinh chi hoat dong cham dut kinh doanh
+VBHN67/D207	Điều 207. Các trường hợp và điều kiện giải thể doanh nghiệp	vbhn67 d207 dieu 207 cac truong hop va dieu kien giai the doanh nghiep
+VBHN67/D208	Điều 208. Trình tự, thủ tục giải thể doanh nghiệp	vbhn67 d208 dieu 208 trinh tu thu tuc giai the doanh nghiep
+VBHN67/D209	Điều 209. Giải thể doanh nghiệp trong trường hợp bị thu hồi Giấy chứng nhận đăng ký doanh nghiệp hoặc theo quyết định của Tòa án	vbhn67 d209 dieu 209 giai the doanh nghiep trong truong hop bi thu hoi giay chung nhan dang ky doanh nghiep hoac theo quyet dinh cua toa an
+VBHN67/D210	Điều 210. Hồ sơ giải thể doanh nghiệp	vbhn67 d210 dieu 210 ho so giai the doanh nghiep
+VBHN67/D211	Điều 211. Các hoạt động bị cấm kể từ khi có quyết định giải thể	vbhn67 d211 dieu 211 cac hoat dong bi cam ke tu khi co quyet dinh giai the
+VBHN67/D212	Điều 212. Thu hồi Giấy chứng nhận đăng ký doanh nghiệp	vbhn67 d212 dieu 212 thu hoi giay chung nhan dang ky doanh nghiep
+VBHN67/D213	Điều 213. Chấm dứt hoạt động chi nhánh, văn phòng đại diện, địa điểm kinh doanh	vbhn67 d213 dieu 213 cham dut hoat dong chi nhanh van phong dai dien dia diem kinh doanh
+VBHN67/D214	Điều 214. Phá sản doanh nghiệp	vbhn67 d214 dieu 214 pha san doanh nghiep
+VBHN67/D215	Điều 215. Trách nhiệm các cơ quan quản lý nhà nước	vbhn67 d215 dieu 215 trach nhiem cac co quan quan ly nha nuoc
+VBHN67/D216	Điều 216. Cơ quan đăng ký kinh doanh	vbhn67 d216 dieu 216 co quan dang ky kinh doanh
+VBHN67/D217	Điều 217. Điều khoản thi hành	vbhn67 d217 dieu 217 dieu khoan thi hanh
+VBHN67/D218	Điều 218. Quy định chuyển tiếp	vbhn67 d218 dieu 218 quy dinh chuyen tiep
 VBHN68/D1	Điều 1. Phạm vi điều chỉnh	vbhn68 d1 dieu 1 pham vi dieu chinh
 VBHN68/D2	Điều 2. Đối tượng áp dụng	vbhn68 d2 dieu 2 doi tuong ap dung
 VBHN68/D3	Điều 3. Hình thức xử phạt	vbhn68 d3 dieu 3 hinh thuc xu phat
