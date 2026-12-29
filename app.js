@@ -4505,6 +4505,13 @@ if (document.readyState === "loading") {
         const thau = /goi thau|nha thau|dau thau|chi dinh thau|chao hang|mua sam|lua chon nha thau/.test(f);
         if (thau && /\d+(?:[.,]\d+)?\s*(trieu|ty)\b/.test(f)) them.push("hạn mức chỉ định thầu rút gọn giá gói thầu không quá");
         if (thau && /trinh tu|thu tuc|quy trinh|cac buoc/.test(f)) them.push("quy trình lựa chọn nhà thầu");
+        /* 29/12/2026: "dự án / công trình / vốn nhà nước + số tiền" mà không nói gói thầu -> kéo cả đường chi thường xuyên (NĐ 104/2026) và hạn mức chỉ định thầu */
+        const tien = /\d+(?:[.,]\d+)?\s*(trieu|ty)\b/.test(f);
+        if (!thau && tien && /du an|cong trinh|von nha nuoc|ngan sach|sua chua|cai tao|nang cap|hang muc/.test(f)
+            && /quy trinh|thu tuc|trinh tu|cac buoc|lam gi|the nao|phai lam/.test(f) && !/dinh muc|chi phi|quyet toan|tham tra|thanh toan/.test(f)) {
+          them.push("chi thường xuyên sửa chữa cải tạo nâng cấp hạng mục công trình dự toán kinh phí thực hiện");
+          them.push("hạn mức chỉ định thầu rút gọn giá gói thầu không quá");
+        }
         return them.length ? q + " " + them.join(" ") : q;
       }
 
@@ -4556,6 +4563,7 @@ if (document.readyState === "loading") {
           if (a.doc.vai === "sua_doi") s *= .8;
           if (a.doc.hieu_luc && a.doc.hieu_luc > today && !nhac.has(a.doc.id) && !moi) s *= .45;   // chưa có hiệu lực
           if (linhVuc === "dau_thau" && (a.doc.bo || []).includes(linhVuc)) s *= 1.3;
+          if (linhVuc !== "xu_phat" && (a.doc.bo || []).includes("xu_phat")) s *= .5;   // 29/12/2026: không hỏi xử phạt thì hạ điểm văn bản xử phạt
           return [i, s];
         }).sort((x, y) => y[1] - x[1]);
         const out = [], dem = new Map();
