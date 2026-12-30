@@ -814,7 +814,14 @@ body.ai-open .ai-fab, body.mm-open .ai-fab { display: none; }
     .tn-loi-tat { display: flex; gap: 8px; margin: 0 0 14px; }
     .tn-loi-tat button { flex: 1 1 0; min-height: 40px; padding: 5px 8px; border: 1px solid #b9cdbf; border-radius: 8px; background: #fff; color: var(--forest); font-size: 14px; font-weight: 600; white-space: nowrap; }
     .tn-loi-tat button:hover { background: #eef6ef; }
-    .tn-loi-tat-chinh { max-width: 360px; margin: 16px auto 0; }
+    .tn-loi-tat-chinh { flex-wrap: wrap; max-width: 500px; margin: 16px auto 0; }
+    .vb-cu p { margin: 4px 0; line-height: 1.45; }
+    .vb-cu .vb-cu-ten { display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: center; }
+    .results .vb-cu { border: 1px solid var(--line); border-left: 4px solid var(--tn-do, #a33); border-radius: 6px; padding: 8px 10px; margin: 6px 2px 8px; background: #fffdf8; }
+    .side .tn-loi-tat { flex-wrap: wrap; }
+    .vb-cu .tn-het { color: #9b1c1c; background: #fbe3e1; }
+    .vb-cu .tn-sap { color: #5b4300; background: #fff0b8; }
+    .results .vb-cu a { display: inline; padding: 0; text-decoration: underline; }
     .tn-loc { display: flex; gap: 6px; padding: 2px 4px 8px; border-bottom: 1px solid var(--line); margin-bottom: 4px; }
     .tn-loc select { flex: 1 1 0; min-width: 0; min-height: 38px; font-size: 14px; border: 1px solid #b9cdbf; border-radius: 6px; background: #fff; }
 
@@ -1208,7 +1215,7 @@ dialog.wide .dialog-head { position: sticky; top: 0; z-index: 2; }
   <div class="layout">
     <aside class="side catalog" id="catalog" aria-labelledby="catalog-title">
       <h2 id="catalog-title">Danh mục văn bản</h2>
-      <div class="tn-loi-tat"><button type="button" data-tn-mo="tn">📖 Thuật ngữ</button><button type="button" data-tn-mo="luu">★ Đã lưu</button></div>
+      <div class="tn-loi-tat"><button type="button" data-tn-mo="tn">📖 Thuật ngữ</button><button type="button" data-tn-mo="cu">🔁 Văn bản cũ → mới</button><button type="button" data-tn-mo="luu">★ Đã lưu</button></div>
       <nav id="tree" aria-label="Danh mục và mục lục văn bản"></nav>
     </aside>
     <main><div class="page" id="page"></div></main>
@@ -1279,7 +1286,7 @@ dialog.wide .dialog-head { position: sticky; top: 0; z-index: 2; }
   const bao = document.getElementById("nap-du-lieu");
   // 19/12/2026: GitHub Pages cho trình duyệt giữ index.html ~10 phút -> hỏi phien_ban.txt (không qua bộ nhớ đệm);
   // có bản mới hơn thì mở lại chính trang với ?v=<bản mới> (địa chỉ mới nên tải index.html mới), mỗi bản chỉ chuyển 1 lần.
-  let pb = "20261229144421";
+  let pb = "20261230215902";
   try {
     const t = await fetch("phien_ban.txt?t=" + Date.now(), { cache: "no-store" });
     const s = t.ok ? (await t.text()).trim() : "";

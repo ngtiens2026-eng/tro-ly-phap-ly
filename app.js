@@ -8,6 +8,8 @@
     const units = new Map(Object.entries(data.don_vi || {}));
     const edges = data.canh || [];
     const questions = data.hoi_dap || [];
+    /* 30/12/2026: văn bản cũ (hết hiệu lực) -> văn bản thay; dựng bằng lam_van_ban_cu.py, căn cứ là điều hiệu lực thi hành trong kho */
+    const vanBanCu = data.van_ban_cu || { toan_bo: [], mot_phan: [] };
     const sectors = [
       ["xay_dung", "I. VĂN BẢN XÂY DỰNG"],
       ["dau_thau", "II. VĂN BẢN ĐẤU THẦU"],
@@ -355,7 +357,7 @@
       const hl = hieuLucSection();
       if (hl) page.append(hl);
       const loiTat = el("div", undefined, "tn-loi-tat tn-loi-tat-chinh");
-      for (const [k, t] of [["tn", "📖 Thuật ngữ"], ["luu", "★ Đã lưu"]]) { const b = el("button", t); b.type = "button"; b.dataset.tnMo = k; loiTat.append(b); }
+      for (const [k, t] of [["tn", "📖 Thuật ngữ"], ["cu", "🔁 Văn bản cũ → mới"], ["luu", "★ Đã lưu"]]) { const b = el("button", t); b.type = "button"; b.dataset.tnMo = k; loiTat.append(b); }
       head.append(loiTat);
       head.append(tiles, el("p", `Dữ liệu tạo lúc ${data.tao_luc || "chưa ghi"}`, "meta"));
       for (const [sector, title] of sectors) {
@@ -498,6 +500,7 @@
       if (v.k === "tt") return "so sánh luật cũ – mới";
       if (v.k === "tn") return "thuật ngữ";
       if (v.k === "luu") return "mục đã lưu";
+      if (v.k === "cu") return "văn bản cũ → mới";
       if (v.k === "dieu") return refName(v.v) || v.v;
       if (v.k === "edgesIn") return "sửa đổi / hướng dẫn " + (refName(v.v) || v.v);
       return "danh sách sửa đổi / hướng dẫn";
@@ -533,6 +536,7 @@
       else if (v.k === "tt") thayTheView(v.v);
       else if (v.k === "tn") thuatNguView(v.v);
       else if (v.k === "luu") luuView();
+      else if (v.k === "cu") vanBanCuView(v.v);
       else if (v.k === "dieu") dieuView(v.v);
       else answerView(v.v);
       anchor = anchorEl || null;
@@ -1579,6 +1583,75 @@
       return out.filter(o => !o[2] || !co.has(o[0]) && co.add(o[0]));
     }
     setTimeout(() => (window.requestIdleCallback || (f => f()))(() => { if (!rankIx) buildRankIx(); }), 2500);   /* dựng sẵn chỉ mục cho lần tìm đầu */
+    /* ---- văn bản cũ → văn bản đang áp dụng ---- */
+    function timVbCu(raw) {   // chỉ nhận câu có số hiệu dạng 15/2021 (kèm hoặc không kèm cơ quan ban hành)
+      const q = fold(raw).replace(/\s*\/\s*/g, "/"), ra = [];
+      for (const m of q.matchAll(/(?:^|[^\d\/])(\d{1,3})\/(\d{4})(\/[a-z][a-z0-9-]*)?/g)) {
+        const so = m[1].padStart(2, "0") + "/" + m[2], duoi = m[3] || "";
+        for (const x of [...vanBanCu.toan_bo, ...vanBanCu.mot_phan]) {
+          const s = fold(x.so);
+          if (!s.startsWith(so + "/") && !s.startsWith(m[1] + "/" + m[2] + "/")) continue;
+          if (duoi && !s.slice(s.indexOf("/", 4)).startsWith(duoi)) continue;
+          if (!ra.includes(x)) ra.push(x);
+        }
+      }
+      return ra;
+    }
+    function vbThay(x) {   // đi tiếp nếu văn bản thay cũng đã hết hiệu lực
+      let ma = x.boi;
+      for (let i = 0; i < 4; i++) {
+        const d = docs.get(owner(ma));
+        if (!d || !expired(d)) break;
+        const so = [d.so_hieu, docs.get(d.hop_nhat_cua)?.so_hieu];
+        const y = vanBanCu.toan_bo.find(z => so.includes(z.so));
+        if (!y || y.boi === ma) break;
+        ma = y.boi;
+      }
+      return ma;
+    }
+    function theVbCu(x, trongKhung) {
+      const the = el("section", null, "tn-hop vb-cu"), lk = (ma, chu) => trongKhung ? inPlace(routeLink(ma, chu), ma) : routeLink(ma, chu);
+      const dau = el("p", null, "vb-cu-ten"), noi = (nhan, ...o) => { const p = el("p"); p.append(el("b", nhan + " "), ...o); the.append(p); };
+      dau.append(el("b", `${x.loai} ${x.so}`), " ");
+      the.append(dau);
+      if (x.phan) {
+        dau.append(el("span", "Hết hiệu lực một phần", "tn-nhan tn-sap"));
+        noi("Phần đã bỏ ghi tại:", ...x.phan.flatMap((p, i) => [i ? "; " : "", lk(p.boi, refName(p.boi))]), ".");
+        the.append(el("p", "Các phần khác của văn bản này phải tra riêng, trang chưa có nguyên văn.", "tn-mo"));
+        return the;
+      }
+      const roi = x.het <= today, ma = vbThay(x), d = docs.get(owner(ma));
+      dau.append(el("span", (roi ? "Hết hiệu lực từ " : "Sẽ hết hiệu lực từ ") + date(x.het), "tn-nhan " + (roi ? "tn-het" : "tn-sap")));
+      if (x.ten) the.append(el("p", x.ten));
+      if (!d) return the;
+      noi(roi ? "Nay áp dụng:" : "Văn bản thay:", routeLink(d.id, docName(d)), " — " + d.ten + ".");
+      if (x.qua) noi("Căn cứ:", `${x.cc} ${vanBanCu.toan_bo.find(z => z.so === x.qua)?.loai || "Văn bản"} ${x.qua}, văn bản này sau đó lại bị thay theo `, lk(x.boi, refName(x.boi)), ".");
+      else noi("Căn cứ:", lk(x.boi, refName(x.boi)), ".");
+      if (ma !== x.boi) noi("Tiếp đó bị thay theo:", lk(ma, refName(ma)), ".");
+      if (x.tru) noi("Ngoại lệ:", x.tru.replace(/(?:của )?(?:Luật|Nghị định|Thông tư) này/g, "của " + docName(docs.get(owner(x.boi)))) + ".");
+      return the;
+    }
+    function vanBanCuView(tu) {
+      tnKhung("Văn bản cũ → văn bản đang áp dụng", khung => {
+        const nhan = el("label", "Gõ số hiệu hoặc tên văn bản cũ", "tn-truong"), tim = el("input"), so = el("p", null, "tn-mo"), ketQua = el("div", null, "tn-ket-qua");
+        tim.type = "search"; tim.placeholder = "Ví dụ: 15/2021, quản lý chi phí"; tim.value = String(tu ?? "");
+        nhan.append(tim); so.setAttribute("role", "status");
+        khung.append(nhan, so, ketQua);
+        const nam = x => x.het || "";
+        const tatCa = [...vanBanCu.toan_bo].sort((a, b) => nam(b).localeCompare(nam(a)) || a.so.localeCompare(b.so)).concat(vanBanCu.mot_phan);
+        const chu = new Map(tatCa.map(x => [x, fold([x.loai, x.so, x.ten, x.boi && docs.get(owner(x.boi))?.ten].join(" "))]));
+        const loc = () => {
+          if (curView?.k === "cu") curView.v = tim.value;   // bấm Quay lại vẫn giữ chữ đang tìm
+          const q = fold(tim.value).split(" ").filter(Boolean), ds = tatCa.filter(x => q.every(w => chu.get(x).includes(w)));
+          so.textContent = ds.length ? `${ds.length} văn bản` : "Không có trong bảng. Bảng chỉ gồm văn bản mà điều khoản thi hành trong kho có nhắc tới.";
+          ketQua.replaceChildren(...ds.slice(0, 40).map(x => theVbCu(x, true)));
+          if (ds.length > 40) ketQua.append(el("p", "Đang hiện 40 văn bản mới hết hiệu lực gần đây nhất. Gõ thêm để thu hẹp.", "tn-mo"));
+        };
+        let hen;
+        tim.addEventListener("input", () => { clearTimeout(hen); hen = setTimeout(() => { if (khung.isConnected) loc(); }, 120); });
+        loc();
+      });
+    }
     function docMatches(doc, term) {
       const number = String(doc.so_hieu || "").split("/")[0];
       if (/^\d+$/.test(term)) return number === term;
@@ -1685,6 +1758,8 @@
         }
       }
       results.append(thanhLoc());
+      const cu = timVbCu(raw);
+      for (const x of cu.slice(0, 4)) results.append(theVbCu(x, false));
       if (cums.length) results.append(el("p", `Đúng cụm từ: ${soCum} chỗ${soCum > 40 ? ", hiện 40 chỗ đầu. Gõ thêm số hiệu, Điều hoặc chọn bộ lọc để thu hẹp" : ""}`, "muted"));
       for (const [code, label] of [...found].slice(0, 40)) {
         const a = routeLink(code, label), d = doanCua.get(code);
@@ -1694,7 +1769,7 @@
         });
         results.append(a);
       }
-      if (!found.size) results.append(el("p", locTim.loai || locTim.tt ? "Không có kết quả với bộ lọc đang chọn. Thử bỏ bớt bộ lọc." : "Không tìm thấy kết quả trong dữ liệu đã nhúng.", "muted"));
+      if (!found.size && !cu.length) results.append(el("p", locTim.loai || locTim.tt ? "Không có kết quả với bộ lọc đang chọn. Thử bỏ bớt bộ lọc." : "Không tìm thấy kết quả trong dữ liệu đã nhúng.", "muted"));
       if (found.size > 40) results.append(el("p", "Đang hiện 40 kết quả đầu. Nhập thêm từ khóa để thu hẹp.", "muted"));
       results.hidden = false;
     }
@@ -4497,10 +4572,43 @@ if (document.readyState === "loading") {
       const idf = w => { const p = IX.inv.get(w); const df = p ? p.length / 2 : 0; return Math.log(1 + (IX.N - df + .5) / (df + .5)); };
 
       /* 19/12/2026: chuẩn hóa tiền viết tắt ("100tr", "1,5 tỏi") và mở rộng ý câu hỏi để bắt đúng điều */
+      /* 30/12/2026: so theo chữ CÓ DẤU khi câu có dấu (phạt ≠ phát, sập ≠ sắp, kiện ≠ điều kiện); câu không dấu chỉ dùng mẫu không gây nhầm */
+      const cauSach = q => " " + String(q || "").toLowerCase().normalize("NFC").replace(/[^\p{L}\p{N}\/.,]+/gu, " ").replace(/[.,](?!\d)/g, " ").replace(/\s+/g, " ").trim() + " ";
+      const NOI_THUONG = [   // [mẫu có dấu, chữ thêm vào, true = dùng được cả khi gõ không dấu]
+        [/ (thi công|tiến độ|hợp đồng|nhà thầu|làm) .*(chậm|trễ|kéo dài) (?!trả|thanh)|(chậm|trễ|kéo dài|gia hạn) (tiến độ|hợp đồng|thi công)|(tiến độ|hợp đồng|thi công) .*gia hạn /, "điều chỉnh thời gian tiến độ thực hiện hợp đồng xây dựng", / (cham|tre) tien do | gia han .*(hop dong|tien do) | (hop dong|tien do) .*gia han /],
+        [/ bỏ dở | bỏ ngang | bỏ trốn | không làm nữa | (nhà thầu|đơn vị thi công) bỏ công trình /, "chấm dứt hợp đồng xây dựng vi phạm hợp đồng", true],
+        [/ (sập|đổ sập|sụt lún|lún nứt) /, "báo cáo giải quyết sự cố công trình xây dựng"],
+        [/ trượt giá | bù giá | tăng giá | giá (?!trị)([^ ]+ ){0,4}tăng /, "điều chỉnh đơn giá và giá hợp đồng xây dựng", true],
+        [/ hoàn công /, "hồ sơ hoàn thành công trình xây dựng", true],
+        [/ ứng (tiền|vốn|trước) | cho ứng /, "tạm ứng"],
+        [/ trả tiền /, "thanh toán", true],
+        [/ vật tư /, "vật liệu xây dựng, sản phẩm, cấu kiện, thiết bị", true],
+        [/ (cất|xây|làm) nhà (?!thầu).*(kênh|cống|đập|đê|sông) /, "xây dựng nhà ở, công trình trong phạm vi bảo vệ công trình thủy lợi giấy phép"],
+        [/ hết (vốn|tiền) /, "tạm dừng hợp đồng xây dựng"],
+        [/ đập bỏ | đập đi | phá bỏ | tháo dỡ /, "phá dỡ công trình xây dựng", true],
+        [/ tạm ngưng | ngưng (thi công|làm) | dừng thi công /, "tạm dừng hợp đồng xây dựng", true],
+        [/ (thay đổi|sửa|đổi) (lại )?(thiết kế|bản vẽ) /, "điều chỉnh thiết kế xây dựng", true],
+        [/ thủy lợi phí | tiền nước /, "hỗ trợ tiền sử dụng sản phẩm, dịch vụ công ích thủy lợi"],
+        [/ (có quyền|được quyền|được|ai) (xử )?phạt | phạt tới (đa )?(bao nhiêu|mấy) /, "thẩm quyền xử phạt vi phạm hành chính của Chủ tịch Ủy ban nhân dân"],
+        [/ hết (hạn )?phạt | bao lâu .*phạt /, "thời hiệu xử phạt vi phạm hành chính"],
+        [/ quan hệ với | sân sau | người nhà /, "độc lập pháp lý tài chính bảo đảm cạnh tranh trong đấu thầu"],
+        [/ (chỉ có|có) (một|1) .*(dự thầu|nộp thầu|tham dự) /, "xử lý tình huống trong đấu thầu chỉ có một nhà thầu"],
+        [/ định mức .*(không|chưa) có | (không|chưa) có .*định mức /, "xác định, sử dụng định mức xây dựng mới, định mức điều chỉnh"],
+        [/ lấn chiếm /, "vi phạm phạm vi bảo vệ công trình", true],
+        [/ (khiếu nại|(?<! (?:điều|sự|văn|cấu|linh|phụ|bưu) )kiện) .*(thầu|kết quả) /, "giải quyết kiến nghị về kết quả lựa chọn nhà thầu"]
+      ].map(([re, chu, kd]) => [re, kd instanceof RegExp ? kd : kd ? new RegExp(fold(re.source.replace(/ /g, "\u0001")).replace(/\u0001/g, " ")) : null, chu]);
+      const PHAT_HD = / phạt (vi phạm )?hợp đồng | phạt chậm |hợp đồng .* phạt | phạt .* hợp đồng /;
+      function laHoiPhat(q) {   // "bị phạt bao nhiêu", "mức phạt" là hỏi xử phạt; phạt hợp đồng, phát hành, phát sinh thì không
+        const s = cauSach(q);
+        if (/xu phat|phat tien|vi pham hanh chinh/.test(fold(s))) return true;
+        if (coDau(s)) return / phạt /.test(s) && !PHAT_HD.test(s);
+        return / (bi|muc) phat (?!sinh|hanh|hien|trien)| phat (bao nhieu|the nao|ra sao|may) /.test(s) && !/ hop dong /.test(s);
+      }
       function chuanCau(q) {
-        q = String(q || "").normalize("NFC")
-          .replace(/(\d+(?:[.,]\d+)?)\s*(?:tr|triệu|trieu|củ|cu)(?=$|[^\p{L}])/giu, "$1 triệu")
-          .replace(/(\d+(?:[.,]\d+)?)\s*(?:tỷ|tỉ|ty|ti|tỏi|toi)(?=$|[^\p{L}])/giu, "$1 tỷ");
+        q = String(q || "").normalize("NFC");
+        q = coDau(q)
+          ? q.replace(/(?<![\d\/.,])(\d{1,4}(?:[.,]\d+)?)\s*(?:tr|triệu|củ)(?=$|[^\p{L}])/giu, "$1 triệu").replace(/(?<![\d\/.,])(\d{1,4}(?:[.,]\d+)?)\s*(?:tỷ|tỉ|tỏi)(?=$|[^\p{L}])(?!\s*(?:lệ|trọng))/giu, "$1 tỷ")
+          : q.replace(/(?<![\d\/.,])(\d{1,4}(?:[.,]\d+)?)\s*(?:tr|trieu)(?=$|[^\p{L}])/giu, "$1 trieu").replace(/(?<![\d\/.,])(\d{1,4}(?:[.,]\d+)?)\s*(?:ty|ti)(?=$|[^\p{L}])(?!\s*(?:le|trong)\b)/giu, "$1 ty");
         const f = fold(q), them = [];
         const thau = /goi thau|nha thau|dau thau|chi dinh thau|chao hang|mua sam|lua chon nha thau/.test(f);
         if (thau && /\d+(?:[.,]\d+)?\s*(trieu|ty)\b/.test(f)) them.push("hạn mức chỉ định thầu rút gọn giá gói thầu không quá");
@@ -4512,31 +4620,52 @@ if (document.readyState === "loading") {
           them.push("chi thường xuyên sửa chữa cải tạo nâng cấp hạng mục công trình dự toán kinh phí thực hiện");
           them.push("hạn mức chỉ định thầu rút gọn giá gói thầu không quá");
         }
+        const s = cauSach(q), dauQ = coDau(q);
+        for (const [re, kd, chu] of NOI_THUONG) if (dauQ ? re.test(s) : kd && kd.test(s)) them.push(chu);
         return them.length ? q + " " + them.join(" ") : q;
       }
 
       function chon(q) {
+        const qGoc = q, dau = coDau(q);   // xét dấu trên câu gốc, trước khi thêm chữ
         q = chuanCau(q);
-        const dau = coDau(q);
         toks = dau ? tachDau : tachKd;
         IX = IXS[dau ? "d" : "k"] || (IXS[dau ? "d" : "k"] = buildIx(toks));
         const qf = fold(q);
         q = String(q).toLowerCase().normalize("NFC").replace(BO_CUM, " ");
         const cu = /chuyen tiep|het hieu luc|truoc day|van ban cu|nam 20(1\d|2[0-4])/.test(qf);
         const moi = /sap co hieu luc|chua co hieu luc|luat moi|van ban moi|nam 2027|tu ngay 01\/03\/2027/.test(qf);
-        const linhVuc = /goi thau|nha thau|dau thau|chi dinh thau|chao hang|mua sam|lua chon nha thau/.test(qf) ? "dau_thau"
-          : /xu phat|phat tien|vi pham hanh chinh/.test(qf) ? "xu_phat"
+        const hoiPhat = laHoiPhat(qGoc);
+        const linhVuc = hoiPhat ? "xu_phat" : /goi thau|nha thau|dau thau|chi dinh thau|chao hang|mua sam|lua chon nha thau/.test(qf) ? "dau_thau"
           : /thuy loi|kenh|cong thuy loi|de dieu/.test(qf) ? "thuy_loi" : "";
         /* văn bản được nhắc: số hiệu "214/2025", "nghị định 214", "luật 90/2025" ; tên văn bản */
         const nhac = new Set();
         const nums = new Set();
-        for (const m of qf.matchAll(/(\d{1,4})\s*\/\s*(\d{4})/g)) nums.add(m[1] + "/" + m[2]);
-        for (const m of qf.matchAll(/(?:nghi dinh|nd|thong tu|tt|luat|quyet dinh|qd|vbhn|van ban hop nhat)\s*(?:so\s*)?(\d{1,4})(?!\s*\/\s*\d{4})\b/g)) nums.add(m[1]);
+        for (const m of qf.matchAll(/(?<![\d\/])(\d{1,4})\s*\/\s*(\d{4})/g)) nums.add(Number(m[1]) + "/" + m[2]);
+        for (const m of qf.matchAll(/(?:nghi dinh|nd|thong tu|tt|luat|quyet dinh|qd|vbhn|van ban hop nhat)\s*(?:so\s*)?(\d{1,4})(?!\s*\/\s*\d{4})\b/g)) nums.add(String(Number(m[1])));
         for (const d of documents) {
-          const sh = fold(d.so_hieu || "");
-          for (const n of nums) if (n.includes("/") ? sh.startsWith(n) : sh.split("/")[0] === n) nhac.add(d.id);
+          const sh = fold(d.so_hieu || "").replace(/^0+/, "");
+          for (const n of nums) if (n.includes("/") ? sh.startsWith(n + "/") : sh.split("/")[0] === n) nhac.add(d.id);
           const ten = fold(d.ten || "");
           if (ten.length >= 12 && qf.includes(ten)) nhac.add(d.id);
+        }
+        /* 30/12/2026: câu hỏi nêu số hiệu văn bản cũ (15/2021, 06/2021...) -> ưu tiên văn bản thay + gửi kèm điều ghi việc hết hiệu lực */
+        const dieuCu = [];
+        const cuDs = typeof vanBanCu === "undefined" ? [] : vanBanCu.toan_bo;
+        const nhacSo = [...qf.matchAll(/(?<![\d\/])(\d{1,3})\s*\/\s*(\d{4})(\/[a-z][a-z0-9-]*)?/g)].map(m => {
+          const tr = qf.slice(Math.max(0, m.index - 14), m.index);
+          const loai = /(nghi dinh|\bnd)\s*(so\s*)?$/.test(tr) ? "Nghị định" : /(thong tu|\btt)\s*(so\s*)?$/.test(tr) ? "Thông tư" : /luat\s*(so\s*)?$/.test(tr) ? "Luật" : "";
+          return { so: Number(m[1]), nam: m[2], duoi: m[3] || "", loai };
+        });
+        for (const x of cuDs) {
+          const p = x.so.split("/"), n0 = Number(p[0]);
+          const coNam = nhacSo.some(n => n.so === n0 && n.nam === p[1] && (!n.loai || n.loai === x.loai) && (!n.duoi || fold("/" + p.slice(2).join("/")).startsWith(n.duoi)));
+          const goi = { "Nghị định": "(?:nghi dinh|\\bnd)", "Thông tư": "(?:thong tu|\\btt)", "Luật": "luat" }[x.loai];
+          const khongNam = !coNam && goi && new RegExp(goi + "\\s*(?:so\\s*)?0?" + n0 + "(?!\\s*/|\\d)").test(qf) &&
+            !documents.some(d => d.loai === x.loai && Number(String(d.so_hieu).split("/")[0]) === n0);
+          if (!coNam && !khongNam) continue;
+          const ma = typeof vbThay === "function" ? vbThay(x) : x.boi;
+          nhac.add(ma.split("/")[0]);
+          for (const c of new Set([x.boi, ma].map(m => m.split("/").slice(0, 2).join("/")))) if (!dieuCu.includes(c)) dieuCu.push(c);
         }
         for (const id of [...nhac]) if (IX.goc.has(id)) nhac.add(IX.goc.get(id));
         const qt = toks(q), qset = [...new Set(qt.filter(w => w.length > 1 || /\d/.test(w)))];
@@ -4564,6 +4693,7 @@ if (document.readyState === "loading") {
           if (a.doc.hieu_luc && a.doc.hieu_luc > today && !nhac.has(a.doc.id) && !moi) s *= .45;   // chưa có hiệu lực
           if (linhVuc === "dau_thau" && (a.doc.bo || []).includes(linhVuc)) s *= 1.3;
           if (linhVuc !== "xu_phat" && (a.doc.bo || []).includes("xu_phat")) s *= .5;   // 29/12/2026: không hỏi xử phạt thì hạ điểm văn bản xử phạt
+          if (linhVuc === "xu_phat" && (a.doc.bo || []).includes("xu_phat") && a.doc.loai !== "Luật") s *= 1.6;
           return [i, s];
         }).sort((x, y) => y[1] - x[1]);
         const out = [], dem = new Map();
@@ -4574,6 +4704,7 @@ if (document.readyState === "loading") {
           const a = IX.arts[IX.byCode.get(c)];
           if (a && !a.goc && (cu || !expired(a.doc)) && out.length < 4) out.push(c);
         }
+        for (const c of dieuCu.slice(0, 3)) if (IX.byCode.has(c) && !out.includes(c)) out.push(c);
         const top = ds.length ? ds[0][1] : 0;
         for (const [i, s] of ds) {
           if (out.length >= 12 || s < top * .2) break;
