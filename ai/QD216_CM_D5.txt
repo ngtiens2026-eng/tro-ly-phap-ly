@@ -1,0 +1,27 @@
+MÃ: QD216_CM/D5
+VĂN BẢN: Định mức kinh tế - kỹ thuật lập hành lang bảo vệ nguồn nước trên địa bàn tỉnh Cà Mau — Quyết định 216/2026/QĐ-UBND; ban hành 02/12/2026; hiệu lực từ 15/12/2026
+Điều 5. Quy định về sử dụng định mức
+1. Các nội dung không có trong định mức:
+   a) Khảo sát, đo đạc mực nước, đo đạc mặt cắt sông, suối tại hiện trường;
+   b) Thuê phương tiện lấy mẫu chất lượng nước mặt; vận chuyển mẫu phân tích chất lượng nước từ vùng điều tra về cơ sở phân tích;
+   c) Phân tích các chỉ tiêu chất lượng nước trong phòng thí nghiệm;
+   d) Vận chuyển nhân công, vật liệu, dụng cụ và máy móc, thiết bị từ trụ sở đơn vị thi công đến vùng điều tra và ngược lại (ngoài phương tiện ô tô);
+   đ) Bồi thường, giải phóng mặt bằng;
+   e) Thẩm định hồ sơ sản phẩm dự án;
+   g) Thiết bị trộn vữa, đúc mốc, ép cọc;
+   h) In ấn, sao chụp, nhân bản và văn phòng phẩm khác phục vụ việc sao gửi, bàn giao tài liệu.
+2. Điều kiện áp dụng đối với lập danh mục nguồn nước phải lập hành lang bảo vệ:
+   a) Vùng có mật độ sông suối từ 0,5 đến < 1,0 km/km²;
+   b) Có một đơn vị hành chính cấp tỉnh;
+   c) Mức độ phát triển kinh tế - xã hội và cơ sở hạ tầng vùng đồng bằng;
+   d) Sông, suối có chiều dài bằng 20 km;
+   đ) Hồ, ao, đầm, phá có diện tích mặt nước từ 02 ha trở lên;
+   e) Thuộc lưu vực sông không có mối quan hệ quốc tế.
+3. Các hệ số điều chỉnh:
+   a) Hệ số điều chỉnh mức độ phức tạp theo điều kiện của địa hình Bảng 1. Hệ số điều chỉnh theo điều kiện của địa hình (Kđh) TT | Điều kiện địa hình | Kđh 1 | Vùng đồng bằng | 1,00
+   b) Hệ số điều chỉnh mức độ phức tạp theo mật độ sông Bảng 2. Hệ số điều chỉnh theo mật độ sông (Kmđ) TT | Mật độ sông | Kmđ 1 | Vùng có mật độ sông < 0,5 km/km² | 0,85 2 | Vùng có mật độ sông từ 0,5 đến < 1,0 km/km² | 1,00 3 | Vùng có mật độ sông từ 1,0 đến < 1,2 km/km² | 1,10 4 | Vùng có mật độ sông từ 1,2 đến < 1,5 km/km² | 1,20 TT | Mật độ sông | Kmđ 5 | Vùng có mật độ sông từ 1,5 đến < 2,0 km/km² | 1,35 6 | Vùng có mật độ sông ≥ 2,0 km/km² | 1,50
+   c) Hệ số điều chỉnh theo số đơn vị hành chính Bảng 3. Hệ số điều chỉnh theo số lượng đơn vị hành chính (Khc) TT | Số lượng đơn vị hành chính cấp tỉnh | Khc 1 | Một đơn vị | 1,00
+   d) Hệ số điều chỉnh mức độ phát triển kinh tế - xã hội và cơ sở hạ tầng Bảng 4. Hệ số điều chỉnh theo mức độ phát triển kinh tế - xã hội (Kkt) TT | Đặc điểm của vùng | Kkt 1 | Đồng bằng sông Cửu Long | 1,00
+   đ) Hệ số điều chỉnh theo chiều dài sông Bảng 5. Hệ số điều chỉnh theo chiều dài sông (Kcd) TT | Chiều dài sông | Kcd 1 | Sông có chiều dài nhỏ hơn 20 km | 0,85 2 | Sông có chiều dài bằng 20 km | 1,00 3 | Sông có chiều dài lớn hơn 20 km đến 40 km | 1,10 4 | Sông có chiều dài lớn hơn 40 km đến 100 km | 1,20 5 | Sông có chiều dài lớn hơn 100 km | 1,35
+   e) Hệ số điều chỉnh theo mức độ phức tạp của lưu vực sông Bảng 6. Hệ số điều chỉnh theo mức độ phức tạp của lưu vực sông (Klv) TT | Mức độ phức tạp của lưu vực sông | Klv 1 | Lưu vực sông không có mối quan hệ quốc tế | 1,00 2 | Lưu vực sông có mối quan hệ quốc tế | 1,30
+   g) Hệ số điều chỉnh theo bản đồ Bảng 7. Hệ số điều chỉnh theo bản đồ (Kbđ) TT | Mức độ đầy đủ của bản đồ địa chính, bản đồ hiện trạng sử dụng đất | Kbđ 1 | Vùng có bản đồ hiện trạng sử dụng đất và chưa có diện tích có bản đồ địa chính | 2,00 2 | Vùng có bản đồ sử dụng đất và 30% diện tích có bản đồ địa chính | 1,70 3 | Vùng có bản đồ sử dụng đất và 50% diện tích có bản đồ địa chính | 1,5 4 | Vùng có bản đồ sử dụng đất và 70% diện tích có bản đồ địa chính | 1,3 5 | Vùng có bản đồ địa chính 100% diện tích | 1

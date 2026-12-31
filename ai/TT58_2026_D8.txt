@@ -1,0 +1,11 @@
+MÃ: TT58_2026/D8
+VĂN BẢN: Quy định kỹ thuật và định mức kinh tế - kỹ thuật cho một số hoạt động điều tra cơ bản về đê điều và phòng, chống thiên tai — Thông tư 58/2026/TT-BNNMT; ban hành 27/11/2026; hiệu lực từ 01/03/2027
+Điều 8. Thành phần định mức kinh tế - kỹ thuật
+1. Nội dung công việc: Gồm các thao tác chính và phụ để thực hiện một bước công việc.
+2. Số lượng công lao động gồm số lượng, cơ cấu thành phần lao động được tổ chức để thực hiện từng bước công việc cụ thể căn cứ vào tính chất, mức độ phức tạp, yêu cầu về chuyên môn của công việc.
+3. Định mức lao động là thời gian lao động trực tiếp để sản xuất ra một sản phẩm (hoặc để thực hiện một bước công việc hoặc thực hiện một công việc cụ thể) và thời gian lao động trực tiếp phục vụ trong quá trình kiểm tra nghiệm thu sản phẩm, đơn vị tính là công/đơn vị sản phẩm. Một công làm việc tính là 8 giờ.
+4. Định mức vật liệu, dụng cụ và thiết bị:
+   a) Định mức vật liệu là số lượng vật liệu cần thiết để sản xuất ra một đơn vị sản phẩm (thực hiện một công việc); đơn vị tính theo đơn vị của từng loại vật liệu/đơn vị sản phẩm; định mức vật liệu phụ được tính bằng % định mức vật liệu chính trong bảng định mức vật liệu;
+   b) Định mức dụng cụ và thiết bị là thời gian sử dụng dụng cụ và thiết bị cần thiết để sản xuất ra một đơn vị sản phẩm (thực hiện một công việc); đơn vị tính là ca/đơn vị sản phẩm; thời hạn sử dụng dụng cụ và thiết bị tính là tháng; định mức dụng cụ phụ được tính bằng % định mức dụng cụ chính trong bảng định mức dụng cụ;
+   c) Số ca máy sử dụng thiết bị trong một năm: Máy ngoại nghiệp là 250 ca; máy nội nghiệp là 500 ca;
+   d) Điện năng tiêu thụ của các dụng cụ, thiết bị dùng điện được tính trên cơ sở công suất và định mức dụng cụ, thiết bị và được tính theo công thức: Định mức điện = (công suất thiết bị/giờ × 8 giờ làm việc × số ca sử dụng dụng cụ, thiết bị) + 5% hao hụt.

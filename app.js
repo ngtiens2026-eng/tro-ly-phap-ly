@@ -19,12 +19,13 @@
       ["tai_nguyen_nuoc", "VI. TÀI NGUYÊN NƯỚC"],
       ["xu_phat", "VII. XỬ PHẠT VI PHẠM HÀNH CHÍNH"],
       ["van_thu_luu_tru", "VIII. VĂN THƯ – LƯU TRỮ"],
+      ["ca_mau", "IX. VĂN BẢN TỈNH CÀ MAU"],
       ["het_hieu_luc", "VĂN BẢN ĐÃ HẾT HIỆU LỰC (tra chuyển tiếp)"]
     ];
     /* 17/12/2026: văn bản tới ngày hết hiệu lực tự rời mảng chính, sang mục "đã hết hiệu lực" */
     const today = new Date(Date.now() + 7 * 36e5).toISOString().slice(0, 10);
     const expired = doc => !!doc.het_hieu_luc && doc.het_hieu_luc <= today;
-    const types = ["Luật", "Nghị định", "Thông tư", "Văn bản hợp nhất", "Văn bản khác"];
+    const types = ["Luật", "Nghị định", "Thông tư", "Văn bản hợp nhất", "Nghị quyết", "Quyết định", "Văn bản khác"];
     const levels = new Map(Object.entries({
       chuong: "Chương", muc: "Mục", tieu_muc: "Tiểu mục", phan: "Phần",
       dieu: "Điều", khoan: "khoản", diem: "điểm", phu_luc: "Phụ lục"
@@ -130,7 +131,7 @@
       return [doc.loai, doc.so_hieu].filter(Boolean).join(" ") || doc.id;
     }
     function typeOf(doc) {
-      return types.slice(0, -1).includes(doc.loai) ? doc.loai : "Văn bản khác";
+      return doc.loai === "Bộ luật" ? "Luật" : types.slice(0, -1).includes(doc.loai) ? doc.loai : "Văn bản khác";
     }
     function inGroup(sector, type) {
       return documents.filter(doc => typeOf(doc) === type &&
@@ -172,11 +173,22 @@
       }
       const sh = so.join("/");
       const loai = /QH\d+$/.test(sh) ? "Luật số " : /NĐ-CP$/.test(sh) ? "Nghị định số " : /TT-/.test(sh) ? "Thông tư số " : /^\d+$/.test(sh) ? "văn bản số " : "văn bản số ";
-      return (vi.length ? vi.join(" ") + " " : "") + loai + sh + (/^\d+$/.test(sh) ? "/…" : "") + " (chưa có trong kho)";
+      return (vi.length ? vi.join(" ") + " " : "") + loai + sh + (/^\d+$/.test(sh) ? "/…" : "") + (ngoaiGoc(code) ? "" : " (chưa có trong kho)");
+    }
+    /* NGOAI:125/2025/NĐ-CP/D11/K1 -> NGOAI:125/2025/NĐ-CP; mã trong hệ thống -> mã văn bản */
+    function vbNguon(code) {
+      const m = /^NGOAI:\d+(?:\/\d{4})?\/[^/]*[A-ZĐ][^/]*(?=\/|$)/.exec(String(code || ""));
+      return m && !/\/(?:D|K|PL)\d+[a-zđ]*$/.test(m[0]) ? m[0] : String(code || "").startsWith("NGOAI:") ? code : owner(code);
+    }
+    function ngoaiGoc(code) {   // văn bản không nạp toàn văn nhưng có liên kết bản gốc (van_ban_ngoai.json)
+      const so = vbNguon(code).slice(6);
+      return (DU_LIEU.ngoai?.ds || []).find(x => x.so === so && x.lk) || null;
     }
     function routeLink(code, caption) {
       const label = caption || (code && code.startsWith("NGOAI:") ? ngoaiName(code) : refName(code)) || "Thiếu mã";
       if (!code || code.startsWith("NGOAI:") || !docs.has(owner(code))) {
+        const goc = code && code.startsWith("NGOAI:") && ngoaiGoc(code);
+        if (goc) return ccNgoai(goc.lk, label + " ↗");
         return el("span", label);
       }
       const link = el("a", label);
@@ -339,7 +351,7 @@
       const head = el("header", undefined, "page-head");
       head.className = "page-head hero";
       head.append(el("p", "CƠ SỞ DỮ LIỆU LIÊN KẾT ĐIỀU KHOẢN", "kicker"), el("h1", "Trợ lý pháp lý"),
-        el("p", "Luật – Nghị định – Thông tư xây dựng, đấu thầu, hợp đồng – quyết toán, thủy lợi: điều nào bị sửa, điều nào được hướng dẫn, bấm một lần là thấy.", "lede"));
+        el("p", "Luật, nghị định, thông tư và văn bản tỉnh Cà Mau về xây dựng, đấu thầu, hợp đồng, quyết toán, thủy lợi: điều nào bị sửa, điều nào được hướng dẫn, bấm một lần là thấy.", "lede"));
       page.append(head);
       if (!DU_LIEU) {
         head.append(el("p", "Chưa nhúng dữ liệu tra cứu.", "meta"));
@@ -354,6 +366,7 @@
         t.append(el("b", so.toLocaleString("vi-VN")), el("span", nhan));
         tiles.append(t);
       }
+      page.append(ccTrangChu());
       const hl = hieuLucSection();
       if (hl) page.append(hl);
       const loiTat = el("div", undefined, "tn-loi-tat tn-loi-tat-chinh");
@@ -489,7 +502,7 @@
       }
       return code;
     }
-    // 21/12/2026 (anh Tiến): mọi khung nổi đi chung một "ngăn xem" — bấm dẫn chiếu / căn cứ / văn bản sửa đổi
+    // 21/12/2026: mọi khung nổi đi chung một "ngăn xem" — bấm dẫn chiếu / căn cứ / văn bản sửa đổi
     // bên trong khung thì hiện tại chỗ, nút "← Quay lại" lùi từng tầng; nút Trở lại của điện thoại cũng lùi tầng rồi mới đóng khung
     let viewStack = [], curView = null, inDialogText = false, dlgNav = null, dlgGoing = false;
     function viewName(v) {
@@ -501,6 +514,7 @@
       if (v.k === "tn") return "thuật ngữ";
       if (v.k === "luu") return "mục đã lưu";
       if (v.k === "cu") return "văn bản cũ → mới";
+      if (CONG_CU[v.k]) return CONG_CU[v.k].goi;
       if (v.k === "dieu") return refName(v.v) || v.v;
       if (v.k === "edgesIn") return "sửa đổi / hướng dẫn " + (refName(v.v) || v.v);
       return "danh sách sửa đổi / hướng dẫn";
@@ -514,7 +528,7 @@
     }
     function openView(v, trigger) {
       const inside = !!(dialog.open && trigger && dialog.contains(trigger) && curView);
-      if (inside) viewStack.push(curView);
+      if (inside) { curView.cuon = dialog.scrollTop; viewStack.push(curView); }   // bấm Quay lại thì về đúng chỗ đang đọc
       else viewStack = [];
       curView = v;
       renderView(v, inside ? anchor : trigger || null);
@@ -537,10 +551,12 @@
       else if (v.k === "tn") thuatNguView(v.v);
       else if (v.k === "luu") luuView();
       else if (v.k === "cu") vanBanCuView(v.v);
+      else if (CONG_CU[v.k]) CONG_CU[v.k].ve(v.v);
       else if (v.k === "dieu") dieuView(v.v);
       else answerView(v.v);
       anchor = anchorEl || null;
       if (!dialog.open) dialog.showModal();
+      dialog.scrollTop = 0;   // khung đang đóng thì đặt chỗ cuộn không ăn, mở lại sẽ giữ chỗ cũ
       positionDialog();
     }
     function addBack() {
@@ -712,6 +728,7 @@
       if (lv === 0) { dialog.close(); afterDlgClose(true); return; }
       while (viewStack.length + 1 > lv) curView = viewStack.pop();
       renderView(curView, anchor);
+      if (curView.cuon) dialog.scrollTop = curView.cuon;
     });
     // Đóng khung (×, bấm ra ngoài, Esc): trả lại các mục lịch sử của khung. Không dựa riêng vào sự kiện "close"
     // vì có trình duyệt nhúng không phát sự kiện này; sự kiện close (nếu có) chỉ là đường dự phòng, chạy một lần.
@@ -764,12 +781,12 @@
     function refKey(article, clause, point) {
       return [article, clause || "", point || ""].join("/").toLocaleLowerCase("vi");
     }
-    // 20/12/2026 (anh Tiến): dẫn chiếu dạng liệt kê — "các Điều 6, 7, 8 và 13", "các khoản 3, 5 Điều 7",
+    // 20/12/2026: dẫn chiếu dạng liệt kê — "các Điều 6, 7, 8 và 13", "các khoản 3, 5 Điều 7",
     // "điểm a, b khoản 2 Điều 5", "khoản 1 và khoản 2 Điều này", "khoản 3" (trong cùng Điều) — mỗi số một link riêng.
     // 20/12/2026 (tối): đọc cả chuỗi như bộ trích lkdk.doc_vi_tri — điểm chờ khoản kế tiếp, khoản chờ Điều kế tiếp;
     // cho phép trộn "điểm c khoản 2, khoản 3, điểm d khoản 6 Điều 64", "khoản 2, điểm a khoản 3 Điều 68" và nhóm ngăn bằng ";".
     const REF_KW = /(?<![\p{L}\p{N}_])(?:các\s+)?(điểm|khoản|điều)\s+(này|\d+[a-zđ]?|[a-zđư]\d{0,2})(?![\p{L}\p{N}_])/iuy;
-    // 22/12/2026 (anh Tiến, NĐ 217 Điều 17 khoản 4): văn bản gốc in thiếu chữ "điểm" — "quy định tại a, b, c, d, đ và g khoản 3 Điều này"
+    // 22/12/2026 (NĐ 217 Điều 17 khoản 4): văn bản gốc in thiếu chữ "điểm" — "quy định tại a, b, c, d, đ và g khoản 3 Điều này"
     const REF_BARE = String.raw`(?<=(?:tại|theo|thuộc)\s)[a-zđư](?=(?:(?:\s*,\s*|\s+(?:và|hoặc)\s+)[a-zđư](?![\p{L}\p{N}_]))*\s+khoản\s+(?:\d|này))`;
     const REF_START = new RegExp(String.raw`(?<![\p{L}\p{N}_])(?:các\s+)?(?:điểm|khoản|điều)\s+(?:này|\d+[a-zđ]?|[a-zđư]\d{0,2})(?![\p{L}\p{N}_])|` + REF_BARE, "giu");
     const REF_LV = { "điểm": 0, "khoản": 1, "điều": 2 };
@@ -845,7 +862,7 @@
       if (pts.length || cur.length) closeArt(self.article, null);
       return groups;
     }
-    /* 22/12/2026 (anh Tiến: "vẫn còn lỗi"): trước đây chỉ dẫn chiếu có trong bảng liên kết (bắt theo chữ "tại …") mới thành link.
+    /* 22/12/2026: trước đây chỉ dẫn chiếu có trong bảng liên kết (bắt theo chữ "tại …") mới thành link.
        Nay đọc thẳng câu chữ: tên văn bản đứng sau dẫn chiếu quyết định văn bản đích; không nêu tên → chính văn bản;
        không chắc (tên lạ, trong ngoặc trích, văn bản không có trong kho) → để chữ thường, KHÔNG đoán. */
     const TEN_SAU = /^\s*(?:của\s+)?(Bộ luật|Luật|Nghị định|Thông tư|Nghị quyết|Quyết định|Pháp lệnh|Hiến pháp|Công văn|Chỉ thị|Văn bản|Quy chế|Quy định|Quy chuẩn|Tiêu chuẩn|Điều lệ|Hiệp định|Nghị định thư|Hợp đồng|Mẫu|Phụ lục|Phần|Chương|Mục)(?![\p{L}])/u;
@@ -1194,7 +1211,7 @@
         const link = routeLink(pc.t, text.slice(pc.s, pc.e));
         link.className = incoming.has(code) && !inDialogText ? "reference hit " + tnMau(code) : "reference";
         if (incoming.has(code) && !inDialogText) link.dataset.code = code;
-        // 18/12/2026 (anh Tiến): bấm dẫn chiếu → hiện nội dung nổi tại chỗ, không nhảy trang
+        // 18/12/2026: bấm dẫn chiếu → hiện nội dung nổi tại chỗ, không nhảy trang
         if (link.tagName === "A" && units.has(pc.t)) link.addEventListener("click", ev => {
           if (ev.ctrlKey || ev.metaKey || ev.shiftKey || ev.altKey) return;
           ev.preventDefault(); ev.stopPropagation();
@@ -1352,19 +1369,25 @@
         line.append("Văn bản gốc: ", routeLink(doc.hop_nhat_cua));
         head.append(line);
       }
-      const seen = new Set();
+      const theoNguon = new Map();      // mỗi văn bản sửa đổi một dòng, gộp các kiểu tác động
       for (const edge of changes.get(doc.id) || []) {
-        const id = owner(edge.nguon_ma), type = edge.loai === "thay_the_van_ban" ? "Thay thế bởi" : groups.get(edge.loai);
-        const key = `${type}/${id}`;
-        if (seen.has(key)) continue;
-        seen.add(key);
+        const id = vbNguon(edge.nguon_ma), type = edge.loai === "thay_the_van_ban" ? "Thay thế bởi" : groups.get(edge.loai);
+        if (!theoNguon.has(id)) theoNguon.set(id, new Set());
+        theoNguon.get(id).add(type);
+      }
+      for (const [id, kieu] of theoNguon) {
         const line = el("p", undefined, "meta");
-        line.append(type + " · ", routeLink(id));
+        line.append([...kieu].map((t, i) => i ? t[0].toLowerCase() + t.slice(1) : t).join("; ") + " · ", routeLink(id));
         head.append(line);
       }
-      if (doc.ghi_chu) head.append(el("p", doc.ghi_chu, "meta"));
+      if (doc.ghi_chu) {
+        const chu = details("Nguồn chữ, phạm vi nạp", /[Cc]hỉ nạp|[Cc]hỉ phần thân/.test(doc.ghi_chu));
+        chu.classList.add("vb-ghi-chu");
+        chu.append(el("p", doc.ghi_chu, "meta"));
+        head.append(chu);
+      }
       if (doc.hieu_luc_ghi_chu) head.append(el("p", doc.hieu_luc_ghi_chu, "meta"));
-      head.append(thanhCongCu(doc), mmRequestBox(doc));
+      head.append(vmDauVanBan(doc), thanhCongCu(doc), mmRequestBox(doc));
       return head;
     }
 
@@ -1584,17 +1607,11 @@
     }
     setTimeout(() => (window.requestIdleCallback || (f => f()))(() => { if (!rankIx) buildRankIx(); }), 2500);   /* dựng sẵn chỉ mục cho lần tìm đầu */
     /* ---- văn bản cũ → văn bản đang áp dụng ---- */
-    function timVbCu(raw) {   // chỉ nhận câu có số hiệu dạng 15/2021 (kèm hoặc không kèm cơ quan ban hành)
-      const q = fold(raw).replace(/\s*\/\s*/g, "/"), ra = [];
-      for (const m of q.matchAll(/(?:^|[^\d\/])(\d{1,3})\/(\d{4})(\/[a-z][a-z0-9-]*)?/g)) {
-        const so = m[1].padStart(2, "0") + "/" + m[2], duoi = m[3] || "";
-        for (const x of [...vanBanCu.toan_bo, ...vanBanCu.mot_phan]) {
-          const s = fold(x.so);
-          if (!s.startsWith(so + "/") && !s.startsWith(m[1] + "/" + m[2] + "/")) continue;
-          if (duoi && !s.slice(s.indexOf("/", 4)).startsWith(duoi)) continue;
-          if (!ra.includes(x)) ra.push(x);
-        }
-      }
+    function timVbCu(raw) {   // nhận 15/2021, 037/2025/QĐ-UBND, 2594/QĐ-UBND; số 0 đứng đầu có hay không đều được
+      const gon = t => fold(t).replace(/\s*\/\s*/g, "/").replace(/(^|[^\d\/])0+(?=\d)/g, "$1"), q = gon(raw), ra = [];
+      const tim = dau => { for (const x of [...vanBanCu.toan_bo, ...vanBanCu.mot_phan]) if (gon(x.so).startsWith(dau) && !ra.includes(x)) ra.push(x); };
+      for (const m of q.matchAll(/(?:^|[^\d\/])(\d{1,4}\/\d{4})(\/[a-z][a-z0-9-]*)?/g)) tim(m[1] + (m[2] || "/"));
+      for (const m of q.matchAll(/(?:^|[^\d\/])(\d{1,4}\/[a-z]{2}-[a-z]+)/g)) tim(m[1]);
       return ra;
     }
     function vbThay(x) {   // đi tiếp nếu văn bản thay cũng đã hết hiệu lực
@@ -1733,7 +1750,7 @@
         if (kind) rest = rest.replace(kind[0], " ").trim();
         const terms = rest.split(/\s+/).filter(Boolean);
         for (const doc of documents) {
-          if (type && doc.loai !== type || !hopLoc(doc)) continue;
+          if (type && doc.loai !== type && !(type === "Luật" && doc.loai === "Bộ luật") || !hopLoc(doc)) continue;
           if (!terms.every(term => docMatches(doc, term))) continue;
           for (const code of byDoc.get(doc.id) || []) {
             const unit = units.get(code), bits = referenceParts(code);
@@ -1758,8 +1775,13 @@
         }
       }
       results.append(thanhLoc());
-      const cu = timVbCu(raw);
+      for (const k of ccTimThay(raw)) { const b = ccThe(k); b.addEventListener("click", hideResults); results.append(b); }
+      const cu = timVbCu(raw), vm = vmTim(raw), ng = ngTim(raw);
+      for (const x of vm.slice(0, 3)) results.append(vmThe(x));
       for (const x of cu.slice(0, 4)) results.append(theVbCu(x, false));
+      for (const x of ng.slice(0, 3)) results.append(ngThe(x));
+      const ct = ctTimNut(raw);
+      if (ct) results.append(ct);
       if (cums.length) results.append(el("p", `Đúng cụm từ: ${soCum} chỗ${soCum > 40 ? ", hiện 40 chỗ đầu. Gõ thêm số hiệu, Điều hoặc chọn bộ lọc để thu hẹp" : ""}`, "muted"));
       for (const [code, label] of [...found].slice(0, 40)) {
         const a = routeLink(code, label), d = doanCua.get(code);
@@ -1769,7 +1791,7 @@
         });
         results.append(a);
       }
-      if (!found.size && !cu.length) results.append(el("p", locTim.loai || locTim.tt ? "Không có kết quả với bộ lọc đang chọn. Thử bỏ bớt bộ lọc." : "Không tìm thấy kết quả trong dữ liệu đã nhúng.", "muted"));
+      if (!found.size && !cu.length && !vm.length && !ng.length && !ct) results.append(el("p", locTim.loai || locTim.tt ? "Không có kết quả với bộ lọc đang chọn. Thử bỏ bớt bộ lọc." : "Không tìm thấy kết quả trong dữ liệu đã nhúng.", "muted"));
       if (found.size > 40) results.append(el("p", "Đang hiện 40 kết quả đầu. Nhập thêm từ khóa để thu hẹp.", "muted"));
       results.hidden = false;
     }
@@ -1858,6 +1880,8 @@
       if (doc.hop_nhat_cua && docs.has(doc.hop_nhat_cua) || documents.some(d => d.hop_nhat_cua === doc.id))
         hang.append(nut("⇄ So sánh cũ – mới", () => openView({ k: "ss", v: doc.id }, null)));
       if (tnCapThayThe(doc.id)) hang.append(nut("⇄ Luật cũ – luật mới", () => openView({ k: "tt", v: doc.id }, null)));
+      const goc = DU_LIEU.nguon?.[doc.id]?.u;
+      if (goc) hang.append(ccNgoai(goc, "🔗 Bản gốc", "tn-cc"));
       const co = buoc => () => { tnGhiCaiDat({ co: Math.min(1.5, Math.max(.85, (+tnDocCaiDat().co || 1) + buoc)) }); tnApCaiDat(); };
       const nho = nut("A−", co(-.1), "tn-co"), to = nut("A+", co(.1), "tn-co");
       nho.setAttribute("aria-label", "Chữ nhỏ hơn"); to.setAttribute("aria-label", "Chữ to hơn");
@@ -1883,7 +1907,7 @@
     tnApCaiDat();
     document.addEventListener("click", ev => {   // nút 📖 Thuật ngữ, ★ Đã lưu ở Danh mục và trang chủ
       const nut = ev.target.closest?.("[data-tn-mo]");
-      if (nut) { if (document.body.classList.contains("drawer")) $("shade").click(); openView({ k: nut.dataset.tnMo, v: "" }, null); }
+      if (nut) { if (document.body.classList.contains("drawer")) $("shade").click(); openView({ k: nut.dataset.tnMo, v: "" }, dialog.contains(nut) ? nut : null); }
     });
     // === JS ===
     // Chèn vào cùng phạm vi script sau các hàm trong trich_ma.txt,
@@ -3741,7 +3765,7 @@ function mmGo(code) {
   else location.hash = code;
 }
 let mmPeekCode = "";
-/* 18/12/2026 (anh Tiến): bấm "điểm a khoản 1" phải thấy cả câu dẫn của khoản (mức phạt, "các hành vi sau") */
+/* 18/12/2026: bấm "điểm a khoản 1" phải thấy cả câu dẫn của khoản (mức phạt, "các hành vi sau") */
 function leadOf(code) {
   const u = units.get(code);
   if (!u || u.cap !== "diem" || !u.cha) return "";
@@ -3772,7 +3796,7 @@ function mmJump(code, trigger) {      /* bấm nhánh / căn cứ: hiện nguyê
   body.replaceChildren();
   for (const line of withLead(code, mmFullText(code, 12000)).split("\n")) body.append(mmNode("p", "", line));
   if (mmCurrent(code)) body.append(mmNode("h4", "", "Nội dung hiện hành (sau sửa đổi)"), Object.assign(mmNode("p", "", unit.ban_hien_hanh), { style: "white-space:pre-wrap" }));
-  // 18/12/2026 (anh Tiến): hiện luôn nguyên văn các điều, khoản mà đơn vị này dẫn tới
+  // 18/12/2026: hiện luôn nguyên văn các điều, khoản mà đơn vị này dẫn tới
   for (const ref of mmRefs(code)) {
     body.append(mmNode("h4", "", "Nguyên văn " + (mmBasis(ref) || mmUnitName(ref, true))));
     for (const line of withLead(ref, mmFullText(ref, 4000)).split("\n")) body.append(mmNode("p", "", line));
@@ -4394,11 +4418,1308 @@ if (document.readyState === "loading") {
   mmInit();
 }
 
+    /* =====================================================================
+       CÔNG CỤ (31/12/2026). xuat_trang.py chép tệp này vào mau_trang.html tại
+       dấu CONG_CU, cùng phạm vi script, trước lần dựng trang đầu tiên.
+       Mỗi công cụ là một mục trong CONG_CU {ten, goi, mo, bt, ve}; mở bằng nút có
+       data-tn-mo="<khóa>" hoặc openView({k: "<khóa>", v: ""}).
+       Phần nằm giữa hai dấu [LOGIC] không đụng tới giao diện, kiểm bằng
+       _cong cu kiem/kiem_cong_cu.js (chạy bằng Node).
+       ===================================================================== */
+    const CC_TRANG = "https://ngtiens2026-eng.github.io/tro-ly-phap-ly/";
+    const ccTep = new Map(), ccDa = new Map();
+    function ccTai(ten) {   // tệp dữ liệu đi kèm trang; bản mở từ máy (file:) thì lấy trên mạng
+      if (!ccTep.has(ten)) {
+        const h = fetch((location.protocol === "file:" ? CC_TRANG : "") + ten, { cache: "no-cache" })
+          .then(r => { if (!r.ok) throw Error("HTTP " + r.status); return r.json(); })
+          .then(d => { ccDa.set(ten, d); return d; });
+        h.catch(() => ccTep.delete(ten));
+        ccTep.set(ten, h);
+      }
+      return ccTep.get(ten);
+    }
+    function ccKhi(ten, khung, ve) {   // đã tải thì vẽ ngay, để bấm Quay lại không bị nháy
+      if (ccDa.has(ten)) { ve(ccDa.get(ten)); return; }
+      const cho = el("p", "Đang tải dữ liệu…", "tn-mo");
+      cho.setAttribute("role", "status");
+      khung.append(cho);
+      const thu = () => ccTai(ten).then(d => {
+        if (!khung.isConnected) return;
+        cho.remove(); ve(d); positionDialog();
+      }, () => {
+        if (!khung.isConnected) return;
+        cho.replaceChildren("Chưa tải được dữ liệu, có thể máy đang mất mạng. ", tnNut("Thử lại", () => { cho.textContent = "Đang tải dữ liệu…"; thu(); }));
+      });
+      thu();
+    }
+    function ccNgoai(url, chu, lop) {
+      if (!/^https:\/\//.test(url || "")) return el("span", chu);
+      const a = el("a", chu, lop);
+      a.href = url; a.target = "_blank"; a.rel = "noopener noreferrer";
+      return a;
+    }
+    function ccO(nhan, kieu, giaTri, them) {
+      const l = el("label", nhan, "tn-truong"), o = el("input");
+      o.type = kieu;
+      if (giaTri !== undefined && giaTri !== null) o.value = giaTri;
+      Object.assign(o, them || {});
+      l.append(o);
+      return [l, o];
+    }
+    function ccLuaChon(nhan, ds, giaTri) {
+      const l = el("label", nhan, "tn-truong"), o = el("select");
+      for (const [v, t] of ds) { const x = el("option", t); x.value = v; o.append(x); }
+      o.value = giaTri;
+      l.append(o);
+      return [l, o];
+    }
+    function ccDanhDau(nhan, bat, khi) {
+      const l = el("label", null, "cc-dau"), o = el("input");
+      o.type = "checkbox"; o.checked = !!bat;
+      o.addEventListener("change", () => khi(o.checked));
+      l.append(o, el("span", nhan));
+      return l;
+    }
+    function ccBoLoc(ds, dang, khi) {   // hàng nút chọn một; ds: [khóa, chữ, số lượng]
+      const h = el("div", null, "cc-loc");
+      h.setAttribute("role", "group");
+      for (const [k, chu, n] of ds) {
+        const b = el("button", chu + (n === undefined ? "" : ` (${n})`));
+        b.type = "button";
+        b.setAttribute("aria-pressed", String(k === dang));
+        b.addEventListener("click", () => {
+          for (const x of h.children) x.setAttribute("aria-pressed", String(x === b));
+          khi(k);
+        });
+        h.append(b);
+      }
+      return h;
+    }
+    function ccNutChep(nhan, layChu, lop) {
+      const b = tnNut(nhan, async () => {
+        const ok = await tnChep(layChu());
+        b.textContent = ok ? "Đã chép" : "Không chép được";
+        setTimeout(() => { b.textContent = nhan; }, 1800);
+      });
+      if (lop) b.classList.add(lop);
+      return b;
+    }
+    function ccTien(o, khi) {   // ô nhập tiền: tự chấm hàng nghìn, giữ con trỏ đúng chỗ
+      o.inputMode = "numeric"; o.autocomplete = "off";
+      o.addEventListener("input", () => {
+        const sau = o.value.slice(o.selectionStart).replace(/\D/g, "").length;
+        const so = o.value.replace(/\D/g, "").replace(/^0+(?=\d)/, "").slice(0, 15);
+        o.value = so.replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+        let i = o.value.length;
+        for (let n = 0; i > 0 && n < sau; i--) if (/\d/.test(o.value[i - 1])) n++;
+        o.setSelectionRange(i, i);
+        khi();
+      });
+    }
+    const ccSo = o => +String(o.value).replace(/\D/g, "") || 0;
+    const ccVn = (n, le) => n.toLocaleString("vi-VN", le === undefined ? undefined : { minimumFractionDigits: 0, maximumFractionDigits: le });
+    const ccDong = n => ccVn(Math.round(n)) + " đồng";
+    function ccNgayDai(iso) {   // 2025-08-04 -> 04 tháng 8 năm 2025 (ngày dưới 10 và tháng 1, 2 thêm số 0 theo NĐ 30/2020)
+      const [n, t, g] = String(iso || "").split("-");
+      return g ? `${g} tháng ${+t < 3 ? t : +t} năm ${n}` : "";
+    }
+    const ccNho = {};           // chữ và lựa chọn đang nhập ở từng công cụ, giữ khi bấm Quay lại (không ghi xuống máy)
+    const ccLuu = (k, macDinh) => ccNho[k] || (ccNho[k] = macDinh);
+    function ccLk(ma, chu) { return inPlace(routeLink(ma, chu), ma); }
+    function ccDongChu(ds, the, lop) {   // ["chữ", {ma, chu}, {u, chu}] -> một dòng có liên kết
+      const p = el(the || "p", null, "cc-dong" + (lop ? " " + lop : ""));
+      for (const x of ds) p.append(typeof x === "string" ? x : x.ma ? ccLk(x.ma, x.chu) : x.u ? ccNgoai(x.u, x.chu) : el("b", x.chu));
+      return p;
+    }
+    const ccThanhChu = ds => ds.map(x => typeof x === "string" ? x : x.chu).join("");
+
+    const CONG_CU = {
+      rcc: { bt: "✅", ten: "Rà căn cứ pháp lý", goi: "rà căn cứ pháp lý", mo: "Dán phần căn cứ hoặc mở tệp Word, xem văn bản nào đã hết hiệu lực, đã được sửa đổi hoặc ghi sai ngày.", tim: "ra soat can cu phap ly kiem tra van ban het hieu luc", ve: rcVe },
+      vbm: { bt: "🆕", ten: "Văn bản mới", goi: "văn bản mới", mo: "Văn bản trung ương và tỉnh Cà Mau mới ban hành, văn bản nào liên quan văn bản trên trang.", tim: "van ban moi ban hanh cap nhat", ve: vmVe },
+      htl: { bt: "⚖️", ten: "Hình thức chọn nhà thầu", goi: "hình thức chọn nhà thầu", mo: "Theo loại gói thầu và giá gói thầu: được dùng hình thức nào, thời gian tối thiểu bao lâu.", tim: "hinh thuc lua chon nha thau chi dinh thau chao hang canh tranh han muc dau thau rong rai", ve: hlVe },
+      tdm: { bt: "🧮", ten: "Chi phí QLDA, tư vấn", goi: "chi phí quản lý dự án, tư vấn", mo: "Nội suy định mức Phụ lục VIII Thông tư 38/2026/TT-BXD, ghi rõ bảng, tỷ lệ, hệ số.", tim: "dinh muc chi phi quan ly du an tu van noi suy giam sat thiet ke tham tra", ve: tdVe },
+      tth: { bt: "📅", ten: "Tính thời hạn", goi: "tính thời hạn", mo: "Ngày kết thúc hợp đồng, số ngày chậm, ngày làm việc trừ lễ Tết.", tim: "tinh thoi han ngay lam viec tien do hop dong cham ngay ket thuc", ve: thVe },
+      ctl: { bt: "🌊", ten: "Công trình thủy lợi", goi: "công trình thủy lợi", mo: "4.017 kênh, cống, trạm bơm của tỉnh: Sở hay cấp xã quản lý, dài bao nhiêu, ở đâu.", tim: "cong trinh thuy loi kenh cong tram bom ai quan ly phan cap ca mau", ve: ctVe },
+      cc: { ten: "Công cụ", goi: "danh sách công cụ", ve: ccMenu }
+    };
+    function ccThe(k, c = CONG_CU[k]) {
+      const b = el("button", null, "cc-the");
+      b.type = "button"; b.dataset.tnMo = k;
+      const bt = el("span", c.bt, "cc-bt"), chu = el("span", null, "cc-chu");
+      bt.setAttribute("aria-hidden", "true");
+      chu.append(el("b", c.ten), el("small", c.mo));
+      b.append(bt, chu);
+      return b;
+    }
+    const CC_CU = [["tn", "📖", "Thuật ngữ", "Định nghĩa trong luật, nghị định, thông tư."], ["cu", "🔁", "Văn bản cũ → mới", "Gõ số văn bản cũ, xem văn bản đang áp dụng."], ["luu", "★", "Đã lưu", "Điều khoản đã đánh dấu và ghi chú trên máy này."]];
+    function ccMenu() {
+      tnKhung("Công cụ", khung => {
+        const luoi = el("div", null, "cc-luoi");
+        for (const k of Object.keys(CONG_CU)) if (k !== "cc") luoi.append(ccThe(k));
+        for (const [k, bt, ten, mo] of CC_CU) luoi.append(ccThe(k, { bt, ten, mo }));
+        khung.append(luoi);
+      });
+    }
+    function ccTrangChu() {   // khung "Công cụ" ở trang chủ
+      const s = el("section", null, "cc-nha"), luoi = el("div", null, "cc-luoi");
+      s.append(el("h2", "Công cụ"));
+      for (const k of Object.keys(CONG_CU)) if (k !== "cc") luoi.append(ccThe(k));
+      const bao = el("p", null, "cc-bao");
+      bao.hidden = true;
+      s.append(luoi, bao);
+      ccTai("van_ban_moi.json").then(d => {
+        const ds = d.ds.filter(x => x.nhom !== "cung" && !x.nap);
+        if (!ds.length || !bao.isConnected) return;
+        const b = el("button", `${ds.length} văn bản mới liên quan văn bản trên trang`);
+        b.type = "button";
+        b.addEventListener("click", () => { ccLuu("vbm", { loc: "dung", q: "" }).loc = "dung"; openView({ k: "vbm", v: "" }, null); });
+        bao.append(b, " " + ds.slice(0, 3).map(x => x.so).join(", ") + (ds.length > 3 ? "…" : "") + ` · quét ${vmLuc(d.luc)}`);
+        bao.hidden = false;
+      }, () => {});
+      return s;
+    }
+    function ccTimThay(q) {   // ô tìm kiếm: gõ tên công cụ thì hiện nút mở
+      const ws = fold(q).split(" ").filter(Boolean);
+      if (ws.length < 2) return [];
+      return Object.keys(CONG_CU).filter(k => k !== "cc" && ws.every(w => (" " + CONG_CU[k].tim + " " + fold(CONG_CU[k].ten)).includes(" " + w)));
+    }
+
+    /* ---------------- 1. VĂN BẢN MỚI ---------------- */
+    const VM_NHOM = { thay: ["Thay thế", "tn-het", "Thay thế"], sua: ["Sửa đổi", "tn-sap", "Sửa đổi, bổ sung"], hopnhat: ["Bản hợp nhất mới", "tn-dang", "Hợp nhất"], cung: ["Cùng lĩnh vực", "tn-thieu", ""] };
+    const vmLuc = l => { const m = /^(\d{4}-\d{2}-\d{2}) (\d{2}:\d{2})$/.exec(l || ""); return m ? `${m[2]} ngày ${date(m[1])}` : l || "chưa rõ"; };
+    const ccLui = n => new Date(Date.parse(n) - tnMotNgay).toISOString().slice(0, 10);   // ngày liền trước
+    const vmTre = l => Math.round((Date.parse(today) - Date.parse(String(l || "").slice(0, 10))) / tnMotNgay);
+    function vmThe(x) {
+      const the = el("section", null, "tn-hop cc-vb"), dau = el("p", null, "vb-cu-ten"), n = VM_NHOM[x.nhom] || VM_NHOM.cung;
+      dau.append(el("b", x.so), el("span", n[0], "tn-nhan " + n[1]));
+      if (x.ng === "cm") dau.append(el("span", "Tỉnh Cà Mau", "tn-nhan cc-tinh"));
+      dau.append(el("span", x.nap ? "Đã có trên trang" : "Chưa có trên trang", "tn-nhan " + (x.nap ? "tn-dang" : "tn-thieu")));
+      const con = x.hl ? Math.round((Date.parse(x.hl) - Date.parse(today)) / tnMotNgay) : 0;
+      the.append(dau, el("p", x.ten), el("p", `Ban hành ${date(x.ngay)}` + (x.hl ? ` · hiệu lực từ ${date(x.hl)}${con > 0 ? `, còn ${con} ngày` : ""}` : ""), "tn-mo"));
+      for (const [ma, kieu, trich] of x.dung || []) {
+        const p = el("p");
+        p.append(el("b", (VM_NHOM[kieu]?.[2] || "Liên quan") + ": "), ccLk(ma, refName(ma)));
+        the.append(p);
+        if (trich) the.append(el("p", `“${trich}”`, "tn-mo"));
+      }
+      if (x.hen && x.hen > today) the.append(el("p", `Trang sẽ đổi sang bản này từ ${date(x.hen)}, ngày phần sửa đổi mới có hiệu lực.`, "tn-mo"));
+      const nut = el("p", null, "cc-mo");
+      if (x.nap && docs.has(x.nap)) nut.append(routeLink(x.nap, "Mở trên trang"));
+      if (x.lk) nut.append(ccNgoai(x.lk, "Bản gốc ↗"));
+      the.append(nut);
+      return the;
+    }
+    function vmTim(raw) {   // ô tìm kiếm: số hiệu thuộc văn bản mới chưa nạp thì vẫn chỉ ra được
+      const q = fold(raw), ds = (ccDa.get("van_ban_moi.json")?.ds || []).filter(x => !x.nap);
+      return [...q.matchAll(/(?:^|[^\d\/])(\d{1,4})\s*\/\s*(\d{4})(?!\d)/g)].flatMap(m => ds.filter(x => fold(x.so).replace(/^0+/, "").startsWith(`${+m[1]}/${m[2]}/`)));
+    }
+    function ngTim(raw) {   // văn bản trang không nạp toàn văn (van_ban_ngoai.json): tìm theo số hiệu hoặc theo tên
+      const q = fold(raw), ds = DU_LIEU.ngoai?.ds || [], so = [...q.matchAll(/(?:^|[^\d\/])(\d{1,4})\s*\/\s*(\d{4})(?!\d)/g)].map(m => `${+m[1]}/${m[2]}/`);
+      const ws = q.split(/\s+/).filter(w => w.length > 1);
+      return ds.filter(x => so.some(k => fold(x.so).replace(/^0+/, "").startsWith(k)) || !so.length && ws.length >= 3 && ws.every(w => ` ${fold(x.loai + " " + x.ten)} `.includes(` ${w} `)));
+    }
+    function ctTimNut(raw) {   // gõ tên kênh, cống, trạm bơm: đưa sang bảng công trình thủy lợi
+      const s = raw.normalize("NFC").toLocaleLowerCase("vi").replace(/["“”]/g, " ").trim();
+      if (s.length > 60 || /\d\s*\/\s*\d{4}/.test(s)) return null;
+      const dau = /[^\x00-\x7f]/.test(s), re = dau ? /(?:^|\s)(?:kênh|kinh|cống|trạm bơm|rạch)\s+\S/ : /(?:^|\s)(?:kenh|tram bom|rach)\s+\S/;
+      if (!re.test(s)) return null;
+      const b = ccThe("ctl", { bt: "🌊", ten: `Tìm “${raw.trim()}” trong bảng công trình thủy lợi`, mo: "4.017 kênh, cống, trạm bơm theo Quyết định 166/2026/QĐ-UBND." });
+      delete b.dataset.tnMo;
+      b.addEventListener("click", () => { hideResults(); openView({ k: "ctl", v: raw.replace(/["“”]/g, " ").trim() }, null); });
+      return b;
+    }
+    function ngThe(x) {
+      const the = el("section", null, "tn-hop cc-vb"), dau = el("p", null, "vb-cu-ten"), het = x.het && x.het <= today;
+      dau.append(el("b", `${x.loai} ${x.so}`), el("span", het ? `Hết hiệu lực từ ${date(x.het)}` : "Chỉ có liên kết bản gốc", "tn-nhan " + (het ? "tn-het" : "tn-thieu")));
+      the.append(dau, el("p", x.ten), el("p", `Ban hành ${date(x.ngay)}` + (x.hl ? ` · hiệu lực từ ${date(x.hl)}` : "") + (x.het && !het ? ` đến hết ngày ${date(ccLui(x.het))}` : ""), "tn-mo"));
+      if (x.ghi) the.append(ccDongChu(x.ghi, "p"));
+      if (x.lk) { const nut = el("p", null, "cc-mo"); nut.append(ccNgoai(x.lk, "Bản gốc ↗")); the.append(nut); }
+      return the;
+    }
+    function vmVe(v) {
+      const nho = ccLuu("vbm", { loc: "tat", q: "" });
+      if (v) { nho.q = v; if (curView?.k === "vbm") curView.v = undefined; }
+      tnKhung("Văn bản mới ban hành", khung => ccKhi("van_ban_moi.json", khung, d => {
+        const tre = vmTre(d.luc), nguon = (d.nguon || []).map(x => `${x.ten} ${x.ok ? ccVn(x.so) + " văn bản" : "lỗi, chưa quét được"}`).join(", ");
+        khung.append(el("p", `Quét lúc ${vmLuc(d.luc)}, lấy văn bản ban hành từ ${date(d.tu)}: ${nguon}.`, "tn-mo"));
+        if (tre > 3) khung.append(el("p", `Lượt quét gần nhất đã ${tre} ngày. Văn bản ban hành sau ngày đó có thể chưa có ở đây.`, "cc-canh"));
+        const LOC = { tat: () => true, dung: x => x.nhom !== "cung", chua: x => !x.nap, tinh: x => x.ng === "cm" };
+        const ds = [...d.ds].sort((a, b) => b.ngay.localeCompare(a.ngay));
+        const dem = k => ds.filter(LOC[k]).length;
+        const [nhan, tim] = ccO("Tìm theo số hiệu hoặc tên", "search", nho.q, { placeholder: "Ví dụ: thủy lợi, 85/2026" });
+        const so = el("p", null, "tn-mo"), kq = el("div", null, "tn-ket-qua");
+        so.setAttribute("role", "status");
+        const loc = () => {
+          nho.q = tim.value;
+          const ws = fold(tim.value).split(" ").filter(Boolean);
+          const co = ds.filter(x => LOC[nho.loc](x) && ws.every(w => fold(`${x.so} ${x.ten}`).includes(w)));
+          so.textContent = co.length ? `${co.length} văn bản, mới nhất ở trên` : "Không có văn bản nào khớp.";
+          kq.replaceChildren(...co.map(vmThe));
+        };
+        khung.append(ccBoLoc([["tat", "Tất cả", dem("tat")], ["dung", "Liên quan văn bản trên trang", dem("dung")], ["chua", "Chưa có trên trang", dem("chua")], ["tinh", "Tỉnh Cà Mau", dem("tinh")]],
+          nho.loc, k => { nho.loc = k; loc(); }), nhan, so, kq);
+        let hen;
+        tim.addEventListener("input", () => { clearTimeout(hen); hen = setTimeout(loc, 120); });
+        loc();
+        khung.append(el("p", "Máy tự quét và tự xếp nhóm theo tên văn bản. Đọc bản gốc trước khi áp dụng.", "tn-mo"));
+      }));
+    }
+    function vmDauVanBan(doc) {   // dưới tên văn bản: có văn bản mới nào sửa, thay, hợp nhất nó không
+      const hop = el("div");
+      hop.hidden = true;
+      const ids = new Set([doc.id, doc.hop_nhat_cua, ...documents.filter(x => x.hop_nhat_cua === doc.id).map(x => x.id)].filter(Boolean));
+      ccTai("van_ban_moi.json").then(d => {
+        const ds = d.ds.filter(x => x.nhom !== "cung" && !x.nap && (x.dung || []).some(([ma]) => ids.has(owner(ma))));
+        if (!ds.length) return;
+        for (const x of ds) {
+          const p = el("p", null, "cc-moi");
+          p.append(el("b", `${VM_NHOM[x.nhom][0]}: `), ccNgoai(x.lk, `${x.so} ngày ${date(x.ngay)} ↗`), x.hen && x.hen > today ? `, trang sẽ đổi sang bản này từ ${date(x.hen)}` : ", chưa có nguyên văn trên trang");
+          hop.append(p);
+        }
+        hop.hidden = false;
+      }, () => {});
+      return hop;
+    }
+
+    /* ---------------- 2. RÀ CĂN CỨ PHÁP LÝ ---------------- */
+    /* [LOGIC] */
+    // Bỏ dấu nhưng giữ nguyên độ dài chuỗi, để vị trí tìm thấy dùng được cho chuỗi gốc
+    const rcGap = s => { const t = s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d"); return t.length === s.length ? t : [...s].map(c => c.toLowerCase().normalize("NFD")[0].replace("đ", "d")).join(""); };
+    const rcKhoa = s => rcGap(String(s || "").normalize("NFC")).replace(/\s+/g, "").replace(/^0+(?=\d)/, "").replace(/\/ndcp$/, "/nd-cp");
+    const rcXep = ["Hiến pháp", "Bộ luật", "Luật", "Pháp lệnh", "Nghị định", "Thông tư liên tịch", "Thông tư", "Nghị quyết", "Quyết định", "Chỉ thị", "Công văn"];
+    function rcLoaiMa(ma) {   // loại văn bản suy từ ký hiệu; "" = văn bản nội bộ, cá biệt
+      const f = rcGap(ma);
+      if (/^qh\d+$/.test(f)) return "Luật";
+      if (/ubtvqh\d+$/.test(f)) return /^pl/.test(f) ? "Pháp lệnh" : "Nghị quyết";
+      if (f === "nd-cp") return "Nghị định";
+      if (f === "nq-cp" || f === "nq-hdnd") return "Nghị quyết";
+      if (/^ttlt/.test(f)) return "Thông tư liên tịch";
+      if (/^tt(-[a-z]+)?$/.test(f)) return "Thông tư";
+      if (/^qd-(ttg|ubnd|ctubnd|bxd|btc|bnn|bnnmt|bnnptnt|btnmt|bkhdt|bnv|btp|bct|bkhcn|bldtbxh|bgtvt|bca|bgddt|byt|btttt|bqp|bvhttdl)$/.test(f)) return "Quyết định";
+      if (/^ct-(ttg|ubnd)$/.test(f)) return "Chỉ thị";
+      if (/^vbhn/.test(f)) return "Văn bản hợp nhất";
+      return "";
+    }
+    const RC_CQ = { BXD: "Bộ trưởng Bộ Xây dựng", BTC: "Bộ trưởng Bộ Tài chính", BNNMT: "Bộ trưởng Bộ Nông nghiệp và Môi trường", BKHĐT: "Bộ trưởng Bộ Kế hoạch và Đầu tư", BNNPTNT: "Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn", BTNMT: "Bộ trưởng Bộ Tài nguyên và Môi trường", BNV: "Bộ trưởng Bộ Nội vụ", BTP: "Bộ trưởng Bộ Tư pháp", BCT: "Bộ trưởng Bộ Công Thương", BKHCN: "Bộ trưởng Bộ Khoa học và Công nghệ", BLĐTBXH: "Bộ trưởng Bộ Lao động - Thương binh và Xã hội", BGTVT: "Bộ trưởng Bộ Giao thông vận tải", BCA: "Bộ trưởng Bộ Công an" };
+    function rcCoQuan(so) {
+      const f = String(so).split("/").pop();
+      if (/^(NĐ|NQ)-CP$/.test(f)) return "Chính phủ";
+      if (/^(QĐ|CT)-TTg$/i.test(f)) return "Thủ tướng Chính phủ";
+      if (/^NQ-HĐND$/.test(f)) return "Hội đồng nhân dân tỉnh Cà Mau";
+      if (/^(QĐ|CT)-UBND$/.test(f)) return "Ủy ban nhân dân tỉnh Cà Mau";
+      if (/^QĐ-CTUBND$/.test(f)) return "Chủ tịch Ủy ban nhân dân tỉnh Cà Mau";
+      return RC_CQ[f.split("-").slice(1).join("-")] || "";
+    }
+
+    let rcMucLuc = null;
+    function rcMuc() {   // danh bạ số hiệu: văn bản trong kho, văn bản cũ, văn bản sửa đổi, văn bản gốc của bản hợp nhất
+      if (rcMucLuc) return rcMucLuc;
+      const so = new Map(), theoId = new Map(), luat = new Map(), vbhn = [], nguon = DU_LIEU.nguon || {};
+      const ghi = (k, m) => { const c = rcKhoa(k); if (c && !so.has(c)) so.set(c, m); return so.get(c); };
+      const ten1 = t => String(t || "").replace(/\s*\((?:hợp nhất|thay|gộp|khoản|Điều)[^)]*\)\s*$/i, "").replace(/^(Luật|Bộ luật|Pháp lệnh)\s+(\p{Ll})(?!ửa đổi)/u, (_, a, b) => `${a} ${b.toUpperCase()}`).trim();
+      for (const d of documents) {
+        if (d.loai === "Văn bản hợp nhất") continue;
+        const m = { loai: d.loai, so: d.so_hieu, ten: ten1(nguon[d.id]?.t || d.ten), ngay: d.ngay_ban_hanh || "", hl: d.hieu_luc || "", het: d.het_hieu_luc || "", id: d.id, sua: [] };
+        for (const s of [d.so_hieu, ...(d.so_hieu_khac || [])]) ghi(s, m);
+        theoId.set(d.id, m);
+      }
+      for (const d of documents) {
+        if (d.loai !== "Văn bản hợp nhất") continue;
+        const g = nguon[d.id] || {}, hn = g.hn;
+        let m = theoId.get(d.hop_nhat_cua) || (hn && so.get(rcKhoa(hn.so)));
+        if (!m && hn) {
+          const loai = rcLoaiMa(hn.so.split("/").pop()) || "Văn bản";
+          m = { loai, so: hn.so, ten: ten1(g.t || d.ten), ngay: hn.ngay, hl: hn.hl || d.hieu_luc || "", het: d.het_hieu_luc || "", id: "", sua: [] };
+          ghi(hn.so, m);
+        }
+        if (m) { m.hn = d.id; if (hn) m.sua = hn.sua; theoId.set(d.id, m); }
+        const ky = { loai: d.loai, so: d.so_hieu, ten: ten1(g.t || d.ten), ngay: d.ngay_ban_hanh || "", hl: d.hieu_luc || "", het: d.het_hieu_luc || "", id: d.id, goc: m, sua: [] };
+        for (const s of [d.so_hieu, ...(d.so_hieu_khac || [])]) if (/VBHN/.test(s)) { ghi(s, ky); vbhn.push([s, ky]); }
+      }
+      for (const [id, ds] of Object.entries(DU_LIEU.ngoai?.hop_nhat || {})) if (theoId.has(id)) theoId.get(id).sua = [...theoId.get(id).sua || [], ...ds];
+      for (const m of new Set(theoId.values())) for (const s of m.sua || []) if (!so.has(rcKhoa(s.so)))
+        ghi(s.so, { loai: s.loai.replace(/^Luật .+/, "Luật"), so: s.so, ten: /^Luật ./.test(s.loai) ? s.loai : s.ten.replace(/^của (?:Quốc hội|Chính phủ|Bộ trưởng Bộ (?:Xây dựng|Tài chính|Nông nghiệp và Môi trường))\s*/, ""), ngay: s.ngay, hl: s.hl || "", het: "", id: "", trong: m, sua: [] });
+      for (const x of vanBanCu.toan_bo) {
+        const c = so.get(rcKhoa(x.so));
+        if (c) { if (!c.het) c.het = x.het; c.cu = x; }
+        else ghi(x.so, { loai: x.loai, so: x.so, ten: /^(Luật|Bộ luật|Pháp lệnh)$/.test(x.loai) ? `${x.loai} ${x.ten}` : x.ten, ngay: "", hl: "", het: x.het, id: "", cu: x, sua: [] });
+      }
+      for (const [s, cua, boi] of vanBanCu.sua_theo || []) if (!so.has(rcKhoa(s)))
+        ghi(s, { loai: rcLoaiMa(s.split("/").pop()) || "Văn bản", so: s, ten: "", ngay: "", hl: "", het: "", id: "", suaCu: [cua, boi], sua: [] });
+      // văn bản hay được dẫn mà trang không nạp toàn văn: chỉ có ngày, hiệu lực, bản gốc
+      for (const x of DU_LIEU.ngoai?.ds || []) {
+        const c = so.get(rcKhoa(x.so)), m = { loai: x.loai, so: x.so, ten: x.ten, ngay: x.ngay, hl: x.hl, het: x.het || "", id: "", ngoai: x, sua: [] };
+        if (!c) ghi(x.so, m);
+        else if (!c.id && !c.hn) { Object.assign(c, m); delete c.suaCu; delete c.trong; }
+      }
+      const motPhan = new Map(vanBanCu.mot_phan.map(x => [rcKhoa(x.so), x]));
+      for (const x of vanBanCu.mot_phan) if (!so.has(rcKhoa(x.so))) ghi(x.so, { loai: x.loai, so: x.so, ten: "", ngay: "", hl: "", het: "", id: "", sua: [] });
+      for (const m of new Set(so.values())) if (/^(Luật|Bộ luật|Pháp lệnh)$/.test(m.loai) && m.ten) {
+        const t = rcGap(m.ten.normalize("NFC")).replace(/^(?:bo luat|luat|phap lenh)\s+/, "").replace(/\s+/g, " ").trim();
+        if (t) add(luat, t, m);
+      }
+      const tenLuat = [...luat.keys()].sort((a, b) => b.length - a.length);
+      return rcMucLuc = { so, theoId, luat, tenLuat, vbhn, motPhan };
+    }
+    function rcTimVbhn(so, nam, ma, ngay) {   // 222/VBHN-VPQH và 222/2026/VBHN-LQ-VPQH là một
+      const cq = rcGap(ma).split("-").pop(), ra = [];
+      for (const [s, m] of rcMuc().vbhn) {
+        const p = s.split("/"), n = p.length === 3 ? p[1] : m.ngay.slice(0, 4);
+        if (+p[0] !== +so || rcGap(p[p.length - 1]).split("-").pop() !== cq || nam && nam !== n) continue;
+        if (!nam && ngay && ngay.slice(0, 4) !== n) continue;
+        if (!ra.includes(m)) ra.push(m);
+      }
+      return ra.length === 1 ? ra[0] : null;
+    }
+    const RC_NGAY = "ngày\\s*(\\d{1,2})\\s*(?:tháng|[\\/.\\-])\\s*(\\d{1,2})\\s*(?:năm|[\\/.\\-])\\s*(\\d{4})";
+    function rcIso(n, t, g) {
+      const s = `${n}-${String(t).padStart(2, "0")}-${String(g).padStart(2, "0")}`;
+      return tnNgay(s) || "sai";
+    }
+    function rcNgaySau(s) {   // ngày ban hành ghi ngay sau số hiệu hoặc tên luật
+      const m = new RegExp("^([^;\\n\\d]{0,70}?)" + RC_NGAY, "i").exec(s);
+      return m && !/hiệu lực|sửa đổi|bổ sung|thay thế|hợp nhất|áp dụng/i.test(m[1]) && !/(?:^|\s)(?:từ|đến|trước|sau|hết)\s*$/i.test(m[1]) && !/(?:^|[^\p{L}])(?:Luật|Nghị định|Thông tư|Nghị quyết|Quyết định)(?!\p{L})/iu.test(m[1]) ? rcIso(m[4], m[3], m[2]) : "";
+    }
+    function rcChuan(t) {
+      return String(t ?? "").normalize("NFC").replace(/[\u200b-\u200d\ufeff\u00ad]/g, "").replace(/\r\n?/g, "\n")
+        .replace(/[\u00a0\u2000-\u200a\u202f\t]/g, " ").replace(/[\u2010-\u2015\u2212]/g, "-")
+        .replace(/(\d)\s*\/\s*(?=\d{4}\s*\/)/g, "$1/").replace(/\/(\d{4})\s*\/\s*(?=[A-ZĐ])/g, "/$1/").replace(/(\d)\s*\/\s*(?=(?:VBHN|QĐ|NQ|TT|NĐ)-)/g, "$1/")
+        .replace(/\/(NĐ|ND|QĐ|QD|NQ|TT|TTLT|VBHN|CT)\s*-\s*(?=[A-ZĐ]{2})/g, "/$1-").replace(/\/N[ĐD]\s?CP(?![\p{L}\p{N}])/gu, "/NĐ-CP")
+        .replace(/\/(n[đd]-cp|nq-cp|q[đd]-ttg|qh\d{1,2})(?![\p{L}\p{N}])/giu, m => m.toUpperCase().replace("ND-CP", "NĐ-CP").replace(/Q[DĐ]-TTG/, "QĐ-TTg"))
+        .replace(/(\/(?:NĐ-CP|NQ-CP|QĐ-TTg|QĐ-UBND|NQ-HĐND|TT-BXD|TT-BTC|TT-BNNMT|QH\d{2}))(?=\p{Ll})/gu, "$1 ").replace(/ {2,}/g, " ")
+        // "Luật sửa đổi … của Luật A; Luật B; Luật C ngày …": dấu chấm phẩy trong tên một luật, không phải ranh giới căn cứ
+        .replace(/luật sửa đổi, bổ sung một số điều của (?:các )?luật[^\n\d]{0,420}?(?=,? (?:ngày|số) ?\d)/gi, m => (m.match(/; ?luật/gi) || []).length > 1 ? m.replace(/;(?= ?luật)/gi, ",") : m);
+    }
+    // "điểm a, b khoản 2, khoản 3 Điều 78 và Điều 80" -> [{d:78,k:2,c:a},{d:78,k:2,c:b},{d:78,k:3},{d:80}]
+    function rcDocDieu(chu) {
+      const muc = "(?:\\d{1,3}[a-zđ]?|[a-zđ])(?![\\p{L}\\p{N}])", nhom = `(điểm|khoản|điều)\\s+(${muc}(?:\\s*(?:,|và)\\s*${muc})*)`;
+      const duoi = new RegExp(`(?:${nhom}(?:\\s|,|và|của|tại|các)*)+$`, "iu").exec(chu.replace(/(?:\s|,|của|tại|theo|trong|thuộc|và|quy định)+$/iu, ""));
+      if (!duoi) return [];
+      const ra = [];
+      let diem = [], khoan = [], cuoi = "";
+      for (const m of duoi[0].matchAll(new RegExp(nhom, "giu"))) {
+        const ds = m[2].toLowerCase().split(/\s*(?:,|và)\s*/).filter(Boolean), loai = m[1].toLowerCase();
+        if (loai === "điểm") diem = ds;
+        else if (loai === "khoản") { for (const k of ds) for (const c of diem.length ? diem : [""]) khoan.push({ k, c }); diem = []; }
+        else for (const d of ds) {
+          const o = khoan.length ? khoan : diem.length ? diem.map(c => ({ k: "", c })) : [{ k: "", c: "" }];
+          for (const x of o) ra.push({ d, ...x });
+          khoan = []; diem = []; cuoi = d;
+        }
+      }
+      if (cuoi && khoan.length) { ra.pop(); for (const x of khoan) ra.push({ d: cuoi, ...x }); }   // "Điều 78 khoản 4"
+      return ra.filter(x => /^\d/.test(x.d));
+    }
+    const rcTenDieu = x => [x.c && `điểm ${x.c}`, x.k && `khoản ${x.k}`, `Điều ${x.d}`].filter(Boolean).join(" ");
+    const RC_LOAI = "Văn bản hợp nhất|Bộ luật|Luật|Pháp lệnh|Nghị định|Nghị quyết liên tịch|Nghị quyết|Thông tư liên tịch|Thông tư|Quyết định|Chỉ thị|Công văn";
+    const RC_TAT = { "NĐ": "Nghị định", "ND": "Nghị định", "TT": "Thông tư", "QĐ": "Quyết định", "NQ": "Nghị quyết" };
+    function rcLuatSua(muc, ngay, ten) {   // luật sửa đổi ban hành ngày đó; nhiều luật cùng ngày thì chọn luật có tên khớp nhiều nhất với các luật bị sửa được kể
+      if (!ngay || ngay === "sai") return null;
+      const ds = [...new Set(muc.so.values())].filter(x => x.loai === "Luật" && x.ngay === ngay && /sửa đổi/i.test(x.ten || ""))
+        .map(x => [ten.filter(k => k && rcGap(x.ten).includes("luat " + k)).length, x]).filter(x => x[0]).sort((a, b) => b[0] - a[0]);
+      return ds.length && (ds.length === 1 || ds[0][0] > ds[1][0]) ? ds[0][1] : null;
+    }
+    // "Luật sửa đổi, bổ sung một số điều của Luật A, Luật B và Luật C [số …] ngày …", hoặc chỉ kể "Luật A, Luật B và Luật C ngày …": một văn bản, không phải nhiều văn bản
+    function rcLuatGop(t, f, dau, i, dan, muc) {
+      const sua = /^sua doi[^;\n]{0,60}?cua\s+(?:cac\s+)?(?=(?:bo luat|luat|phap lenh)\s)/.exec(f.slice(i)), khac = /Nghị định|Thông tư|Nghị quyết|Quyết định|Căn cứ/i;
+      const khuc = /^[^;\n]{0,420}/.exec(t.slice(i))[0];
+      if (sua) {
+        const kia = dan.find(x => x.loai === "Luật" && !x.theoTen && x.dau > dau && x.dau <= i + khuc.length), giua = kia ? t.slice(i, kia.dau) : "";
+        if (kia && !/\d/.test(giua) && !khac.test(giua)) return { kia };
+      }
+      const m = new RegExp("^([^;\\n\\d]{2,420}?)[\\s,]*" + RC_NGAY, "i").exec(t.slice(i));
+      if (!m || khac.test(m[1]) || !/(?:,|và)\s+(?:Bộ luật|Luật|Pháp lệnh)\s/i.test(m[1]) || /hiệu lực|áp dụng|(?:^|\s)(?:từ|đến|trước|sau)\s*$/i.test(m[1])) return null;
+      const ngay = rcIso(m[4], m[3], m[2]), ten = f.slice(i + (sua ? sua[0].length : 0), i + m[1].length).replace(/^(?:bo luat|luat|phap lenh)\s+/, "").split(/(?:,|\s+va)\s+(?:bo luat|luat|phap lenh)\s+/).map(x => x.trim());
+      if (!sua) {   // ngày có thể chỉ là của luật cuối cùng trong câu
+        if ((muc.luat.get(ten[ten.length - 1]) || []).some(x => x.ngay === ngay)) return null;
+      }
+      const g = rcLuatSua(muc, ngay, ten);
+      return g || sua ? { b: i + m[1].length, m: g, nam: m[4] } : null;
+    }
+    function rcDoc(chuVao) {   // -> {chu, dan: [lượt dẫn], noiBo: số văn bản nội bộ, tc: [tiêu chuẩn]}
+      const t = rcChuan(chuVao), f = rcGap(t), muc = rcMuc(), dan = [], chiem = [];
+      const trong = (a, b) => chiem.some(([x, y]) => a < y && b > x);
+      let noiBo = 0;
+      const dauLoai = i => {   // tìm chữ "Nghị định", "Luật …" đứng trước số hiệu
+        const tu = Math.max(0, i - 170, ...chiem.filter(c => c[1] <= i).map(c => c[1])), doan = t.slice(tu, i);
+        const cat = Math.max(doan.lastIndexOf(";"), doan.lastIndexOf("\n")) + 1;
+        let kq = null;
+        for (const m of doan.slice(cat).matchAll(new RegExp(`(^|[^\\p{L}])(${RC_LOAI}|NĐ|ND|TT|QĐ|NQ)(?![\\p{L}])`, "giu"))) kq = { i: tu + cat + m.index + m[1].length, chu: m[2] };
+        if (!kq) return { i, loai: "" };
+        const xa = t.slice(kq.i + kq.chu.length, i), loai = RC_TAT[kq.chu] || RC_LOAI.split("|").find(x => x.toLowerCase() === kq.chu.toLowerCase()) || "";
+        if (!/^(?:Luật|Bộ luật|Pháp lệnh)$/.test(loai) && xa.replace(/\s|số|:/g, "").length > 12) return { i, loai: "" };
+        const ngoai = /(?:Luật|Nghị định|Thông tư)\s+sửa đổi[^;\n]{0,120}của\s+(?:các\s+)?$/i.exec(t.slice(tu + cat, kq.i));
+        return { i: ngoai ? tu + cat + ngoai.index : kq.i, loai };
+      };
+      const them = (dau, a, b, m, them2) => { dan.push({ dau, a, b, m, chu: t.slice(dau, b).replace(/\s+/g, " ").trim(), ngay: rcNgaySau(t.slice(b, b + 110)), sau: t.slice(b, b + 260).split(/[;\n]/)[0], ...them2 }); chiem.push([dau, b]); };
+      // a) số hiệu đầy đủ
+      for (const m of t.matchAll(/(^|[^\d\/.,])(\d{1,5})\/(?:(\d{4})\/)?(\p{Lu}[\p{L}\p{N}&]*(?:-[\p{L}\p{N}&]+)*)/gu)) {
+        const a = m.index + m[1].length, b = m.index + m[0].length, ma = m[4], loai = rcLoaiMa(ma);
+        if (!loai || !m[3] && /^(?:Quyết định|Thông tư|Thông tư liên tịch|Nghị định|Luật)$/.test(loai) && !/^QĐ-(?!UBND$|CTUBND$)/.test(ma) && !muc.so.has(rcKhoa(t.slice(a, b)))) { noiBo++; chiem.push([a, b]); continue; }
+        const d = dauLoai(a), sau = t.slice(b, b + 130);
+        let g = loai === "Văn bản hợp nhất" ? rcTimVbhn(m[2], m[3], ma, rcNgaySau(sau)) : muc.so.get(rcKhoa(t.slice(a, b)));
+        const tinh = /ubnd|hdnd/i.test(rcGap(ma)) && /(?:Ủy|Uỷ) ban nhân dân|Hội đồng nhân dân/i.test(sau) && /nhân dân\s+(?:tỉnh|thành phố|TP\.?)\s+([\p{Lu}][\p{L}]*(?:[ -][\p{Lu}][\p{L}]*)*)/u.exec(sau);
+        if (tinh && rcGap(tinh[1]) !== "ca mau") g = null;
+        if (g && d.loai === "Nghị quyết" && g.loai === "Luật") g = null;   // Luật và Nghị quyết của Quốc hội có thể trùng số
+        them(d.i, a, b, g || null, { so: t.slice(a, b), loai, ghiLoai: d.loai, tinh: tinh && rcGap(tinh[1]) !== "ca mau" ? tinh[1] : "" });
+      }
+      // b) số hiệu ghi tắt: Nghị định 214/2025, TT 36/2026
+      for (const m of t.matchAll(new RegExp(`(^|[^\\p{L}])(${RC_LOAI}|NĐ|TT|QĐ|NQ)\\s*(?:số\\s*)?(\\d{1,4})\\/(\\d{4})(?![\\d\\/])`, "giu"))) {
+        const dau = m.index + m[1].length, b = m.index + m[0].length, a = b - m[3].length - 5;
+        if (trong(dau, b)) continue;
+        const loai = RC_TAT[m[2].toUpperCase()] || RC_LOAI.split("|").find(x => x.toLowerCase() === m[2].toLowerCase());
+        const ung = [...new Set([...muc.so].filter(([k, v]) => k.startsWith(`${+m[3]}/${m[4]}/`) && v.loai === loai).map(x => x[1]))];
+        them(dau, a, b, ung.length === 1 ? ung[0] : null, { so: `${m[3]}/${m[4]}`, loai, ghiLoai: loai, tat: true, nhieu: ung.length > 1 ? ung : null });
+      }
+      // c) luật ghi theo tên: Luật Đấu thầu ngày 23 tháng 6 năm 2023
+      for (const m of t.matchAll(/(^|[^\p{L}])(Bộ [Ll]uật|BỘ LUẬT|Luật|LUẬT|Pháp lệnh|PHÁP LỆNH)\s+(?=\p{L})/gu)) {
+        const dau = m.index + m[1].length, i = m.index + m[0].length;
+        if (trong(dau, i)) continue;
+        const gop = rcLuatGop(t, f, dau, i, dan, muc);
+        if (gop) { if (gop.b) them(dau, dau, gop.b, gop.m, { so: "", loai: "Luật", ghiLoai: "Luật", theoTen: true, nam: gop.nam, suaNhieu: true }); else { gop.kia.dau = dau; gop.kia.chu = t.slice(dau, gop.kia.b).replace(/\s+/g, " ").trim(); chiem.push([dau, gop.kia.b]); } continue; }
+        const sd = /^sua doi[^;\n]{0,120}?cua (?:cac )?(?:bo luat|luat|phap lenh)\s+/.exec(f.slice(i)), j = i + (sd ? sd[0].length : 0);
+        const ten = muc.tenLuat.find(x => f.startsWith(x, j) && !/[\p{L}\p{N}]/u.test(t[j + x.length] || " ")) || (sd ? "" : null);
+        const het = ten ? j + ten.length : j, ngay = rcNgaySau(t.slice(het, het + 90)), nam = ngay ? ngay.slice(0, 4) : /^\s*(?:năm\s*)?(\d{4})(?!\d|\/)/.exec(t.slice(het, het + 14))?.[1] || "";
+        const dauDong = /(?:^|\n|;)\s*(?:[-+*•]\s*)?Căn cứ\s+(?:vào\s+)?$/i.test(t.slice(Math.max(0, dau - 30), dau));
+        if (ten === null) {   // tên luật không có trong danh bạ: chỉ ghi nhận khi có ngày ban hành đi kèm
+          const k = new RegExp("^([^;\\n\\d]{2,90}?)[\\s,]*(?:số\\s*\\d+\\/\\d{4}\\/QH\\d+\\s*)?" + RC_NGAY, "i").exec(t.slice(i));
+          if (k && !/hiệu lực/i.test(k[1])) them(dau, dau, i + k[0].length, null, { so: "", loai: "Luật", ghiLoai: "Luật", theoTen: true, ngayGhi: rcIso(k[4], k[3], k[2]) });
+          continue;
+        }
+        if (!nam && !dauDong) continue;            // nhắc tên luật chung chung trong câu văn: bỏ qua
+        const ds = ten ? muc.luat.get(ten) || [] : [];
+        let g = null, cu = null;
+        if (sd) {
+          g = rcLuatSua(muc, ngay, [ten]);
+          cu = !g && ds.find(x => x.suaCu === undefined && x.het && nam && +x.so.split("/")[1] < +nam && x.het > nam) || null;
+        } else if (nam) g = ds.find(x => ngay && x.ngay === ngay) || ds.find(x => x.so.split("/")[1] === nam) || null;
+        them(dau, dau, het, g, { so: "", loai: "Luật", ghiLoai: "Luật", theoTen: true, nam, thieuNgay: !nam, cungTen: ds, suaLuatCu: cu });
+      }
+      dan.sort((x, y) => x.a - y.a);
+      for (const x of dan) {
+        const truoc = dan.filter(y => y !== x && y.b <= x.dau).pop();
+        const giua = truoc ? t.slice(truoc.b, x.dau) : "";
+        // nằm trong tên của văn bản đứng trước ("… sửa đổi, bổ sung một số điều của Nghị định số …"): không phải căn cứ
+        x.trongTen = !!truoc && !/[;\n]/.test(giua) && /(?:một số điều|quy định chi tiết|thi hành|hướng dẫn|sửa đổi, bổ sung|thay thế|bãi bỏ|đính chính)[^;\n]*$/i.test(giua) && !/(?:sửa đổi, bổ sung|đính chính|hợp nhất)[^;\n]{0,40}(?:bởi|tại|theo)\s*$/i.test(giua);
+        const tu = Math.max(0, x.dau - 200, truoc ? truoc.b : 0), doan = t.slice(tu, x.dau);
+        x.dieu = rcDocDieu(doan.slice(Math.max(doan.lastIndexOf(";"), doan.lastIndexOf("\n"), doan.search(/\.\s+(?=\p{Lu}[^.]*$)/u)) + 1));
+      }
+      const tc = [...new Set([...t.matchAll(/(?:TCVN|QCVN|TCXDVN|TCXD|TCCS)\s*[\d.:\-\/]+(?:\/?[A-ZĐ]{2,})?/g)].map(x => x[0].replace(/[.:\-\/]+$/, "").replace(/\s+/g, " ")))];
+      return { chu: t, dan, noiBo, tc };
+    }
+    const rcGon = m => m.loai === "Luật" || m.loai === "Bộ luật" || m.loai === "Pháp lệnh"
+      ? (m.ten && !/^Luật sửa đổi|một số điều/i.test(m.ten) ? `${m.ten} số ${m.so}` : `${m.loai} số ${m.so}`) : `${m.loai} số ${m.so}`;
+    const rcMa = m => m.hn || m.id;
+    const rcLk = (m, chu) => rcMa(m) ? { ma: rcMa(m), chu: chu || rcGon(m) } : { chu: chu || rcGon(m) };
+    function rcSuaDoi(m) {   // các văn bản đã sửa đổi, bổ sung văn bản này: gộp liên kết trong kho và lời dẫn của bản hợp nhất
+      if (m.dsSua) return m.dsSua;
+      const muc = rcMuc(), co = new Map();
+      for (const id of [m.id, m.hn].filter(Boolean)) for (const e of changes.get(id) || []) {
+        if (!tnLoaiSua.has(e.loai) || !e.nguon_ma || e.nguon_ma.startsWith("NGOAI:")) continue;
+        const x = muc.theoId.get(owner(e.nguon_ma));
+        if (!x || x === m) continue;
+        const k = rcKhoa(x.so), hl = tnNgay(e.hieu_luc_tu) || x.hl || x.ngay, c = co.get(k), chinh = e.loai === "dinh_chinh" || x.loai === "Công văn" || /đính chính/i.test(x.ten);
+        if (!c) co.set(k, { m: x, hl, chinh });
+        else { if (hl < c.hl) c.hl = hl; if (!chinh) c.chinh = false; }
+      }
+      for (const s of m.sua || []) {
+        const k = rcKhoa(s.so), x = muc.so.get(k);
+        if (x && !co.has(k)) co.set(k, { m: x, hl: s.hl || x.hl || s.ngay, chinh: /đính chính/i.test(s.ten) });
+      }
+      return m.dsSua = [...co.values()].sort((a, b) => a.m.ngay.localeCompare(b.m.ngay) || parseInt(a.m.so, 10) - parseInt(b.m.so, 10));
+    }
+    function rcThayBang(m) {   // văn bản đang thay cho văn bản đã hết hiệu lực -> {m, ma: điều khoản làm căn cứ, tru}
+      if (m.ngoai) { const g = m.ngoai.thay && rcMuc().so.get(rcKhoa(m.ngoai.thay)); return g ? { m: g, ma: "", tru: "" } : null; }
+      if (m.cu) { const g = rcMuc().theoId.get(owner(vbThay(m.cu))); return g && g !== m ? { m: g, ma: m.cu.boi, tru: m.cu.tru } : null; }
+      for (const id of [m.id, m.hn].filter(Boolean)) for (const e of changes.get(id) || []) if (e.loai === "thay_the_van_ban") {
+        const g = rcMuc().theoId.get(owner(e.nguon_ma));
+        if (g && g !== m) return { m: g, ma: e.nguon_ma, tru: "" };
+      }
+      return null;
+    }
+    function rcDu(id) {   // văn bản nạp đủ các Điều thì mới dám nói "không có Điều này"
+      const so = (byDoc.get(id) || []).filter(c => units.get(c).cap === "dieu").map(c => parseInt(units.get(c).so, 10)).filter(Boolean);
+      const cao = Math.max(0, ...so);
+      return { cao, du: cao > 0 && new Set(so).size >= cao * .95 };
+    }
+    function rcKiemDieu(m, x, D) {   // -> {muc, dong, ma} cho một điểm, khoản, Điều được dẫn
+      const ten = rcTenDieu(x), duoi = `/D${x.d}` + (x.k ? `/K${x.k}` : "") + (x.c ? `/${x.c}` : "");
+      const ids = [m.hn, m.id].filter(Boolean), co = ids.map(i => i + duoi).find(c => units.has(c));
+      if (!ids.length) return null;
+      const dieu = ids.map(i => `${i}/D${x.d}`).find(c => units.has(c));
+      if (!co) {
+        if (!dieu) {
+          const du = ids.map(rcDu).find(k => k.du);
+          return du ? { muc: "do", dong: [x.d.replace(/\D/g, "") > du.cao ? `Không có Điều ${x.d}: văn bản này chỉ có ${du.cao} Điều.` : `Không tìm thấy Điều ${x.d} trong văn bản này.`] } : null;
+        }
+        const con = [...(children.get(dieu) || [])].length;
+        if (!con) return { muc: "do", dong: [{ ma: dieu, chu: `Điều ${x.d}` }, " không chia khoản, điểm; nơi dẫn ghi “" + ten + "”."] };
+        return { muc: "do", dong: [`Không có ${ten}. Xem lại `, { ma: dieu, chu: `Điều ${x.d}` }, "."] };
+      }
+      const xem = new Set(), sua = [];
+      let bo = null;
+      for (const id of ids) {
+        const c = id + duoi;
+        if (!units.has(c)) continue;
+        for (let p = c; p && units.has(p) && ["dieu", "khoan", "diem"].includes(units.get(p).cap); p = parent.get(p)) xem.add(p);
+        const xuong = p => { for (const k of children.get(p) || []) { xem.add(k); xuong(k); } };
+        xuong(c);
+        for (const p of xem) for (const e of incoming.get(p) || []) {
+          const hl = tnNgay(e.hieu_luc_tu) || docs.get(owner(e.nguon_ma))?.hieu_luc || "";
+          if (!tnLoaiSua.has(e.loai) || hl > D) continue;
+          if (e.loai === "bai_bo" && (p === c || c.startsWith(p + "/"))) bo = e;
+          else sua.push(e);
+        }
+      }
+      const lk = { ma: co, chu: ten[0].toUpperCase() + ten.slice(1) };
+      if (bo) return { muc: "do", ma: co, dong: [lk, " đã bị bãi bỏ theo ", { ma: bo.nguon_ma, chu: refName(bo.nguon_ma) }, "."] };
+      const boi = [...new Map(sua.map(e => [owner(e.nguon_ma), e])).values()].filter(e => owner(e.nguon_ma) !== m.id && owner(e.nguon_ma) !== m.hn);
+      if (boi.length) return { muc: "vang", ma: co, dong: [lk, " đã được sửa đổi, bổ sung theo ", ...boi.slice(0, 3).flatMap((e, i) => [i ? "; " : "", { ma: e.nguon_ma, chu: refName(e.nguon_ma) }]), ". Dùng nội dung sau sửa đổi."] };
+      return { muc: "xanh", ma: co, dong: [lk, units.get(dieu)?.tieu_de ? `: ${units.get(dieu).tieu_de}.` : " có trong văn bản."] };
+    }
+    const RC_HANG = { do: 0, vang: 1, xam: 2, xanh: 3 };
+    const rcTra = so => `https://www.google.com/search?q=${encodeURIComponent(`"${so}" site:chinhphu.vn`)}`;
+    function rcRa(chuVao, D) {   // rà cả đoạn; D = ngày rà (yyyy-mm-dd)
+      const { chu, dan, noiBo, tc } = rcDoc(chuVao), nhom = new Map(), muc = rcMuc();
+      const khoaChu = rcKhoa(chu);
+      for (const x of dan) {
+        const k = x.m ? "m:" + rcKhoa(x.m.so) : "t:" + rcGap(x.so ? x.loai + x.so : x.chu);
+        if (!nhom.has(k)) nhom.set(k, { m: x.m, dan: [] });
+        nhom.get(k).dan.push(x);
+      }
+      const kq = [];
+      for (const { m, dan: ds } of nhom.values()) {
+        const dau = ds[0], chinh = ds.some(x => !x.trongTen), dong = [], r = { m, dan: ds, chinh, dong, dieu: [] };
+        let cap = "xanh";
+        const ghi = (c, ...o) => { if (RC_HANG[c] < RC_HANG[cap]) cap = c; dong.push({ muc: c, o }); };
+        r.ten = m ? rcGon(m) : dau.chu;
+        if (!m) {
+          cap = "xam";
+          if (dau.nhieu) dong.push({ muc: "xam", o: ["Ghi thiếu ký hiệu, có nhiều văn bản trùng số: ", ...dau.nhieu.flatMap((x, i) => [i ? "; " : "", rcLk(x)]), "."] });
+          else if (dau.suaLuatCu) { cap = "do"; dong.push({ muc: "do", o: ["Văn bản này sửa đổi ", rcLk(dau.suaLuatCu), `, mà luật đó đã hết hiệu lực từ ${date(dau.suaLuatCu.het)}.`] }); const th = rcThayBang(dau.suaLuatCu); if (th) { r.thay = th.m; dong.push({ muc: "do", o: ["Nay áp dụng ", rcLk(th.m), ` ngày ${date(th.m.ngay)}.`] }); } }
+          else if (dau.theoTen && dau.cungTen?.length) {
+            const hop = dau.cungTen.filter(x => !(x.het && x.het <= D) && !(x.hl > D));
+            cap = "do";
+            if (dau.thieuNgay) { cap = "vang"; dong.push({ muc: "vang", o: ["Thiếu ngày ban hành nên không rõ là luật nào."] }); }
+            else dong.push({ muc: "do", o: [`Không có luật nào tên này ban hành ${dau.ngay && dau.ngay !== "sai" ? "ngày " + date(dau.ngay) : "năm " + dau.nam}.`] });
+            dong.push({ muc: cap, o: ["Trong kho có: ", ...dau.cungTen.flatMap((x, i) => [i ? "; " : "", rcLk(x), x.ngay ? ` ngày ${date(x.ngay)}` : "", x.het && x.het <= D ? " (đã hết hiệu lực)" : x.hl > D ? ` (hiệu lực từ ${date(x.hl)})` : x.het ? ` (hết hiệu lực từ ${date(x.het)})` : " (đang áp dụng)"]), "."] });
+            if (hop.length === 1) r.thay = hop[0];
+          } else {
+            const p = dau.so.split("/"), gan = p.length === 3 && !dau.tinh ? [...muc.so].filter(([k]) => { const q = k.split("/"); return q.length === 3 && q[0] === String(+p[0]) && q[2] === rcKhoa("1/" + p[2]).slice(2) && Math.abs(q[1] - p[1]) <= 2; }).map(x => x[1]) : [];
+            dong.push({ muc: "xam", o: [dau.tinh ? `Văn bản của ${dau.tinh}, trang chỉ có văn bản trung ương và tỉnh Cà Mau.` : "Chưa có trong kho của trang, phải tra riêng."] });
+            if (gan.length) dong.push({ muc: "xam", o: ["Có thể ghi nhầm năm. Trong kho có ", ...gan.flatMap((x, i) => [i ? "; " : "", rcLk(x), x.ten ? ` (${x.ten.slice(0, 70)}${x.ten.length > 70 ? "…" : ""})` : ""]), "."] });
+            const vm = dau.so && (ccDa.get("van_ban_moi.json")?.ds || []).find(x => rcKhoa(x.so) === rcKhoa(dau.so));
+            if (vm) { dong.length = 0; dong.push({ muc: "xam", o: [`Văn bản mới, ban hành ngày ${date(vm.ngay)}${vm.hl ? `, hiệu lực từ ${date(vm.hl)}` : ""}: ${vm.ten}. Trang chưa có nguyên văn. `, { u: vm.lk, chu: "Bản gốc ↗" }] }); }
+            else if (dau.so && !dau.tinh) r.tra = rcTra(dau.so);
+          }
+        } else {
+          // hiệu lực tại ngày rà
+          if (m.suaCu) {
+            const cu = muc.so.get(rcKhoa(m.suaCu[0])), th = cu && rcThayBang(cu);
+            // nhiều luật sửa luật cũ trong một điều riêng mà bản thân vẫn còn hiệu lực: chỉ báo đỏ khi nơi dẫn ghi rõ đây là văn bản sửa đổi
+            const roi = cu?.het && cu.het <= D, sd = ds.some(x => /sửa đổi/i.test(x.sau) || /sửa đổi/i.test(x.chu));
+            if (roi && sd) { ghi("do", "Đây là văn bản sửa đổi ", rcLk(cu), `, đã hết hiệu lực từ ${date(cu.het)} (`, { ma: m.suaCu[1], chu: refName(m.suaCu[1]) }, ")."); if (th) { r.thay = th.m; ghi("do", "Nay áp dụng ", rcLk(th.m), th.m.ngay ? ` ngày ${date(th.m.ngay)}.` : "."); } }
+            else { cap = "xam"; dong.push({ muc: "xam", o: ["Chưa có trong kho của trang. Văn bản này có sửa đổi ", rcLk(cu || { loai: "Văn bản", so: m.suaCu[0] }), roi ? `, đã hết hiệu lực từ ${date(cu.het)}` : "", "; phần còn lại phải tra riêng."] }); r.tra = rcTra(m.so); }
+          } else if (m.het && m.het <= D) {
+            const th = rcThayBang(m);
+            if (th) {
+              r.thay = th.m;
+              ghi("do", `Hết hiệu lực từ ${date(m.het)}. Nay áp dụng `, rcLk(th.m), th.m.ngay ? ` ngày ${date(th.m.ngay)}` : "", ...(th.ma ? [". Căn cứ: ", { ma: th.ma, chu: refName(th.ma) }] : []), ".");
+              if (th.tru) ghi("do", "Ngoại lệ ghi tại điều khoản đó: " + th.tru + ".");
+            } else ghi("do", `Hết hiệu lực từ ${date(m.het)}.`);
+          } else if (m.hl && m.hl > D) ghi("do", `Chưa có hiệu lực tại ngày rà, có hiệu lực từ ${date(m.hl)}.`);
+          else if (m.het) {
+            const th = rcThayBang(m), con = Math.round((Date.parse(m.het) - Date.parse(D)) / tnMotNgay);
+            ghi(con <= 180 ? "vang" : "xanh", `Còn hiệu lực đến hết ngày ${date(new Date(Date.parse(m.het) - tnMotNgay).toISOString().slice(0, 10))}, còn ${con} ngày.`, ...(th ? [" Sau đó áp dụng ", rcLk(th.m), th.m.ngay ? ` ngày ${date(th.m.ngay)}` : "", "."] : []));
+          } else if (m.trong && !m.id) {
+            const cu = m.trong.het && m.trong.het <= D;
+            ghi(cu || !m.hl ? "vang" : "xanh", "Văn bản sửa đổi ", rcLk(m.trong), cu ? `, đã hết hiệu lực từ ${date(m.trong.het)}.` : `; nội dung đã gộp trong bản hợp nhất trên trang. ${m.hl ? `Có hiệu lực từ ${date(m.hl)}.` : "Trang chưa có ngày hiệu lực của văn bản này."}`);
+          } else if (m.hl || !m.ngoai) ghi(m.hl ? "xanh" : "vang", m.hl ? `Đang có hiệu lực từ ${date(m.hl)}.` : "Trang chưa có ngày hiệu lực của văn bản này.");
+          if (m.ngoai) {
+            ghi("xanh", "Trang không có nguyên văn văn bản này", ...(m.ngoai.lk ? [": ", { u: m.ngoai.lk, chu: "Bản gốc ↗" }] : ["."]));
+            if (m.ngoai.ghi) ghi(m.ngoai.muc || "xanh", ...m.ngoai.ghi);
+          }
+          const mp = muc.motPhan.get(rcKhoa(m.so));
+          if (mp && mp.phan.some(p => (p.tu || "") <= D)) ghi("vang", "Một phần đã hết hiệu lực, xem ", ...mp.phan.filter(p => (p.tu || "") <= D).flatMap((p, i) => [i ? "; " : "", { ma: p.boi, chu: refName(p.boi) }]), ".");
+          // ghi đúng số hiệu, loại, ngày
+          for (const x of ds) {
+            if (x.ngay === "sai") ghi("do", "Ngày ban hành ghi không có thật trên lịch.");
+            else if (x.ngay && m.ngay && x.ngay !== m.ngay) ghi("do", `Ghi ngày ban hành ${date(x.ngay)}, đúng là ${date(m.ngay)}.`);
+          }
+          const saiLoai = ds.find(x => x.ghiLoai && x.so && m.loai && x.ghiLoai !== m.loai && !(m.loai === "Văn bản hợp nhất") && !(/^(Luật|Bộ luật)$/.test(x.ghiLoai) && /^(Luật|Bộ luật)$/.test(m.loai)));
+          if (saiLoai) ghi("do", `Ghi loại văn bản là ${saiLoai.ghiLoai}, đúng là ${m.loai}.`);
+          if (ds.every(x => x.tat)) ghi("vang", `Ghi thiếu ký hiệu, số hiệu đủ là ${m.so}.`);
+          if (m.goc) ghi("vang", "Đây là bản hợp nhất, dùng để tra nội dung. Phần căn cứ nên dẫn văn bản gốc ", rcLk(m.goc), " và các văn bản sửa đổi.");
+          // văn bản sửa đổi
+          const hetRoi = m.het && m.het <= D;
+          if (!hetRoi && !m.goc) {
+            const sua = rcSuaDoi(m), da = sua.filter(s => s.hl <= D && !s.chinh), sap = sua.filter(s => s.hl > D && !s.chinh), dc = sua.filter(s => s.chinh && s.hl <= D);
+            r.sua = da;
+            if (da.length) {
+              const thieu = da.filter(s => !khoaChu.includes(rcKhoa(s.m.so)));
+              ghi("xanh", `Đã được sửa đổi, bổ sung bởi `, ...da.flatMap((s, i) => [i ? "; " : "", rcLk(s.m, `${s.m.loai} số ${s.m.so}`)]), thieu.length ? (thieu.length === da.length ? ". Nơi dẫn chưa ghi văn bản sửa đổi." : `. Nơi dẫn còn thiếu ${thieu.map(s => s.m.so).join(", ")}.`) : ". Nơi dẫn đã ghi đủ.");
+            }
+            if (sap.length) ghi("xanh", "Sắp được sửa đổi: ", ...sap.flatMap((s, i) => [i ? "; " : "", rcLk(s.m, `${s.m.loai} số ${s.m.so}`), ` (từ ${date(s.hl)})`]), ".");
+            if (dc.length) ghi("xanh", "Có đính chính, hướng dẫn: ", ...dc.flatMap((s, i) => [i ? "; " : "", rcLk(s.m, `${s.m.loai} số ${s.m.so}`)]), ".");
+          }
+          const ids = new Set([m.id, m.hn].filter(Boolean));
+          for (const x of ccDa.get("van_ban_moi.json")?.ds || []) if (!x.nap && (x.nhom === "sua" || x.nhom === "thay") && (x.dung || []).some(d => ids.has(owner(d[0])))) ghi("vang", `Có văn bản mới ${x.nhom === "thay" ? "thay thế" : "sửa đổi"}, trang chưa có nguyên văn: ${x.so} ngày ${date(x.ngay)}. `, { u: x.lk, chu: "Bản gốc ↗" });
+          // điều khoản được dẫn
+          const daXem = new Set();
+          for (const x of ds) for (const d of x.dieu) {
+            const k = rcTenDieu(d);
+            if (daXem.has(k)) continue;
+            daXem.add(k);
+            const g = m.goc && !m.goc.id ? m : m.goc || m, z = rcKiemDieu(g.hn || g.id ? g : m, d, D);
+            if (z) { r.dieu.push(z); if (RC_HANG[z.muc] < RC_HANG[cap]) cap = z.muc; }
+          }
+        }
+        r.muc = !chinh ? "xam" : cap;
+        r.phu = !chinh;
+        kq.push(r);
+      }
+      return { kq, noiBo, tc, chu };
+    }
+    function rcCau(m, D, kieu) {   // câu căn cứ; mặc định theo Nghị định 30/2020/NĐ-CP: luật không ghi số
+      const luat = /^(Luật|Bộ luật|Pháp lệnh)$/.test(m.loai);
+      let s;
+      if (luat) s = `${m.ten || m.loai}${kieu.soLuat || !m.ngay ? " số " + m.so : ""}${m.ngay ? " ngày " + ccNgayDai(m.ngay) : ""}`;
+      else {
+        const cq = rcCoQuan(m.so), ty = String(m.ten || "").trim();
+        s = `${m.loai} số ${m.so}${m.ngay ? " ngày " + ccNgayDai(m.ngay) : ""}${cq ? " của " + cq : ""}${ty ? " " + ty[0].toLowerCase() + ty.slice(1) : ""}`;
+      }
+      const sua = kieu.kemSua ? rcSuaDoi(m).filter(x => x.hl <= D && !x.chinh) : [];
+      if (sua.length) s += `, được sửa đổi, bổ sung bởi ${sua.map(x => `${x.m.loai} số ${x.m.so}${luat || !x.m.ngay ? "" : " ngày " + ccNgayDai(x.m.ngay)}`).join(", ")}`;
+      return `Căn cứ ${s}`;
+    }
+    function rcDeNghi(kq, D, kieu) {   // danh mục căn cứ đề nghị, xếp theo cấp văn bản
+      const co = new Set(), ra = [], rieng = [];
+      for (const r of kq) {
+        if (r.phu) continue;
+        let m = r.thay || r.m;
+        if (m?.goc) m = m.goc;
+        if (!m || r.muc === "xam" && !r.thay) { rieng.push(`Căn cứ ${r.dan[0].chu}${r.dan[0].ngay && r.dan[0].ngay !== "sai" ? ` ngày ${ccNgayDai(r.dan[0].ngay)}` : ""} [chưa rà được, phải tra riêng]`); continue; }
+        if (m.trong && !m.id && kieu.kemSua) { m = m.trong; if (m.het && m.het <= D) continue; }
+        if (co.has(m)) continue;
+        co.add(m); ra.push(m);
+      }
+      const hang = m => { const i = rcXep.indexOf(m.loai), t = /UBND|HĐND/.test(m.so) ? 20 : 0; return (i < 0 ? 15 : i) + t; };
+      // văn bản chỉ sửa đổi một văn bản đã có trong danh mục thì không ghi thành dòng riêng khi đã ghi kèm
+      const kem = new Set(kieu.kemSua ? ra.flatMap(m => rcSuaDoi(m).filter(x => x.hl <= D).map(x => x.m)) : []);
+      const dong = ra.filter(m => !(kem.has(m) && /sửa đổi, bổ sung/i.test(m.ten || ""))).map((m, i) => [hang(m), i, rcCau(m, D, kieu)]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map(x => x[2]).concat(rieng);
+      return dong.map((s, i) => s + (i === dong.length - 1 ? "." : ";")).join("\n");
+    }
+    /* [HẾT LOGIC] */
+
+    async function rcMoWord(tep) {   // đọc .docx ngay trên máy: tìm word/document.xml trong tệp nén, giải nén, lấy chữ từng đoạn
+      const b = new Uint8Array(await tep.arrayBuffer()), v = new DataView(b.buffer);
+      let e = b.length - 22;
+      while (e >= 0 && v.getUint32(e, true) !== 0x06054b50) e--;
+      if (e < 0) throw Error("không phải tệp .docx");
+      const n = v.getUint16(e + 10, true), chu = new TextDecoder();
+      let p = v.getUint32(e + 16, true), xml = "";
+      for (let i = 0; i < n && v.getUint32(p, true) === 0x02014b50; i++) {
+        const nen = v.getUint16(p + 10, true), dai = v.getUint32(p + 20, true), lt = v.getUint16(p + 28, true), lp = v.getUint16(p + 30, true), lg = v.getUint16(p + 32, true), o = v.getUint32(p + 42, true);
+        if (chu.decode(b.subarray(p + 46, p + 46 + lt)) === "word/document.xml") {
+          const q = o + 30 + v.getUint16(o + 26, true) + v.getUint16(o + 28, true), d = b.subarray(q, q + dai);
+          if (nen === 0) xml = chu.decode(d);
+          else if (typeof DecompressionStream === "undefined") throw Error("trình duyệt cũ, hãy chép chữ rồi dán vào ô");
+          else xml = await new Response(new Blob([d]).stream().pipeThrough(new DecompressionStream("deflate-raw"))).text();
+          break;
+        }
+        p += 46 + lt + lp + lg;
+      }
+      if (!xml) throw Error("không tìm thấy nội dung văn bản");
+      const W = "http://schemas.openxmlformats.org/wordprocessingml/2006/main", ra = [];
+      for (const d of new DOMParser().parseFromString(xml, "application/xml").getElementsByTagNameNS(W, "p")) {
+        let s = "";
+        for (const x of d.getElementsByTagNameNS(W, "*")) s += x.localName === "t" ? x.textContent : x.localName === "tab" && x.parentNode.localName === "r" ? " " : x.localName === "br" ? "\n" : "";
+        if (s.trim()) ra.push(s);
+      }
+      return ra.join("\n");
+    }
+    const RC_NHAN = { do: ["Phải sửa", "tn-het"], vang: ["Cần xem lại", "tn-sap"], xanh: ["Dùng được", "tn-dang"], xam: ["Chưa rà được", "tn-thieu"] };
+    const RC_MAU = "Căn cứ Luật Xây dựng ngày 18 tháng 6 năm 2014;\nCăn cứ Luật Đấu thầu ngày 23 tháng 6 năm 2023;\nCăn cứ khoản 4 Điều 78 Nghị định số 214/2025/NĐ-CP ngày 04 tháng 8 năm 2025 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Đấu thầu về lựa chọn nhà thầu;\nCăn cứ Nghị định số 10/2021/NĐ-CP ngày 09 tháng 02 năm 2021 của Chính phủ về quản lý chi phí đầu tư xây dựng;\nCăn cứ Thông tư số 36/2026/TT-BXD ngày 20 tháng 6 năm 2026 của Bộ trưởng Bộ Xây dựng;";
+    function rcThe(r) {
+      const the = el("section", null, "tn-hop cc-ra cc-" + r.muc), dau = el("p", null, "vb-cu-ten");
+      dau.append(el("b", r.ten), el("span", r.phu ? "Nhắc trong tên văn bản khác" : RC_NHAN[r.muc][0], "tn-nhan " + RC_NHAN[r.muc][1]));
+      if (r.dan.length > 1) dau.append(el("span", `${r.dan.length} chỗ dẫn`, "tn-so"));
+      the.append(dau);
+      if (r.m?.ten && !/^(Luật|Bộ luật|Pháp lệnh)$/.test(r.m.loai)) the.append(el("p", r.m.ten, "tn-mo"));
+      for (const d of r.dong) the.append(ccDongChu(d.o, "p", "cc-y-" + d.muc));
+      for (const d of r.dieu) the.append(ccDongChu(d.dong, "p", "cc-y-" + d.muc));
+      if (r.tra) { const p = el("p"); p.append(ccNgoai(r.tra, "Tìm trên trang Chính phủ ↗")); the.append(p); }
+      return the;
+    }
+    function rcVe(v) {
+      const nho = ccLuu("rcc", { chu: "", ngay: today, soLuat: false, kemSua: true });
+      if (v) nho.chu = v;
+      tnKhung("Rà căn cứ pháp lý", khung => {
+        const { label, o } = tnOChu("Dán phần căn cứ, hoặc cả tờ trình, quyết định, hợp đồng", nho.chu);
+        o.rows = 7; o.placeholder = "Căn cứ Luật Xây dựng ngày …;\nCăn cứ Nghị định số …";
+        const tep = el("input"); tep.type = "file"; tep.accept = ".docx,.txt"; tep.hidden = true;
+        const nutTep = tnNut("Mở tệp Word (.docx)", () => tep.click()), bao = el("p", null, "tn-mo"), kq = el("div", null, "tn-ket-qua");
+        bao.setAttribute("role", "status");
+        const [lNgay, oNgay] = ccO("Rà tại ngày", "date", nho.ngay);
+        const hang = el("div", null, "tn-cong-cu");
+        hang.append(tnNut("Rà căn cứ", () => { ra(); kq.scrollIntoView({ block: "start", behavior: "smooth" }); }), nutTep, tep, lNgay, tnNut("Xóa", () => { o.value = ""; bao.textContent = ""; ra(); o.focus(); }));
+        hang.firstChild.classList.add("cc-chinh");
+        khung.append(label, hang, el("p", "Chữ và tệp chỉ đọc trên máy này, không gửi đi đâu.", "tn-mo"), bao, kq);
+        const ra = () => {
+          nho.chu = o.value; nho.ngay = tnNgay(oNgay.value) || today;
+          kq.replaceChildren();
+          if (!o.value.trim()) {
+            const p = el("p", "Chưa có chữ nào. ", "tn-mo");
+            p.append(tnNut("Thử với đoạn mẫu", () => { o.value = RC_MAU; ra(); }));
+            kq.append(p); return;
+          }
+          const D = nho.ngay, { kq: ds, noiBo, tc } = rcRa(o.value, D), chinh = ds.filter(r => !r.phu);
+          const dem = k => chinh.filter(r => r.muc === k).length;
+          if (!ds.length) { kq.append(el("p", "Không thấy số hiệu văn bản quy phạm pháp luật nào trong đoạn này.", "tn-mo")); return; }
+          const tom = el("p", null, "cc-tom");
+          tom.append(el("b", `${chinh.length} văn bản được dẫn, rà tại ngày ${date(D)}: `));
+          for (const k of ["do", "vang", "xanh", "xam"]) if (dem(k)) tom.append(el("span", `${dem(k)} ${RC_NHAN[k][0].toLowerCase()}`, "tn-nhan " + RC_NHAN[k][1]), " ");
+          const xep = [...ds].sort((a, b) => a.phu - b.phu || RC_HANG[a.muc] - RC_HANG[b.muc]);
+          kq.append(tom, ...xep.filter(r => !r.phu).map(rcThe));
+          const phu = xep.filter(r => r.phu);
+          if (phu.length) { const d = details(`${phu.length} văn bản chỉ nhắc trong tên văn bản khác`, false); d.append(...phu.map(rcThe)); kq.append(d); }
+          if (noiBo || tc.length) kq.append(el("p", [noiBo && `${noiBo} số hiệu nội bộ hoặc cá biệt (tờ trình, hợp đồng, quyết định không có năm trong số hiệu) không rà.`, tc.length && `Tiêu chuẩn, quy chuẩn chưa rà được, phải tra riêng: ${tc.join(", ")}.`].filter(Boolean).join(" "), "tn-mo"));
+          // danh mục đề nghị
+          const hop = el("section", null, "tn-hop"), oDe = el("textarea");
+          oDe.readOnly = true; oDe.rows = 8; oDe.setAttribute("aria-label", "Danh mục căn cứ đề nghị");
+          const viet = () => { oDe.value = rcDeNghi(ds, D, nho); oDe.rows = Math.min(16, oDe.value.split("\n").length * 2 + 1); };
+          const lDe = el("div", null, "tn-truong"); lDe.append(oDe);
+          const h2 = el("div", null, "tn-cong-cu");
+          h2.append(ccNutChep("Chép danh mục", () => oDe.value, "cc-chinh"), ccNutChep("Chép kết quả rà", () => rcChuKetQua(xep, D)));
+          hop.append(el("h3", "Danh mục căn cứ đề nghị"), ccDanhDau("Ghi văn bản sửa đổi, bổ sung kèm theo", nho.kemSua, b => { nho.kemSua = b; viet(); }), ccDanhDau("Ghi cả số hiệu của luật", nho.soLuat, b => { nho.soLuat = b; viet(); }), lDe, h2,
+            ccDongChu(["Cách ghi theo ", { ma: "ND30_2020/PLI", chu: "Phụ lục I Nghị định 30/2020/NĐ-CP" }, ": luật, pháp lệnh không ghi số, ký hiệu và cơ quan ban hành. Danh mục chỉ thay văn bản cũ bằng văn bản đang áp dụng; văn bản nào thật sự cần làm căn cứ thì người soạn quyết định."], "p", "tn-mo"));
+          viet();
+          kq.append(hop);
+        };
+        tep.addEventListener("change", async () => {
+          const t = tep.files[0]; tep.value = "";
+          if (!t) return;
+          if (/\.(doc|pdf)$/i.test(t.name)) { bao.textContent = /pdf$/i.test(t.name) ? "Tệp PDF: mở lên, chép phần căn cứ rồi dán vào ô." : "Tệp .doc đời cũ: mở bằng Word, lưu lại thành .docx rồi chọn lại."; return; }
+          bao.textContent = "Đang đọc tệp…";
+          try { o.value = /\.txt$/i.test(t.name) ? await t.text() : await rcMoWord(t); bao.textContent = `Đã đọc ${t.name}.`; ra(); }
+          catch (e) { bao.textContent = `Không đọc được tệp: ${e.message}.`; }
+        });
+        let hen;
+        o.addEventListener("input", () => { clearTimeout(hen); hen = setTimeout(() => { if (khung.isConnected) ra(); }, 500); });
+        oNgay.addEventListener("change", ra);
+        ra();
+        if (!ccDa.has("van_ban_moi.json")) ccTai("van_ban_moi.json").then(() => { if (khung.isConnected && o.value.trim()) ra(); }, () => {});
+      });
+    }
+    function rcChuKetQua(ds, D) {
+      const dong = [`Kết quả rà căn cứ pháp lý tại ngày ${date(D)}`];
+      let i = 0;
+      for (const r of ds) if (!r.phu) {
+        dong.push(`${++i}. ${r.ten}: ${RC_NHAN[r.muc][0].toLowerCase()}.`);
+        for (const d of [...r.dong.map(x => x.o), ...r.dieu.map(x => x.dong)]) dong.push("   - " + ccThanhChu(d));
+      }
+      return dong.join("\n");
+    }
+
+    /* ---------------- 3. CÔNG TRÌNH THỦY LỢI ---------------- */
+    /* [LOGIC] */
+    function ctKhauDo(b) {   // "4,5" | "2x1,0" | "2+2,5+2" -> {cua: cửa rộng nhất, tong: tổng khẩu độ}
+      const ds = String(b || "").toLowerCase().replace(/\s/g, "").replace(/×/g, "x").split("+").map(x => {
+        const m = /^(?:(\d+)x)?(\d+(?:[.,]\d+)?)m?$/.exec(x);
+        return m && [+(m[1] || 1), +m[2].replace(",", ".")];
+      });
+      if (!ds.length || ds.some(x => !x)) return null;
+      return { cua: Math.max(...ds.map(x => x[1])), tong: ds.reduce((a, x) => a + x[0] * x[1], 0) };
+    }
+    function ctHanhLang(x) {   // khoản 2 Điều 5 Quyết định 166/2026/QĐ-UBND
+      if (x.loai === "Kênh") { const m = { "Lớn": 20, "Vừa": 10, "Nhỏ": 5 }, ds = String(x.hang || "").split("/").filter(k => m[k]); return !ds.length ? "" : ds.length === 1 ? `từ mép kênh trở ra mỗi bên ${m[ds[0]]} m` : `từ mép kênh trở ra mỗi bên ${ds.map(k => `${m[k]} m nếu là kênh ${k.toLowerCase()}`).join(", ")}; Quyết định đánh dấu cả ${ds.length} cột phân loại`; }
+      if (x.loai === "Trạm bơm") return "15 m về thượng lưu và hạ lưu; trạm có cống điều tiết thì tính như cống";
+      if (x.loai !== "Cống") return "";
+      const k = ctKhauDo(x.b);
+      if (!k) return "50 m về thượng lưu và hạ lưu khi khẩu độ từ 3 m, 25 m khi dưới 3 m";
+      const tung = k.cua >= 3, ca = k.tong >= 3;
+      return tung === ca ? `${ca ? 50 : 25} m về thượng lưu và hạ lưu` : `50 m về thượng lưu và hạ lưu nếu tính tổng khẩu độ ${ccVn(k.tong)} m, 25 m nếu tính từng cửa ${ccVn(k.cua)} m; Quyết định không nói rõ cách tính`;
+    }
+    let ctKho = null;
+    function ctChuanBi(d) {
+      if (ctKho) return ctKho;
+      ctKho = [];
+      for (const p of d.phu_luc) for (const r of p.dong) {
+        const x = { ten: r[0], dia: r[1], loai: p.loai, pl: p.pl, so: p.ql.startsWith("Sở"), trang: r[r.length - 1] };
+        if (p.loai === "Kênh") Object.assign(x, { dai: r[2], dau: r[3], cuoi: r[4], hang: r[5], ghi: r[6], nhom: r[7] });
+        else if (p.loai === "Cống") Object.assign(x, { kieu: r[2], b: r[3], day: r[4], cua: r[5], toa: r[6], he: r[7], hang: r[8], nhom: r[9] });
+        else if (p.loai === "Trạm bơm") Object.assign(x, { cs: r[2], kieu: r[3], may: r[4], toa: r[5], he: r[6], hang: r[7], nhom: r[8] });
+        else Object.assign(x, { tru: r[2], toa: r[3], ghi: r[4] });
+        x.fTen = fold(x.ten);
+        x.tim = " " + fold([x.ten, x.dia, x.nhom, x.he, x.dau, x.cuoi].filter(Boolean).join(" ")).replace(/[^a-z0-9]+/g, " ");
+        ctKho.push(x);
+      }
+      return ctKho;
+    }
+    function ctLoc(ds, nho) {
+      const q = fold(nho.q).replace(/[^a-z0-9]+/g, " ").trim(), ws = q.split(" ").filter(Boolean);
+      return ds.filter(x => (nho.loai === "tat" || x.loai === nho.loai) && (nho.ql === "tat" || (nho.ql === "so") === x.so) && ws.every(w => x.tim.includes(" " + w)))
+        .map((x, i) => [q && x.tim.startsWith(" " + q) ? 0 : q && x.fTen.includes(q) ? 1 : q && x.tim.includes(" " + q) ? 2 : 3, i, x]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map(x => x[2]);
+    }
+    function ctThongSo(x) {
+      if (x.loai === "Kênh") return `Dài ${ccVn(x.dai)} m` + (x.dau || x.cuoi ? `, từ ${x.dau || "…"} đến ${x.cuoi || "…"}` : "") + (x.ghi ? ` (${x.ghi})` : "");
+      if (x.loai === "Cống") return [x.kieu, x.b && `khẩu độ ${x.b} m`, x.day && `cao trình đáy ${x.day}`, x.cua && `cao trình cửa ${x.cua}`].filter(Boolean).join(", ");
+      if (x.loai === "Trạm bơm") return [x.may && `${x.may} máy`, x.kieu, x.cs && `công suất ${x.cs} m³/h`].filter(Boolean).join(", ");
+      return x.tru ? `Trữ lượng thiết kế ${x.tru}` : "";
+    }
+    /* [HẾT LOGIC] */
+    function ctThe(x) {
+      const the = el("section", null, "tn-hop cc-ct"), dau = el("p", null, "vb-cu-ten");
+      dau.append(el("b", x.ten), el("span", x.so ? "Sở Nông nghiệp và Môi trường" : "Ủy ban nhân dân cấp xã", "tn-nhan " + (x.so ? "cc-so" : "cc-xa")), el("span", [x.loai, x.hang].filter(Boolean).join(" "), "tn-so"));
+      the.append(dau, el("p", ctThongSo(x)), el("p", [x.dia, x.he && `hệ thống ${x.he}`].filter(Boolean).join(" · "), "tn-mo"));
+      const h = ctHanhLang(x);
+      if (h) the.append(el("p", "Hành lang bảo vệ khi chưa có hồ sơ thu hồi đất: " + h + ".", "tn-mo"));
+      else if (x.loai === "Kênh" && !x.hang) the.append(el("p", "Quyết định để trống cột phân loại của kênh này, nên chưa xác định được hành lang bảo vệ.", "tn-mo"));
+      const n = el("p", `Phụ lục ${x.pl}, trang ${x.trang} bản PDF`, "tn-mo");
+      if (x.toa) n.append(" · ", ccNgoai(`https://www.google.com/maps/search/?api=1&query=${x.toa[0]},${x.toa[1]}`, "Xem bản đồ ↗"));
+      the.append(n);
+      return the;
+    }
+    function ctVe(v) {
+      const nho = ccLuu("ctl", { q: "", loai: "tat", ql: "tat", so: 40 });
+      if (v) { Object.assign(nho, { q: v, loai: "tat", ql: "tat", so: 40 }); if (curView?.k === "ctl") curView.v = undefined; }   // chữ tìm chỉ nạp một lần, bấm Quay lại không ghi đè chữ mới gõ
+      tnKhung("Công trình thủy lợi tỉnh Cà Mau", khung => ccKhi("cong_trinh_thuy_loi.json", khung, d => {
+        const ds = ctChuanBi(d), dem = f => ds.filter(f).length;
+        khung.append(ccDongChu([`${ccVn(ds.length)} công trình trong các phụ lục của `, { ma: "QD166_CM", chu: "Quyết định 166/2026/QĐ-UBND" }, ". Công trình thuộc Phụ lục I, II, III, VII do Sở Nông nghiệp và Môi trường quản lý, khai thác; công trình thuộc Phụ lục IV, V, VI do Ủy ban nhân dân cấp xã quản lý, khai thác (", { ma: "QD166_CM/D4/K1", chu: "khoản 1 Điều 4" }, ")."], "p", "tn-mo"));
+        const [nhan, tim] = ccO("Tìm theo tên công trình, xã, hệ thống", "search", nho.q, { placeholder: "Ví dụ: kênh Quản Lộ, cống Đá Bạc, xã Khánh An" });
+        const tom = el("p", null, "cc-tom"), kq = el("div", null, "tn-ket-qua"), cuoi = el("div", null, "tn-cong-cu");
+        tom.setAttribute("role", "status");
+        let co = [];
+        const ve = () => {
+          nho.q = tim.value;
+          co = ctLoc(ds, nho);
+          const kenh = co.filter(x => x.loai === "Kênh"), km = kenh.reduce((a, x) => a + (+x.dai || 0), 0) / 1000;
+          tom.textContent = co.length ? `${ccVn(co.length)} công trình` + (kenh.length ? `, trong đó ${ccVn(kenh.length)} kênh dài ${ccVn(km, 1)} km` : "") + `. Sở quản lý ${ccVn(co.filter(x => x.so).length)}, cấp xã quản lý ${ccVn(co.filter(x => !x.so).length)}.` : "Không có công trình nào khớp. Thử bỏ bớt chữ, hoặc tìm theo tên xã.";
+          kq.replaceChildren(...co.slice(0, nho.so).map(ctThe));
+          cuoi.replaceChildren();
+          if (co.length > nho.so) cuoi.append(tnNut(`Hiện thêm ${Math.min(40, co.length - nho.so)}`, () => { nho.so += 40; ve(); }));
+          if (co.length) cuoi.append(ccNutChep("Chép bảng kết quả", () => ["Tên\tLoại\tĐơn vị quản lý\tĐịa điểm\tThông số\tPhân loại\tHệ thống\tPhụ lục\tTrang\tVĩ độ\tKinh độ", ...co.map(x => [x.ten, x.loai, x.so ? "Sở Nông nghiệp và Môi trường" : "UBND cấp xã", x.dia, ctThongSo(x), x.hang, x.he, x.pl, x.trang, x.toa?.[0], x.toa?.[1]].map(y => y ?? "").join("\t"))].join("\n")));
+        };
+        const lai = () => { nho.so = 40; ve(); };
+        khung.append(nhan,
+          ccBoLoc([["tat", "Tất cả", ds.length], ...["Kênh", "Cống", "Trạm bơm", "Hồ chứa"].map(k => [k, k, dem(x => x.loai === k)])], nho.loai, k => { nho.loai = k; lai(); }),
+          ccBoLoc([["tat", "Mọi đơn vị quản lý"], ["so", "Sở quản lý", dem(x => x.so)], ["xa", "Cấp xã quản lý", dem(x => !x.so)]], nho.ql, k => { nho.ql = k; lai(); }),
+          tom, kq, cuoi);
+        let hen;
+        tim.addEventListener("input", () => { clearTimeout(hen); hen = setTimeout(lai, 150); });
+        const lech = details(`${d.lech.length} chỗ tổng chiều dài kênh in trong Quyết định không khớp`, false), ul = el("ul");
+        for (const [pl, xa, inRa, cong, n] of d.lech) ul.append(el("li", `Phụ lục ${pl}, ${xa[0] + xa.slice(1).toLowerCase()}: in ${ccVn(inRa)} m, cộng ${n} kênh được ${ccVn(cong)} m.`));
+        lech.append(ul);
+        khung.append(lech, ccDongChu(["Hành lang bảo vệ theo ", { ma: "QD166_CM/D5/K2", chu: "khoản 2 Điều 5" }, ". Đã có hồ sơ thu hồi đất thì tính từ ranh thu hồi đất. Kênh có bờ kết hợp đường giao thông thì theo hành lang của đường giao thông nhưng không nhỏ hơn mức trên. Công trình chưa có trong danh mục thì phân cấp theo ", { ma: "QD166_CM/D3", chu: "Điều 3" }, " và ", { ma: "QD166_CM/D4", chu: "Điều 4" }, "."], "p", "tn-mo"));
+        ve();
+      }));
+    }
+
+    /* ---------------- 4. TÍNH THỜI HẠN ---------------- */
+    /* [LOGIC] */
+    // Ngày nghỉ lễ, Tết của cán bộ, công chức, viên chức theo thông báo từng năm (tháng-ngày); bu = ngày thứ Bảy làm bù
+    const TH_NAM = {
+      2025: { nghi: "01-01 01-27 01-28 01-29 01-30 01-31 04-07 04-30 05-01 05-02 09-01 09-02", bu: "04-26" },
+      2026: { nghi: "01-01 01-02 02-16 02-17 02-18 02-19 02-20 04-27 04-30 05-01 08-31 09-01 09-02 11-24", bu: "01-10 08-22" },
+      2027: { nghi: "01-01 02-04 02-05 02-08 02-09 02-10 04-16 04-30 05-03 07-27 09-02 09-03 11-24", bu: "" }
+    };
+    const TH_AM = { 2022: ["02-01", "04-10"], 2023: ["01-22", "04-29"], 2024: ["02-10", "04-18"], 2028: ["01-26", "04-04"], 2029: ["02-13", "04-23"], 2030: ["02-02", "04-12"], 2031: ["01-23", "04-01"] };   // mùng 1 Tết, giỗ Tổ
+    const thSo = iso => Math.round(Date.parse(iso) / 864e5), thIso = n => new Date(n * 864e5).toISOString().slice(0, 10);
+    const thThu = iso => new Date(Date.parse(iso)).getUTCDay(), TH_THU = ["Chủ nhật", "thứ Hai", "thứ Ba", "thứ Tư", "thứ Năm", "thứ Sáu", "thứ Bảy"];
+    const thDay = iso => `${TH_THU[thThu(iso)]} ngày ${date(iso)}`;
+    const thRieng = { nghi: new Set(), lam: new Set() }, thKho = new Map();
+    function thLich(nam) {
+      if (thKho.has(nam)) return thKho.get(nam);
+      const c = TH_NAM[nam], tach = s => new Set(s.split(" ").filter(Boolean).map(x => `${nam}-${x}`));
+      let l;
+      if (c) l = { nghi: tach(c.nghi), bu: tach(c.bu), chac: true };
+      else {   // chưa có thông báo: tính theo số ngày nghỉ luật định, trùng cuối tuần thì nghỉ bù ngày làm việc kế tiếp
+        const g = thSo(`${nam}-09-02`), ds = [`${nam}-01-01`, `${nam}-04-30`, `${nam}-05-01`, `${nam}-09-02`, thIso([0, 6].includes(thThu(thIso(g - 1))) ? g + 1 : g - 1)];
+        if (nam >= 2027) ds.push(`${nam}-07-27`, `${nam}-11-24`);
+        const a = TH_AM[nam];
+        if (a) { const t = thSo(`${nam}-${a[0]}`); for (let i = -2; i < 3; i++) ds.push(thIso(t + i)); ds.push(`${nam}-${a[1]}`); }
+        const nghi = new Set(ds);
+        for (const x of [...nghi].sort()) if ([0, 6].includes(thThu(x))) { let k = thSo(x) + 1; while ([0, 6].includes(thThu(thIso(k))) || nghi.has(thIso(k))) k++; nghi.add(thIso(k)); }
+        l = { nghi, bu: new Set(), chac: false, thieuTet: !a };
+      }
+      thKho.set(nam, l);
+      return l;
+    }
+    function thNghi(iso) {   // "" = ngày làm việc
+      if (thRieng.lam.has(iso)) return "";
+      if (thRieng.nghi.has(iso)) return "ngày nghỉ tự thêm";
+      const l = thLich(+iso.slice(0, 4));
+      if (l.bu.has(iso)) return "";
+      if (l.nghi.has(iso)) return "ngày nghỉ lễ, Tết";
+      return [0, 6].includes(thThu(iso)) ? "ngày nghỉ cuối tuần" : "";
+    }
+    function thKeTiep(iso) { let k = thSo(iso); while (thNghi(thIso(k))) k++; return thIso(k); }
+    function thCong(iso, n, dv, ca) {   // ca = tính cả ngày bắt đầu; dv: ngay | lam | tuan | thang | nam
+      const b = thSo(iso), bot = ca ? 1 : 0;
+      if (dv === "ngay") return thIso(b + n - bot);
+      if (dv === "tuan") return thIso(b + 7 * n - bot);
+      if (dv === "lam") { let k = b - bot; for (let con = n; con > 0;) if (!thNghi(thIso(++k))) con--; return thIso(k); }
+      const [y, m, g] = iso.split("-").map(Number), t = y * 12 + m - 1 + n * (dv === "nam" ? 12 : 1), Y = Math.floor(t / 12), M = t % 12;
+      const cuoi = new Date(Date.UTC(Y, M + 1, 0)).getUTCDate();
+      return thIso(Date.UTC(Y, M, Math.min(g, cuoi)) / 864e5 - (g > cuoi ? 0 : bot));   // tháng cuối không có ngày tương ứng: ngày cuối tháng
+    }
+    function thDem(a, b) {   // đếm từ a đến b, tính cả hai đầu
+      let lam = 0, le = 0, tuan = 0;
+      for (let k = thSo(a); k <= thSo(b); k++) { const x = thNghi(thIso(k)); if (!x) lam++; else if (x === "ngày nghỉ cuối tuần") tuan++; else le++; }
+      return { ca: thSo(b) - thSo(a) + 1, lam, le, tuan };
+    }
+    function thHopDong(p) {   // {bd, so, giaHan, dung, xong, nay}
+      const tong = p.so + p.giaHan + p.dung, han = thCong(p.bd, tong, "ngay", true), r = { tong, han };
+      if (p.xong) { r.thucTe = thSo(p.xong) - thSo(p.bd) + 1; r.lech = thSo(p.xong) - thSo(han); }
+      else r.con = thSo(han) - thSo(p.nay);
+      return r;
+    }
+    /* [HẾT LOGIC] */
+    function thDocRieng() {
+      try { const x = JSON.parse(localStorage.getItem("tlpl_lich") || "{}"); for (const k of ["nghi", "lam"]) thRieng[k] = new Set((x[k] || []).filter(tnNgay)); } catch { /* không đọc được thì dùng lịch có sẵn */ }
+    }
+    function thVe() {
+      thDocRieng();
+      const nho = ccLuu("tth", { tab: "han", bd: today, so: "30", dv: "ngay", ca: false, a: today, b: today, hd: today, hs: "120", gh: "0", td: "0", ht: "" });
+      tnKhung("Tính thời hạn", khung => {
+        const o = el("div", null, "cc-o"), kq = el("div", null, "tn-hop cc-kq");
+        kq.setAttribute("role", "status");
+        const thO = v => { const x = tnNgay(v); return x >= "1900" && x < "2200" ? x : ""; };   // đang gõ dở năm thì coi như chưa nhập
+        const soN = (x, dv) => { const n = +String(x).replace(/\D/g, ""); return Math.min(n || 0, { nam: 100, thang: 1200, tuan: 5200 }[dv] || 36500); };
+        const ngay = (nhan, k) => { const [l, x] = ccO(nhan, "date", nho[k]); x.addEventListener("input", () => { nho[k] = x.value; tinh(); }); return l; };
+        const soO = (nhan, k) => { const [l, x] = ccO(nhan, "text", nho[k], { inputMode: "numeric", autocomplete: "off", maxLength: 5 }); x.addEventListener("input", () => { nho[k] = x.value; tinh(); }); return l; };
+        const dong = (chu, lop) => kq.append(typeof chu === "string" ? el("p", chu, lop) : ccDongChu(chu, "p", lop));
+        const nam = (...ds) => {   // cảnh báo khi rơi vào năm chưa có lịch nghỉ chính thức
+          const y = [...new Set(ds.filter(Boolean).map(x => +x.slice(0, 4)))], [a, b] = [Math.min(...y), Math.max(...y)], thieu = [];
+          for (let n = a; n <= b && thieu.length < 9; n++) if (!thLich(n).chac) thieu.push(n);
+          if (thieu.length) dong(`Lịch nghỉ năm ${thieu.join(", ")} là tạm tính theo số ngày nghỉ luật định, chưa theo thông báo chính thức.`, "tn-mo");
+        };
+        const tinh = () => {
+          kq.replaceChildren();
+          if (nho.tab === "han") {
+            const bd = thO(nho.bd), n = soN(nho.so, nho.dv);
+            if (!bd || !n) { dong("Nhập ngày bắt đầu và số lượng để tính.", "tn-mo"); return; }
+            const kt = thCong(bd, n, nho.dv, nho.ca), nghi = thNghi(kt);
+            kq.append(el("p", "Ngày kết thúc", "tn-mo"), el("p", thDay(kt), "cc-to"));
+            dong(nho.ca ? `Tính cả ngày ${date(bd)} là ngày thứ nhất.` : [`Không tính ngày ${date(bd)}, đếm từ ngày kế tiếp (khoản 2 Điều 147 `, { ma: "BLDS91/D147/K2", chu: "Bộ luật Dân sự" }, ")."], "tn-mo");
+            if (nghi && nho.dv !== "lam") dong([`Ngày này là ${nghi}. Nếu không có thỏa thuận hoặc quy định khác, thời hạn kết thúc khi hết ngày làm việc tiếp theo: `, { chu: thDay(thKeTiep(kt)) }, " (khoản 5 Điều 148 Bộ luật Dân sự)."]);
+            if (nho.dv === "lam" || nghi) nam(bd, kt);
+          } else if (nho.tab === "dem") {
+            let a = thO(nho.a), b = thO(nho.b);
+            if (!a || !b) { dong("Nhập đủ hai ngày để tính.", "tn-mo"); return; }
+            if (a > b) [a, b] = [b, a];
+            if (thSo(b) - thSo(a) > 36500) { dong("Khoảng cách quá 100 năm, kiểm tra lại ngày.", "tn-mo"); return; }
+            const r = thDem(a, b);
+            kq.append(el("p", `Từ ${thDay(a)} đến ${thDay(b)}`, "tn-mo"), el("p", `${ccVn(r.ca)} ngày tính cả ngày đầu và ngày cuối`, "cc-to"));
+            dong(`${ccVn(r.ca - 1)} ngày nếu không tính ngày đầu.`);
+            dong(`${ccVn(r.lam)} ngày làm việc, tính cả ngày đầu và ngày cuối; trừ ${ccVn(r.tuan)} ngày thứ Bảy, Chủ nhật và ${ccVn(r.le)} ngày nghỉ lễ, Tết.`);
+            nam(a, b);
+          } else {
+            const bd = thO(nho.hd), n = soN(nho.hs), xong = thO(nho.ht);
+            if (!bd || !n) { dong("Nhập ngày bắt đầu và số ngày thực hiện.", "tn-mo"); return; }
+            const r = thHopDong({ bd, so: n, giaHan: soN(nho.gh), dung: soN(nho.td), xong, nay: today });
+            kq.append(el("p", "Phải hoàn thành chậm nhất", "tn-mo"), el("p", thDay(r.han), "cc-to"));
+            dong(`${date(bd)} + ${ccVn(r.tong)} ngày − 1` + (soN(nho.gh) || soN(nho.td) ? ` (${ccVn(n)} ngày theo hợp đồng` + (soN(nho.gh) ? `, gia hạn ${ccVn(soN(nho.gh))} ngày` : "") + (soN(nho.td) ? `, tạm dừng ${ccVn(soN(nho.td))} ngày` : "") + ")" : "") + ". Ngày bắt đầu là ngày thứ nhất.", "tn-mo");
+            if (xong && xong < bd) dong("Ngày hoàn thành đang trước ngày bắt đầu, kiểm tra lại.", "cc-canh");
+            else if (xong) { dong(`Thời gian thực tế ${ccVn(r.thucTe)} ngày, từ ${date(bd)} đến hết ${date(xong)}.`); kq.append(el("p", r.lech > 0 ? `Chậm ${ccVn(r.lech)} ngày` : r.lech < 0 ? `Sớm ${ccVn(-r.lech)} ngày` : "Đúng hạn", "cc-to" + (r.lech > 0 ? " cc-do" : ""))); }
+            else dong(r.con > 0 ? `Còn ${ccVn(r.con)} ngày tính từ hôm nay ${date(today)}.` : r.con === 0 ? "Hôm nay là ngày cuối." : `Đã quá hạn ${ccVn(-r.con)} ngày tính đến hôm nay ${date(today)}.`);
+          }
+          kq.append(ccNutChep("Chép kết quả", () => [...kq.querySelectorAll("p")].map(p => p.textContent).join("\n")));
+        };
+        const dung = () => {
+          o.replaceChildren();
+          if (nho.tab === "han") {
+            const [l, x] = ccLuaChon("Đơn vị", [["ngay", "ngày"], ["lam", "ngày làm việc"], ["tuan", "tuần"], ["thang", "tháng"], ["nam", "năm"]], nho.dv);
+            x.addEventListener("change", () => { nho.dv = x.value; tinh(); });
+            o.append(ngay("Ngày bắt đầu", "bd"), soO("Số lượng", "so"), l, ccDanhDau("Tính cả ngày bắt đầu (cách ghi ngày kết thúc trong hợp đồng, biên bản nghiệm thu hoàn thành, mẫu thanh toán)", nho.ca, b => { nho.ca = b; tinh(); }));
+          } else if (nho.tab === "dem") o.append(ngay("Từ ngày", "a"), ngay("Đến ngày", "b"));
+          else o.append(ngay("Ngày bắt đầu, khởi công", "hd"), soO("Số ngày thực hiện", "hs"), soO("Gia hạn (ngày)", "gh"), soO("Tạm dừng được chấp thuận (ngày)", "td"), ngay("Ngày hoàn thành thực tế (nếu đã xong)", "ht"));
+          tinh();
+        };
+        khung.append(ccBoLoc([["han", "Ngày kết thúc"], ["dem", "Đếm số ngày"], ["hd", "Tiến độ hợp đồng"]], nho.tab, k => { nho.tab = k; dung(); }), o, kq);
+        // lịch nghỉ
+        const lich = details("Ngày nghỉ lễ, Tết đang dùng", false), noi = el("div");
+        const veLich = () => {
+          noi.replaceChildren();
+          const y = +today.slice(0, 4), gon = s => [...s].sort().map(x => x.slice(8) + "/" + x.slice(5, 7)).join(", ");
+          for (let n = Math.min(y - 1, 2025); n <= y + 1; n++) { const l = thLich(n); noi.append(el("p", `${n}: nghỉ ${gon(l.nghi)}${l.bu.size ? `; làm bù ${gon(l.bu)}` : ""}${l.chac ? "" : " (tạm tính)"}.`)); }
+          noi.append(el("p", "Ngày hoán đổi và làm bù áp dụng cho cơ quan nhà nước, đơn vị sự nghiệp; doanh nghiệp có thể khác. Ngày Giỗ Tổ Hùng Vương năm 2027 quy đổi từ âm lịch.", "tn-mo"));
+          const them = (nhan, k) => {
+            const { label, o: t } = tnOChu(nhan, [...thRieng[k]].sort().map(date).join(", "));
+            t.addEventListener("change", () => {
+              thRieng[k] = new Set([...t.value.matchAll(/(\d{1,2})\/(\d{1,2})\/(\d{4})/g)].map(m => tnNgay(`${m[3]}-${m[2].padStart(2, "0")}-${m[1].padStart(2, "0")}`)).filter(Boolean));
+              t.value = [...thRieng[k]].sort().map(date).join(", ");
+              try { localStorage.setItem("tlpl_lich", JSON.stringify({ nghi: [...thRieng.nghi], lam: [...thRieng.lam] })); } catch { /* máy chặn lưu thì chỉ dùng trong lần này */ }
+              tinh();
+            });
+            return label;
+          };
+          noi.append(them("Thêm ngày nghỉ (dd/mm/yyyy, cách nhau dấu phẩy)", "nghi"), them("Thêm ngày làm việc", "lam"));
+        };
+        veLich();
+        lich.append(noi);
+        khung.append(lich, ccDongChu(["Cách tính theo ", { ma: "BLDS91/D145", chu: "Điều 145 đến Điều 148 Bộ luật Dân sự" }, "; ngày nghỉ theo Điều 111, Điều 112 ", { u: TH_BLLD, chu: "Bộ luật Lao động" }, " và thông báo nghỉ lễ, Tết hằng năm. Hợp đồng hoặc luật chuyên ngành có cách tính riêng thì theo cách đó."], "p", "tn-mo"));
+        dung();
+      });
+    }
+    const TH_BLLD = "https://vanban.chinhphu.vn/?pageid=27160&docid=220874";
+
+    /* ---------------- 5. CHI PHÍ QUẢN LÝ DỰ ÁN, TƯ VẤN ---------------- */
+    /* [LOGIC] */
+    const TD_LOAI = ["Dân dụng", "Công nghiệp", "Giao thông", "Thủy lợi, nông nghiệp và môi trường", "Hạ tầng kỹ thuật"], TD_CAP = ["Cấp đặc biệt", "Cấp I", "Cấp II", "Cấp III", "Cấp IV"];
+    const TD_BUOC = [["ktkt", "Báo cáo kinh tế - kỹ thuật"], ["ktsc", "Báo cáo kinh tế - kỹ thuật sửa chữa để bảo trì (nhóm C)"], ["kt1", "Báo cáo nghiên cứu khả thi, thiết kế bản vẽ thi công"], ["kt2", "Báo cáo nghiên cứu khả thi, thiết kế kỹ thuật và thiết kế bản vẽ thi công"]];
+    const TD_VIEC = [["moi", "Xây dựng mới"], ["sc1", "Sửa chữa, cải tạo, nâng cấp: giữ kết cấu chịu lực"], ["sc2", "Sửa chữa, cải tạo: đổi kết cấu chịu lực, không gồm móng; hoặc cải tạo dây chuyền, thêm thiết bị"], ["sc3", "Sửa chữa, cải tạo: đổi cả kết cấu chịu lực và móng"], ["mr", "Mở rộng, có kết nối dây chuyền công nghệ hiện có"]];
+    const TD_VIEC3 = [["moi", "Xây dựng mới"], ["sc1", "Cải tạo, sửa chữa, mở rộng"]];
+    // hệ số thiết kế theo đặc thù, xếp theo cấp: đặc biệt, I, II, III, IV
+    const TD_DAC = {
+      0: { qg: ["Công trình cấp quốc gia, trụ sở Bộ, trụ sở UBND thành phố trực thuộc trung ương", [1.2, 1.2, 1.2, 1.2, 1.2], "mục 3.11"] },
+      1: { tba: ["Trạm biến áp", [1.95, 2.03, 2.03, 2.15, 2.15], "mục 3.12"], dd: ["Đường dây trên không", [.64, .76, .85, .93, .93], "mục 3.12"] },
+      2: { ham: ["Hầm, bán hầm, nút giao khác mức", [1.3, 1.5, 1.65, 1.86, 1.86], "mục 3.13"] },
+      3: { navet: ["Nạo vét kênh mương thủy lợi, kênh tưới, kênh tiêu", null, "mục 3.14"], kdd: ["Kênh dẫn dòng, tuyến ống dẫn dòng", [.8, .8, .8, .8, .8], "mục 3.14"], cdd: ["Cống dẫn dòng, đường hầm thủy công, tuy nen dẫn dòng", [1.1, 1.1, 1.1, 1.1, 1.1], "mục 3.14"], dm: ["Đập, tràn xả lũ, tường chắn, kè thuộc công trình đầu mối", [1, 1.1, 1.2, 1.35, 1.35], "mục 3.14"] },
+      4: { ns: ["Nhà máy nước, trạm bơm nước thô, nước sạch (không gồm đường ống)", [1, 1.2, 1.3, 1.44, 1], "mục 3.15"], nt: ["Trạm bơm nước mưa, nước thải; xử lý nước thải, bùn, chất thải rắn", [1, 1.15, 1.25, 1.35, 1.35], "mục 3.15"], ong: ["Đường ống cấp nước, cống thoát nước", [1.2, 1.2, 1.2, 1.2, 1.2], "mục 3.15"] }
+    };
+    const TD_MAU = [["", "Không dùng"], ["m1", "Thiết kế mẫu, điển hình: công trình thứ nhất"], ["m2", "Thiết kế mẫu, điển hình: công trình thứ hai trở đi"], ["l2", "Thiết kế lặp lại: công trình thứ hai"], ["l3", "Thiết kế lặp lại: công trình thứ ba trở đi"]];
+    const TD_NHO = {   // hai bảng nhỏ nằm trong phần hướng dẫn thiết kế
+      DD1: { moc: [5, 15, 25, 50, 100, 200, 500, 1000, 3000], so: [[.6, .5, .45, .4, .36, .33, .28, .22, .16]], kieu: "ngang", cuoi: "" },
+      TL1: { moc: [2, 5, 20, 50, 100, 200, 500], so: [[2.89, 2.53, 1.46, 1.42, 1.07, .89, .75], [2.58, 2.26, 1.29, 1.23, .9, .74, .62]], kieu: "ngang", cuoi: "" }
+    };
+    function tdNoiSuy(moc, ds, cuoi, g) {   // Nt = Nb − (Nb − Na) / (Ga − Gb) × (Gt − Gb)
+      const n = moc.length - 1, s = x => ccVn(x, 9);
+      if (g > moc[n] && cuoi !== "≥") return { loi: `Lớn hơn mức cuối ${s(moc[n])} tỷ đồng của bảng, phải lập dự toán.` };
+      let i = moc.findIndex(x => g <= x);
+      if (i < 0) i = n;
+      const thang = i === 0 || g >= moc[i];
+      if (ds[i] == null || !thang && ds[i - 1] == null) return { loi: "Bảng không có định mức cho cấp và quy mô này, phải lập dự toán." };
+      if (thang) return { tl: ds[i], ct: "" };
+      const ga = moc[i], gb = moc[i - 1], na = ds[i], nb = ds[i - 1];
+      return { tl: nb - (nb - na) / (ga - gb) * (g - gb), ct: `${s(nb)} − (${s(nb)} − ${s(na)}) / (${s(ga)} − ${s(gb)}) × (${s(g)} − ${s(gb)})` };
+    }
+    function tdTinh(p, dm) {   // p: loai, cap, xd, tb, ck, tv, ks (đồng), buoc, viec, dac, mau, tron và các cờ -> danh sách khoản
+      const L = p.loai, xd = p.xd, tb = p.tb, tong = xd + tb, ra = [], bang = b => dm[b] || TD_NHO[b], tyTb = tong ? tb / tong : 0;
+      const TX = "chi phí xây dựng", TT = "chi phí xây dựng và thiết bị", lam = x => p.tron === "" ? x : +(Math.round(+(x + "e" + p.tron)) + "e-" + p.tron);
+      const them = (ma, ten, b, hang, goc, tenGoc, hs, o = {}) => {
+        if (!goc) return null;
+        const t = bang(b), r = tdNoiSuy(t.moc, t.kieu === "doc" ? t.so.map(x => x[hang]) : t.so[hang], t.cuoi, goc / 1e9), x = { ma, ten, bang: b, goc, tenGoc, hs: hs.filter(Boolean), ...o };
+        if (r.loi) x.loi = r.loi;
+        else {
+          x.tl = lam(r.tl); x.ct = r.ct;
+          const k = x.hs.reduce((a, h) => a * h[0], 1), tien = goc * x.tl / 100 * k;
+          x.tien = Math.round(tien);
+          if (o.it && x.tien < o.it) { x.duoi = x.tien; x.tien = o.it; }
+        }
+        ra.push(x);
+        return x;
+      };
+      const kho = p.bien || p.khokhan, mauM = p.mau[0] === "m";
+      // quản lý dự án
+      them("qlda", "Quản lý dự án", "1.1", L, tong, TT, [kho && [1.35, "biển, đảo, xã đặc biệt khó khăn, mục 1.3"], p.tinh2 && [1.1, "nhiều tỉnh, mục 1.3"], p.tuql && [.8, "chủ đầu tư tự quản lý dự án, mục 1.4"], tyTb >= .5 && [.8, "thiết bị từ 50%, mục 1.5"]]);
+      // lập báo cáo
+      const hsBc = [p.viec !== "moi" && p.noi && [1.15, "kết nối công trình hiện có, mục 2.7a"], p.tinh2 && [1.1, "hai tỉnh trở lên, mục 2.7b"], p.mau && [.8, mauM ? "thiết kế mẫu, mục 2.7c" : "thiết kế lặp lại, mục 2.7d"]];
+      const kt = p.buoc === "ktkt" || p.buoc === "ktsc";
+      them("dxct", "Lập báo cáo đề xuất chủ trương đầu tư", "2.1", L, tong, TT, [], { bat: false });
+      if (p.buoc === "ktkt") them("lap", "Lập báo cáo kinh tế - kỹ thuật", "2.4", L, tong, TT, hsBc, { it: 5e6 });
+      else if (p.buoc === "ktsc") them("lap", "Lập báo cáo kinh tế - kỹ thuật (sửa chữa để bảo trì)", "2.5", L, xd, TX, hsBc, { it: 5e6 });
+      else them("lap", "Lập báo cáo nghiên cứu khả thi", "2.3", L, tong, TT, hsBc);
+      // thiết kế sau khi dự án được duyệt (báo cáo kinh tế - kỹ thuật đã gồm thiết kế bản vẽ thi công)
+      if (!kt) {
+        const dac = TD_DAC[L]?.[p.dac], navet = p.dac === "navet", hs = [];
+        if (navet) hs.push([.8, "nạo vét, mục 3.14"]);
+        else {
+          if (dac && dac[1][p.cap] !== 1) hs.push([dac[1][p.cap], dac[0].split(/[,:(]/)[0].toLowerCase() + ", " + dac[2]]);
+          if (p.viec !== "moi") hs.push(L === 3 ? [1.5, "cải tạo, sửa chữa, mở rộng, mục 3.14"] : p.dac === "tba" ? [[1.1, 1.3, 1.5, 1.5, 1.5][p.cap], "sửa chữa, mở rộng trạm biến áp, mục 3.12"] : [{ sc1: 1.1, sc2: 1.2, sc3: 1.3, mr: 1.15 }[p.viec], "sửa chữa, cải tạo, mở rộng, mục 3.5a"]);
+        }
+        if (p.bien || p.scada) hs.push([1.15, "biển, đảo hoặc SCADA/DCS, mục 3.5b"]);
+        if (p.mau) hs.push([p.mau === "m1" || p.mau === "l2" ? .424 : .262, "0,9 × k + 0,1, mục 3.5c"]);
+        const cap = navet ? 4 : p.cap;
+        if (p.buoc === "kt1" || navet) them("tk", "Thiết kế bản vẽ thi công", "2." + (8 + 2 * L), cap, xd, TX, hs, { cap });
+        else {
+          them("tkkt", "Thiết kế kỹ thuật", "2." + (7 + 2 * L), cap, xd, TX, hs, { cap });
+          them("tk", "Thiết kế bản vẽ thi công", "2." + (7 + 2 * L), cap, xd, TX, [...hs, L === 1 ? [.6, "60% thiết kế kỹ thuật, mục 3.12"] : [.55, "55% thiết kế kỹ thuật, mục 3." + (11 + L)]], { cap });
+        }
+        if (L === 0 && tyTb >= .5) them("tktb", "Thiết kế phần thiết bị (thiết bị từ 50%)", "DD1", 0, tb, "chi phí thiết bị", []);
+        if (L === 3) them("tkck", "Thiết kế chế tạo thiết bị cơ khí", "TL1", p.cap < 2 ? 0 : 1, p.ck, "chi phí thiết bị cơ khí", []);
+      }
+      // thẩm tra
+      const hsM = p.mau === "m2" && [.36, "thiết kế mẫu từ công trình thứ hai"], hsTb = tyTb >= .25 && [1.2, "thiết bị từ 25%, mục 6.3"];
+      them("ttct", "Thẩm tra báo cáo đề xuất chủ trương đầu tư", "2.17", L, tong, TT, [[.4, "mục 4.3"]], { bat: false });
+      if (kt) {
+        them("tt1", "Thẩm tra báo cáo kinh tế - kỹ thuật, phần thiết kế", "2.19", L, xd, TX, [[1.2, "mục 4.4"]]);
+        them("tt2", "Thẩm tra báo cáo kinh tế - kỹ thuật, phần dự toán", "2.20", L, xd, TX, [[1.2, "mục 4.4"]]);
+      } else {
+        them("ttkt", "Thẩm tra báo cáo nghiên cứu khả thi", "2.18", L, tong, TT, []);
+        if (p.buoc === "kt2" && p.dac !== "navet") {
+          them("tt1", "Thẩm tra thiết kế kỹ thuật", "2.19", L, xd, TX, [hsM], { it: 2e6 });
+          them("tt2", "Thẩm tra dự toán bước thiết kế kỹ thuật", "2.20", L, xd, TX, [hsM, hsTb], { it: 2e6 });
+          them("tt3", "Thẩm tra thiết kế bản vẽ thi công", "2.19", L, xd, TX, [hsM, [.4, "40% thẩm tra thiết kế kỹ thuật"]], { it: 2e6 });
+          them("tt4", "Thẩm tra dự toán bước bản vẽ thi công", "2.20", L, xd, TX, [hsM, hsTb], { it: 2e6 });
+        } else {
+          them("tt1", "Thẩm tra thiết kế bản vẽ thi công", "2.19", L, xd, TX, [hsM], { it: 2e6 });
+          them("tt2", "Thẩm tra dự toán", "2.20", L, xd, TX, [hsM, hsTb], { it: 2e6 });
+        }
+      }
+      // lựa chọn nhà thầu, giám sát
+      const hsyc = p.hsyc && [.6, "hồ sơ yêu cầu, hồ sơ đề xuất, mục 7.6"], hsGs = (kho || p.nhieunoi) && [1.2, "mục 8.5"], ten = p.hsyc ? "Lập hồ sơ yêu cầu, đánh giá hồ sơ đề xuất" : "Lập hồ sơ mời thầu, đánh giá hồ sơ dự thầu";
+      them("lc1", ten + " tư vấn", "2.21", 0, p.tv, "chi phí tư vấn của gói thầu", [hsyc], { chia: true });
+      them("lc2", ten + " thi công", "2.22", L, xd, TX, [hsyc], { chia: true });
+      them("lc3", ten + " thiết bị", "2.23", L, tb, "chi phí thiết bị", [hsyc], { chia: true });
+      them("gsks", "Giám sát khảo sát xây dựng", "2.26", 0, p.ks, "chi phí khảo sát", []);
+      them("gs1", "Giám sát thi công xây dựng", "2.24", L, xd, TX, [hsGs]);
+      them("gs2", "Giám sát lắp đặt thiết bị", "2.25", L, tb, "chi phí thiết bị", [hsGs]);
+      return ra;
+    }
+    const tdSo = x => ccVn(x, 6);
+    function tdCongThuc(x) {
+      return `Bảng ${x.bang}${x.cap === undefined ? "" : ", " + TD_CAP[x.cap].toLowerCase()}: ${tdSo(x.tl)}% × ${ccVn(x.goc)}` + x.hs.map(h => ` × ${tdSo(h[0])}`).join("");
+    }
+    /* [HẾT LOGIC] */
+    function tdVe() {
+      const nho = ccLuu("tdm", { loai: 3, cap: 4, buoc: "ktkt", viec: "moi", dac: "", mau: "", xd: "10.000.000.000", tb: "", ck: "", tv: "", ks: "", tron: "", chon: {}, them: false });
+      const dm = DU_LIEU.dinh_muc;
+      tnKhung("Chi phí quản lý dự án và tư vấn", khung => {
+        const o = el("div", null, "cc-o"), kq = el("div", null, "tn-ket-qua");
+        const chon = (nhan, ds, k, so) => { const [l, x] = ccLuaChon(nhan, ds, String(nho[k])); x.addEventListener("change", () => { nho[k] = so ? +x.value : x.value; if (k === "loai") { nho.dac = ""; nho.viec = "moi"; } dung(); }); return l; };
+        const tien = (nhan, k) => { const [l, x] = ccO(nhan, "text", nho[k], { placeholder: "0" }); ccTien(x, () => { nho[k] = x.value; tinh(); }); return l; };
+        const co = (nhan, k) => ccDanhDau(nhan, nho[k], b => { nho[k] = b; tinh(); });
+        const tinh = () => {
+          const so = k => +String(nho[k]).replace(/\D/g, "") || 0, kt = nho.buoc === "ktkt" || nho.buoc === "ktsc";
+          const ds = tdTinh({ ...nho, xd: so("xd"), tb: so("tb"), ck: so("ck"), tv: so("tv"), ks: so("ks") }, dm);
+          kq.replaceChildren();
+          if (!so("xd") && !so("tb")) { kq.append(el("p", "Nhập chi phí xây dựng, chi phí thiết bị trước thuế để tính.", "tn-mo")); return; }
+          if (nho.buoc === "ktkt" && so("xd") + so("tb") > 40e9) kq.append(el("p", "Bảng 2.4 chỉ áp dụng cho dự án có tổng mức đầu tư không quá 40 tỷ đồng, không gồm bồi thường, giải phóng mặt bằng, tiền sử dụng đất.", "cc-canh"));
+          const bat = x => !x.loi && (nho.chon[x.ma] ?? x.bat !== false), tong = el("p", null, "cc-to"), hop = el("div", null, "cc-khoan");
+          const cong = () => { tong.textContent = "Tổng các khoản đang chọn: " + ccDong(ds.filter(bat).reduce((a, x) => a + x.tien, 0)); };
+          for (const x of ds) {
+            const r = el("div", null, "cc-k"), l = el("label"), c = el("input"), t = el("div");
+            c.type = "checkbox"; c.checked = bat(x); c.disabled = !!x.loi;
+            c.addEventListener("change", () => { nho.chon[x.ma] = c.checked; r.classList.toggle("cc-tat", !c.checked); cong(); });
+            r.classList.toggle("cc-tat", !c.checked);
+            l.append(c, el("span", x.ten));
+            r.append(l, el("b", x.loi ? "Lập dự toán" : ccDong(x.tien)), t);
+            if (x.loi) t.append(el("p", `Bảng ${x.bang}. ${x.loi}`, "tn-mo"));
+            else {
+              t.append(el("p", `${tdCongThuc(x)} đồng`, "tn-mo"));
+              if (x.hs.length) t.append(el("p", "Hệ số: " + x.hs.map(h => `${tdSo(h[0])} (${h[1]})`).join("; ") + ".", "tn-mo"));
+              if (x.ct) t.append(el("p", `Nội suy: ${x.ct} = ${tdSo(x.tl)}%`, "tn-mo"));
+              if (x.duoi !== undefined) t.append(el("p", `Tính theo tỷ lệ được ${ccDong(x.duoi)}, lấy mức tối thiểu ${ccDong(x.tien)}.`, "tn-mo"));
+              if (x.chia) t.append(el("p", `Lập hồ sơ 45%: ${ccDong(x.tien * .45)}; đánh giá 55%: ${ccDong(x.tien - Math.round(x.tien * .45))}.`, "tn-mo"));
+            }
+            hop.append(r);
+          }
+          cong();
+          kq.append(el("h3", "Kết quả, chưa có thuế giá trị gia tăng"), hop, tong, ccNutChep("Chép bảng tính", () => ["Khoản mục\tBảng\tChi phí để tính (đồng)\tTỷ lệ (%)\tHệ số\tThành tiền trước thuế (đồng)\tGhi chú", ...ds.filter(bat).map(x => [x.ten, x.bang, x.goc, String(+x.tl.toFixed(6)).replace(".", ","), x.hs.map(h => tdSo(h[0])).join(" × ") || "1", x.tien, [x.hs.map(h => h[1]).join("; "), x.duoi !== undefined && "lấy mức tối thiểu"].filter(Boolean).join("; ")].join("\t")), `Tổng\t\t\t\t\t${ds.filter(bat).reduce((a, x) => a + x.tien, 0)}\t`].join("\n"), "cc-chinh"));
+          const lk = (ten, ...ds2) => ccDongChu([ten, ...ds2], "li"), luu = el("ul", null, "tn-mo cc-luu");
+          luu.append(el("li", "Quản lý dự án trong dự toán xây dựng công trình dùng đúng tỷ lệ % đã tính trong tổng mức đầu tư được duyệt, không tra lại theo dự toán (mục 1.2)."));
+          if (kt) luu.append(lk("Báo cáo kinh tế - kỹ thuật đã gồm thiết kế bản vẽ thi công (", { ma: "VBHN146/D25/K1", chu: "khoản 1 Điều 25 Luật Xây dựng" }, "), nên không có dòng thiết kế riêng."));
+          if (kt && ds.some(x => /^tt[12]$/.test(x.ma) && x.tien < 2e6)) luu.append(el("li", "Phần thẩm tra thiết kế, thẩm tra dự toán có mức tối thiểu 2.000.000 đồng. Thông tư không nói rõ mức này có áp dụng khi thẩm tra báo cáo kinh tế - kỹ thuật hay không, nên bảng tính chưa áp dụng."));
+          luu.append(el("li", "Có nhiều gói thầu thì tính riêng từng gói theo chi phí của gói đó (mục 5.2, 6.2, 7.4, 8.4)."),
+            el("li", "Chủ đầu tư tự thẩm định thiết kế, dự toán, không thuê thẩm tra: được 80% chi phí thẩm tra, cộng vào nguồn chi phí quản lý dự án."),
+            el("li", "Chưa gồm khảo sát, cắm mốc, đo đạc hiện trạng, thiết kế phá dỡ, báo cáo môi trường (mục 3.9), văn phòng giám sát tại hiện trường (mục 8.7) và việc điều chỉnh báo cáo, thiết kế; các việc này lập dự toán."));
+          kq.append(luu);
+        };
+        const dung = () => {
+          const kt = nho.buoc === "ktkt" || nho.buoc === "ktsc";
+          o.replaceChildren(tien("Chi phí xây dựng trước thuế (đồng)", "xd"), tien("Chi phí thiết bị trước thuế (đồng)", "tb"),
+            chon("Loại công trình", TD_LOAI.map((t, i) => [String(i), t]), "loai", true), chon("Cấp công trình", TD_CAP.map((t, i) => [String(i), t]), "cap", true),
+            chon("Bước lập dự án, thiết kế", TD_BUOC, "buoc"), chon("Tính chất", nho.loai === 3 ? TD_VIEC3 : TD_VIEC, "viec"));
+          const d = details("Đặc điểm riêng, khoản khác, cách làm tròn", nho.them);
+          d.addEventListener("toggle", () => { nho.them = d.open; });
+          const g = el("div", null, "cc-o");
+          if (!kt) g.append(chon("Đặc thù khi thiết kế", [["", "Không có"], ...Object.entries(TD_DAC[nho.loai] || {}).map(([k, v]) => [k, v[0]])], "dac"));
+          g.append(chon("Thiết kế mẫu, thiết kế lặp lại", TD_MAU, "mau"), tien("Giá gói thầu tư vấn cần đấu thầu (đồng)", "tv"), tien("Chi phí khảo sát (đồng)", "ks"));
+          if (!kt && nho.loai === 3) g.append(tien("Chi phí cửa van, thiết bị đóng mở, lưới chắn rác phải thiết kế chế tạo (đồng)", "ck"));
+          g.append(chon("Làm tròn tỷ lệ % sau nội suy", [["", "Không làm tròn"], ["4", "4 số lẻ"], ["3", "3 số lẻ"], ["2", "2 số lẻ"]], "tron"));
+          const c = el("div", null, "cc-co");
+          if (nho.viec !== "moi") c.append(co("Có tính toán kết nối với công trình hiện có", "noi"));
+          c.append(co("Xã đặc biệt khó khăn, bãi ngang ven biển, biên giới, an toàn khu", "khokhan"), co("Công trình trên biển, ngoài hải đảo", "bien"), co("Nhiều công trình riêng biệt ở từ hai tỉnh trở lên", "tinh2"), co("Chủ đầu tư tự quản lý dự án bằng bộ máy của mình (Điều 48 Nghị định 217/2026/NĐ-CP)", "tuql"), co("Một gói thầu gồm nhiều công trình trải dài ở nhiều nơi", "nhieunoi"), co("Có hệ thống điều khiển SCADA, DCS", "scada"), co("Dùng hồ sơ yêu cầu, hồ sơ đề xuất thay cho hồ sơ mời thầu, hồ sơ dự thầu", "hsyc"));
+          d.append(g, c);
+          o.append(d);
+          tinh();
+        };
+        khung.append(o, kq, ccDongChu(["Theo ", { ma: "TT38/PLVIII", chu: "Phụ lục VIII Thông tư 38/2026/TT-BXD" }, ", áp dụng từ 01/7/2026. Quy mô nằm giữa hai mức thì nội suy theo công thức (1); nhiều hệ số thì nhân với nhau. Công trình mỏ, nhà máy điện, đường sắt, thông tin có hệ số riêng, bảng tính chưa có."], "p", "tn-mo"));
+        dung();
+      });
+    }
+
+    /* ---------------- 6. HÌNH THỨC LỰA CHỌN NHÀ THẦU ---------------- */
+    /* [LOGIC] */
+    const HL_MOI = "2027-03-01", HL_LOAI = [["xl", "Xây lắp"], ["hh", "Mua sắm hàng hóa"], ["ptv", "Dịch vụ phi tư vấn"], ["tv", "Dịch vụ tư vấn"], ["hon", "Hỗn hợp"]];
+    function hlTinh(p) {   // {ngay, loai, thuoc: da|dt, gia (đồng)} -> [{ten, muc: duoc|dk|khong|cho, dong: [[chữ | {ma, chu}…]…]}]
+      const g = p.gia, tv = p.loai === "tv", ra = [], ty = x => ccVn(x / 1e9) + " tỷ đồng", N = "VBHN36/", Lu = "VBHN74/", M = "LDT60/";
+      const them = (ten, muc, ...dong) => ra.push({ ten, muc, dong });
+      if (p.ngay >= HL_MOI) {
+        them("Chỉ định thầu", "cho", ["Hạn mức do Chính phủ quy định (", { ma: M + "D19/K6/e", chu: "điểm e khoản 6 Điều 19" }, "). Nghị định hướng dẫn luật mới chưa có trên trang, nên chưa kết luận được theo giá gói thầu."], ["Ngoài hạn mức, còn các trường hợp khẩn cấp, đặc thù, chỉ có một nhà cung cấp… tại ", { ma: M + "D19/K6", chu: "khoản 6 Điều 19" }, "."]);
+        them("Đấu thầu rộng rãi", "duoc", ["Áp dụng được, không hạn chế số lượng nhà thầu tham dự (", { ma: M + "D19/K1", chu: "khoản 1 Điều 19" }, ")."]);
+        if (!tv) them("Chào giá trực tuyến", "cho", ["Hình thức mới, dùng cho gói thầu trong hạn mức do Chính phủ quy định (", { ma: M + "D19/K4", chu: "khoản 4 Điều 19" }, ")."]);
+        them("Đàm phán cạnh tranh", "dk", ["Hình thức mới, khi chưa xác định được đầy đủ phạm vi công việc, yêu cầu kỹ thuật hoặc giá gói thầu; mời từ hai nhà thầu trở lên (", { ma: M + "D19/K3", chu: "khoản 3 Điều 19" }, ")."]);
+        them("Đấu thầu hạn chế", "dk", ["Chỉ có một số nhà thầu đáp ứng yêu cầu đặc thù về kỹ thuật, hoặc nhà tài trợ yêu cầu (", { ma: M + "D19/K2", chu: "khoản 2 Điều 19" }, ")."]);
+        them("Tham gia thực hiện của cộng đồng", g <= 5e9 ? "dk" : "khong", ["Gói thầu không quá 05 tỷ đồng thuộc chương trình mục tiêu quốc gia, chương trình đầu tư công mà Nhà nước và Nhân dân cùng làm (", { ma: M + "D19/K5", chu: "khoản 5 Điều 19" }, ")."]);
+        them("Tự thực hiện", "dk", ["Chủ đầu tư có chức năng phù hợp, đủ năng lực và có phương án huy động nhân sự, máy móc (", { ma: M + "D19/K8", chu: "khoản 8 Điều 19" }, ")."]);
+        if (p.loai !== "xl") them("Đặt hàng", "dk", ["Sản phẩm, dịch vụ công ích, dịch vụ sự nghiệp công và các trường hợp khác tại ", { ma: M + "D19/K7", chu: "khoản 7 Điều 19" }, "."]);
+        them("Chào hàng cạnh tranh, mua sắm trực tiếp", "khong", ["Luật mới không còn hai hình thức này. Mua lại hàng hóa của nhà thầu đã trúng thầu nay thuộc chỉ định thầu (", { ma: M + "D19/K6/h", chu: "điểm h khoản 6 Điều 19" }, ")."]);
+        return ra;
+      }
+      const han = p.thuoc === "dt" ? 1e9 : tv ? 3e9 : 5e9, trong = g <= han;
+      if (g <= 1e8) them("Thủ trưởng đơn vị quyết định mua sắm", "duoc", ["Gói thầu hoặc nội dung mua sắm không quá 100 triệu đồng: Thủ trưởng cơ quan, đơn vị quyết định và chịu trách nhiệm, phải đủ hóa đơn, chứng từ (", { ma: N + "D80/K4", chu: "khoản 4 Điều 80 Nghị định 214/2025" }, ")."], ["Không cần các điều kiện tại ", { ma: N + "D79/K2", chu: "khoản 2 Điều 79" }, " và quy trình tại ", { ma: N + "D80/K3", chu: "khoản 3 Điều 80" }, "."]);
+      if (trong) them("Chỉ định thầu rút gọn", "duoc",
+        [`Trong hạn mức ${ty(han)} ${p.thuoc === "dt" ? "của gói thầu thuộc dự toán mua sắm" : tv ? "của gói thầu tư vấn thuộc dự án" : "của gói thầu thuộc dự án"} (`, { ma: N + "D78/K4", chu: "khoản 4 Điều 78 Nghị định 214/2025" }, ")."],
+        ["Điều kiện: kế hoạch lựa chọn nhà thầu được duyệt; có kế hoạch bố trí vốn; có dự toán gói thầu được duyệt nếu pháp luật quản lý ngành, lĩnh vực quy định phải lập dự toán (", { ma: N + "D79/K2", chu: "khoản 2 Điều 79" }, ")."],
+        ["Trình tự: gửi dự thảo hợp đồng qua Hệ thống mạng đấu thầu quốc gia, hoàn thiện hợp đồng và thương thảo giá, phê duyệt và công khai kết quả, ký hợp đồng (", { ma: N + "D80/K3", chu: "khoản 3 Điều 80" }, ")."],
+        ["Cấm chia nhỏ dự án, dự toán mua sắm thành các gói thầu để chỉ định thầu (", { ma: Lu + "D16/K6/l", chu: "điểm l khoản 6 Điều 16 Luật Đấu thầu" }, ")."]);
+      else them("Chỉ định thầu", "dk", [`Vượt hạn mức ${ty(han)}. Chỉ áp dụng khi thuộc trường hợp cấp bách, khẩn cấp (`, { ma: N + "D78/K1", chu: "khoản 1" }, "), cần đẩy nhanh tiến độ (", { ma: N + "D78/K2", chu: "khoản 2" }, ") hoặc đặc thù (", { ma: N + "D78/K5", chu: "khoản 5 Điều 78 Nghị định 214/2025" }, ")."]);
+      const nhoHon = g <= ((p.loai === "xl" || p.loai === "hon") ? 20e9 : 10e9);
+      them("Đấu thầu rộng rãi", "duoc", ["Áp dụng được, không hạn chế số lượng nhà thầu tham dự (", { ma: Lu + "D21", chu: "Điều 21 Luật Đấu thầu" }, ")."],
+        tv ? ["Thời gian chuẩn bị hồ sơ dự thầu tối thiểu 18 ngày (trong nước), 35 ngày (quốc tế); tư vấn đơn giản hoặc cấp bách, đấu thầu trong nước: 07 ngày (", { ma: N + "D65/K2", chu: "khoản 2 Điều 65" }, ", ", { ma: N + "D28/K2/a", chu: "điểm a khoản 2 Điều 28 Nghị định 214/2025" }, ")."]
+          : [`Thời gian chuẩn bị hồ sơ dự thầu tối thiểu ${nhoHon ? "09 ngày (trong nước), 18 ngày (quốc tế)" : "18 ngày (trong nước), 35 ngày (quốc tế)"} (`, { ma: N + "D28/K2/a", chu: "điểm a khoản 2 Điều 28 Nghị định 214/2025" }, ")."],
+        [`Sửa hồ sơ mời thầu trước ngày đóng thầu tối thiểu ${!tv && nhoHon ? "03 ngày làm việc" : "10 ngày"}${tv ? " (tư vấn đơn giản, cấp bách: 03 ngày làm việc)" : ""} (`, { ma: N + "D28/K2/b", chu: "điểm b khoản 2 Điều 28" }, ")."]);
+      if (!tv) {
+        const dk = { ptv: ["a", "dịch vụ thông dụng, đơn giản"], hh: ["b", "hàng hóa thông dụng, sẵn có trên thị trường, đặc tính kỹ thuật được tiêu chuẩn hóa"], xl: ["c", "công trình đơn giản đã có thiết kế bản vẽ thi công được duyệt"], hon: ["d", "cung cấp hàng hóa và xây lắp, phần xây lắp là công trình đơn giản đã có thiết kế bản vẽ thi công được duyệt"] }[p.loai];
+        if (g <= 10e9) them("Chào hàng cạnh tranh", "dk", [`Không quá 10 tỷ đồng (`, { ma: N + "D81", chu: "Điều 81 Nghị định 214/2025" }, `) và là ${dk[1]} (`, { ma: `${Lu}D24/K1/${dk[0]}`, chu: `điểm ${dk[0]} khoản 1 Điều 24 Luật Đấu thầu` }, ")."],
+          ["Thời gian chuẩn bị hồ sơ dự thầu tối thiểu 07 ngày làm việc (", { ma: N + "D81/K2/b", chu: "điểm b khoản 2 Điều 81" }, "). Không phải thẩm định hồ sơ mời thầu và kết quả lựa chọn nhà thầu."],
+          ...(trong ? [["Gói thầu đủ điều kiện chỉ định thầu mà chủ đầu tư chọn chào hàng cạnh tranh thì không phải đáp ứng điều kiện của hình thức này (", { ma: Lu + "D29b/K2", chu: "khoản 2 Điều 29b Luật Đấu thầu" }, ")."]] : []));
+        else them("Chào hàng cạnh tranh", "khong", ["Vượt hạn mức 10 tỷ đồng (", { ma: N + "D81", chu: "Điều 81 Nghị định 214/2025" }, ")."]);
+      }
+      them("Đấu thầu hạn chế", "dk", ["Chỉ có một số nhà thầu đáp ứng yêu cầu đặc thù về kỹ thuật, hoặc nhà tài trợ yêu cầu (", { ma: Lu + "D22", chu: "Điều 22 Luật Đấu thầu" }, ")."]);
+      if (p.loai === "hh") them("Mua sắm trực tiếp", "dk", ["Hàng hóa tương tự của gói đã đấu thầu rộng rãi hoặc hạn chế; mỗi loại một lần; khối lượng dưới 130%; đơn giá không vượt gói trước; từ ngày ký hợp đồng trước đến ngày duyệt kết quả không quá 12 tháng (", { ma: Lu + "D25/K2", chu: "khoản 2 Điều 25 Luật Đấu thầu" }, ")."]);
+      them("Tự thực hiện", "dk", ["Chủ đầu tư có chức năng phù hợp, đủ năng lực và có phương án huy động nhân sự, máy móc (", { ma: Lu + "D26", chu: "Điều 26 Luật Đấu thầu" }, "). Không được chuyển nhượng cho tổ chức, cá nhân khác khối lượng công việc có giá trị từ 10% trở lên hoặc trên 50 tỷ đồng tính trên giá trị tại thỏa thuận giao việc (", { ma: Lu + "D26/K3", chu: "khoản 3 Điều 26" }, ")."]);
+      if (p.loai === "ptv" || p.loai === "hh") them("Đặt hàng", "dk", ["Sản phẩm, dịch vụ công ích, dịch vụ sự nghiệp công, trong đó có dịch vụ thủy lợi đặt hàng theo pháp luật quản lý ngành, lĩnh vực (", { ma: Lu + "D29a", chu: "Điều 29a Luật Đấu thầu" }, ")."]);
+      if (p.loai !== "tv") them("Tham gia thực hiện của cộng đồng", g <= 5e9 ? "dk" : "khong", ["Gói thầu không quá 05 tỷ đồng thuộc chương trình mục tiêu quốc gia, chương trình đầu tư công mà Nhà nước và Nhân dân cùng làm (", { ma: Lu + "D27", chu: "Điều 27 Luật Đấu thầu" }, ")."]);
+      return ra;
+    }
+    /* [HẾT LOGIC] */
+    const HL_NHAN = { duoc: ["Áp dụng được", "tn-dang"], dk: ["Khi đủ điều kiện", "tn-sap"], khong: ["Không áp dụng", "tn-het"], cho: ["Chờ nghị định", "tn-thieu"] };
+    function hlVe() {
+      const nho = ccLuu("htl", { ngay: today, loai: "xl", thuoc: "da", gia: "3.000.000.000" });
+      tnKhung("Hình thức lựa chọn nhà thầu", khung => {
+        const o = el("div", null, "cc-o"), kq = el("div", null, "tn-ket-qua");
+        const chon = (nhan, ds, k) => { const [l, x] = ccLuaChon(nhan, ds, nho[k]); x.addEventListener("change", () => { nho[k] = x.value; tinh(); }); return l; };
+        const [lg, og] = ccO("Giá gói thầu (đồng)", "text", nho.gia, { placeholder: "0" }), [ln, on] = ccO("Ngày lựa chọn nhà thầu", "date", nho.ngay);
+        ccTien(og, () => { nho.gia = og.value; tinh(); });
+        on.addEventListener("input", () => { nho.ngay = on.value; tinh(); });
+        o.append(lg, chon("Loại gói thầu", HL_LOAI, "loai"), chon("Nguồn", [["da", "Thuộc dự án"], ["dt", "Thuộc dự toán mua sắm, không hình thành dự án"]], "thuoc"), ln);
+        const tinh = () => {
+          const g = ccSo(og), ngay = tnNgay(nho.ngay) || today;
+          kq.replaceChildren();
+          if (!g) { kq.append(el("p", "Nhập giá gói thầu để xem.", "tn-mo")); return; }
+          const moi = ngay >= HL_MOI;
+          kq.append(moi ? ccDongChu(["Từ 01/3/2027 áp dụng ", { ma: "LDT60", chu: "Luật Đấu thầu số 60/2026/QH16" }, ". Gói thầu đã phát hành hồ sơ mời thầu, hồ sơ yêu cầu trước ngày đó thì tiếp tục theo Luật Đấu thầu số 22/2023/QH15; đã duyệt kế hoạch lựa chọn nhà thầu mà chưa phát hành hồ sơ thì phải điều chỉnh kế hoạch nếu có nội dung trái luật mới (", { ma: "LDT60/D59/K1", chu: "khoản 1 Điều 59" }, ")."], "p", "cc-canh")
+            : ccDongChu(["Áp dụng ", { ma: "VBHN74", chu: "Luật Đấu thầu 2023 (hợp nhất)" }, " và ", { ma: "VBHN36", chu: "Nghị định 214/2025/NĐ-CP (hợp nhất)" }, ` đến hết 28/02/2027.`], "p", "tn-mo"));
+          for (const x of hlTinh({ ...nho, ngay, gia: g })) {
+            const the = el("section", null, "tn-hop cc-hl-" + x.muc), d = el("p", null, "vb-cu-ten");
+            d.append(el("b", x.ten), el("span", HL_NHAN[x.muc][0], "tn-nhan " + HL_NHAN[x.muc][1]));
+            the.append(d, ...x.dong.map(y => ccDongChu(y, "p")));
+            kq.append(the);
+          }
+        };
+        khung.append(o, kq, el("p", "Công cụ xét theo loại gói thầu và giá gói thầu. Hình thức cuối cùng là hình thức ghi trong kế hoạch lựa chọn nhà thầu được duyệt.", "tn-mo"));
+        tinh();
+      });
+    }
+
     window.addEventListener("hashchange", route);
     $("footer").textContent = `Dữ liệu tạo lúc ${data.tao_luc || "chưa ghi"}; nhãn: ${legend}.`;
     route();
 
-    /* 21/12/2026 (anh Tiến): tải PDF trên điện thoại rồi bấm Trở lại, trình duyệt có thể nạp lại trang
+    /* 21/12/2026: tải PDF trên điện thoại rồi bấm Trở lại, trình duyệt có thể nạp lại trang
        -> giữ chỗ đang đọc (vị trí cuộn + sơ đồ đang mở) trong sessionStorage và mở lại đúng chỗ đó */
     (() => {
       const luuViTri = () => {
@@ -4498,7 +5819,7 @@ if (document.readyState === "loading") {
         if (go === "faq") { ev.preventDefault(); document.querySelector(".faq")?.scrollIntoView({ behavior: "smooth" }); return; }
         if (go) {
           const f = document.getElementById("field");
-          const ten = { xay_dung: "Xây dựng", dau_thau: "Đấu thầu", hop_dong_quyet_toan: "Hợp đồng – Quyết toán", thuy_loi: "Thủy lợi", gia_tai_chinh: "Giá – Tài chính", tai_nguyen_nuoc: "Tài nguyên nước", xu_phat: "Xử phạt", van_thu_luu_tru: "Văn thư – Lưu trữ" }[go];
+          const ten = { xay_dung: "Xây dựng", dau_thau: "Đấu thầu", hop_dong_quyet_toan: "Hợp đồng – Quyết toán", thuy_loi: "Thủy lợi", gia_tai_chinh: "Giá – Tài chính", tai_nguyen_nuoc: "Tài nguyên nước", xu_phat: "Xử phạt", van_thu_luu_tru: "Văn thư – Lưu trữ", ca_mau: "Tỉnh Cà Mau" }[go];
           if (f && ten && [...f.options].some(o => o.value === ten)) { f.value = ten; f.dispatchEvent(new Event("change")); }
           setTimeout(() => document.getElementById("bo-" + go)?.scrollIntoView({ behavior: "smooth", block: "start" }), 250);
         }
@@ -4769,7 +6090,7 @@ if (document.readyState === "loading") {
         });
         return h;
       }
-      /* 19/12/2026 (anh Tiến): AI đôi khi vẫn dẫn trơ "điểm c khoản 3 Điều 80". Trong CÙNG câu trả lời, nếu Điều đó
+      /* 19/12/2026: AI đôi khi vẫn dẫn trơ "điểm c khoản 3 Điều 80". Trong CÙNG câu trả lời, nếu Điều đó
          chỉ được ghi kèm đúng MỘT văn bản ở chỗ khác thì trang tự ghi thêm tên văn bản; Điều mơ hồ (nhiều văn bản) thì để nguyên. */
       const TEN_VB = "(?:Luật (?:Đấu thầu|Xây dựng|Thủy lợi|Đầu tư công|Đầu tư|Tài nguyên nước|Xử lý vi phạm hành chính|Ngân sách nhà nước|Lưu trữ|Văn thư|Đất đai|Phòng, chống tham nhũng|Thanh tra|Kiểm toán nhà nước)(?: (?:số )?\\d+\\/\\d{4}\\/QH\\d+)?|Luật (?:số )?\\d+\\/\\d{4}\\/QH\\d+|Nghị định (?:số )?\\d+\\/\\d{4}\\/NĐ-CP|Thông tư (?:số )?\\d+\\/\\d{4}\\/[A-ZĐ\\-]+|Văn bản hợp nhất (?:số )?\\d+\\/(?:\\d{4}\\/)?VBHN-[A-ZĐ\\-]+|Quyết định (?:số )?\\d+\\/[0-9A-Za-zĐđ\\/\\-]+)";
       const DAN = "(?:điểm [a-zđ](?:(?:,| và) [a-zđ])* )?(?:khoản \\d+[a-z]?(?:(?:,| và) \\d+[a-z]?)* )?Điều (\\d+[a-z]?)";
@@ -4861,7 +6182,7 @@ if (document.readyState === "loading") {
       }
 
       /* ---------- mở / đóng + nút Trở lại ---------- */
-      /* 19/12/2026 (anh Tiến): màn hình rộng — khung mở thì GIỮ NGUYÊN khi chuyển văn bản, bấm điều dẫn, tải lại trang;
+      /* 19/12/2026: màn hình rộng — khung mở thì GIỮ NGUYÊN khi chuyển văn bản, bấm điều dẫn, tải lại trang;
          chỉ ẩn khi bấm Đóng. Điện thoại (khung che kín màn hình) giữ cách cũ: nút Trở lại đóng khung. */
       const rong = () => matchMedia("(min-width: 900px)").matches;
       const KHOA_MO = "tlpl_ai_mo";

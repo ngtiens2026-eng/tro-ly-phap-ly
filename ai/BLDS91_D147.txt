@@ -1,0 +1,6 @@
+MÃ: BLDS91/D147
+VĂN BẢN: Bộ luật Dân sự — Bộ luật 91/2015/QH13; ban hành 24/11/2015; hiệu lực từ 01/01/2017
+Điều 147. Thời điểm bắt đầu thời hạn
+1. Khi thời hạn được xác định bằng phút, giờ thì thời hạn được bắt đầu từ thời điểm đã xác định.
+2. Khi thời hạn được xác định bằng ngày, tuần, tháng, năm thì ngày đầu tiên của thời hạn không được tính mà tính từ ngày tiếp theo liền kề ngày được xác định.
+3. Khi thời hạn bắt đầu bằng một sự kiện thì ngày xảy ra sự kiện không được tính mà tính từ ngày tiếp theo liền kề của ngày xảy ra sự kiện đó.

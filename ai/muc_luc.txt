@@ -1,3 +1,692 @@
+BLDS91/D1	Điều 1. Phạm vi điều chỉnh	blds91 d1 dieu 1 pham vi dieu chinh
+BLDS91/D2	Điều 2. Công nhận, tôn trọng, bảo vệ và bảo đảm quyền dân sự	blds91 d2 dieu 2 cong nhan ton trong bao ve va bao dam quyen dan su
+BLDS91/D3	Điều 3. Các nguyên tắc cơ bản của pháp luật dân sự	blds91 d3 dieu 3 cac nguyen tac co ban cua phap luat dan su
+BLDS91/D4	Điều 4. Áp dụng Bộ luật dân sự	blds91 d4 dieu 4 ap dung bo luat dan su
+BLDS91/D5	Điều 5. Áp dụng tập quán	blds91 d5 dieu 5 ap dung tap quan
+BLDS91/D6	Điều 6. Áp dụng tương tự pháp luật	blds91 d6 dieu 6 ap dung tuong tu phap luat
+BLDS91/D7	Điều 7. Chính sách của Nhà nước đối với quan hệ dân sự	blds91 d7 dieu 7 chinh sach cua nha nuoc doi voi quan he dan su
+BLDS91/D8	Điều 8. Căn cứ xác lập quyền dân sự	blds91 d8 dieu 8 can cu xac lap quyen dan su
+BLDS91/D9	Điều 9. Thực hiện quyền dân sự	blds91 d9 dieu 9 thuc hien quyen dan su
+BLDS91/D10	Điều 10. Giới hạn việc thực hiện quyền dân sự	blds91 d10 dieu 10 gioi han viec thuc hien quyen dan su
+BLDS91/D11	Điều 11. Các phương thức bảo vệ quyền dân sự	blds91 d11 dieu 11 cac phuong thuc bao ve quyen dan su
+BLDS91/D12	Điều 12. Tự bảo vệ quyền dân sự	blds91 d12 dieu 12 tu bao ve quyen dan su
+BLDS91/D13	Điều 13. Bồi thường thiệt hại	blds91 d13 dieu 13 boi thuong thiet hai
+BLDS91/D14	Điều 14. Bảo vệ quyền dân sự thông qua cơ quan có thẩm quyền	blds91 d14 dieu 14 bao ve quyen dan su thong qua co quan co tham quyen
+BLDS91/D15	Điều 15. Hủy quyết định cá biệt trái pháp luật của cơ quan, tổ chức, người có thẩm quyền	blds91 d15 dieu 15 huy quyet dinh ca biet trai phap luat cua co quan to chuc nguoi co tham quyen
+BLDS91/D16	Điều 16. Năng lực pháp luật dân sự của cá nhân	blds91 d16 dieu 16 nang luc phap luat dan su cua ca nhan
+BLDS91/D17	Điều 17. Nội dung năng lực pháp luật dân sự của cá nhân	blds91 d17 dieu 17 noi dung nang luc phap luat dan su cua ca nhan
+BLDS91/D18	Điều 18. Không hạn chế năng lực pháp luật dân sự của cá nhân	blds91 d18 dieu 18 khong han che nang luc phap luat dan su cua ca nhan
+BLDS91/D19	Điều 19. Năng lực hành vi dân sự của cá nhân	blds91 d19 dieu 19 nang luc hanh vi dan su cua ca nhan
+BLDS91/D20	Điều 20. Người thành niên	blds91 d20 dieu 20 nguoi thanh nien
+BLDS91/D21	Điều 21. Người chưa thành niên	blds91 d21 dieu 21 nguoi chua thanh nien
+BLDS91/D22	Điều 22. Mất năng lực hành vi dân sự	blds91 d22 dieu 22 mat nang luc hanh vi dan su
+BLDS91/D23	Điều 23. Người có khó khăn trong nhận thức, làm chủ hành vi	blds91 d23 dieu 23 nguoi co kho khan trong nhan thuc lam chu hanh vi
+BLDS91/D24	Điều 24. Hạn chế năng lực hành vi dân sự	blds91 d24 dieu 24 han che nang luc hanh vi dan su
+BLDS91/D25	Điều 25. Quyền nhân thân	blds91 d25 dieu 25 quyen nhan than
+BLDS91/D26	Điều 26. Quyền có họ, tên	blds91 d26 dieu 26 quyen co ho ten
+BLDS91/D27	Điều 27. Quyền thay đổi họ	blds91 d27 dieu 27 quyen thay doi ho
+BLDS91/D28	Điều 28. Quyền thay đổi tên	blds91 d28 dieu 28 quyen thay doi ten
+BLDS91/D29	Điều 29. Quyền xác định, xác định lại dân tộc	blds91 d29 dieu 29 quyen xac dinh xac dinh lai dan toc
+BLDS91/D30	Điều 30. Quyền được khai sinh, khai tử	blds91 d30 dieu 30 quyen duoc khai sinh khai tu
+BLDS91/D31	Điều 31. Quyền đối với quốc tịch	blds91 d31 dieu 31 quyen doi voi quoc tich
+BLDS91/D32	Điều 32. Quyền của cá nhân đối với hình ảnh	blds91 d32 dieu 32 quyen cua ca nhan doi voi hinh anh
+BLDS91/D33	Điều 33. Quyền sống, quyền được bảo đảm an toàn về tính mạng, sức khỏe, thân thể	blds91 d33 dieu 33 quyen song quyen duoc bao dam an toan ve tinh mang suc khoe than the
+BLDS91/D34	Điều 34. Quyền được bảo vệ danh dự, nhân phẩm, uy tín	blds91 d34 dieu 34 quyen duoc bao ve danh du nhan pham uy tin
+BLDS91/D35	Điều 35. Quyền hiến, nhận mô, bộ phận cơ thể người và hiến, lấy xác	blds91 d35 dieu 35 quyen hien nhan mo bo phan co the nguoi va hien lay xac
+BLDS91/D36	Điều 36. Quyền xác định lại giới tính	blds91 d36 dieu 36 quyen xac dinh lai gioi tinh
+BLDS91/D37	Điều 37. Chuyển đổi giới tính	blds91 d37 dieu 37 chuyen doi gioi tinh
+BLDS91/D38	Điều 38. Quyền về đời sống riêng tư, bí mật cá nhân, bí mật gia đình	blds91 d38 dieu 38 quyen ve doi song rieng tu bi mat ca nhan bi mat gia dinh
+BLDS91/D39	Điều 39. Quyền nhân thân trong hôn nhân và gia đình	blds91 d39 dieu 39 quyen nhan than trong hon nhan va gia dinh
+BLDS91/D40	Điều 40. Nơi cư trú của cá nhân	blds91 d40 dieu 40 noi cu tru cua ca nhan
+BLDS91/D41	Điều 41. Nơi cư trú của người chưa thành niên	blds91 d41 dieu 41 noi cu tru cua nguoi chua thanh nien
+BLDS91/D42	Điều 42. Nơi cư trú của người được giám hộ	blds91 d42 dieu 42 noi cu tru cua nguoi duoc giam ho
+BLDS91/D43	Điều 43. Nơi cư trú của vợ, chồng	blds91 d43 dieu 43 noi cu tru cua vo chong
+BLDS91/D44	Điều 44. Nơi cư trú của quân nhân	blds91 d44 dieu 44 noi cu tru cua quan nhan
+BLDS91/D45	Điều 45. Nơi cư trú của người làm nghề lưu động	blds91 d45 dieu 45 noi cu tru cua nguoi lam nghe luu dong
+BLDS91/D46	Điều 46. Giám hộ	blds91 d46 dieu 46 giam ho
+BLDS91/D47	Điều 47. Người được giám hộ	blds91 d47 dieu 47 nguoi duoc giam ho
+BLDS91/D48	Điều 48. Người giám hộ	blds91 d48 dieu 48 nguoi giam ho
+BLDS91/D49	Điều 49. Điều kiện của cá nhân làm người giám hộ	blds91 d49 dieu 49 dieu kien cua ca nhan lam nguoi giam ho
+BLDS91/D50	Điều 50. Điều kiện của pháp nhân làm người giám hộ	blds91 d50 dieu 50 dieu kien cua phap nhan lam nguoi giam ho
+BLDS91/D51	Điều 51. Giám sát việc giám hộ	blds91 d51 dieu 51 giam sat viec giam ho
+BLDS91/D52	Điều 52. Người giám hộ đương nhiên của người chưa thành niên	blds91 d52 dieu 52 nguoi giam ho duong nhien cua nguoi chua thanh nien
+BLDS91/D53	Điều 53. Người giám hộ đương nhiên của người mất năng lực hành vi dân sự	blds91 d53 dieu 53 nguoi giam ho duong nhien cua nguoi mat nang luc hanh vi dan su
+BLDS91/D54	Điều 54. Cử, chỉ định người giám hộ	blds91 d54 dieu 54 cu chi dinh nguoi giam ho
+BLDS91/D55	Điều 55. Nghĩa vụ của người giám hộ đối với người được giám hộ chưa đủ mười lăm tuổi	blds91 d55 dieu 55 nghia vu cua nguoi giam ho doi voi nguoi duoc giam ho chua du muoi lam tuoi
+BLDS91/D56	Điều 56. Nghĩa vụ của người giám hộ đối với người được giám hộ từ đủ mười lăm tuổi đến chưa đủ mười tám tuổi	blds91 d56 dieu 56 nghia vu cua nguoi giam ho doi voi nguoi duoc giam ho tu du muoi lam tuoi den chua du muoi tam tuoi
+BLDS91/D57	Điều 57. Nghĩa vụ của người giám hộ đối với người được giám hộ mất năng lực hành vi dân sự, người có khó khăn trong nhận thức, làm chủ hành vi	blds91 d57 dieu 57 nghia vu cua nguoi giam ho doi voi nguoi duoc giam ho mat nang luc hanh vi dan su nguoi co kho khan trong nhan thuc lam chu hanh vi
+BLDS91/D58	Điều 58. Quyền của người giám hộ	blds91 d58 dieu 58 quyen cua nguoi giam ho
+BLDS91/D59	Điều 59. Quản lý tài sản của người được giám hộ	blds91 d59 dieu 59 quan ly tai san cua nguoi duoc giam ho
+BLDS91/D60	Điều 60. Thay đổi người giám hộ	blds91 d60 dieu 60 thay doi nguoi giam ho
+BLDS91/D61	Điều 61. Chuyển giao giám hộ	blds91 d61 dieu 61 chuyen giao giam ho
+BLDS91/D62	Điều 62. Chấm dứt việc giám hộ	blds91 d62 dieu 62 cham dut viec giam ho
+BLDS91/D63	Điều 63. Hậu quả chấm dứt việc giám hộ	blds91 d63 dieu 63 hau qua cham dut viec giam ho
+BLDS91/D64	Điều 64. Yêu cầu thông báo tìm kiếm người vắng mặt tại nơi cư trú và quản lý tài sản của người đó	blds91 d64 dieu 64 yeu cau thong bao tim kiem nguoi vang mat tai noi cu tru va quan ly tai san cua nguoi do
+BLDS91/D65	Điều 65. Quản lý tài sản của người vắng mặt tại nơi cư trú	blds91 d65 dieu 65 quan ly tai san cua nguoi vang mat tai noi cu tru
+BLDS91/D66	Điều 66. Nghĩa vụ của người quản lý tài sản của người vắng mặt tại nơi cư trú	blds91 d66 dieu 66 nghia vu cua nguoi quan ly tai san cua nguoi vang mat tai noi cu tru
+BLDS91/D67	Điều 67. Quyền của người quản lý tài sản của người vắng mặt tại nơi cư trú	blds91 d67 dieu 67 quyen cua nguoi quan ly tai san cua nguoi vang mat tai noi cu tru
+BLDS91/D68	Điều 68. Tuyên bố mất tích	blds91 d68 dieu 68 tuyen bo mat tich
+BLDS91/D69	Điều 69. Quản lý tài sản của người bị tuyên bố mất tích	blds91 d69 dieu 69 quan ly tai san cua nguoi bi tuyen bo mat tich
+BLDS91/D70	Điều 70. Hủy bỏ quyết định tuyên bố mất tích	blds91 d70 dieu 70 huy bo quyet dinh tuyen bo mat tich
+BLDS91/D71	Điều 71. Tuyên bố chết	blds91 d71 dieu 71 tuyen bo chet
+BLDS91/D72	Điều 72. Quan hệ nhân thân và quan hệ tài sản của người bị Tòa án tuyên bố là đã chết	blds91 d72 dieu 72 quan he nhan than va quan he tai san cua nguoi bi toa an tuyen bo la da chet
+BLDS91/D73	Điều 73. Hủy bỏ quyết định tuyên bố chết	blds91 d73 dieu 73 huy bo quyet dinh tuyen bo chet
+BLDS91/D74	Điều 74. Pháp nhân	blds91 d74 dieu 74 phap nhan
+BLDS91/D75	Điều 75. Pháp nhân thương mại	blds91 d75 dieu 75 phap nhan thuong mai
+BLDS91/D76	Điều 76. Pháp nhân phi thương mại	blds91 d76 dieu 76 phap nhan phi thuong mai
+BLDS91/D77	Điều 77. Điều lệ của pháp nhân	blds91 d77 dieu 77 dieu le cua phap nhan
+BLDS91/D78	Điều 78. Tên gọi của pháp nhân	blds91 d78 dieu 78 ten goi cua phap nhan
+BLDS91/D79	Điều 79. Trụ sở của pháp nhân	blds91 d79 dieu 79 tru so cua phap nhan
+BLDS91/D80	Điều 80. Quốc tịch của pháp nhân	blds91 d80 dieu 80 quoc tich cua phap nhan
+BLDS91/D81	Điều 81. Tài sản của pháp nhân	blds91 d81 dieu 81 tai san cua phap nhan
+BLDS91/D82	Điều 82. Thành lập, đăng ký pháp nhân	blds91 d82 dieu 82 thanh lap dang ky phap nhan
+BLDS91/D83	Điều 83. Cơ cấu tổ chức của pháp nhân	blds91 d83 dieu 83 co cau to chuc cua phap nhan
+BLDS91/D84	Điều 84. Chi nhánh, văn phòng đại diện của pháp nhân	blds91 d84 dieu 84 chi nhanh van phong dai dien cua phap nhan
+BLDS91/D85	Điều 85. Đại diện của pháp nhân	blds91 d85 dieu 85 dai dien cua phap nhan
+BLDS91/D86	Điều 86. Năng lực pháp luật dân sự của pháp nhân	blds91 d86 dieu 86 nang luc phap luat dan su cua phap nhan
+BLDS91/D87	Điều 87. Trách nhiệm dân sự của pháp nhân	blds91 d87 dieu 87 trach nhiem dan su cua phap nhan
+BLDS91/D88	Điều 88. Hợp nhất pháp nhân	blds91 d88 dieu 88 hop nhat phap nhan
+BLDS91/D89	Điều 89. Sáp nhập pháp nhân	blds91 d89 dieu 89 sap nhap phap nhan
+BLDS91/D90	Điều 90. Chia pháp nhân	blds91 d90 dieu 90 chia phap nhan
+BLDS91/D91	Điều 91. Tách pháp nhân	blds91 d91 dieu 91 tach phap nhan
+BLDS91/D92	Điều 92. Chuyển đổi hình thức của pháp nhân	blds91 d92 dieu 92 chuyen doi hinh thuc cua phap nhan
+BLDS91/D93	Điều 93. Giải thể pháp nhân	blds91 d93 dieu 93 giai the phap nhan
+BLDS91/D94	Điều 94. Thanh toán tài sản của pháp nhân bị giải thể	blds91 d94 dieu 94 thanh toan tai san cua phap nhan bi giai the
+BLDS91/D95	Điều 95. Phá sản pháp nhân	blds91 d95 dieu 95 pha san phap nhan
+BLDS91/D96	Điều 96. Chấm dứt tồn tại pháp nhân	blds91 d96 dieu 96 cham dut ton tai phap nhan
+BLDS91/D97	Điều 97. Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam, cơ quan nhà nước ở Trung ương, ở địa phương trong quan hệ dân sự	blds91 d97 dieu 97 nha nuoc cong hoa xa hoi chu nghia viet nam co quan nha nuoc o trung uong o dia phuong trong quan he dan su
+BLDS91/D98	Điều 98. Đại diện tham gia quan hệ dân sự	blds91 d98 dieu 98 dai dien tham gia quan he dan su
+BLDS91/D99	Điều 99. Trách nhiệm về nghĩa vụ dân sự	blds91 d99 dieu 99 trach nhiem ve nghia vu dan su
+BLDS91/D100	Điều 100. Trách nhiệm về nghĩa vụ dân sự của Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam, cơ quan nhà nước ở Trung ương, ở địa phương trong quan hệ dân sự với một bên là nhà nước, pháp nhân, cá nhân nước ngoài	blds91 d100 dieu 100 trach nhiem ve nghia vu dan su cua nha nuoc cong hoa xa hoi chu nghia viet nam co quan nha nuoc o trung uong o dia phuong trong quan he dan su voi mot ben la nha nuoc phap nhan ca nhan nuoc ngoai
+BLDS91/D101	Điều 101. Chủ thể trong quan hệ dân sự có sự tham gia của hộ gia đình, tổ hợp tác, tổ chức khác không có tư cách pháp nhân	blds91 d101 dieu 101 chu the trong quan he dan su co su tham gia cua ho gia dinh to hop tac to chuc khac khong co tu cach phap nhan
+BLDS91/D102	Điều 102. Tài sản chung của các thành viên hộ gia đình, tổ hợp tác, tổ chức khác không có tư cách pháp nhân	blds91 d102 dieu 102 tai san chung cua cac thanh vien ho gia dinh to hop tac to chuc khac khong co tu cach phap nhan
+BLDS91/D103	Điều 103. Trách nhiệm dân sự của thành viên hộ gia đình, tổ hợp tác, tổ chức khác không có tư cách pháp nhân	blds91 d103 dieu 103 trach nhiem dan su cua thanh vien ho gia dinh to hop tac to chuc khac khong co tu cach phap nhan
+BLDS91/D104	Điều 104. Hậu quả pháp lý đối với giao dịch dân sự do thành viên không có quyền đại diện hoặc vượt quá phạm vi đại diện xác lập, thực hiện	blds91 d104 dieu 104 hau qua phap ly doi voi giao dich dan su do thanh vien khong co quyen dai dien hoac vuot qua pham vi dai dien xac lap thuc hien
+BLDS91/D105	Điều 105. Tài sản	blds91 d105 dieu 105 tai san
+BLDS91/D106	Điều 106. Đăng ký tài sản	blds91 d106 dieu 106 dang ky tai san
+BLDS91/D107	Điều 107. Bất động sản và động sản	blds91 d107 dieu 107 bat dong san va dong san
+BLDS91/D108	Điều 108. Tài sản hiện có và tài sản hình thành trong tương lai	blds91 d108 dieu 108 tai san hien co va tai san hinh thanh trong tuong lai
+BLDS91/D109	Điều 109. Hoa lợi, lợi tức	blds91 d109 dieu 109 hoa loi loi tuc
+BLDS91/D110	Điều 110. Vật chính và vật phụ	blds91 d110 dieu 110 vat chinh va vat phu
+BLDS91/D111	Điều 111. Vật chia được và vật không chia được	blds91 d111 dieu 111 vat chia duoc va vat khong chia duoc
+BLDS91/D112	Điều 112. Vật tiêu hao và vật không tiêu hao	blds91 d112 dieu 112 vat tieu hao va vat khong tieu hao
+BLDS91/D113	Điều 113. Vật cùng loại và vật đặc định	blds91 d113 dieu 113 vat cung loai va vat dac dinh
+BLDS91/D114	Điều 114. Vật đồng bộ	blds91 d114 dieu 114 vat dong bo
+BLDS91/D115	Điều 115. Quyền tài sản	blds91 d115 dieu 115 quyen tai san
+BLDS91/D116	Điều 116. Giao dịch dân sự	blds91 d116 dieu 116 giao dich dan su
+BLDS91/D117	Điều 117. Điều kiện có hiệu lực của giao dịch dân sự	blds91 d117 dieu 117 dieu kien co hieu luc cua giao dich dan su
+BLDS91/D118	Điều 118. Mục đích của giao dịch dân sự	blds91 d118 dieu 118 muc dich cua giao dich dan su
+BLDS91/D119	Điều 119. Hình thức giao dịch dân sự	blds91 d119 dieu 119 hinh thuc giao dich dan su
+BLDS91/D120	Điều 120. Giao dịch dân sự có điều kiện	blds91 d120 dieu 120 giao dich dan su co dieu kien
+BLDS91/D121	Điều 121. Giải thích giao dịch dân sự	blds91 d121 dieu 121 giai thich giao dich dan su
+BLDS91/D122	Điều 122. Giao dịch dân sự vô hiệu	blds91 d122 dieu 122 giao dich dan su vo hieu
+BLDS91/D123	Điều 123. Giao dịch dân sự vô hiệu do vi phạm điều cấm của luật, trái đạo đức xã hội	blds91 d123 dieu 123 giao dich dan su vo hieu do vi pham dieu cam cua luat trai dao duc xa hoi
+BLDS91/D124	Điều 124. Giao dịch dân sự vô hiệu do giả tạo	blds91 d124 dieu 124 giao dich dan su vo hieu do gia tao
+BLDS91/D125	Điều 125. Giao dịch dân sự vô hiệu do người chưa thành niên, người mất năng lực hành vi dân sự, người có khó khăn trong nhận thức, làm chủ hành vi, người bị hạn chế năng lực hành vi dân sự xác lập, thực hiện	blds91 d125 dieu 125 giao dich dan su vo hieu do nguoi chua thanh nien nguoi mat nang luc hanh vi dan su nguoi co kho khan trong nhan thuc lam chu hanh vi nguoi bi han che nang luc hanh vi dan su xac lap thuc hien
+BLDS91/D126	Điều 126. Giao dịch dân sự vô hiệu do bị nhầm lẫn	blds91 d126 dieu 126 giao dich dan su vo hieu do bi nham lan
+BLDS91/D127	Điều 127. Giao dịch dân sự vô hiệu do bị lừa dối, đe dọa, cưỡng ép	blds91 d127 dieu 127 giao dich dan su vo hieu do bi lua doi de doa cuong ep
+BLDS91/D128	Điều 128. Giao dịch dân sự vô hiệu do người xác lập không nhận thức và làm chủ được hành vi của mình	blds91 d128 dieu 128 giao dich dan su vo hieu do nguoi xac lap khong nhan thuc va lam chu duoc hanh vi cua minh
+BLDS91/D129	Điều 129. Giao dịch dân sự vô hiệu do không tuân thủ quy định về hình thức	blds91 d129 dieu 129 giao dich dan su vo hieu do khong tuan thu quy dinh ve hinh thuc
+BLDS91/D130	Điều 130. Giao dịch dân sự vô hiệu từng phần	blds91 d130 dieu 130 giao dich dan su vo hieu tung phan
+BLDS91/D131	Điều 131. Hậu quả pháp lý của giao dịch dân sự vô hiệu	blds91 d131 dieu 131 hau qua phap ly cua giao dich dan su vo hieu
+BLDS91/D132	Điều 132. Thời hiệu yêu cầu Tòa án tuyên bố giao dịch dân sự vô hiệu	blds91 d132 dieu 132 thoi hieu yeu cau toa an tuyen bo giao dich dan su vo hieu
+BLDS91/D133	Điều 133. Bảo vệ quyền lợi của người thứ ba ngay tình khi giao dịch dân sự vô hiệu	blds91 d133 dieu 133 bao ve quyen loi cua nguoi thu ba ngay tinh khi giao dich dan su vo hieu
+BLDS91/D134	Điều 134. Đại diện	blds91 d134 dieu 134 dai dien
+BLDS91/D135	Điều 135. Căn cứ xác lập quyền đại diện	blds91 d135 dieu 135 can cu xac lap quyen dai dien
+BLDS91/D136	Điều 136. Đại diện theo pháp luật của cá nhân	blds91 d136 dieu 136 dai dien theo phap luat cua ca nhan
+BLDS91/D137	Điều 137. Đại diện theo pháp luật của pháp nhân	blds91 d137 dieu 137 dai dien theo phap luat cua phap nhan
+BLDS91/D138	Điều 138. Đại diện theo ủy quyền	blds91 d138 dieu 138 dai dien theo uy quyen
+BLDS91/D139	Điều 139. Hậu quả pháp lý của hành vi đại diện	blds91 d139 dieu 139 hau qua phap ly cua hanh vi dai dien
+BLDS91/D140	Điều 140. Thời hạn đại diện	blds91 d140 dieu 140 thoi han dai dien
+BLDS91/D141	Điều 141. Phạm vi đại diện	blds91 d141 dieu 141 pham vi dai dien
+BLDS91/D142	Điều 142. Hậu quả của giao dịch dân sự do người không có quyền đại diện xác lập, thực hiện	blds91 d142 dieu 142 hau qua cua giao dich dan su do nguoi khong co quyen dai dien xac lap thuc hien
+BLDS91/D143	Điều 143. Hậu quả của giao dịch dân sự do người đại diện xác lập, thực hiện vượt quá phạm vi đại diện	blds91 d143 dieu 143 hau qua cua giao dich dan su do nguoi dai dien xac lap thuc hien vuot qua pham vi dai dien
+BLDS91/D144	Điều 144. Thời hạn	blds91 d144 dieu 144 thoi han
+BLDS91/D145	Điều 145. Áp dụng cách tính thời hạn	blds91 d145 dieu 145 ap dung cach tinh thoi han
+BLDS91/D146	Điều 146. Quy định về thời hạn, thời điểm tính thời hạn	blds91 d146 dieu 146 quy dinh ve thoi han thoi diem tinh thoi han
+BLDS91/D147	Điều 147. Thời điểm bắt đầu thời hạn	blds91 d147 dieu 147 thoi diem bat dau thoi han
+BLDS91/D148	Điều 148. Kết thúc thời hạn	blds91 d148 dieu 148 ket thuc thoi han
+BLDS91/D149	Điều 149. Thời hiệu	blds91 d149 dieu 149 thoi hieu
+BLDS91/D150	Điều 150. Các loại thời hiệu	blds91 d150 dieu 150 cac loai thoi hieu
+BLDS91/D151	Điều 151. Cách tính thời hiệu	blds91 d151 dieu 151 cach tinh thoi hieu
+BLDS91/D152	Điều 152. Hiệu lực của thời hiệu hưởng quyền dân sự, miễn trừ nghĩa vụ dân sự	blds91 d152 dieu 152 hieu luc cua thoi hieu huong quyen dan su mien tru nghia vu dan su
+BLDS91/D153	Điều 153. Tính liên tục của thời hiệu hưởng quyền dân sự, miễn trừ nghĩa vụ dân sự	blds91 d153 dieu 153 tinh lien tuc cua thoi hieu huong quyen dan su mien tru nghia vu dan su
+BLDS91/D154	Điều 154. Bắt đầu thời hiệu khởi kiện vụ án dân sự, thời hiệu yêu cầu giải quyết việc dân sự	blds91 d154 dieu 154 bat dau thoi hieu khoi kien vu an dan su thoi hieu yeu cau giai quyet viec dan su
+BLDS91/D155	Điều 155. Không áp dụng thời hiệu khởi kiện	blds91 d155 dieu 155 khong ap dung thoi hieu khoi kien
+BLDS91/D156	Điều 156. Thời gian không tính vào thời hiệu khởi kiện vụ án dân sự, thời hiệu yêu cầu giải quyết việc dân sự	blds91 d156 dieu 156 thoi gian khong tinh vao thoi hieu khoi kien vu an dan su thoi hieu yeu cau giai quyet viec dan su
+BLDS91/D157	Điều 157. Bắt đầu lại thời hiệu khởi kiện vụ án dân sự	blds91 d157 dieu 157 bat dau lai thoi hieu khoi kien vu an dan su
+BLDS91/D158	Điều 158. Quyền sở hữu	blds91 d158 dieu 158 quyen so huu
+BLDS91/D159	Điều 159. Quyền khác đối với tài sản	blds91 d159 dieu 159 quyen khac doi voi tai san
+BLDS91/D160	Điều 160. Nguyên tắc xác lập, thực hiện quyền sở hữu, quyền khác đối với tài sản	blds91 d160 dieu 160 nguyen tac xac lap thuc hien quyen so huu quyen khac doi voi tai san
+BLDS91/D161	Điều 161. Thời điểm xác lập quyền sở hữu, quyền khác đối với tài sản	blds91 d161 dieu 161 thoi diem xac lap quyen so huu quyen khac doi voi tai san
+BLDS91/D162	Điều 162. Chịu rủi ro về tài sản	blds91 d162 dieu 162 chiu rui ro ve tai san
+BLDS91/D163	Điều 163. Bảo vệ quyền sở hữu, quyền khác đối với tài sản	blds91 d163 dieu 163 bao ve quyen so huu quyen khac doi voi tai san
+BLDS91/D164	Điều 164. Biện pháp bảo vệ quyền sở hữu, quyền khác đối với tài sản	blds91 d164 dieu 164 bien phap bao ve quyen so huu quyen khac doi voi tai san
+BLDS91/D165	Điều 165. Chiếm hữu có căn cứ pháp luật	blds91 d165 dieu 165 chiem huu co can cu phap luat
+BLDS91/D166	Điều 166. Quyền đòi lại tài sản	blds91 d166 dieu 166 quyen doi lai tai san
+BLDS91/D167	Điều 167. Quyền đòi lại động sản không phải đăng ký quyền sở hữu từ người chiếm hữu ngay tình	blds91 d167 dieu 167 quyen doi lai dong san khong phai dang ky quyen so huu tu nguoi chiem huu ngay tinh
+BLDS91/D168	Điều 168. Quyền đòi lại động sản phải đăng ký quyền sở hữu hoặc bất động sản từ người chiếm hữu ngay tình	blds91 d168 dieu 168 quyen doi lai dong san phai dang ky quyen so huu hoac bat dong san tu nguoi chiem huu ngay tinh
+BLDS91/D169	Điều 169. Quyền yêu cầu chấm dứt hành vi cản trở trái pháp luật đối với việc thực hiện quyền sở hữu, quyền khác đối với tài sản	blds91 d169 dieu 169 quyen yeu cau cham dut hanh vi can tro trai phap luat doi voi viec thuc hien quyen so huu quyen khac doi voi tai san
+BLDS91/D170	Điều 170. Quyền yêu cầu bồi thường thiệt hại	blds91 d170 dieu 170 quyen yeu cau boi thuong thiet hai
+BLDS91/D171	Điều 171. Quyền và nghĩa vụ của chủ sở hữu, chủ thể có quyền khác đối với tài sản trong trường hợp xảy ra tình thế cấp thiết	blds91 d171 dieu 171 quyen va nghia vu cua chu so huu chu the co quyen khac doi voi tai san trong truong hop xay ra tinh the cap thiet
+BLDS91/D172	Điều 172. Nghĩa vụ bảo vệ môi trường	blds91 d172 dieu 172 nghia vu bao ve moi truong
+BLDS91/D173	Điều 173. Nghĩa vụ tôn trọng, bảo đảm trật tự, an toàn xã hội	blds91 d173 dieu 173 nghia vu ton trong bao dam trat tu an toan xa hoi
+BLDS91/D174	Điều 174. Nghĩa vụ tôn trọng quy tắc xây dựng	blds91 d174 dieu 174 nghia vu ton trong quy tac xay dung
+BLDS91/D175	Điều 175. Ranh giới giữa các bất động sản	blds91 d175 dieu 175 ranh gioi giua cac bat dong san
+BLDS91/D176	Điều 176. Mốc giới ngăn cách các bất động sản	blds91 d176 dieu 176 moc gioi ngan cach cac bat dong san
+BLDS91/D177	Điều 177. Bảo đảm an toàn trong trường hợp cây cối, công trình có nguy cơ gây thiệt hại	blds91 d177 dieu 177 bao dam an toan trong truong hop cay coi cong trinh co nguy co gay thiet hai
+BLDS91/D178	Điều 178. Trổ cửa nhìn sang bất động sản liền kề	blds91 d178 dieu 178 tro cua nhin sang bat dong san lien ke
+BLDS91/D179	Điều 179. Khái niệm chiếm hữu	blds91 d179 dieu 179 khai niem chiem huu
+BLDS91/D180	Điều 180. Chiếm hữu ngay tình	blds91 d180 dieu 180 chiem huu ngay tinh
+BLDS91/D181	Điều 181. Chiếm hữu không ngay tình	blds91 d181 dieu 181 chiem huu khong ngay tinh
+BLDS91/D182	Điều 182. Chiếm hữu liên tục	blds91 d182 dieu 182 chiem huu lien tuc
+BLDS91/D183	Điều 183. Chiếm hữu công khai	blds91 d183 dieu 183 chiem huu cong khai
+BLDS91/D184	Điều 184. Suy đoán về tình trạng và quyền của người chiếm hữu	blds91 d184 dieu 184 suy doan ve tinh trang va quyen cua nguoi chiem huu
+BLDS91/D185	Điều 185. Bảo vệ việc chiếm hữu	blds91 d185 dieu 185 bao ve viec chiem huu
+BLDS91/D186	Điều 186. Quyền chiếm hữu của chủ sở hữu	blds91 d186 dieu 186 quyen chiem huu cua chu so huu
+BLDS91/D187	Điều 187. Quyền chiếm hữu của người được chủ sở hữu ủy quyền quản lý tài sản	blds91 d187 dieu 187 quyen chiem huu cua nguoi duoc chu so huu uy quyen quan ly tai san
+BLDS91/D188	Điều 188. Quyền chiếm hữu của người được giao tài sản thông qua giao dịch dân sự	blds91 d188 dieu 188 quyen chiem huu cua nguoi duoc giao tai san thong qua giao dich dan su
+BLDS91/D189	Điều 189. Quyền sử dụng	blds91 d189 dieu 189 quyen su dung
+BLDS91/D190	Điều 190. Quyền sử dụng của chủ sở hữu	blds91 d190 dieu 190 quyen su dung cua chu so huu
+BLDS91/D191	Điều 191. Quyền sử dụng của người không phải là chủ sở hữu	blds91 d191 dieu 191 quyen su dung cua nguoi khong phai la chu so huu
+BLDS91/D192	Điều 192. Quyền định đoạt	blds91 d192 dieu 192 quyen dinh doat
+BLDS91/D193	Điều 193. Điều kiện thực hiện quyền định đoạt	blds91 d193 dieu 193 dieu kien thuc hien quyen dinh doat
+BLDS91/D194	Điều 194. Quyền định đoạt của chủ sở hữu	blds91 d194 dieu 194 quyen dinh doat cua chu so huu
+BLDS91/D195	Điều 195. Quyền định đoạt của người không phải là chủ sở hữu	blds91 d195 dieu 195 quyen dinh doat cua nguoi khong phai la chu so huu
+BLDS91/D196	Điều 196. Hạn chế quyền định đoạt	blds91 d196 dieu 196 han che quyen dinh doat
+BLDS91/D197	Điều 197. Tài sản thuộc sở hữu toàn dân	blds91 d197 dieu 197 tai san thuoc so huu toan dan
+BLDS91/D198	Điều 198. Thực hiện quyền của chủ sở hữu đối với tài sản thuộc sở hữu toàn dân	blds91 d198 dieu 198 thuc hien quyen cua chu so huu doi voi tai san thuoc so huu toan dan
+BLDS91/D199	Điều 199. Chiếm hữu, sử dụng, định đoạt tài sản thuộc sở hữu toàn dân	blds91 d199 dieu 199 chiem huu su dung dinh doat tai san thuoc so huu toan dan
+BLDS91/D200	Điều 200. Thực hiện quyền sở hữu toàn dân đối với tài sản được đầu tư vào doanh nghiệp	blds91 d200 dieu 200 thuc hien quyen so huu toan dan doi voi tai san duoc dau tu vao doanh nghiep
+BLDS91/D201	Điều 201. Thực hiện quyền sở hữu toàn dân đối với tài sản được giao cho cơ quan nhà nước, đơn vị vũ trang nhân dân	blds91 d201 dieu 201 thuc hien quyen so huu toan dan doi voi tai san duoc giao cho co quan nha nuoc don vi vu trang nhan dan
+BLDS91/D202	Điều 202. Thực hiện quyền sở hữu toàn dân đối với tài sản được giao cho tổ chức chính trị, tổ chức chính trị - xã hội, tổ chức chính trị xã hội - nghề nghiệp, tổ chức xã hội, tổ chức xã hội - nghề nghiệp	blds91 d202 dieu 202 thuc hien quyen so huu toan dan doi voi tai san duoc giao cho to chuc chinh tri to chuc chinh tri xa hoi to chuc chinh tri xa hoi nghe nghiep to chuc xa hoi to chuc xa hoi nghe nghiep
+BLDS91/D203	Điều 203. Quyền của cá nhân, pháp nhân đối với việc sử dụng, khai thác tài sản thuộc sở hữu toàn dân	blds91 d203 dieu 203 quyen cua ca nhan phap nhan doi voi viec su dung khai thac tai san thuoc so huu toan dan
+BLDS91/D204	Điều 204. Tài sản thuộc sở hữu toàn dân chưa được giao cho cá nhân, pháp nhân quản lý	blds91 d204 dieu 204 tai san thuoc so huu toan dan chua duoc giao cho ca nhan phap nhan quan ly
+BLDS91/D205	Điều 205. Sở hữu riêng và tài sản thuộc sở hữu riêng	blds91 d205 dieu 205 so huu rieng va tai san thuoc so huu rieng
+BLDS91/D206	Điều 206. Chiếm hữu, sử dụng, định đoạt tài sản thuộc sở hữu riêng	blds91 d206 dieu 206 chiem huu su dung dinh doat tai san thuoc so huu rieng
+BLDS91/D207	Điều 207. Sở hữu chung và các loại sở hữu chung	blds91 d207 dieu 207 so huu chung va cac loai so huu chung
+BLDS91/D208	Điều 208. Xác lập quyền sở hữu chung	blds91 d208 dieu 208 xac lap quyen so huu chung
+BLDS91/D209	Điều 209. Sở hữu chung theo phần	blds91 d209 dieu 209 so huu chung theo phan
+BLDS91/D210	Điều 210. Sở hữu chung hợp nhất	blds91 d210 dieu 210 so huu chung hop nhat
+BLDS91/D211	Điều 211. Sở hữu chung của cộng đồng	blds91 d211 dieu 211 so huu chung cua cong dong
+BLDS91/D212	Điều 212. Sở hữu chung của các thành viên gia đình	blds91 d212 dieu 212 so huu chung cua cac thanh vien gia dinh
+BLDS91/D213	Điều 213. Sở hữu chung của vợ chồng	blds91 d213 dieu 213 so huu chung cua vo chong
+BLDS91/D214	Điều 214. Sở hữu chung trong nhà chung cư	blds91 d214 dieu 214 so huu chung trong nha chung cu
+BLDS91/D215	Điều 215. Sở hữu chung hỗn hợp	blds91 d215 dieu 215 so huu chung hon hop
+BLDS91/D216	Điều 216. Quản lý tài sản chung	blds91 d216 dieu 216 quan ly tai san chung
+BLDS91/D217	Điều 217. Sử dụng tài sản chung	blds91 d217 dieu 217 su dung tai san chung
+BLDS91/D218	Điều 218. Định đoạt tài sản chung	blds91 d218 dieu 218 dinh doat tai san chung
+BLDS91/D219	Điều 219. Chia tài sản thuộc sở hữu chung	blds91 d219 dieu 219 chia tai san thuoc so huu chung
+BLDS91/D220	Điều 220. Chấm dứt sở hữu chung	blds91 d220 dieu 220 cham dut so huu chung
+BLDS91/D221	Điều 221. Căn cứ xác lập quyền sở hữu	blds91 d221 dieu 221 can cu xac lap quyen so huu
+BLDS91/D222	Điều 222. Xác lập quyền sở hữu đối với tài sản có được từ lao động, hoạt động sản xuất, kinh doanh hợp pháp, hoạt động sáng tạo ra đối tượng quyền sở hữu trí tuệ	blds91 d222 dieu 222 xac lap quyen so huu doi voi tai san co duoc tu lao dong hoat dong san xuat kinh doanh hop phap hoat dong sang tao ra doi tuong quyen so huu tri tue
+BLDS91/D223	Điều 223. Xác lập quyền sở hữu theo hợp đồng	blds91 d223 dieu 223 xac lap quyen so huu theo hop dong
+BLDS91/D224	Điều 224. Xác lập quyền sở hữu đối với hoa lợi, lợi tức	blds91 d224 dieu 224 xac lap quyen so huu doi voi hoa loi loi tuc
+BLDS91/D225	Điều 225. Xác lập quyền sở hữu trong trường hợp sáp nhập	blds91 d225 dieu 225 xac lap quyen so huu trong truong hop sap nhap
+BLDS91/D226	Điều 226. Xác lập quyền sở hữu trong trường hợp trộn lẫn	blds91 d226 dieu 226 xac lap quyen so huu trong truong hop tron lan
+BLDS91/D227	Điều 227. Xác lập quyền sở hữu trong trường hợp chế biến	blds91 d227 dieu 227 xac lap quyen so huu trong truong hop che bien
+BLDS91/D228	Điều 228. Xác lập quyền sở hữu đối với tài sản vô chủ, tài sản không xác định được chủ sở hữu	blds91 d228 dieu 228 xac lap quyen so huu doi voi tai san vo chu tai san khong xac dinh duoc chu so huu
+BLDS91/D229	Điều 229. Xác lập quyền sở hữu đối với tài sản bị chôn, giấu, bị vùi lấp, chìm đắm được tìm thấy	blds91 d229 dieu 229 xac lap quyen so huu doi voi tai san bi chon giau bi vui lap chim dam duoc tim thay
+BLDS91/D230	Điều 230. Xác lập quyền sở hữu đối với tài sản do người khác đánh rơi, bỏ quên	blds91 d230 dieu 230 xac lap quyen so huu doi voi tai san do nguoi khac danh roi bo quen
+BLDS91/D231	Điều 231. Xác lập quyền sở hữu đối với gia súc bị thất lạc	blds91 d231 dieu 231 xac lap quyen so huu doi voi gia suc bi that lac
+BLDS91/D232	Điều 232. Xác lập quyền sở hữu đối với gia cầm bị thất lạc	blds91 d232 dieu 232 xac lap quyen so huu doi voi gia cam bi that lac
+BLDS91/D233	Điều 233. Xác lập quyền sở hữu đối với vật nuôi dưới nước	blds91 d233 dieu 233 xac lap quyen so huu doi voi vat nuoi duoi nuoc
+BLDS91/D234	Điều 234. Xác lập quyền sở hữu do được thừa kế	blds91 d234 dieu 234 xac lap quyen so huu do duoc thua ke
+BLDS91/D235	Điều 235. Xác lập quyền sở hữu theo bản án, quyết định của Tòa án, cơ quan nhà nước có thẩm quyền khác	blds91 d235 dieu 235 xac lap quyen so huu theo ban an quyet dinh cua toa an co quan nha nuoc co tham quyen khac
+BLDS91/D236	Điều 236. Xác lập quyền sở hữu theo thời hiệu do chiếm hữu, được lợi về tài sản không có căn cứ pháp luật	blds91 d236 dieu 236 xac lap quyen so huu theo thoi hieu do chiem huu duoc loi ve tai san khong co can cu phap luat
+BLDS91/D237	Điều 237. Căn cứ chấm dứt quyền sở hữu	blds91 d237 dieu 237 can cu cham dut quyen so huu
+BLDS91/D238	Điều 238. Chủ sở hữu chuyển giao quyền sở hữu của mình cho người khác	blds91 d238 dieu 238 chu so huu chuyen giao quyen so huu cua minh cho nguoi khac
+BLDS91/D239	Điều 239. Từ bỏ quyền sở hữu	blds91 d239 dieu 239 tu bo quyen so huu
+BLDS91/D240	Điều 240. Tài sản đã được xác lập quyền sở hữu cho người khác	blds91 d240 dieu 240 tai san da duoc xac lap quyen so huu cho nguoi khac
+BLDS91/D241	Điều 241. Xử lý tài sản để thực hiện nghĩa vụ của chủ sở hữu	blds91 d241 dieu 241 xu ly tai san de thuc hien nghia vu cua chu so huu
+BLDS91/D242	Điều 242. Tài sản được tiêu dùng hoặc bị tiêu hủy	blds91 d242 dieu 242 tai san duoc tieu dung hoac bi tieu huy
+BLDS91/D243	Điều 243. Tài sản bị trưng mua	blds91 d243 dieu 243 tai san bi trung mua
+BLDS91/D244	Điều 244. Tài sản bị tịch thu	blds91 d244 dieu 244 tai san bi tich thu
+BLDS91/D245	Điều 245. Quyền đối với bất động sản liền kề	blds91 d245 dieu 245 quyen doi voi bat dong san lien ke
+BLDS91/D246	Điều 246. Căn cứ xác lập quyền đối với bất động sản liền kề	blds91 d246 dieu 246 can cu xac lap quyen doi voi bat dong san lien ke
+BLDS91/D247	Điều 247. Hiệu lực của quyền đối với bất động sản liền kề	blds91 d247 dieu 247 hieu luc cua quyen doi voi bat dong san lien ke
+BLDS91/D248	Điều 248. Nguyên tắc thực hiện quyền đối với bất động sản liền kề	blds91 d248 dieu 248 nguyen tac thuc hien quyen doi voi bat dong san lien ke
+BLDS91/D249	Điều 249. Thay đổi việc thực hiện quyền đối với bất động sản liền kề	blds91 d249 dieu 249 thay doi viec thuc hien quyen doi voi bat dong san lien ke
+BLDS91/D250	Điều 250. Nghĩa vụ của chủ sở hữu trong việc thoát nước mưa	blds91 d250 dieu 250 nghia vu cua chu so huu trong viec thoat nuoc mua
+BLDS91/D251	Điều 251. Nghĩa vụ của chủ sở hữu trong việc thoát nước thải	blds91 d251 dieu 251 nghia vu cua chu so huu trong viec thoat nuoc thai
+BLDS91/D252	Điều 252. Quyền về cấp, thoát nước qua bất động sản liền kề	blds91 d252 dieu 252 quyen ve cap thoat nuoc qua bat dong san lien ke
+BLDS91/D253	Điều 253. Quyền về tưới nước, tiêu nước trong canh tác	blds91 d253 dieu 253 quyen ve tuoi nuoc tieu nuoc trong canh tac
+BLDS91/D254	Điều 254. Quyền về lối đi qua	blds91 d254 dieu 254 quyen ve loi di qua
+BLDS91/D255	Điều 255. Mắc đường dây tải điện, thông tin liên lạc qua bất động sản khác	blds91 d255 dieu 255 mac duong day tai dien thong tin lien lac qua bat dong san khac
+BLDS91/D256	Điều 256. Chấm dứt quyền đối với bất động sản liền kề	blds91 d256 dieu 256 cham dut quyen doi voi bat dong san lien ke
+BLDS91/D257	Điều 257. Quyền hưởng dụng	blds91 d257 dieu 257 quyen huong dung
+BLDS91/D258	Điều 258. Căn cứ xác lập quyền hưởng dụng	blds91 d258 dieu 258 can cu xac lap quyen huong dung
+BLDS91/D259	Điều 259. Hiệu lực của quyền hưởng dụng	blds91 d259 dieu 259 hieu luc cua quyen huong dung
+BLDS91/D260	Điều 260. Thời hạn của quyền hưởng dụng	blds91 d260 dieu 260 thoi han cua quyen huong dung
+BLDS91/D261	Điều 261. Quyền của người hưởng dụng	blds91 d261 dieu 261 quyen cua nguoi huong dung
+BLDS91/D262	Điều 262. Nghĩa vụ của người hưởng dụng	blds91 d262 dieu 262 nghia vu cua nguoi huong dung
+BLDS91/D263	Điều 263. Quyền và nghĩa vụ của chủ sở hữu tài sản	blds91 d263 dieu 263 quyen va nghia vu cua chu so huu tai san
+BLDS91/D264	Điều 264. Quyền hưởng hoa lợi, lợi tức	blds91 d264 dieu 264 quyen huong hoa loi loi tuc
+BLDS91/D265	Điều 265. Chấm dứt quyền hưởng dụng	blds91 d265 dieu 265 cham dut quyen huong dung
+BLDS91/D266	Điều 266. Hoàn trả tài sản khi chấm dứt quyền hưởng dụng	blds91 d266 dieu 266 hoan tra tai san khi cham dut quyen huong dung
+BLDS91/D267	Điều 267. Quyền bề mặt	blds91 d267 dieu 267 quyen be mat
+BLDS91/D268	Điều 268. Căn cứ xác lập quyền bề mặt	blds91 d268 dieu 268 can cu xac lap quyen be mat
+BLDS91/D269	Điều 269. Hiệu lực của quyền bề mặt	blds91 d269 dieu 269 hieu luc cua quyen be mat
+BLDS91/D270	Điều 270. Thời hạn của quyền bề mặt	blds91 d270 dieu 270 thoi han cua quyen be mat
+BLDS91/D271	Điều 271. Nội dung của quyền bề mặt	blds91 d271 dieu 271 noi dung cua quyen be mat
+BLDS91/D272	Điều 272. Chấm dứt quyền bề mặt	blds91 d272 dieu 272 cham dut quyen be mat
+BLDS91/D273	Điều 273. Xử lý tài sản khi quyền bề mặt chấm dứt	blds91 d273 dieu 273 xu ly tai san khi quyen be mat cham dut
+BLDS91/D274	Điều 274. Nghĩa vụ	blds91 d274 dieu 274 nghia vu
+BLDS91/D275	Điều 275. Căn cứ phát sinh nghĩa vụ	blds91 d275 dieu 275 can cu phat sinh nghia vu
+BLDS91/D276	Điều 276. Đối tượng của nghĩa vụ	blds91 d276 dieu 276 doi tuong cua nghia vu
+BLDS91/D277	Điều 277. Địa điểm thực hiện nghĩa vụ	blds91 d277 dieu 277 dia diem thuc hien nghia vu
+BLDS91/D278	Điều 278. Thời hạn thực hiện nghĩa vụ	blds91 d278 dieu 278 thoi han thuc hien nghia vu
+BLDS91/D279	Điều 279. Thực hiện nghĩa vụ giao vật	blds91 d279 dieu 279 thuc hien nghia vu giao vat
+BLDS91/D280	Điều 280. Thực hiện nghĩa vụ trả tiền	blds91 d280 dieu 280 thuc hien nghia vu tra tien
+BLDS91/D281	Điều 281. Nghĩa vụ phải thực hiện hoặc không được thực hiện một công việc	blds91 d281 dieu 281 nghia vu phai thuc hien hoac khong duoc thuc hien mot cong viec
+BLDS91/D282	Điều 282. Thực hiện nghĩa vụ theo định kỳ	blds91 d282 dieu 282 thuc hien nghia vu theo dinh ky
+BLDS91/D283	Điều 283. Thực hiện nghĩa vụ thông qua người thứ ba	blds91 d283 dieu 283 thuc hien nghia vu thong qua nguoi thu ba
+BLDS91/D284	Điều 284. Thực hiện nghĩa vụ có điều kiện	blds91 d284 dieu 284 thuc hien nghia vu co dieu kien
+BLDS91/D285	Điều 285. Thực hiện nghĩa vụ có đối tượng tùy ý lựa chọn	blds91 d285 dieu 285 thuc hien nghia vu co doi tuong tuy y lua chon
+BLDS91/D286	Điều 286. Thực hiện nghĩa vụ thay thế được	blds91 d286 dieu 286 thuc hien nghia vu thay the duoc
+BLDS91/D287	Điều 287. Thực hiện nghĩa vụ riêng rẽ	blds91 d287 dieu 287 thuc hien nghia vu rieng re
+BLDS91/D288	Điều 288. Thực hiện nghĩa vụ liên đới	blds91 d288 dieu 288 thuc hien nghia vu lien doi
+BLDS91/D289	Điều 289. Thực hiện nghĩa vụ đối với nhiều người có quyền liên đới	blds91 d289 dieu 289 thuc hien nghia vu doi voi nhieu nguoi co quyen lien doi
+BLDS91/D290	Điều 290. Thực hiện nghĩa vụ phân chia được theo phần	blds91 d290 dieu 290 thuc hien nghia vu phan chia duoc theo phan
+BLDS91/D291	Điều 291. Thực hiện nghĩa vụ không phân chia được theo phần	blds91 d291 dieu 291 thuc hien nghia vu khong phan chia duoc theo phan
+BLDS91/D292	Điều 292. Biện pháp bảo đảm thực hiện nghĩa vụ	blds91 d292 dieu 292 bien phap bao dam thuc hien nghia vu
+BLDS91/D293	Điều 293. Phạm vi nghĩa vụ được bảo đảm	blds91 d293 dieu 293 pham vi nghia vu duoc bao dam
+BLDS91/D294	Điều 294. Bảo đảm thực hiện nghĩa vụ trong tương lai	blds91 d294 dieu 294 bao dam thuc hien nghia vu trong tuong lai
+BLDS91/D295	Điều 295. Tài sản bảo đảm	blds91 d295 dieu 295 tai san bao dam
+BLDS91/D296	Điều 296. Một tài sản dùng để bảo đảm thực hiện nhiều nghĩa vụ	blds91 d296 dieu 296 mot tai san dung de bao dam thuc hien nhieu nghia vu
+BLDS91/D297	Điều 297. Hiệu lực đối kháng với người thứ ba	blds91 d297 dieu 297 hieu luc doi khang voi nguoi thu ba
+BLDS91/D298	Điều 298. Đăng ký biện pháp bảo đảm	blds91 d298 dieu 298 dang ky bien phap bao dam
+BLDS91/D299	Điều 299. Các trường hợp xử lý tài sản bảo đảm	blds91 d299 dieu 299 cac truong hop xu ly tai san bao dam
+BLDS91/D300	Điều 300. Thông báo về việc xử lý tài sản bảo đảm	blds91 d300 dieu 300 thong bao ve viec xu ly tai san bao dam
+BLDS91/D301	Điều 301. Giao tài sản bảo đảm để xử lý	blds91 d301 dieu 301 giao tai san bao dam de xu ly
+BLDS91/D302	Điều 302. Quyền nhận lại tài sản bảo đảm	blds91 d302 dieu 302 quyen nhan lai tai san bao dam
+BLDS91/D303	Điều 303. Phương thức xử lý tài sản cầm cố, thế chấp	blds91 d303 dieu 303 phuong thuc xu ly tai san cam co the chap
+BLDS91/D304	Điều 304. Bán tài sản cầm cố, thế chấp	blds91 d304 dieu 304 ban tai san cam co the chap
+BLDS91/D305	Điều 305. Nhận chính tài sản bảo đảm để thay thế cho việc thực hiện nghĩa vụ của bên bảo đảm	blds91 d305 dieu 305 nhan chinh tai san bao dam de thay the cho viec thuc hien nghia vu cua ben bao dam
+BLDS91/D306	Điều 306. Định giá tài sản bảo đảm	blds91 d306 dieu 306 dinh gia tai san bao dam
+BLDS91/D307	Điều 307. Thanh toán số tiền có được từ việc xử lý tài sản cầm cố, thế chấp	blds91 d307 dieu 307 thanh toan so tien co duoc tu viec xu ly tai san cam co the chap
+BLDS91/D308	Điều 308. Thứ tự ưu tiên thanh toán giữa các bên cùng nhận tài sản bảo đảm	blds91 d308 dieu 308 thu tu uu tien thanh toan giua cac ben cung nhan tai san bao dam
+BLDS91/D309	Điều 309. Cầm cố tài sản	blds91 d309 dieu 309 cam co tai san
+BLDS91/D310	Điều 310. Hiệu lực của cầm cố tài sản	blds91 d310 dieu 310 hieu luc cua cam co tai san
+BLDS91/D311	Điều 311. Nghĩa vụ của bên cầm cố	blds91 d311 dieu 311 nghia vu cua ben cam co
+BLDS91/D312	Điều 312. Quyền của bên cầm cố	blds91 d312 dieu 312 quyen cua ben cam co
+BLDS91/D313	Điều 313. Nghĩa vụ của bên nhận cầm cố	blds91 d313 dieu 313 nghia vu cua ben nhan cam co
+BLDS91/D314	Điều 314. Quyền của bên nhận cầm cố	blds91 d314 dieu 314 quyen cua ben nhan cam co
+BLDS91/D315	Điều 315. Chấm dứt cầm cố tài sản	blds91 d315 dieu 315 cham dut cam co tai san
+BLDS91/D316	Điều 316. Trả lại tài sản cầm cố	blds91 d316 dieu 316 tra lai tai san cam co
+BLDS91/D317	Điều 317. Thế chấp tài sản	blds91 d317 dieu 317 the chap tai san
+BLDS91/D318	Điều 318. Tài sản thế chấp	blds91 d318 dieu 318 tai san the chap
+BLDS91/D319	Điều 319. Hiệu lực của thế chấp tài sản	blds91 d319 dieu 319 hieu luc cua the chap tai san
+BLDS91/D320	Điều 320. Nghĩa vụ của bên thế chấp	blds91 d320 dieu 320 nghia vu cua ben the chap
+BLDS91/D321	Điều 321. Quyền của bên thế chấp	blds91 d321 dieu 321 quyen cua ben the chap
+BLDS91/D322	Điều 322. Nghĩa vụ của bên nhận thế chấp	blds91 d322 dieu 322 nghia vu cua ben nhan the chap
+BLDS91/D323	Điều 323. Quyền của bên nhận thế chấp	blds91 d323 dieu 323 quyen cua ben nhan the chap
+BLDS91/D324	Điều 324. Quyền và nghĩa vụ của người thứ ba giữ tài sản thế chấp	blds91 d324 dieu 324 quyen va nghia vu cua nguoi thu ba giu tai san the chap
+BLDS91/D325	Điều 325. Thế chấp quyền sử dụng đất mà không thế chấp tài sản gắn liền với đất	blds91 d325 dieu 325 the chap quyen su dung dat ma khong the chap tai san gan lien voi dat
+BLDS91/D326	Điều 326. Thế chấp tài sản gắn liền với đất mà không thế chấp quyền sử dụng đất	blds91 d326 dieu 326 the chap tai san gan lien voi dat ma khong the chap quyen su dung dat
+BLDS91/D327	Điều 327. Chấm dứt thế chấp tài sản	blds91 d327 dieu 327 cham dut the chap tai san
+BLDS91/D328	Điều 328. Đặt cọc	blds91 d328 dieu 328 dat coc
+BLDS91/D329	Điều 329. Ký cược	blds91 d329 dieu 329 ky cuoc
+BLDS91/D330	Điều 330. Ký quỹ	blds91 d330 dieu 330 ky quy
+BLDS91/D331	Điều 331. Bảo lưu quyền sở hữu	blds91 d331 dieu 331 bao luu quyen so huu
+BLDS91/D332	Điều 332. Quyền đòi lại tài sản	blds91 d332 dieu 332 quyen doi lai tai san
+BLDS91/D333	Điều 333. Quyền và nghĩa vụ của bên mua tài sản	blds91 d333 dieu 333 quyen va nghia vu cua ben mua tai san
+BLDS91/D334	Điều 334. Chấm dứt bảo lưu quyền sở hữu	blds91 d334 dieu 334 cham dut bao luu quyen so huu
+BLDS91/D335	Điều 335. Bảo lãnh	blds91 d335 dieu 335 bao lanh
+BLDS91/D336	Điều 336. Phạm vi bảo lãnh	blds91 d336 dieu 336 pham vi bao lanh
+BLDS91/D337	Điều 337. Thù lao	blds91 d337 dieu 337 thu lao
+BLDS91/D338	Điều 338. Nhiều người cùng bảo lãnh	blds91 d338 dieu 338 nhieu nguoi cung bao lanh
+BLDS91/D339	Điều 339. Quan hệ giữa bên bảo lãnh và bên nhận bảo lãnh	blds91 d339 dieu 339 quan he giua ben bao lanh va ben nhan bao lanh
+BLDS91/D340	Điều 340. Quyền yêu cầu của bên bảo lãnh	blds91 d340 dieu 340 quyen yeu cau cua ben bao lanh
+BLDS91/D341	Điều 341. Miễn việc thực hiện nghĩa vụ bảo lãnh	blds91 d341 dieu 341 mien viec thuc hien nghia vu bao lanh
+BLDS91/D342	Điều 342. Trách nhiệm dân sự của bên bảo lãnh	blds91 d342 dieu 342 trach nhiem dan su cua ben bao lanh
+BLDS91/D343	Điều 343. Chấm dứt bảo lãnh	blds91 d343 dieu 343 cham dut bao lanh
+BLDS91/D344	Điều 344. Bảo đảm bằng tín chấp của tổ chức chính trị - xã hội	blds91 d344 dieu 344 bao dam bang tin chap cua to chuc chinh tri xa hoi
+BLDS91/D345	Điều 345. Hình thức, nội dung tín chấp	blds91 d345 dieu 345 hinh thuc noi dung tin chap
+BLDS91/D346	Điều 346. Cầm giữ tài sản	blds91 d346 dieu 346 cam giu tai san
+BLDS91/D347	Điều 347. Xác lập cầm giữ tài sản	blds91 d347 dieu 347 xac lap cam giu tai san
+BLDS91/D348	Điều 348. Quyền của bên cầm giữ	blds91 d348 dieu 348 quyen cua ben cam giu
+BLDS91/D349	Điều 349. Nghĩa vụ của bên cầm giữ	blds91 d349 dieu 349 nghia vu cua ben cam giu
+BLDS91/D350	Điều 350. Chấm dứt cầm giữ	blds91 d350 dieu 350 cham dut cam giu
+BLDS91/D351	Điều 351. Trách nhiệm dân sự do vi phạm nghĩa vụ	blds91 d351 dieu 351 trach nhiem dan su do vi pham nghia vu
+BLDS91/D352	Điều 352. Trách nhiệm tiếp tục thực hiện nghĩa vụ	blds91 d352 dieu 352 trach nhiem tiep tuc thuc hien nghia vu
+BLDS91/D353	Điều 353. Chậm thực hiện nghĩa vụ	blds91 d353 dieu 353 cham thuc hien nghia vu
+BLDS91/D354	Điều 354. Hoãn thực hiện nghĩa vụ	blds91 d354 dieu 354 hoan thuc hien nghia vu
+BLDS91/D355	Điều 355. Chậm tiếp nhận việc thực hiện nghĩa vụ	blds91 d355 dieu 355 cham tiep nhan viec thuc hien nghia vu
+BLDS91/D356	Điều 356. Trách nhiệm do không thực hiện nghĩa vụ giao vật	blds91 d356 dieu 356 trach nhiem do khong thuc hien nghia vu giao vat
+BLDS91/D357	Điều 357. Trách nhiệm do chậm thực hiện nghĩa vụ trả tiền	blds91 d357 dieu 357 trach nhiem do cham thuc hien nghia vu tra tien
+BLDS91/D358	Điều 358. Trách nhiệm do không thực hiện hoặc không được thực hiện một công việc	blds91 d358 dieu 358 trach nhiem do khong thuc hien hoac khong duoc thuc hien mot cong viec
+BLDS91/D359	Điều 359. Trách nhiệm do chậm tiếp nhận việc thực hiện nghĩa vụ	blds91 d359 dieu 359 trach nhiem do cham tiep nhan viec thuc hien nghia vu
+BLDS91/D360	Điều 360. Trách nhiệm bồi thường thiệt hại do vi phạm nghĩa vụ	blds91 d360 dieu 360 trach nhiem boi thuong thiet hai do vi pham nghia vu
+BLDS91/D361	Điều 361. Thiệt hại do vi phạm nghĩa vụ	blds91 d361 dieu 361 thiet hai do vi pham nghia vu
+BLDS91/D362	Điều 362. Nghĩa vụ ngăn chặn, hạn chế thiệt hại	blds91 d362 dieu 362 nghia vu ngan chan han che thiet hai
+BLDS91/D363	Điều 363. Bồi thường thiệt hại trong trường hợp bên bị vi phạm có lỗi	blds91 d363 dieu 363 boi thuong thiet hai trong truong hop ben bi vi pham co loi
+BLDS91/D364	Điều 364. Lỗi trong trách nhiệm dân sự	blds91 d364 dieu 364 loi trong trach nhiem dan su
+BLDS91/D365	Điều 365. Chuyển giao quyền yêu cầu	blds91 d365 dieu 365 chuyen giao quyen yeu cau
+BLDS91/D366	Điều 366. Nghĩa vụ cung cấp thông tin và chuyển giao giấy tờ	blds91 d366 dieu 366 nghia vu cung cap thong tin va chuyen giao giay to
+BLDS91/D367	Điều 367. Không chịu trách nhiệm sau khi chuyển giao quyền yêu cầu	blds91 d367 dieu 367 khong chiu trach nhiem sau khi chuyen giao quyen yeu cau
+BLDS91/D368	Điều 368. Chuyển giao quyền yêu cầu có biện pháp bảo đảm thực hiện nghĩa vụ	blds91 d368 dieu 368 chuyen giao quyen yeu cau co bien phap bao dam thuc hien nghia vu
+BLDS91/D369	Điều 369. Quyền từ chối của bên có nghĩa vụ	blds91 d369 dieu 369 quyen tu choi cua ben co nghia vu
+BLDS91/D370	Điều 370. Chuyển giao nghĩa vụ	blds91 d370 dieu 370 chuyen giao nghia vu
+BLDS91/D371	Điều 371. Chuyển giao nghĩa vụ có biện pháp bảo đảm	blds91 d371 dieu 371 chuyen giao nghia vu co bien phap bao dam
+BLDS91/D372	Điều 372. Căn cứ chấm dứt nghĩa vụ	blds91 d372 dieu 372 can cu cham dut nghia vu
+BLDS91/D373	Điều 373. Hoàn thành nghĩa vụ	blds91 d373 dieu 373 hoan thanh nghia vu
+BLDS91/D374	Điều 374. Hoàn thành nghĩa vụ trong trường hợp bên có quyền chậm tiếp nhận đối tượng của nghĩa vụ	blds91 d374 dieu 374 hoan thanh nghia vu trong truong hop ben co quyen cham tiep nhan doi tuong cua nghia vu
+BLDS91/D375	Điều 375. Chấm dứt nghĩa vụ theo thỏa thuận	blds91 d375 dieu 375 cham dut nghia vu theo thoa thuan
+BLDS91/D376	Điều 376. Chấm dứt nghĩa vụ do được miễn thực hiện nghĩa vụ	blds91 d376 dieu 376 cham dut nghia vu do duoc mien thuc hien nghia vu
+BLDS91/D377	Điều 377. Chấm dứt nghĩa vụ do được thay thế bằng nghĩa vụ khác	blds91 d377 dieu 377 cham dut nghia vu do duoc thay the bang nghia vu khac
+BLDS91/D378	Điều 378. Chấm dứt nghĩa vụ do bù trừ nghĩa vụ	blds91 d378 dieu 378 cham dut nghia vu do bu tru nghia vu
+BLDS91/D379	Điều 379. Những trường hợp không được bù trừ nghĩa vụ	blds91 d379 dieu 379 nhung truong hop khong duoc bu tru nghia vu
+BLDS91/D380	Điều 380. Chấm dứt nghĩa vụ do hòa nhập bên có nghĩa vụ và bên có quyền	blds91 d380 dieu 380 cham dut nghia vu do hoa nhap ben co nghia vu va ben co quyen
+BLDS91/D381	Điều 381. Chấm dứt nghĩa vụ do hết thời hiệu miễn trừ nghĩa vụ	blds91 d381 dieu 381 cham dut nghia vu do het thoi hieu mien tru nghia vu
+BLDS91/D382	Điều 382. Chấm dứt nghĩa vụ khi bên có quyền là cá nhân chết hoặc pháp nhân chấm dứt tồn tại Khi các bên có thỏa thuận hoặc pháp luật có quy định về việc nghĩa vụ được thực hiện chỉ dành cho cá nhân hoặc pháp nhân là bên có quyền mà cá nhân chết hoặc pháp nhân chấm dứt tồn tại thì nghĩa vụ cũng chấm dứt.	blds91 d382 dieu 382 cham dut nghia vu khi ben co quyen la ca nhan chet hoac phap nhan cham dut ton tai khi cac ben co thoa thuan hoac phap luat co quy dinh ve viec nghia vu duoc thuc hien chi danh cho ca nhan hoac phap nhan la ben co quyen ma ca nhan chet hoac phap nhan cham dut ton tai thi nghia vu cung cham dut
+BLDS91/D383	Điều 383. Chấm dứt nghĩa vụ khi vật đặc định không còn	blds91 d383 dieu 383 cham dut nghia vu khi vat dac dinh khong con
+BLDS91/D384	Điều 384. Chấm dứt nghĩa vụ trong trường hợp phá sản	blds91 d384 dieu 384 cham dut nghia vu trong truong hop pha san
+BLDS91/D385	Điều 385. Khái niệm hợp đồng	blds91 d385 dieu 385 khai niem hop dong
+BLDS91/D386	Điều 386. Đề nghị giao kết hợp đồng	blds91 d386 dieu 386 de nghi giao ket hop dong
+BLDS91/D387	Điều 387. Thông tin trong giao kết hợp đồng	blds91 d387 dieu 387 thong tin trong giao ket hop dong
+BLDS91/D388	Điều 388. Thời điểm đề nghị giao kết hợp đồng có hiệu lực	blds91 d388 dieu 388 thoi diem de nghi giao ket hop dong co hieu luc
+BLDS91/D389	Điều 389. Thay đổi, rút lại đề nghị giao kết hợp đồng	blds91 d389 dieu 389 thay doi rut lai de nghi giao ket hop dong
+BLDS91/D390	Điều 390. Hủy bỏ đề nghị giao kết hợp đồng	blds91 d390 dieu 390 huy bo de nghi giao ket hop dong
+BLDS91/D391	Điều 391. Chấm dứt đề nghị giao kết hợp đồng	blds91 d391 dieu 391 cham dut de nghi giao ket hop dong
+BLDS91/D392	Điều 392. Sửa đổi đề nghị do bên được đề nghị đề xuất	blds91 d392 dieu 392 sua doi de nghi do ben duoc de nghi de xuat
+BLDS91/D393	Điều 393. Chấp nhận đề nghị giao kết hợp đồng	blds91 d393 dieu 393 chap nhan de nghi giao ket hop dong
+BLDS91/D394	Điều 394. Thời hạn trả lời chấp nhận giao kết hợp đồng	blds91 d394 dieu 394 thoi han tra loi chap nhan giao ket hop dong
+BLDS91/D395	Điều 395. Trường hợp bên đề nghị giao kết hợp đồng chết, mất năng lực hành vi dân sự hoặc có khó khăn trong nhận thức, làm chủ hành vi	blds91 d395 dieu 395 truong hop ben de nghi giao ket hop dong chet mat nang luc hanh vi dan su hoac co kho khan trong nhan thuc lam chu hanh vi
+BLDS91/D396	Điều 396. Trường hợp bên được đề nghị giao kết hợp đồng chết, mất năng lực hành vi dân sự hoặc có khó khăn trong nhận thức, làm chủ hành vi	blds91 d396 dieu 396 truong hop ben duoc de nghi giao ket hop dong chet mat nang luc hanh vi dan su hoac co kho khan trong nhan thuc lam chu hanh vi
+BLDS91/D397	Điều 397. Rút lại thông báo chấp nhận giao kết hợp đồng	blds91 d397 dieu 397 rut lai thong bao chap nhan giao ket hop dong
+BLDS91/D398	Điều 398. Nội dung của hợp đồng	blds91 d398 dieu 398 noi dung cua hop dong
+BLDS91/D399	Điều 399. Địa điểm giao kết hợp đồng	blds91 d399 dieu 399 dia diem giao ket hop dong
+BLDS91/D400	Điều 400. Thời điểm giao kết hợp đồng	blds91 d400 dieu 400 thoi diem giao ket hop dong
+BLDS91/D401	Điều 401. Hiệu lực của hợp đồng	blds91 d401 dieu 401 hieu luc cua hop dong
+BLDS91/D402	Điều 402. Các loại hợp đồng chủ yếu	blds91 d402 dieu 402 cac loai hop dong chu yeu
+BLDS91/D403	Điều 403. Phụ lục hợp đồng	blds91 d403 dieu 403 phu luc hop dong
+BLDS91/D404	Điều 404. Giải thích hợp đồng	blds91 d404 dieu 404 giai thich hop dong
+BLDS91/D405	Điều 405. Hợp đồng theo mẫu	blds91 d405 dieu 405 hop dong theo mau
+BLDS91/D406	Điều 406. Điều kiện giao dịch chung trong giao kết hợp đồng	blds91 d406 dieu 406 dieu kien giao dich chung trong giao ket hop dong
+BLDS91/D407	Điều 407. Hợp đồng vô hiệu	blds91 d407 dieu 407 hop dong vo hieu
+BLDS91/D408	Điều 408. Hợp đồng vô hiệu do có đối tượng không thể thực hiện được	blds91 d408 dieu 408 hop dong vo hieu do co doi tuong khong the thuc hien duoc
+BLDS91/D409	Điều 409. Thực hiện hợp đồng đơn vụ	blds91 d409 dieu 409 thuc hien hop dong don vu
+BLDS91/D410	Điều 410. Thực hiện hợp đồng song vụ	blds91 d410 dieu 410 thuc hien hop dong song vu
+BLDS91/D411	Điều 411. Quyền hoãn thực hiện nghĩa vụ trong hợp đồng song vụ	blds91 d411 dieu 411 quyen hoan thuc hien nghia vu trong hop dong song vu
+BLDS91/D412	Điều 412. Cầm giữ tài sản trong hợp đồng song vụ	blds91 d412 dieu 412 cam giu tai san trong hop dong song vu
+BLDS91/D413	Điều 413. Nghĩa vụ không thực hiện được do lỗi của một bên	blds91 d413 dieu 413 nghia vu khong thuc hien duoc do loi cua mot ben
+BLDS91/D414	Điều 414. Không thực hiện được nghĩa vụ nhưng không do lỗi của các bên	blds91 d414 dieu 414 khong thuc hien duoc nghia vu nhung khong do loi cua cac ben
+BLDS91/D415	Điều 415. Thực hiện hợp đồng vì lợi ích của người thứ ba	blds91 d415 dieu 415 thuc hien hop dong vi loi ich cua nguoi thu ba
+BLDS91/D416	Điều 416. Quyền từ chối của người thứ ba	blds91 d416 dieu 416 quyen tu choi cua nguoi thu ba
+BLDS91/D417	Điều 417. Không được sửa đổi hoặc hủy bỏ hợp đồng vì lợi ích của người thứ ba	blds91 d417 dieu 417 khong duoc sua doi hoac huy bo hop dong vi loi ich cua nguoi thu ba
+BLDS91/D418	Điều 418. Thỏa thuận phạt vi phạm	blds91 d418 dieu 418 thoa thuan phat vi pham
+BLDS91/D419	Điều 419. Thiệt hại được bồi thường do vi phạm hợp đồng	blds91 d419 dieu 419 thiet hai duoc boi thuong do vi pham hop dong
+BLDS91/D420	Điều 420. Thực hiện hợp đồng khi hoàn cảnh thay đổi cơ bản	blds91 d420 dieu 420 thuc hien hop dong khi hoan canh thay doi co ban
+BLDS91/D421	Điều 421. Sửa đổi hợp đồng	blds91 d421 dieu 421 sua doi hop dong
+BLDS91/D422	Điều 422. Chấm dứt hợp đồng	blds91 d422 dieu 422 cham dut hop dong
+BLDS91/D423	Điều 423. Hủy bỏ hợp đồng	blds91 d423 dieu 423 huy bo hop dong
+BLDS91/D424	Điều 424. Hủy bỏ hợp đồng do chậm thực hiện nghĩa vụ	blds91 d424 dieu 424 huy bo hop dong do cham thuc hien nghia vu
+BLDS91/D425	Điều 425. Hủy bỏ hợp đồng do không có khả năng thực hiện	blds91 d425 dieu 425 huy bo hop dong do khong co kha nang thuc hien
+BLDS91/D426	Điều 426. Hủy bỏ hợp đồng trong trường hợp tài sản bị mất, bị hư hỏng	blds91 d426 dieu 426 huy bo hop dong trong truong hop tai san bi mat bi hu hong
+BLDS91/D427	Điều 427. Hậu quả của việc hủy bỏ hợp đồng	blds91 d427 dieu 427 hau qua cua viec huy bo hop dong
+BLDS91/D428	Điều 428. Đơn phương chấm dứt thực hiện hợp đồng	blds91 d428 dieu 428 don phuong cham dut thuc hien hop dong
+BLDS91/D429	Điều 429. Thời hiệu khởi kiện về hợp đồng	blds91 d429 dieu 429 thoi hieu khoi kien ve hop dong
+BLDS91/D430	Điều 430. Hợp đồng mua bán tài sản	blds91 d430 dieu 430 hop dong mua ban tai san
+BLDS91/D431	Điều 431. Đối tượng của hợp đồng mua bán	blds91 d431 dieu 431 doi tuong cua hop dong mua ban
+BLDS91/D432	Điều 432. Chất lượng của tài sản mua bán	blds91 d432 dieu 432 chat luong cua tai san mua ban
+BLDS91/D433	Điều 433. Giá và phương thức thanh toán	blds91 d433 dieu 433 gia va phuong thuc thanh toan
+BLDS91/D434	Điều 434. Thời hạn thực hiện hợp đồng mua bán	blds91 d434 dieu 434 thoi han thuc hien hop dong mua ban
+BLDS91/D435	Điều 435. Địa điểm giao tài sản	blds91 d435 dieu 435 dia diem giao tai san
+BLDS91/D436	Điều 436. Phương thức giao tài sản	blds91 d436 dieu 436 phuong thuc giao tai san
+BLDS91/D437	Điều 437. Trách nhiệm do giao tài sản không đúng số lượng	blds91 d437 dieu 437 trach nhiem do giao tai san khong dung so luong
+BLDS91/D438	Điều 438. Trách nhiệm do giao vật không đồng bộ	blds91 d438 dieu 438 trach nhiem do giao vat khong dong bo
+BLDS91/D439	Điều 439. Trách nhiệm giao tài sản không đúng chủng loại	blds91 d439 dieu 439 trach nhiem giao tai san khong dung chung loai
+BLDS91/D440	Điều 440. Nghĩa vụ trả tiền	blds91 d440 dieu 440 nghia vu tra tien
+BLDS91/D441	Điều 441. Thời điểm chịu rủi ro	blds91 d441 dieu 441 thoi diem chiu rui ro
+BLDS91/D442	Điều 442. Chi phí vận chuyển và chi phí liên quan đến việc chuyển quyền sở hữu	blds91 d442 dieu 442 chi phi van chuyen va chi phi lien quan den viec chuyen quyen so huu
+BLDS91/D443	Điều 443. Nghĩa vụ cung cấp thông tin và hướng dẫn cách sử dụng	blds91 d443 dieu 443 nghia vu cung cap thong tin va huong dan cach su dung
+BLDS91/D444	Điều 444. Bảo đảm quyền sở hữu của bên mua đối với tài sản mua bán	blds91 d444 dieu 444 bao dam quyen so huu cua ben mua doi voi tai san mua ban
+BLDS91/D445	Điều 445. Bảo đảm chất lượng vật mua bán	blds91 d445 dieu 445 bao dam chat luong vat mua ban
+BLDS91/D446	Điều 446. Nghĩa vụ bảo hành	blds91 d446 dieu 446 nghia vu bao hanh
+BLDS91/D447	Điều 447. Quyền yêu cầu bảo hành	blds91 d447 dieu 447 quyen yeu cau bao hanh
+BLDS91/D448	Điều 448. Sửa chữa vật trong thời hạn bảo hành	blds91 d448 dieu 448 sua chua vat trong thoi han bao hanh
+BLDS91/D449	Điều 449. Bồi thường thiệt hại trong thời hạn bảo hành	blds91 d449 dieu 449 boi thuong thiet hai trong thoi han bao hanh
+BLDS91/D450	Điều 450. Mua bán quyền tài sản	blds91 d450 dieu 450 mua ban quyen tai san
+BLDS91/D451	Điều 451. Bán đấu giá tài sản	blds91 d451 dieu 451 ban dau gia tai san
+BLDS91/D452	Điều 452. Mua sau khi sử dụng thử	blds91 d452 dieu 452 mua sau khi su dung thu
+BLDS91/D453	Điều 453. Mua trả chậm, trả dần	blds91 d453 dieu 453 mua tra cham tra dan
+BLDS91/D454	Điều 454. Chuộc lại tài sản đã bán	blds91 d454 dieu 454 chuoc lai tai san da ban
+BLDS91/D455	Điều 455. Hợp đồng trao đổi tài sản	blds91 d455 dieu 455 hop dong trao doi tai san
+BLDS91/D456	Điều 456. Thanh toán giá trị chênh lệch	blds91 d456 dieu 456 thanh toan gia tri chenh lech
+BLDS91/D457	Điều 457. Hợp đồng tặng cho tài sản	blds91 d457 dieu 457 hop dong tang cho tai san
+BLDS91/D458	Điều 458. Tặng cho động sản	blds91 d458 dieu 458 tang cho dong san
+BLDS91/D459	Điều 459. Tặng cho bất động sản	blds91 d459 dieu 459 tang cho bat dong san
+BLDS91/D460	Điều 460. Trách nhiệm do cố ý tặng cho tài sản không thuộc sở hữu của mình	blds91 d460 dieu 460 trach nhiem do co y tang cho tai san khong thuoc so huu cua minh
+BLDS91/D461	Điều 461. Thông báo khuyết tật của tài sản tặng cho	blds91 d461 dieu 461 thong bao khuyet tat cua tai san tang cho
+BLDS91/D462	Điều 462. Tặng cho tài sản có điều kiện	blds91 d462 dieu 462 tang cho tai san co dieu kien
+BLDS91/D463	Điều 463. Hợp đồng vay tài sản	blds91 d463 dieu 463 hop dong vay tai san
+BLDS91/D464	Điều 464. Quyền sở hữu đối với tài sản vay	blds91 d464 dieu 464 quyen so huu doi voi tai san vay
+BLDS91/D465	Điều 465. Nghĩa vụ của bên cho vay	blds91 d465 dieu 465 nghia vu cua ben cho vay
+BLDS91/D466	Điều 466. Nghĩa vụ trả nợ của bên vay	blds91 d466 dieu 466 nghia vu tra no cua ben vay
+BLDS91/D467	Điều 467. Sử dụng tài sản vay	blds91 d467 dieu 467 su dung tai san vay
+BLDS91/D468	Điều 468. Lãi suất	blds91 d468 dieu 468 lai suat
+BLDS91/D469	Điều 469. Thực hiện hợp đồng vay không kỳ hạn	blds91 d469 dieu 469 thuc hien hop dong vay khong ky han
+BLDS91/D470	Điều 470. Thực hiện hợp đồng vay có kỳ hạn	blds91 d470 dieu 470 thuc hien hop dong vay co ky han
+BLDS91/D471	Điều 471. Họ, hụi, biêu, phường	blds91 d471 dieu 471 ho hui bieu phuong
+BLDS91/D472	Điều 472. Hợp đồng thuê tài sản	blds91 d472 dieu 472 hop dong thue tai san
+BLDS91/D473	Điều 473. Giá thuê	blds91 d473 dieu 473 gia thue
+BLDS91/D474	Điều 474. Thời hạn thuê	blds91 d474 dieu 474 thoi han thue
+BLDS91/D475	Điều 475. Cho thuê lại	blds91 d475 dieu 475 cho thue lai
+BLDS91/D476	Điều 476. Giao tài sản thuê	blds91 d476 dieu 476 giao tai san thue
+BLDS91/D477	Điều 477. Nghĩa vụ bảo đảm giá trị sử dụng của tài sản thuê	blds91 d477 dieu 477 nghia vu bao dam gia tri su dung cua tai san thue
+BLDS91/D478	Điều 478. Nghĩa vụ bảo đảm quyền sử dụng tài sản cho bên thuê	blds91 d478 dieu 478 nghia vu bao dam quyen su dung tai san cho ben thue
+BLDS91/D479	Điều 479. Nghĩa vụ bảo quản tài sản thuê	blds91 d479 dieu 479 nghia vu bao quan tai san thue
+BLDS91/D480	Điều 480. Nghĩa vụ sử dụng tài sản thuê đúng công dụng, mục đích	blds91 d480 dieu 480 nghia vu su dung tai san thue dung cong dung muc dich
+BLDS91/D481	Điều 481. Trả tiền thuê	blds91 d481 dieu 481 tra tien thue
+BLDS91/D482	Điều 482. Trả lại tài sản thuê	blds91 d482 dieu 482 tra lai tai san thue
+BLDS91/D483	Điều 483. Hợp đồng thuê khoán tài sản	blds91 d483 dieu 483 hop dong thue khoan tai san
+BLDS91/D484	Điều 484. Đối tượng của hợp đồng thuê khoán	blds91 d484 dieu 484 doi tuong cua hop dong thue khoan
+BLDS91/D485	Điều 485. Thời hạn thuê khoán	blds91 d485 dieu 485 thoi han thue khoan
+BLDS91/D486	Điều 486. Giá thuê khoán	blds91 d486 dieu 486 gia thue khoan
+BLDS91/D487	Điều 487. Giao tài sản thuê khoán	blds91 d487 dieu 487 giao tai san thue khoan
+BLDS91/D488	Điều 488. Trả tiền thuê khoán và phương thức trả	blds91 d488 dieu 488 tra tien thue khoan va phuong thuc tra
+BLDS91/D489	Điều 489. Khai thác tài sản thuê khoán	blds91 d489 dieu 489 khai thac tai san thue khoan
+BLDS91/D490	Điều 490. Bảo quản, bảo dưỡng, định đoạt tài sản thuê khoán	blds91 d490 dieu 490 bao quan bao duong dinh doat tai san thue khoan
+BLDS91/D491	Điều 491. Hưởng hoa lợi, chịu thiệt hại về gia súc thuê khoán	blds91 d491 dieu 491 huong hoa loi chiu thiet hai ve gia suc thue khoan
+BLDS91/D492	Điều 492. Đơn phương chấm dứt thực hiện hợp đồng thuê khoán	blds91 d492 dieu 492 don phuong cham dut thuc hien hop dong thue khoan
+BLDS91/D493	Điều 493. Trả lại tài sản thuê khoán	blds91 d493 dieu 493 tra lai tai san thue khoan
+BLDS91/D494	Điều 494. Hợp đồng mượn tài sản	blds91 d494 dieu 494 hop dong muon tai san
+BLDS91/D495	Điều 495. Đối tượng của hợp đồng mượn tài sản	blds91 d495 dieu 495 doi tuong cua hop dong muon tai san
+BLDS91/D496	Điều 496. Nghĩa vụ của bên mượn tài sản	blds91 d496 dieu 496 nghia vu cua ben muon tai san
+BLDS91/D497	Điều 497. Quyền của bên mượn tài sản	blds91 d497 dieu 497 quyen cua ben muon tai san
+BLDS91/D498	Điều 498. Nghĩa vụ của bên cho mượn tài sản	blds91 d498 dieu 498 nghia vu cua ben cho muon tai san
+BLDS91/D499	Điều 499. Quyền của bên cho mượn tài sản	blds91 d499 dieu 499 quyen cua ben cho muon tai san
+BLDS91/D500	Điều 500. Hợp đồng về quyền sử dụng đất	blds91 d500 dieu 500 hop dong ve quyen su dung dat
+BLDS91/D501	Điều 501. Nội dung của hợp đồng về quyền sử dụng đất	blds91 d501 dieu 501 noi dung cua hop dong ve quyen su dung dat
+BLDS91/D502	Điều 502. Hình thức, thủ tục thực hiện hợp đồng về quyền sử dụng đất	blds91 d502 dieu 502 hinh thuc thu tuc thuc hien hop dong ve quyen su dung dat
+BLDS91/D503	Điều 503. Hiệu lực của việc chuyển quyền sử dụng đất	blds91 d503 dieu 503 hieu luc cua viec chuyen quyen su dung dat
+BLDS91/D504	Điều 504. Hợp đồng hợp tác	blds91 d504 dieu 504 hop dong hop tac
+BLDS91/D505	Điều 505. Nội dung của hợp đồng hợp tác	blds91 d505 dieu 505 noi dung cua hop dong hop tac
+BLDS91/D506	Điều 506. Tài sản chung của các thành viên hợp tác	blds91 d506 dieu 506 tai san chung cua cac thanh vien hop tac
+BLDS91/D507	Điều 507. Quyền, nghĩa vụ của thành viên hợp tác	blds91 d507 dieu 507 quyen nghia vu cua thanh vien hop tac
+BLDS91/D508	Điều 508. Xác lập, thực hiện giao dịch dân sự	blds91 d508 dieu 508 xac lap thuc hien giao dich dan su
+BLDS91/D509	Điều 509. Trách nhiệm dân sự của thành viên hợp tác	blds91 d509 dieu 509 trach nhiem dan su cua thanh vien hop tac
+BLDS91/D510	Điều 510. Rút khỏi hợp đồng hợp tác	blds91 d510 dieu 510 rut khoi hop dong hop tac
+BLDS91/D511	Điều 511. Gia nhập hợp đồng hợp tác	blds91 d511 dieu 511 gia nhap hop dong hop tac
+BLDS91/D512	Điều 512. Chấm dứt hợp đồng hợp tác	blds91 d512 dieu 512 cham dut hop dong hop tac
+BLDS91/D513	Điều 513. Hợp đồng dịch vụ	blds91 d513 dieu 513 hop dong dich vu
+BLDS91/D514	Điều 514. Đối tượng của hợp đồng dịch vụ	blds91 d514 dieu 514 doi tuong cua hop dong dich vu
+BLDS91/D515	Điều 515. Nghĩa vụ của bên sử dụng dịch vụ	blds91 d515 dieu 515 nghia vu cua ben su dung dich vu
+BLDS91/D516	Điều 516. Quyền của bên sử dụng dịch vụ	blds91 d516 dieu 516 quyen cua ben su dung dich vu
+BLDS91/D517	Điều 517. Nghĩa vụ của bên cung ứng dịch vụ	blds91 d517 dieu 517 nghia vu cua ben cung ung dich vu
+BLDS91/D518	Điều 518. Quyền của bên cung ứng dịch vụ	blds91 d518 dieu 518 quyen cua ben cung ung dich vu
+BLDS91/D519	Điều 519. Trả tiền dịch vụ	blds91 d519 dieu 519 tra tien dich vu
+BLDS91/D520	Điều 520. Đơn phương chấm dứt thực hiện hợp đồng dịch vụ	blds91 d520 dieu 520 don phuong cham dut thuc hien hop dong dich vu
+BLDS91/D521	Điều 521. Tiếp tục hợp đồng dịch vụ	blds91 d521 dieu 521 tiep tuc hop dong dich vu
+BLDS91/D522	Điều 522. Hợp đồng vận chuyển hành khách	blds91 d522 dieu 522 hop dong van chuyen hanh khach
+BLDS91/D523	Điều 523. Hình thức hợp đồng vận chuyển hành khách	blds91 d523 dieu 523 hinh thuc hop dong van chuyen hanh khach
+BLDS91/D524	Điều 524. Nghĩa vụ của bên vận chuyển	blds91 d524 dieu 524 nghia vu cua ben van chuyen
+BLDS91/D525	Điều 525. Quyền của bên vận chuyển	blds91 d525 dieu 525 quyen cua ben van chuyen
+BLDS91/D526	Điều 526. Nghĩa vụ của hành khách	blds91 d526 dieu 526 nghia vu cua hanh khach
+BLDS91/D527	Điều 527. Quyền của hành khách	blds91 d527 dieu 527 quyen cua hanh khach
+BLDS91/D528	Điều 528. Trách nhiệm bồi thường thiệt hại	blds91 d528 dieu 528 trach nhiem boi thuong thiet hai
+BLDS91/D529	Điều 529. Đơn phương chấm dứt thực hiện hợp đồng vận chuyển hành khách	blds91 d529 dieu 529 don phuong cham dut thuc hien hop dong van chuyen hanh khach
+BLDS91/D530	Điều 530. Hợp đồng vận chuyển tài sản	blds91 d530 dieu 530 hop dong van chuyen tai san
+BLDS91/D531	Điều 531. Hình thức hợp đồng vận chuyển tài sản	blds91 d531 dieu 531 hinh thuc hop dong van chuyen tai san
+BLDS91/D532	Điều 532. Giao tài sản cho bên vận chuyển	blds91 d532 dieu 532 giao tai san cho ben van chuyen
+BLDS91/D533	Điều 533. Cước phí vận chuyển	blds91 d533 dieu 533 cuoc phi van chuyen
+BLDS91/D534	Điều 534. Nghĩa vụ của bên vận chuyển	blds91 d534 dieu 534 nghia vu cua ben van chuyen
+BLDS91/D535	Điều 535. Quyền của bên vận chuyển	blds91 d535 dieu 535 quyen cua ben van chuyen
+BLDS91/D536	Điều 536. Nghĩa vụ của bên thuê vận chuyển	blds91 d536 dieu 536 nghia vu cua ben thue van chuyen
+BLDS91/D537	Điều 537. Quyền của bên thuê vận chuyển	blds91 d537 dieu 537 quyen cua ben thue van chuyen
+BLDS91/D538	Điều 538. Giao tài sản cho bên nhận tài sản	blds91 d538 dieu 538 giao tai san cho ben nhan tai san
+BLDS91/D539	Điều 539. Nghĩa vụ của bên nhận tài sản	blds91 d539 dieu 539 nghia vu cua ben nhan tai san
+BLDS91/D540	Điều 540. Quyền của bên nhận tài sản	blds91 d540 dieu 540 quyen cua ben nhan tai san
+BLDS91/D541	Điều 541. Trách nhiệm bồi thường thiệt hại	blds91 d541 dieu 541 trach nhiem boi thuong thiet hai
+BLDS91/D542	Điều 542. Hợp đồng gia công	blds91 d542 dieu 542 hop dong gia cong
+BLDS91/D543	Điều 543. Đối tượng của hợp đồng gia công	blds91 d543 dieu 543 doi tuong cua hop dong gia cong
+BLDS91/D544	Điều 544. Nghĩa vụ của bên đặt gia công	blds91 d544 dieu 544 nghia vu cua ben dat gia cong
+BLDS91/D545	Điều 545. Quyền của bên đặt gia công	blds91 d545 dieu 545 quyen cua ben dat gia cong
+BLDS91/D546	Điều 546. Nghĩa vụ của bên nhận gia công	blds91 d546 dieu 546 nghia vu cua ben nhan gia cong
+BLDS91/D547	Điều 547. Quyền của bên nhận gia công	blds91 d547 dieu 547 quyen cua ben nhan gia cong
+BLDS91/D548	Điều 548. Trách nhiệm chịu rủi ro	blds91 d548 dieu 548 trach nhiem chiu rui ro
+BLDS91/D549	Điều 549. Giao, nhận sản phẩm gia công	blds91 d549 dieu 549 giao nhan san pham gia cong
+BLDS91/D550	Điều 550. Chậm giao, chậm nhận sản phẩm gia công	blds91 d550 dieu 550 cham giao cham nhan san pham gia cong
+BLDS91/D551	Điều 551. Đơn phương chấm dứt thực hiện hợp đồng gia công	blds91 d551 dieu 551 don phuong cham dut thuc hien hop dong gia cong
+BLDS91/D552	Điều 552. Trả tiền công	blds91 d552 dieu 552 tra tien cong
+BLDS91/D553	Điều 553. Thanh lý nguyên vật liệu	blds91 d553 dieu 553 thanh ly nguyen vat lieu
+BLDS91/D554	Điều 554. Hợp đồng gửi giữ tài sản	blds91 d554 dieu 554 hop dong gui giu tai san
+BLDS91/D555	Điều 555. Nghĩa vụ của bên gửi tài sản	blds91 d555 dieu 555 nghia vu cua ben gui tai san
+BLDS91/D556	Điều 556. Quyền của bên gửi tài sản	blds91 d556 dieu 556 quyen cua ben gui tai san
+BLDS91/D557	Điều 557. Nghĩa vụ của bên giữ tài sản	blds91 d557 dieu 557 nghia vu cua ben giu tai san
+BLDS91/D558	Điều 558. Quyền của bên giữ tài sản	blds91 d558 dieu 558 quyen cua ben giu tai san
+BLDS91/D559	Điều 559. Trả lại tài sản gửi giữ	blds91 d559 dieu 559 tra lai tai san gui giu
+BLDS91/D560	Điều 560. Chậm giao, chậm nhận tài sản gửi giữ	blds91 d560 dieu 560 cham giao cham nhan tai san gui giu
+BLDS91/D561	Điều 561. Trả tiền công	blds91 d561 dieu 561 tra tien cong
+BLDS91/D562	Điều 562. Hợp đồng ủy quyền	blds91 d562 dieu 562 hop dong uy quyen
+BLDS91/D563	Điều 563. Thời hạn ủy quyền	blds91 d563 dieu 563 thoi han uy quyen
+BLDS91/D564	Điều 564. Ủy quyền lại	blds91 d564 dieu 564 uy quyen lai
+BLDS91/D565	Điều 565. Nghĩa vụ của bên được ủy quyền	blds91 d565 dieu 565 nghia vu cua ben duoc uy quyen
+BLDS91/D566	Điều 566. Quyền của bên được ủy quyền	blds91 d566 dieu 566 quyen cua ben duoc uy quyen
+BLDS91/D567	Điều 567. Nghĩa vụ của bên ủy quyền	blds91 d567 dieu 567 nghia vu cua ben uy quyen
+BLDS91/D568	Điều 568. Quyền của bên ủy quyền	blds91 d568 dieu 568 quyen cua ben uy quyen
+BLDS91/D569	Điều 569. Đơn phương chấm dứt thực hiện hợp đồng ủy quyền	blds91 d569 dieu 569 don phuong cham dut thuc hien hop dong uy quyen
+BLDS91/D570	Điều 570. Hứa thưởng	blds91 d570 dieu 570 hua thuong
+BLDS91/D571	Điều 571. Rút lại tuyên bố hứa thưởng	blds91 d571 dieu 571 rut lai tuyen bo hua thuong
+BLDS91/D572	Điều 572. Trả thưởng	blds91 d572 dieu 572 tra thuong
+BLDS91/D573	Điều 573. Thi có giải	blds91 d573 dieu 573 thi co giai
+BLDS91/D574	Điều 574. Thực hiện công việc không có ủy quyền	blds91 d574 dieu 574 thuc hien cong viec khong co uy quyen
+BLDS91/D575	Điều 575. Nghĩa vụ thực hiện công việc không có ủy quyền	blds91 d575 dieu 575 nghia vu thuc hien cong viec khong co uy quyen
+BLDS91/D576	Điều 576. Nghĩa vụ thanh toán của người có công việc được thực hiện	blds91 d576 dieu 576 nghia vu thanh toan cua nguoi co cong viec duoc thuc hien
+BLDS91/D577	Điều 577. Nghĩa vụ bồi thường thiệt hại	blds91 d577 dieu 577 nghia vu boi thuong thiet hai
+BLDS91/D578	Điều 578. Chấm dứt thực hiện công việc không có ủy quyền	blds91 d578 dieu 578 cham dut thuc hien cong viec khong co uy quyen
+BLDS91/D579	Điều 579. Nghĩa vụ hoàn trả	blds91 d579 dieu 579 nghia vu hoan tra
+BLDS91/D580	Điều 580. Tài sản hoàn trả	blds91 d580 dieu 580 tai san hoan tra
+BLDS91/D581	Điều 581. Nghĩa vụ hoàn trả hoa lợi, lợi tức	blds91 d581 dieu 581 nghia vu hoan tra hoa loi loi tuc
+BLDS91/D582	Điều 582. Quyền yêu cầu người thứ ba hoàn trả	blds91 d582 dieu 582 quyen yeu cau nguoi thu ba hoan tra
+BLDS91/D583	Điều 583. Nghĩa vụ thanh toán	blds91 d583 dieu 583 nghia vu thanh toan
+BLDS91/D584	Điều 584. Căn cứ phát sinh trách nhiệm bồi thường thiệt hại	blds91 d584 dieu 584 can cu phat sinh trach nhiem boi thuong thiet hai
+BLDS91/D585	Điều 585. Nguyên tắc bồi thường thiệt hại	blds91 d585 dieu 585 nguyen tac boi thuong thiet hai
+BLDS91/D586	Điều 586. Năng lực chịu trách nhiệm bồi thường thiệt hại của cá nhân	blds91 d586 dieu 586 nang luc chiu trach nhiem boi thuong thiet hai cua ca nhan
+BLDS91/D587	Điều 587. Bồi thường thiệt hại do nhiều người cùng gây ra	blds91 d587 dieu 587 boi thuong thiet hai do nhieu nguoi cung gay ra
+BLDS91/D588	Điều 588. Thời hiệu khởi kiện yêu cầu bồi thường thiệt hại	blds91 d588 dieu 588 thoi hieu khoi kien yeu cau boi thuong thiet hai
+BLDS91/D589	Điều 589. Thiệt hại do tài sản bị xâm phạm	blds91 d589 dieu 589 thiet hai do tai san bi xam pham
+BLDS91/D590	Điều 590. Thiệt hại do sức khỏe bị xâm phạm	blds91 d590 dieu 590 thiet hai do suc khoe bi xam pham
+BLDS91/D591	Điều 591. Thiệt hại do tính mạng bị xâm phạm	blds91 d591 dieu 591 thiet hai do tinh mang bi xam pham
+BLDS91/D592	Điều 592. Thiệt hại do danh dự, nhân phẩm, uy tín bị xâm phạm	blds91 d592 dieu 592 thiet hai do danh du nhan pham uy tin bi xam pham
+BLDS91/D593	Điều 593. Thời hạn hưởng bồi thường thiệt hại do tính mạng, sức khỏe bị xâm phạm	blds91 d593 dieu 593 thoi han huong boi thuong thiet hai do tinh mang suc khoe bi xam pham
+BLDS91/D594	Điều 594. Bồi thường thiệt hại trong trường hợp vượt quá giới hạn phòng vệ chính đáng	blds91 d594 dieu 594 boi thuong thiet hai trong truong hop vuot qua gioi han phong ve chinh dang
+BLDS91/D595	Điều 595. Bồi thường thiệt hại trong trường hợp vượt quá yêu cầu của tình thế cấp thiết	blds91 d595 dieu 595 boi thuong thiet hai trong truong hop vuot qua yeu cau cua tinh the cap thiet
+BLDS91/D596	Điều 596. Bồi thường thiệt hại do người dùng chất kích thích gây ra	blds91 d596 dieu 596 boi thuong thiet hai do nguoi dung chat kich thich gay ra
+BLDS91/D597	Điều 597. Bồi thường thiệt hại do người của pháp nhân gây ra	blds91 d597 dieu 597 boi thuong thiet hai do nguoi cua phap nhan gay ra
+BLDS91/D598	Điều 598. Bồi thường thiệt hại do người thi hành công vụ gây ra	blds91 d598 dieu 598 boi thuong thiet hai do nguoi thi hanh cong vu gay ra
+BLDS91/D599	Điều 599. Bồi thường thiệt hại do người dưới mười lăm tuổi, người mất năng lực hành vi dân sự gây ra trong thời gian trường học, bệnh viện, pháp nhân khác trực tiếp quản lý	blds91 d599 dieu 599 boi thuong thiet hai do nguoi duoi muoi lam tuoi nguoi mat nang luc hanh vi dan su gay ra trong thoi gian truong hoc benh vien phap nhan khac truc tiep quan ly
+BLDS91/D600	Điều 600. Bồi thường thiệt hại do người làm công, người học nghề gây ra	blds91 d600 dieu 600 boi thuong thiet hai do nguoi lam cong nguoi hoc nghe gay ra
+BLDS91/D601	Điều 601. Bồi thường thiệt hại do nguồn nguy hiểm cao độ gây ra	blds91 d601 dieu 601 boi thuong thiet hai do nguon nguy hiem cao do gay ra
+BLDS91/D602	Điều 602. Bồi thường thiệt hại do làm ô nhiễm môi trường	blds91 d602 dieu 602 boi thuong thiet hai do lam o nhiem moi truong
+BLDS91/D603	Điều 603. Bồi thường thiệt hại do súc vật gây ra	blds91 d603 dieu 603 boi thuong thiet hai do suc vat gay ra
+BLDS91/D604	Điều 604. Bồi thường thiệt hại do cây cối gây ra	blds91 d604 dieu 604 boi thuong thiet hai do cay coi gay ra
+BLDS91/D605	Điều 605. Bồi thường thiệt hại do nhà cửa, công trình xây dựng khác gây ra	blds91 d605 dieu 605 boi thuong thiet hai do nha cua cong trinh xay dung khac gay ra
+BLDS91/D606	Điều 606. Bồi thường thiệt hại do xâm phạm thi thể	blds91 d606 dieu 606 boi thuong thiet hai do xam pham thi the
+BLDS91/D607	Điều 607. Bồi thường thiệt hại do xâm phạm mồ mả	blds91 d607 dieu 607 boi thuong thiet hai do xam pham mo ma
+BLDS91/D608	Điều 608. Bồi thường thiệt hại do vi phạm quyền lợi của người tiêu dùng	blds91 d608 dieu 608 boi thuong thiet hai do vi pham quyen loi cua nguoi tieu dung
+BLDS91/D609	Điều 609. Quyền thừa kế	blds91 d609 dieu 609 quyen thua ke
+BLDS91/D610	Điều 610. Quyền bình đẳng về thừa kế của cá nhân	blds91 d610 dieu 610 quyen binh dang ve thua ke cua ca nhan
+BLDS91/D611	Điều 611. Thời điểm, địa điểm mở thừa kế	blds91 d611 dieu 611 thoi diem dia diem mo thua ke
+BLDS91/D612	Điều 612. Di sản	blds91 d612 dieu 612 di san
+BLDS91/D613	Điều 613. Người thừa kế	blds91 d613 dieu 613 nguoi thua ke
+BLDS91/D614	Điều 614. Thời điểm phát sinh quyền và nghĩa vụ của người thừa kế	blds91 d614 dieu 614 thoi diem phat sinh quyen va nghia vu cua nguoi thua ke
+BLDS91/D615	Điều 615. Thực hiện nghĩa vụ tài sản do người chết để lại	blds91 d615 dieu 615 thuc hien nghia vu tai san do nguoi chet de lai
+BLDS91/D616	Điều 616. Người quản lý di sản	blds91 d616 dieu 616 nguoi quan ly di san
+BLDS91/D617	Điều 617. Nghĩa vụ của người quản lý di sản	blds91 d617 dieu 617 nghia vu cua nguoi quan ly di san
+BLDS91/D618	Điều 618. Quyền của người quản lý di sản	blds91 d618 dieu 618 quyen cua nguoi quan ly di san
+BLDS91/D619	Điều 619. Việc thừa kế của những người có quyền thừa kế di sản của nhau mà chết cùng thời điểm	blds91 d619 dieu 619 viec thua ke cua nhung nguoi co quyen thua ke di san cua nhau ma chet cung thoi diem
+BLDS91/D620	Điều 620. Từ chối nhận di sản	blds91 d620 dieu 620 tu choi nhan di san
+BLDS91/D621	Điều 621. Người không được quyền hưởng di sản	blds91 d621 dieu 621 nguoi khong duoc quyen huong di san
+BLDS91/D622	Điều 622. Tài sản không có người nhận thừa kế	blds91 d622 dieu 622 tai san khong co nguoi nhan thua ke
+BLDS91/D623	Điều 623. Thời hiệu thừa kế	blds91 d623 dieu 623 thoi hieu thua ke
+BLDS91/D624	Điều 624. Di chúc	blds91 d624 dieu 624 di chuc
+BLDS91/D625	Điều 625. Người lập di chúc	blds91 d625 dieu 625 nguoi lap di chuc
+BLDS91/D626	Điều 626. Quyền của người lập di chúc	blds91 d626 dieu 626 quyen cua nguoi lap di chuc
+BLDS91/D627	Điều 627. Hình thức của di chúc	blds91 d627 dieu 627 hinh thuc cua di chuc
+BLDS91/D628	Điều 628. Di chúc bằng văn bản	blds91 d628 dieu 628 di chuc bang van ban
+BLDS91/D629	Điều 629. Di chúc miệng	blds91 d629 dieu 629 di chuc mieng
+BLDS91/D630	Điều 630. Di chúc hợp pháp	blds91 d630 dieu 630 di chuc hop phap
+BLDS91/D631	Điều 631. Nội dung của di chúc	blds91 d631 dieu 631 noi dung cua di chuc
+BLDS91/D632	Điều 632. Người làm chứng cho việc lập di chúc	blds91 d632 dieu 632 nguoi lam chung cho viec lap di chuc
+BLDS91/D633	Điều 633. Di chúc bằng văn bản không có người làm chứng	blds91 d633 dieu 633 di chuc bang van ban khong co nguoi lam chung
+BLDS91/D634	Điều 634. Di chúc bằng văn bản có người làm chứng	blds91 d634 dieu 634 di chuc bang van ban co nguoi lam chung
+BLDS91/D635	Điều 635. Di chúc có công chứng hoặc chứng thực	blds91 d635 dieu 635 di chuc co cong chung hoac chung thuc
+BLDS91/D636	Điều 636. Thủ tục lập di chúc tại tổ chức hành nghề công chứng hoặc Ủy ban nhân dân cấp xã	blds91 d636 dieu 636 thu tuc lap di chuc tai to chuc hanh nghe cong chung hoac uy ban nhan dan cap xa
+BLDS91/D637	Điều 637. Người không được công chứng, chứng thực di chúc	blds91 d637 dieu 637 nguoi khong duoc cong chung chung thuc di chuc
+BLDS91/D638	Điều 638. Di chúc bằng văn bản có giá trị như di chúc được công chứng hoặc chứng thực	blds91 d638 dieu 638 di chuc bang van ban co gia tri nhu di chuc duoc cong chung hoac chung thuc
+BLDS91/D639	Điều 639. Di chúc do công chứng viên lập tại chỗ ở	blds91 d639 dieu 639 di chuc do cong chung vien lap tai cho o
+BLDS91/D640	Điều 640. Sửa đổi, bổ sung, thay thế, hủy bỏ di chúc	blds91 d640 dieu 640 sua doi bo sung thay the huy bo di chuc
+BLDS91/D641	Điều 641. Gửi giữ di chúc	blds91 d641 dieu 641 gui giu di chuc
+BLDS91/D642	Điều 642. Di chúc bị thất lạc, hư hại	blds91 d642 dieu 642 di chuc bi that lac hu hai
+BLDS91/D643	Điều 643. Hiệu lực của di chúc	blds91 d643 dieu 643 hieu luc cua di chuc
+BLDS91/D644	Điều 644. Người thừa kế không phụ thuộc vào nội dung của di chúc	blds91 d644 dieu 644 nguoi thua ke khong phu thuoc vao noi dung cua di chuc
+BLDS91/D645	Điều 645. Di sản dùng vào việc thờ cúng	blds91 d645 dieu 645 di san dung vao viec tho cung
+BLDS91/D646	Điều 646. Di tặng	blds91 d646 dieu 646 di tang
+BLDS91/D647	Điều 647. Công bố di chúc	blds91 d647 dieu 647 cong bo di chuc
+BLDS91/D648	Điều 648. Giải thích nội dung di chúc	blds91 d648 dieu 648 giai thich noi dung di chuc
+BLDS91/D649	Điều 649. Thừa kế theo pháp luật	blds91 d649 dieu 649 thua ke theo phap luat
+BLDS91/D650	Điều 650. Những trường hợp thừa kế theo pháp luật	blds91 d650 dieu 650 nhung truong hop thua ke theo phap luat
+BLDS91/D651	Điều 651. Người thừa kế theo pháp luật	blds91 d651 dieu 651 nguoi thua ke theo phap luat
+BLDS91/D652	Điều 652. Thừa kế thế vị	blds91 d652 dieu 652 thua ke the vi
+BLDS91/D653	Điều 653. Quan hệ thừa kế giữa con nuôi và cha nuôi, mẹ nuôi và cha đẻ, mẹ đẻ	blds91 d653 dieu 653 quan he thua ke giua con nuoi va cha nuoi me nuoi va cha de me de
+BLDS91/D654	Điều 654. Quan hệ thừa kế giữa con riêng và bố dượng, mẹ kế	blds91 d654 dieu 654 quan he thua ke giua con rieng va bo duong me ke
+BLDS91/D655	Điều 655. Việc thừa kế trong trường hợp vợ, chồng đã chia tài sản chung; vợ, chồng đang xin ly hôn hoặc đã kết hôn với người khác	blds91 d655 dieu 655 viec thua ke trong truong hop vo chong da chia tai san chung vo chong dang xin ly hon hoac da ket hon voi nguoi khac
+BLDS91/D656	Điều 656. Họp mặt những người thừa kế	blds91 d656 dieu 656 hop mat nhung nguoi thua ke
+BLDS91/D657	Điều 657. Người phân chia di sản	blds91 d657 dieu 657 nguoi phan chia di san
+BLDS91/D658	Điều 658. Thứ tự ưu tiên thanh toán	blds91 d658 dieu 658 thu tu uu tien thanh toan
+BLDS91/D659	Điều 659. Phân chia di sản theo di chúc	blds91 d659 dieu 659 phan chia di san theo di chuc
+BLDS91/D660	Điều 660. Phân chia di sản theo pháp luật	blds91 d660 dieu 660 phan chia di san theo phap luat
+BLDS91/D661	Điều 661. Hạn chế phân chia di sản	blds91 d661 dieu 661 han che phan chia di san
+BLDS91/D662	Điều 662. Phân chia di sản trong trường hợp có người thừa kế mới hoặc có người thừa kế bị bác bỏ quyền thừa kế	blds91 d662 dieu 662 phan chia di san trong truong hop co nguoi thua ke moi hoac co nguoi thua ke bi bac bo quyen thua ke
+BLDS91/D663	Điều 663. Phạm vi áp dụng	blds91 d663 dieu 663 pham vi ap dung
+BLDS91/D664	Điều 664. Xác định pháp luật áp dụng đối với quan hệ dân sự có yếu tố nước ngoài	blds91 d664 dieu 664 xac dinh phap luat ap dung doi voi quan he dan su co yeu to nuoc ngoai
+BLDS91/D665	Điều 665. Áp dụng điều ước quốc tế đối với quan hệ dân sự có yếu tố nước ngoài	blds91 d665 dieu 665 ap dung dieu uoc quoc te doi voi quan he dan su co yeu to nuoc ngoai
+BLDS91/D666	Điều 666. Áp dụng tập quán quốc tế	blds91 d666 dieu 666 ap dung tap quan quoc te
+BLDS91/D667	Điều 667. Áp dụng pháp luật nước ngoài	blds91 d667 dieu 667 ap dung phap luat nuoc ngoai
+BLDS91/D668	Điều 668. Phạm vi pháp luật được dẫn chiếu đến	blds91 d668 dieu 668 pham vi phap luat duoc dan chieu den
+BLDS91/D669	Điều 669. Áp dụng pháp luật của nước có nhiều hệ thống pháp luật	blds91 d669 dieu 669 ap dung phap luat cua nuoc co nhieu he thong phap luat
+BLDS91/D670	Điều 670. Trường hợp không áp dụng pháp luật nước ngoài	blds91 d670 dieu 670 truong hop khong ap dung phap luat nuoc ngoai
+BLDS91/D671	Điều 671. Thời hiệu	blds91 d671 dieu 671 thoi hieu
+BLDS91/D672	Điều 672. Căn cứ xác định pháp luật áp dụng đối với người không quốc tịch, người có nhiều quốc tịch	blds91 d672 dieu 672 can cu xac dinh phap luat ap dung doi voi nguoi khong quoc tich nguoi co nhieu quoc tich
+BLDS91/D673	Điều 673. Năng lực pháp luật dân sự của cá nhân	blds91 d673 dieu 673 nang luc phap luat dan su cua ca nhan
+BLDS91/D674	Điều 674. Năng lực hành vi dân sự của cá nhân	blds91 d674 dieu 674 nang luc hanh vi dan su cua ca nhan
+BLDS91/D675	Điều 675. Xác định cá nhân mất tích hoặc chết	blds91 d675 dieu 675 xac dinh ca nhan mat tich hoac chet
+BLDS91/D676	Điều 676. Pháp nhân	blds91 d676 dieu 676 phap nhan
+BLDS91/D677	Điều 677. Phân loại tài sản	blds91 d677 dieu 677 phan loai tai san
+BLDS91/D678	Điều 678. Quyền sở hữu và quyền khác đối với tài sản	blds91 d678 dieu 678 quyen so huu va quyen khac doi voi tai san
+BLDS91/D679	Điều 679. Quyền sở hữu trí tuệ	blds91 d679 dieu 679 quyen so huu tri tue
+BLDS91/D680	Điều 680. Thừa kế	blds91 d680 dieu 680 thua ke
+BLDS91/D681	Điều 681. Di chúc	blds91 d681 dieu 681 di chuc
+BLDS91/D682	Điều 682. Giám hộ	blds91 d682 dieu 682 giam ho
+BLDS91/D683	Điều 683. Hợp đồng	blds91 d683 dieu 683 hop dong
+BLDS91/D684	Điều 684. Hành vi pháp lý đơn phương	blds91 d684 dieu 684 hanh vi phap ly don phuong
+BLDS91/D685	Điều 685. Nghĩa vụ hoàn trả do chiếm hữu, sử dụng, được lợi về tài sản không có căn cứ pháp luật	blds91 d685 dieu 685 nghia vu hoan tra do chiem huu su dung duoc loi ve tai san khong co can cu phap luat
+BLDS91/D686	Điều 686. Thực hiện công việc không có ủy quyền	blds91 d686 dieu 686 thuc hien cong viec khong co uy quyen
+BLDS91/D687	Điều 687. Bồi thường thiệt hại ngoài hợp đồng	blds91 d687 dieu 687 boi thuong thiet hai ngoai hop dong
+BLDS91/D688	Điều 688. Điều khoản chuyển tiếp	blds91 d688 dieu 688 dieu khoan chuyen tiep
+BLDS91/D689	Điều 689. Hiệu lực thi hành	blds91 d689 dieu 689 hieu luc thi hanh
 L133_2025/D25	Điều 25. Sửa đổi, bổ sung, bãi bỏ một số điều, khoản của các luật có liên quan	l133 2025 d25 dieu 25 sua doi bo sung bai bo mot so dieu khoan cua cac luat co lien quan
 L146_2025/D9	Điều 9. Sửa đổi, bổ sung một số điều của Luật Phòng, chống thiên tai	l146 2025 d9 dieu 9 sua doi bo sung mot so dieu cua luat phong chong thien tai
 L146_2025/D13	Điều 13. Sửa đổi, bổ sung một số điều của Luật Thủy lợi	l146 2025 d13 dieu 13 sua doi bo sung mot so dieu cua luat thuy loi
@@ -1972,6 +2661,8 @@ ND32_2019/D27	Điều 27. Trách nhiệm của đơn vị sự nghiệp công l�
 ND32_2019/D28	Điều 28. Tổ chức kiểm tra, giám sát thực hiện	nd32 2019 d28 dieu 28 to chuc kiem tra giam sat thuc hien
 ND32_2019/D29	Điều 29. Quy định chuyển tiếp	nd32 2019 d29 dieu 29 quy dinh chuyen tiep
 ND32_2019/D30	Điều 30. Hiệu lực thi hành	nd32 2019 d30 dieu 30 hieu luc thi hanh
+ND32_2019/PLI	Phụ lục I. DỊCH VỤ SỰ NGHIỆP CÔNG SỬ DỤNG KINH PHÍ NGÂN SÁCH NHÀ NƯỚC GIAO NHIỆM VỤ, ĐẶT HÀNG HOẶC ĐẤU THẦU	nd32 2019 pli phu luc i dich vu su nghiep cong su dung kinh phi ngan sach nha nuoc giao nhiem vu dat hang hoac dau thau
+ND32_2019/PLII	Phụ lục II. DANH MỤC SẢN PHẨM, DỊCH VỤ CÔNG ÍCH THỰC HIỆN ĐẶT HÀNG HOẶC ĐẤU THẦU	nd32 2019 plii phu luc ii danh muc san pham dich vu cong ich thuc hien dat hang hoac dau thau
 ND339/D1	Điều 1. Phạm vi điều chỉnh	nd339 d1 dieu 1 pham vi dieu chinh
 ND339/D2	Điều 2. Đối tượng áp dụng	nd339 d2 dieu 2 doi tuong ap dung
 ND339/D3	Điều 3. Giải thích từ ngữ	nd339 d3 dieu 3 giai thich tu ngu
@@ -2325,6 +3016,24 @@ ND402_2026/D15	Điều 15. Sửa đổi, bổ sung điểm c khoản 1 và kho�
 ND402_2026/D16	Điều 16. Thay thế, bãi bỏ một số quy định tại Nghị định số 114/2018/NĐ-CP ngày 04 tháng 9 năm 2018 của Chính phủ về quản lý an toàn đập, hồ chứa nước	nd402 2026 d16 dieu 16 thay the bai bo mot so quy dinh tai nghi dinh so 114 2018 nd cp ngay 04 thang 9 nam 2018 cua chinh phu ve quan ly an toan dap ho chua nuoc
 ND402_2026/D17	Điều 17. Hiệu lực thi hành	nd402 2026 d17 dieu 17 hieu luc thi hanh
 ND402_2026/D18	Điều 18. Điều khoản chuyển tiếp	nd402 2026 d18 dieu 18 dieu khoan chuyen tiep
+ND406_2026/D1	Điều 1. Phạm vi điều chỉnh	nd406 2026 d1 dieu 1 pham vi dieu chinh
+ND406_2026/D2	Điều 2. Đối tượng áp dụng	nd406 2026 d2 dieu 2 doi tuong ap dung
+ND406_2026/D3	Điều 3. Giải thích từ ngữ	nd406 2026 d3 dieu 3 giai thich tu ngu
+ND406_2026/D4	Điều 4. Nguyên tắc xác định, quản lý số lượng người làm việc	nd406 2026 d4 dieu 4 nguyen tac xac dinh quan ly so luong nguoi lam viec
+ND406_2026/D5	Điều 5. Nội dung quản lý, sử dụng số lượng người làm việc	nd406 2026 d5 dieu 5 noi dung quan ly su dung so luong nguoi lam viec
+ND406_2026/D6	Điều 6. Căn cứ xác định số lượng người làm việc	nd406 2026 d6 dieu 6 can cu xac dinh so luong nguoi lam viec
+ND406_2026/D7	Điều 7. Thẩm định kế hoạch số lượng người làm việc	nd406 2026 d7 dieu 7 tham dinh ke hoach so luong nguoi lam viec
+ND406_2026/D8	Điều 8. Hồ sơ kế hoạch số lượng người làm việc	nd406 2026 d8 dieu 8 ho so ke hoach so luong nguoi lam viec
+ND406_2026/D9	Điều 9. Thẩm quyền quyết định giao số lượng người làm việc	nd406 2026 d9 dieu 9 tham quyen quyet dinh giao so luong nguoi lam viec
+ND406_2026/D10	Điều 10. Điều chỉnh biên chế viên chức	nd406 2026 d10 dieu 10 dieu chinh bien che vien chuc
+ND406_2026/D11	Điều 11. Trách nhiệm của người đứng đầu bộ	nd406 2026 d11 dieu 11 trach nhiem cua nguoi dung dau bo
+ND406_2026/D12	Điều 12. Trách nhiệm của Ủy ban nhân dân tỉnh, thành phố	nd406 2026 d12 dieu 12 trach nhiem cua uy ban nhan dan tinh thanh pho
+ND406_2026/D13	Điều 13. Trách nhiệm của Ủy ban nhân dân xã, phường, đặc khu thuộc tỉnh, thành phố	nd406 2026 d13 dieu 13 trach nhiem cua uy ban nhan dan xa phuong dac khu thuoc tinh thanh pho
+ND406_2026/D14	Điều 14. Trách nhiệm của Bộ trưởng Bộ Nội vụ	nd406 2026 d14 dieu 14 trach nhiem cua bo truong bo noi vu
+ND406_2026/D15	Điều 15. Trách nhiệm của người đứng đầu đơn vị sự nghiệp công lập	nd406 2026 d15 dieu 15 trach nhiem cua nguoi dung dau don vi su nghiep cong lap
+ND406_2026/D16	Điều 16. Áp dụng quy định của Nghị định này đối với các đối tượng khác	nd406 2026 d16 dieu 16 ap dung quy dinh cua nghi dinh nay doi voi cac doi tuong khac
+ND406_2026/D17	Điều 17. Hiệu lực thi hành và điều khoản chuyển tiếp	nd406 2026 d17 dieu 17 hieu luc thi hanh va dieu khoan chuyen tiep
+ND406_2026/D18	Điều 18. Trách nhiệm thi hành	nd406 2026 d18 dieu 18 trach nhiem thi hanh
 ND40_2026/D1	Điều 1. Phạm vi điều chỉnh	nd40 2026 d1 dieu 1 pham vi dieu chinh
 ND40_2026/D2	Điều 2. Đối tượng áp dụng	nd40 2026 d2 dieu 2 doi tuong ap dung
 ND40_2026/D3	Điều 3. Giải thích từ ngữ	nd40 2026 d3 dieu 3 giai thich tu ngu
@@ -2523,6 +3232,38 @@ ND41_2018/D70	Điều 70. Thẩm quyền xử phạt vi phạm hành chính củ
 ND41_2018/D71	Điều 71. Thẩm quyền xử phạt vi phạm hành chính của Ủy ban nhân dân các cấp	nd41 2018 d71 dieu 71 tham quyen xu phat vi pham hanh chinh cua uy ban nhan dan cac cap
 ND41_2018/D72	Điều 72. Điều khoản thi hành	nd41 2018 d72 dieu 72 dieu khoan thi hanh
 ND41_2018/D73	Điều 73. Trách nhiệm thi hành	nd41 2018 d73 dieu 73 trach nhiem thi hanh
+ND433_2026/D1	Điều 1. Phạm vi điều chỉnh	nd433 2026 d1 dieu 1 pham vi dieu chinh
+ND433_2026/D2	Điều 2. Đối tượng áp dụng	nd433 2026 d2 dieu 2 doi tuong ap dung
+ND433_2026/D3	Điều 3. Giải thích từ ngữ	nd433 2026 d3 dieu 3 giai thich tu ngu
+ND433_2026/D4	Điều 4. Nguyên tắc quản lý, sử dụng và khai thác tài sản kết cấu hạ tầng cấp nước sạch	nd433 2026 d4 dieu 4 nguyen tac quan ly su dung va khai thac tai san ket cau ha tang cap nuoc sach
+ND433_2026/D5	Điều 5. Phạm vi và hình thức giao tài sản kết cấu hạ tầng cấp nước sạch	nd433 2026 d5 dieu 5 pham vi va hinh thuc giao tai san ket cau ha tang cap nuoc sach
+ND433_2026/D6	Điều 6. Thẩm quyền, trình tự, thủ tục giao tài sản kết cấu hạ tầng cấp nước sạch cho cơ quan, đơn vị, doanh nghiệp quản lý tài sản quy định tại khoản 1 Điều 5 Nghị định này	nd433 2026 d6 dieu 6 tham quyen trinh tu thu tuc giao tai san ket cau ha tang cap nuoc sach cho co quan don vi doanh nghiep quan ly tai san quy dinh tai khoan 1 dieu 5 nghi dinh nay
+ND433_2026/D7	Điều 7. Thẩm quyền, trình tự, thủ tục giao tài sản kết cấu hạ tầng cấp nước sạch cho cơ quan chuyên môn về cấp nước sạch cấp tỉnh và phê duyệt phương án khai thác tài sản giao cho cơ quan chuyên môn về cấp nước sạch quy định tại khoản 2 Điều 5 Nghị định này	nd433 2026 d7 dieu 7 tham quyen trinh tu thu tuc giao tai san ket cau ha tang cap nuoc sach cho co quan chuyen mon ve cap nuoc sach cap tinh va phe duyet phuong an khai thac tai san giao cho co quan chuyen mon ve cap nuoc sach quy dinh tai khoan 2 dieu 5 nghi dinh nay
+ND433_2026/D8	Điều 8. Bán tài sản kết cấu hạ tầng cấp nước sạch	nd433 2026 d8 dieu 8 ban tai san ket cau ha tang cap nuoc sach
+ND433_2026/D9	Điều 9. Hồ sơ quản lý tài sản kết cấu hạ tầng cấp nước sạch	nd433 2026 d9 dieu 9 ho so quan ly tai san ket cau ha tang cap nuoc sach
+ND433_2026/D10	Điều 10. Kế toán tài sản kết cấu hạ tầng cấp nước sạch	nd433 2026 d10 dieu 10 ke toan tai san ket cau ha tang cap nuoc sach
+ND433_2026/D11	Điều 11. Bảo trì tài sản kết cấu hạ tầng cấp nước sạch	nd433 2026 d11 dieu 11 bao tri tai san ket cau ha tang cap nuoc sach
+ND433_2026/D12	Điều 12. Tổ chức thực hiện bảo trì tài sản kết cấu hạ tầng cấp nước sạch	nd433 2026 d12 dieu 12 to chuc thuc hien bao tri tai san ket cau ha tang cap nuoc sach
+ND433_2026/D13	Điều 13. Phương thức khai thác tài sản kết cấu hạ tầng cấp nước sạch	nd433 2026 d13 dieu 13 phuong thuc khai thac tai san ket cau ha tang cap nuoc sach
+ND433_2026/D14	Điều 14. Cơ quan, đơn vị quản lý tài sản, cơ quan chuyên môn về cấp nước sạch cấp tỉnh trực tiếp tổ chức khai thác tài sản kết cấu hạ tầng cấp nước sạch	nd433 2026 d14 dieu 14 co quan don vi quan ly tai san co quan chuyen mon ve cap nuoc sach cap tinh truc tiep to chuc khai thac tai san ket cau ha tang cap nuoc sach
+ND433_2026/D15	Điều 15. Cho thuê quyền khai thác tài sản kết cấu hạ tầng cấp nước sạch	nd433 2026 d15 dieu 15 cho thue quyen khai thac tai san ket cau ha tang cap nuoc sach
+ND433_2026/D16	Điều 16. Chuyển nhượng có thời hạn quyền khai thác tài sản kết cấu hạ tầng cấp nước sạch	nd433 2026 d16 dieu 16 chuyen nhuong co thoi han quyen khai thac tai san ket cau ha tang cap nuoc sach
+ND433_2026/D17	Điều 17. Giá cho thuê quyền khai thác, chuyển nhượng có thời hạn quyền khai thác tài sản kết cấu hạ tầng cấp nước sạch	nd433 2026 d17 dieu 17 gia cho thue quyen khai thac chuyen nhuong co thoi han quyen khai thac tai san ket cau ha tang cap nuoc sach
+ND433_2026/D18	Điều 18. Hình thức xử lý tài sản kết cấu hạ tầng cấp nước sạch	nd433 2026 d18 dieu 18 hinh thuc xu ly tai san ket cau ha tang cap nuoc sach
+ND433_2026/D19	Điều 19. Thu hồi tài sản kết cấu hạ tầng cấp nước sạch	nd433 2026 d19 dieu 19 thu hoi tai san ket cau ha tang cap nuoc sach
+ND433_2026/D20	Điều 20. Điều chuyển tài sản kết cấu hạ tầng cấp nước sạch	nd433 2026 d20 dieu 20 dieu chuyen tai san ket cau ha tang cap nuoc sach
+ND433_2026/D21	Điều 21. Chuyển giao tài sản kết cấu hạ tầng cấp nước sạch về địa phương quản lý, xử lý	nd433 2026 d21 dieu 21 chuyen giao tai san ket cau ha tang cap nuoc sach ve dia phuong quan ly xu ly
+ND433_2026/D22	Điều 22. Thanh lý tài sản kết cấu hạ tầng cấp nước sạch	nd433 2026 d22 dieu 22 thanh ly tai san ket cau ha tang cap nuoc sach
+ND433_2026/D23	Điều 23. Xử lý tài sản kết cấu hạ tầng cấp nước sạch trong trường hợp bị mất, bị hủy hoại	nd433 2026 d23 dieu 23 xu ly tai san ket cau ha tang cap nuoc sach trong truong hop bi mat bi huy hoai
+ND433_2026/D24	Điều 24. Quản lý, sử dụng số tiền thu được từ việc khai thác tài sản kết cấu hạ tầng cấp nước sạch	nd433 2026 d24 dieu 24 quan ly su dung so tien thu duoc tu viec khai thac tai san ket cau ha tang cap nuoc sach
+ND433_2026/D25	Điều 25. Quản lý, sử dụng số tiền thu được từ xử lý tài sản kết cấu hạ tầng cấp nước sạch	nd433 2026 d25 dieu 25 quan ly su dung so tien thu duoc tu xu ly tai san ket cau ha tang cap nuoc sach
+ND433_2026/D26	Điều 26. Sử dụng tài sản kết cấu hạ tầng cấp nước sạch để tham gia dự án đầu tư theo phương thức đối tác công tư và quản lý, sử dụng tài sản kết cấu hạ tầng cấp nước sạch được đầu tư theo phương thức đối tác công tư	nd433 2026 d26 dieu 26 su dung tai san ket cau ha tang cap nuoc sach de tham gia du an dau tu theo phuong thuc doi tac cong tu va quan ly su dung tai san ket cau ha tang cap nuoc sach duoc dau tu theo phuong thuc doi tac cong tu
+ND433_2026/D27	Điều 27. Báo cáo tài sản kết cấu hạ tầng cấp nước sạch	nd433 2026 d27 dieu 27 bao cao tai san ket cau ha tang cap nuoc sach
+ND433_2026/D28	Điều 28. Cơ sở dữ liệu về tài sản kết cấu hạ tầng cấp nước sạch	nd433 2026 d28 dieu 28 co so du lieu ve tai san ket cau ha tang cap nuoc sach
+ND433_2026/D29	Điều 29. Xử lý chuyển tiếp	nd433 2026 d29 dieu 29 xu ly chuyen tiep
+ND433_2026/D30	Điều 30. Trách nhiệm thi hành	nd433 2026 d30 dieu 30 trach nhiem thi hanh
+ND433_2026/D31	Điều 31. Sửa đổi, bổ sung một số điểm, khoản của các Nghị định quy định việc quản lý, sử dụng và khai thác tài sản kết cấu hạ tầng	nd433 2026 d31 dieu 31 sua doi bo sung mot so diem khoan cua cac nghi dinh quy dinh viec quan ly su dung va khai thac tai san ket cau ha tang
+ND433_2026/D32	Điều 32. Hiệu lực thi hành	nd433 2026 d32 dieu 32 hieu luc thi hanh
 ND53_2026/D1	Điều 1. Sửa đổi, bổ sung Điều 1 như sau:	nd53 2026 d1 dieu 1 sua doi bo sung dieu 1 nhu sau
 ND53_2026/D2	Điều 2. Sửa đổi, bổ sung khoản 1 Điều 7 như sau:	nd53 2026 d2 dieu 2 sua doi bo sung khoan 1 dieu 7 nhu sau
 ND53_2026/D3	Điều 3. Sửa đổi, bổ sung khoản 3 Điều 8 như sau:	nd53 2026 d3 dieu 3 sua doi bo sung khoan 3 dieu 8 nhu sau
@@ -2776,6 +3517,58 @@ ND68_2025/D1	Điều 1. Sửa đổi, bổ sung một số điều của Nghị 
 ND68_2025/D2	Điều 2. Bổ sung, thay thế, bãi bỏ một số từ, cụm từ, khoản thuộc điều và biểu mẫu của Nghị định số 118/2021/NĐ-CP ngày 23 tháng 12 năm 2021 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Xử lý vi phạm hành chính	nd68 2025 d2 dieu 2 bo sung thay the bai bo mot so tu cum tu khoan thuoc dieu va bieu mau cua nghi dinh so 118 2021 nd cp ngay 23 thang 12 nam 2021 cua chinh phu quy dinh chi tiet mot so dieu va bien phap thi hanh luat xu ly vi pham hanh chinh
 ND68_2025/D3	Điều 3. Điều khoản thi hành	nd68 2025 d3 dieu 3 dieu khoan thi hanh
 ND68_2025/D4	Điều 4. Trách nhiệm tổ chức thực hiện	nd68 2025 d4 dieu 4 trach nhiem to chuc thuc hien
+ND73_2026/D1	Điều 1. Phạm vi điều chỉnh, đối tượng áp dụng	nd73 2026 d1 dieu 1 pham vi dieu chinh doi tuong ap dung
+ND73_2026/D2	Điều 2. Nguyên tắc cân đối, quản lý và phân cấp ngân sách nhà nước	nd73 2026 d2 dieu 2 nguyen tac can doi quan ly va phan cap ngan sach nha nuoc
+ND73_2026/D3	Điều 3. Bội chi ngân sách nhà nước	nd73 2026 d3 dieu 3 boi chi ngan sach nha nuoc
+ND73_2026/D4	Điều 4. Quy định quản lý, hạch toán vay, trả nợ vay của ngân sách nhà nước	nd73 2026 d4 dieu 4 quy dinh quan ly hach toan vay tra no vay cua ngan sach nha nuoc
+ND73_2026/D5	Điều 5. Quản lý ngân sách nhà nước theo kết quả thực hiện nhiệm vụ	nd73 2026 d5 dieu 5 quan ly ngan sach nha nuoc theo ket qua thuc hien nhiem vu
+ND73_2026/D6	Điều 6. Quỹ tài chính nhà nước ngoài ngân sách	nd73 2026 d6 dieu 6 quy tai chinh nha nuoc ngoai ngan sach
+ND73_2026/D7	Điều 7. Quản lý nguồn tài trợ, đóng góp tự nguyện cho ngân sách nhà nước	nd73 2026 d7 dieu 7 quan ly nguon tai tro dong gop tu nguyen cho ngan sach nha nuoc
+ND73_2026/D8	Điều 8. Kinh phí hỗ trợ các tổ chức xã hội thực hiện các nhiệm vụ được Nhà nước giao	nd73 2026 d8 dieu 8 kinh phi ho tro cac to chuc xa hoi thuc hien cac nhiem vu duoc nha nuoc giao
+ND73_2026/D9	Điều 9. Thẩm quyền của Hội đồng nhân dân cấp tỉnh về quyết định chế độ, tiêu chuẩn, định mức chi ngân sách địa phương	nd73 2026 d9 dieu 9 tham quyen cua hoi dong nhan dan cap tinh ve quyet dinh che do tieu chuan dinh muc chi ngan sach dia phuong
+ND73_2026/D10	Điều 10. Sử dụng quỹ dự trữ tài chính	nd73 2026 d10 dieu 10 su dung quy du tru tai chinh
+ND73_2026/D11	Điều 11. Ứng dụng công nghệ thông tin và chuyển đổi số trong quản lý ngân sách nhà nước	nd73 2026 d11 dieu 11 ung dung cong nghe thong tin va chuyen doi so trong quan ly ngan sach nha nuoc
+ND73_2026/D12	Điều 12. Lập dự toán ngân sách nhà nước tại các cơ quan thu ngân sách	nd73 2026 d12 dieu 12 lap du toan ngan sach nha nuoc tai cac co quan thu ngan sach
+ND73_2026/D13	Điều 13. Lập dự toán ngân sách nhà nước tại các đơn vị dự toán ngân sách	nd73 2026 d13 dieu 13 lap du toan ngan sach nha nuoc tai cac don vi du toan ngan sach
+ND73_2026/D14	Điều 14. Lập dự toán ngân sách nhà nước, phương án phân bổ ngân sách trung ương và lập dự toán ngân sách địa phương	nd73 2026 d14 dieu 14 lap du toan ngan sach nha nuoc phuong an phan bo ngan sach trung uong va lap du toan ngan sach dia phuong
+ND73_2026/D15	Điều 15. Thời gian hướng dẫn lập, xây dựng, tổng hợp, quyết định và giao dự toán ngân sách nhà nước	nd73 2026 d15 dieu 15 thoi gian huong dan lap xay dung tong hop quyet dinh va giao du toan ngan sach nha nuoc
+ND73_2026/D16	Điều 16. Lập lại dự toán ngân sách nhà nước	nd73 2026 d16 dieu 16 lap lai du toan ngan sach nha nuoc
+ND73_2026/D17	Điều 17. Tổ chức thảo luận dự toán ngân sách nhà nước	nd73 2026 d17 dieu 17 to chuc thao luan du toan ngan sach nha nuoc
+ND73_2026/D18	Điều 18. Mẫu biểu lập dự toán ngân sách nhà nước	nd73 2026 d18 dieu 18 mau bieu lap du toan ngan sach nha nuoc
+ND73_2026/D19	Điều 19. Phân bổ và giao dự toán ngân sách nhà nước	nd73 2026 d19 dieu 19 phan bo va giao du toan ngan sach nha nuoc
+ND73_2026/D20	Điều 20. Tổ chức thu ngân sách nhà nước	nd73 2026 d20 dieu 20 to chuc thu ngan sach nha nuoc
+ND73_2026/D21	Điều 21. Tổ chức chi ngân sách nhà nước	nd73 2026 d21 dieu 21 to chuc chi ngan sach nha nuoc
+ND73_2026/D22	Điều 22. Tổ chức điều hành ngân sách nhà nước	nd73 2026 d22 dieu 22 to chuc dieu hanh ngan sach nha nuoc
+ND73_2026/D23	Điều 23. Nguyên tắc, tiêu chí và điều kiện ứng trước dự toán ngân sách năm sau	nd73 2026 d23 dieu 23 nguyen tac tieu chi va dieu kien ung truoc du toan ngan sach nam sau
+ND73_2026/D24	Điều 24. Phân bổ dự toán các khoản chưa phân bổ chi tiết đầu năm	nd73 2026 d24 dieu 24 phan bo du toan cac khoan chua phan bo chi tiet dau nam
+ND73_2026/D25	Điều 25. Sử dụng dự phòng ngân sách nhà nước	nd73 2026 d25 dieu 25 su dung du phong ngan sach nha nuoc
+ND73_2026/D26	Điều 26. Phân bổ sử dụng nguồn tăng thu so với dự toán, dự toán chi còn lại của cấp ngân sách	nd73 2026 d26 dieu 26 phan bo su dung nguon tang thu so voi du toan du toan chi con lai cua cap ngan sach
+ND73_2026/D27	Điều 27. Phân bổ, sử dụng nguồn dự phòng ngân sách nhà nước, nguồn tăng thu so với dự toán, dự toán chi còn lại của cấp ngân sách hằng năm cho các chương trình, nhiệm vụ, dự án ngoài kế hoạch đầu tư công trung hạn	nd73 2026 d27 dieu 27 phan bo su dung nguon du phong ngan sach nha nuoc nguon tang thu so voi du toan du toan chi con lai cua cap ngan sach hang nam cho cac chuong trinh nhiem vu du an ngoai ke hoach dau tu cong trung han
+ND73_2026/D28	Điều 28. Mở tài khoản tại Kho bạc Nhà nước	nd73 2026 d28 dieu 28 mo tai khoan tai kho bac nha nuoc
+ND73_2026/D29	Điều 29. Chế độ báo cáo	nd73 2026 d29 dieu 29 che do bao cao
+ND73_2026/D30	Điều 30. Khóa sổ kế toán và xử lý thu, chi ngân sách nhà nước cuối năm	nd73 2026 d30 dieu 30 khoa so ke toan va xu ly thu chi ngan sach nha nuoc cuoi nam
+ND73_2026/D31	Điều 31. Chuyển nguồn ngân sách từ năm trước sang năm sau	nd73 2026 d31 dieu 31 chuyen nguon ngan sach tu nam truoc sang nam sau
+ND73_2026/D32	Điều 32. Yêu cầu, trình tự xét duyệt, tổng hợp, báo cáo quyết toán ngân sách nhà nước	nd73 2026 d32 dieu 32 yeu cau trinh tu xet duyet tong hop bao cao quyet toan ngan sach nha nuoc
+ND73_2026/D33	Điều 33. Xử lý kết dư ngân sách nhà nước	nd73 2026 d33 dieu 33 xu ly ket du ngan sach nha nuoc
+ND73_2026/D34	Điều 34. Mẫu biểu báo cáo quyết toán ngân sách nhà nước	nd73 2026 d34 dieu 34 mau bieu bao cao quyet toan ngan sach nha nuoc
+ND73_2026/D35	Điều 35. Phạm vi, đối tượng thực hiện công khai ngân sách nhà nước	nd73 2026 d35 dieu 35 pham vi doi tuong thuc hien cong khai ngan sach nha nuoc
+ND73_2026/D36	Điều 36. Trách nhiệm của các cơ quan, đơn vị trong công khai ngân sách nhà nước	nd73 2026 d36 dieu 36 trach nhiem cua cac co quan don vi trong cong khai ngan sach nha nuoc
+ND73_2026/D37	Điều 37. Thời điểm thực hiện công khai ngân sách	nd73 2026 d37 dieu 37 thoi diem thuc hien cong khai ngan sach
+ND73_2026/D38	Điều 38. Hình thức, chỉ tiêu, mẫu biểu và chế độ báo cáo công khai ngân sách nhà nước	nd73 2026 d38 dieu 38 hinh thuc chi tieu mau bieu va che do bao cao cong khai ngan sach nha nuoc
+ND73_2026/D39	Điều 39. Trách nhiệm của cơ quan nhà nước trong việc kiểm tra, giám sát thực hiện công khai ngân sách nhà nước	nd73 2026 d39 dieu 39 trach nhiem cua co quan nha nuoc trong viec kiem tra giam sat thuc hien cong khai ngan sach nha nuoc
+ND73_2026/D40	Điều 40. Giám sát ngân sách nhà nước của cộng đồng	nd73 2026 d40 dieu 40 giam sat ngan sach nha nuoc cua cong dong
+ND73_2026/D41	Điều 41. Nguyên tắc thực hiện	nd73 2026 d41 dieu 41 nguyen tac thuc hien
+ND73_2026/D42	Điều 42. Lập kế hoạch đầu tư công trung hạn, lập dự toán, thanh toán, quyết toán ngân sách nhà nước hằng năm và quyết toán dự án hoàn thành đối với các dự án đầu tư trên địa bàn thuộc nhiệm vụ chi của ngân sách cấp trên trực tiếp và hỗ trợ địa phương khác	nd73 2026 d42 dieu 42 lap ke hoach dau tu cong trung han lap du toan thanh toan quyet toan ngan sach nha nuoc hang nam va quyet toan du an hoan thanh doi voi cac du an dau tu tren dia ban thuoc nhiem vu chi cua ngan sach cap tren truc tiep va ho tro dia phuong khac
+ND73_2026/D43	Điều 43. Quản lý công trình kết cấu hạ tầng sau đầu tư	nd73 2026 d43 dieu 43 quan ly cong trinh ket cau ha tang sau dau tu
+ND73_2026/D44	Điều 44. Đối tượng lập kế hoạch tài chính 05 năm	nd73 2026 d44 dieu 44 doi tuong lap ke hoach tai chinh 05 nam
+ND73_2026/D45	Điều 45. Căn cứ lập kế hoạch tài chính 05 năm	nd73 2026 d45 dieu 45 can cu lap ke hoach tai chinh 05 nam
+ND73_2026/D46	Điều 46. Yêu cầu lập kế hoạch tài chính 05 năm	nd73 2026 d46 dieu 46 yeu cau lap ke hoach tai chinh 05 nam
+ND73_2026/D47	Điều 47. Nội dung kế hoạch tài chính 05 năm	nd73 2026 d47 dieu 47 noi dung ke hoach tai chinh 05 nam
+ND73_2026/D48	Điều 48. Trình tự lập kế hoạch tài chính 05 năm	nd73 2026 d48 dieu 48 trinh tu lap ke hoach tai chinh 05 nam
+ND73_2026/D49	Điều 49. Trách nhiệm của các cơ quan trong lập kế hoạch tài chính 05 năm	nd73 2026 d49 dieu 49 trach nhiem cua cac co quan trong lap ke hoach tai chinh 05 nam
+ND73_2026/D50	Điều 50. Điều khoản chuyển tiếp	nd73 2026 d50 dieu 50 dieu khoan chuyen tiep
+ND73_2026/D51	Điều 51. Điều khoản thi hành	nd73 2026 d51 dieu 51 dieu khoan thi hanh
+ND73_2026/D52	Điều 52. Trách nhiệm thi hành	nd73 2026 d52 dieu 52 trach nhiem thi hanh
 ND74_2026/D1	Điều 1. Phạm vi điều chỉnh	nd74 2026 d1 dieu 1 pham vi dieu chinh
 ND74_2026/D2	Điều 2. Đối tượng áp dụng	nd74 2026 d2 dieu 2 doi tuong ap dung
 ND74_2026/D3	Điều 3. Giải thích từ ngữ	nd74 2026 d3 dieu 3 giai thich tu ngu
@@ -2962,12 +3755,306 @@ ND85_2024/D27	Điều 27. Sửa đổi, bổ sung, bãi bỏ một số điều,
 ND85_2024/D28	Điều 28. Tổ chức thực hiện	nd85 2024 d28 dieu 28 to chuc thuc hien
 ND85_2024/D29	Điều 29. Điều khoản chuyển tiếp	nd85 2024 d29 dieu 29 dieu khoan chuyen tiep
 ND85_2024/D30	Điều 30. Hiệu lực thi hành	nd85 2024 d30 dieu 30 hieu luc thi hanh
+NQ08_CM/D1	Điều 1. Phạm vi điều chỉnh	nq08 cm d1 dieu 1 pham vi dieu chinh
+NQ08_CM/D2	Điều 2. Đối tượng áp dụng	nq08 cm d2 dieu 2 doi tuong ap dung
+NQ08_CM/D3	Điều 3. Nội dung và mức chi	nq08 cm d3 dieu 3 noi dung va muc chi
+NQ08_CM/D4	Điều 4. Nguồn kinh phí thực hiện	nq08 cm d4 dieu 4 nguon kinh phi thuc hien
+NQ08_CM/D5	Điều 5. Hiệu lực thi hành	nq08 cm d5 dieu 5 hieu luc thi hanh
+NQ08_CM/D6	Điều 6. Tổ chức thực hiện	nq08 cm d6 dieu 6 to chuc thuc hien
+NQ09_CM/D1	Điều 1. Phạm vi điều chỉnh	nq09 cm d1 dieu 1 pham vi dieu chinh
+NQ09_CM/D2	Điều 2. Đối tượng áp dụng	nq09 cm d2 dieu 2 doi tuong ap dung
+NQ09_CM/D3	Điều 3. Thanh toán tiền chi phí đi lại	nq09 cm d3 dieu 3 thanh toan tien chi phi di lai
+NQ09_CM/D4	Điều 4. Thanh toán phụ cấp lưu trú	nq09 cm d4 dieu 4 thanh toan phu cap luu tru
+NQ09_CM/D5	Điều 5. Thanh toán tiền phòng nghỉ	nq09 cm d5 dieu 5 thanh toan tien phong nghi
+NQ09_CM/D6	Điều 6. Thanh toán khoán tiền công tác phí theo tháng	nq09 cm d6 dieu 6 thanh toan khoan tien cong tac phi theo thang
+NQ09_CM/D7	Điều 7. Mức chi tổ chức hội nghị	nq09 cm d7 dieu 7 muc chi to chuc hoi nghi
+NQ09_CM/D8	Điều 8. Quy định trách nhiệm tổ chức thực hiện	nq09 cm d8 dieu 8 quy dinh trach nhiem to chuc thuc hien
+NQ09_CM/D9	Điều 9. Hiệu lực thi hành	nq09 cm d9 dieu 9 hieu luc thi hanh
+NQ09_CM/D10	Điều 10. Tổ chức thực hiện	nq09 cm d10 dieu 10 to chuc thuc hien
 NQ12_2026/D1	Điều 1. Phạm vi điều chỉnh, đối tượng áp dụng	nq12 2026 d1 dieu 1 pham vi dieu chinh doi tuong ap dung
 NQ12_2026/D2	Điều 2. Vận hành hồ chứa trong tình huống khẩn cấp	nq12 2026 d2 dieu 2 van hanh ho chua trong tinh huong khan cap
 NQ12_2026/D3	Điều 3. Điều khoản thi hành	nq12 2026 d3 dieu 3 dieu khoan thi hanh
+NQ64_CM/D1	Điều 1. Phạm vi điều chỉnh	nq64 cm d1 dieu 1 pham vi dieu chinh
+NQ64_CM/D2	Điều 2. Đối tượng áp dụng	nq64 cm d2 dieu 2 doi tuong ap dung
+NQ64_CM/D3	Điều 3. Nguyên tắc chung	nq64 cm d3 dieu 3 nguyen tac chung
+NQ64_CM/D4	Điều 4. Nguồn thu ngân sách địa phương hưởng 100% phân cấp cho ngân sách cấp tỉnh hưởng 100%	nq64 cm d4 dieu 4 nguon thu ngan sach dia phuong huong 100 phan cap cho ngan sach cap tinh huong 100
+NQ64_CM/D5	Điều 5. Nguồn thu ngân sách địa phương hưởng 100% phân cấp cho ngân sách cấp xã hưởng 100%	nq64 cm d5 dieu 5 nguon thu ngan sach dia phuong huong 100 phan cap cho ngan sach cap xa huong 100
+NQ64_CM/D6	Điều 6. Các khoản thu phân chia quy định tại khoản 2 Điều 36 Luật	nq64 cm d6 dieu 6 cac khoan thu phan chia quy dinh tai khoan 2 dieu 36 luat
+NQ64_CM/D7	Điều 7. Thu bổ sung từ ngân sách cấp trên, bội chi ngân sách địa phương cấp tỉnh	nq64 cm d7 dieu 7 thu bo sung tu ngan sach cap tren boi chi ngan sach dia phuong cap tinh
+NQ64_CM/D8	Điều 8. Nhiệm vụ chi ngân sách cấp tỉnh	nq64 cm d8 dieu 8 nhiem vu chi ngan sach cap tinh
+NQ64_CM/D9	Điều 9. Nhiệm vụ chi ngân sách cấp xã	nq64 cm d9 dieu 9 nhiem vu chi ngan sach cap xa
+NQ64_CM/D10	Điều 10. Hiệu lực thi hành	nq64 cm d10 dieu 10 hieu luc thi hanh
+NQ64_CM/D11	Điều 11. Tổ chức thực hiện	nq64 cm d11 dieu 11 to chuc thuc hien
+NQ65_CM/D1	Điều 1. Phạm vi điều chỉnh	nq65 cm d1 dieu 1 pham vi dieu chinh
+NQ65_CM/D2	Điều 2. Đối tượng áp dụng	nq65 cm d2 dieu 2 doi tuong ap dung
+NQ65_CM/D3	Điều 3. Mức chi đón, tiễn khách tại sân bay	nq65 cm d3 dieu 3 muc chi don tien khach tai san bay
+NQ65_CM/D4	Điều 4. Mức chi thuê chỗ ở	nq65 cm d4 dieu 4 muc chi thue cho o
+NQ65_CM/D5	Điều 5. Mức chi ăn hàng ngày (bao gồm 2 bữa trưa, tối)	nq65 cm d5 dieu 5 muc chi an hang ngay bao gom 2 bua trua toi
+NQ65_CM/D6	Điều 6. Mức chi tổ chức chiêu đãi	nq65 cm d6 dieu 6 muc chi to chuc chieu dai
+NQ65_CM/D7	Điều 7. Mức chi tiếp xã giao và các buổi làm việc	nq65 cm d7 dieu 7 muc chi tiep xa giao va cac buoi lam viec
+NQ65_CM/D8	Điều 8. Mức chi dịch thuật	nq65 cm d8 dieu 8 muc chi dich thuat
+NQ65_CM/D9	Điều 9. Mức chi văn hóa, văn nghệ và tặng phẩm	nq65 cm d9 dieu 9 muc chi van hoa van nghe va tang pham
+NQ65_CM/D10	Điều 10. Mức chi khi đưa đoàn khách nước ngoài đi công tác địa phương và cơ sở	nq65 cm d10 dieu 10 muc chi khi dua doan khach nuoc ngoai di cong tac dia phuong va co so
+NQ65_CM/D11	Điều 11. Mức chi đưa khách đi tham quan	nq65 cm d11 dieu 11 muc chi dua khach di tham quan
+NQ65_CM/D12	Điều 12. Mức chi tiếp khách trong trường hợp đoàn vào làm việc với nhiều cơ quan, đơn vị	nq65 cm d12 dieu 12 muc chi tiep khach trong truong hop doan vao lam viec voi nhieu co quan don vi
+NQ65_CM/D13	Điều 13. Mức chi tiếp khách đối với các đoàn khách nước ngoài vào làm việc tại tỉnh do khách tự túc ăn, ở; tỉnh chi các khoản đón tiếp, đối ngoại khác	nq65 cm d13 dieu 13 muc chi tiep khach doi voi cac doan khach nuoc ngoai vao lam viec tai tinh do khach tu tuc an o tinh chi cac khoan don tiep doi ngoai khac
+NQ65_CM/D14	Điều 14. Đối với các đoàn khách nước ngoài vào làm việc tại địa phương do khách tự túc mọi chi phí	nq65 cm d14 dieu 14 doi voi cac doan khach nuoc ngoai vao lam viec tai dia phuong do khach tu tuc moi chi phi
+NQ65_CM/D15	Điều 15. Mức chi hội nghị, hội thảo quốc tế tổ chức tại địa phương do địa phương đài thọ toàn bộ chi phí	nq65 cm d15 dieu 15 muc chi hoi nghi hoi thao quoc te to chuc tai dia phuong do dia phuong dai tho toan bo chi phi
+NQ65_CM/D16	Điều 16. Mức chi hội nghị, hội thảo quốc tế tổ chức tại địa phương do địa phương và nước ngoài phối hợp tổ chức	nq65 cm d16 dieu 16 muc chi hoi nghi hoi thao quoc te to chuc tai dia phuong do dia phuong va nuoc ngoai phoi hop to chuc
+NQ65_CM/D17	Điều 17. Mức chi giải khát	nq65 cm d17 dieu 17 muc chi giai khat
+NQ65_CM/D18	Điều 18. Mức chi mời cơm	nq65 cm d18 dieu 18 muc chi moi com
+NQ65_CM/D19	Điều 19. Mức chi phiên dịch tiếng dân tộc trong trường hợp tiếp khách dân tộc thiểu số	nq65 cm d19 dieu 19 muc chi phien dich tieng dan toc trong truong hop tiep khach dan toc thieu so
+NQ65_CM/D20	Điều 20. Các nội dung không quy định tại Nghị quyết này được thực hiện theo quy định tại Thông tư số 35/2026/TT-BTC.	nq65 cm d20 dieu 20 cac noi dung khong quy dinh tai nghi quyet nay duoc thuc hien theo quy dinh tai thong tu so 35 2026 tt btc
+NQ65_CM/D21	Điều 21. Nguồn kinh phí thực hiện	nq65 cm d21 dieu 21 nguon kinh phi thuc hien
+NQ65_CM/D22	Điều 22. Điều khoản chuyển tiếp	nq65 cm d22 dieu 22 dieu khoan chuyen tiep
+NQ65_CM/QDBH	Phụ lục QĐ. Nghị quyết ban hành: hiệu lực, thay thế	nq65 cm qdbh phu luc qd nghi quyet ban hanh hieu luc thay the
+NQ76_CM/D1	Điều 1. Phạm vi điều chỉnh	nq76 cm d1 dieu 1 pham vi dieu chinh
+NQ76_CM/D2	Điều 2. Đối tượng áp dụng	nq76 cm d2 dieu 2 doi tuong ap dung
+NQ76_CM/D3	Điều 3. Nguyên tắc, tiêu chí và phương pháp tính toán một số định mức phân bổ dự toán chi thường xuyên	nq76 cm d3 dieu 3 nguyen tac tieu chi va phuong phap tinh toan mot so dinh muc phan bo du toan chi thuong xuyen
+NQ76_CM/D4	Điều 4. Định mức phân bổ chi các hoạt động kinh tế	nq76 cm d4 dieu 4 dinh muc phan bo chi cac hoat dong kinh te
+NQ76_CM/D5	Điều 5. Định mức phân bổ chi sự nghiệp giáo dục	nq76 cm d5 dieu 5 dinh muc phan bo chi su nghiep giao duc
+NQ76_CM/D6	Điều 6. Định mức phân bổ chi sự nghiệp đào tạo và dạy nghề	nq76 cm d6 dieu 6 dinh muc phan bo chi su nghiep dao tao va day nghe
+NQ76_CM/D7	Điều 7. Định mức phân bổ chi sự nghiệp y tế, dân số và gia đình	nq76 cm d7 dieu 7 dinh muc phan bo chi su nghiep y te dan so va gia dinh
+NQ76_CM/D8	Điều 8. Định mức phân bổ chi sự nghiệp khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số	nq76 cm d8 dieu 8 dinh muc phan bo chi su nghiep khoa hoc cong nghe doi moi sang tao va chuyen doi so
+NQ76_CM/D9	Điều 9. Định mức phân bổ chi sự nghiệp bảo vệ môi trường	nq76 cm d9 dieu 9 dinh muc phan bo chi su nghiep bao ve moi truong
+NQ76_CM/D10	Điều 10. Định mức phân bổ chi sự nghiệp văn hóa - thông tin	nq76 cm d10 dieu 10 dinh muc phan bo chi su nghiep van hoa thong tin
+NQ76_CM/D11	Điều 11. Định mức phân bổ chi sự nghiệp thể dục, thể thao	nq76 cm d11 dieu 11 dinh muc phan bo chi su nghiep the duc the thao
+NQ76_CM/D12	Điều 12. Định mức phân bổ chi sự nghiệp phát thanh, truyền hình	nq76 cm d12 dieu 12 dinh muc phan bo chi su nghiep phat thanh truyen hinh
+NQ76_CM/D13	Điều 13. Định mức phân bổ chi bảo đảm xã hội	nq76 cm d13 dieu 13 dinh muc phan bo chi bao dam xa hoi
+NQ76_CM/D14	Điều 14. Định mức phân bổ chi quản lý nhà nước, Đảng, Đoàn thể; các tổ chức xã hội và một số đơn vị sự nghiệp công lập	nq76 cm d14 dieu 14 dinh muc phan bo chi quan ly nha nuoc dang doan the cac to chuc xa hoi va mot so don vi su nghiep cong lap
+NQ76_CM/D15	Điều 15. Định mức phân bổ chi quốc phòng	nq76 cm d15 dieu 15 dinh muc phan bo chi quoc phong
+NQ76_CM/D16	Điều 16. Định mức phân bổ chi an ninh, trật tự, an toàn xã hội	nq76 cm d16 dieu 16 dinh muc phan bo chi an ninh trat tu an toan xa hoi
+NQ76_CM/D17	Điều 17. Định mức phân bổ chi khác ngân sách	nq76 cm d17 dieu 17 dinh muc phan bo chi khac ngan sach
+NQ76_CM/D18	Điều 18. Định mức phân bổ dự phòng ngân sách	nq76 cm d18 dieu 18 dinh muc phan bo du phong ngan sach
+NQ76_CM/D19	Điều 19. Hiệu lực thi hành	nq76 cm d19 dieu 19 hieu luc thi hanh
+NQ76_CM/D20	Điều 20. Tổ chức thực hiện	nq76 cm d20 dieu 20 to chuc thuc hien
+QD003_CM/D1	Điều 1. Vị trí và chức năng	qd003 cm d1 dieu 1 vi tri va chuc nang
+QD003_CM/D2	Điều 2. Nhiệm vụ và quyền hạn	qd003 cm d2 dieu 2 nhiem vu va quyen han
+QD003_CM/D3	Điều 3. Cơ cấu tổ chức	qd003 cm d3 dieu 3 co cau to chuc
+QD003_CM/D4	Điều 4. Biên chế	qd003 cm d4 dieu 4 bien che
+QD003_CM/D5	Điều 5. Nguyên tắc hoạt động	qd003 cm d5 dieu 5 nguyen tac hoat dong
+QD003_CM/D6	Điều 6. Bổ nhiệm, bổ nhiệm lại, miễn nhiệm, cho từ chức, điều động, luân chuyển, biệt phái, khen thưởng, kỷ luật, nghỉ hưu và thực hiện chế độ, chính sách	qd003 cm d6 dieu 6 bo nhiem bo nhiem lai mien nhiem cho tu chuc dieu dong luan chuyen biet phai khen thuong ky luat nghi huu va thuc hien che do chinh sach
+QD003_CM/D7	Điều 7. Mối quan hệ công tác giữa Sở Nông nghiệp và Môi trường với	qd003 cm d7 dieu 7 moi quan he cong tac giua so nong nghiep va moi truong voi
+QD003_CM/D8	Điều 8. Mối quan hệ công tác giữa Sở Nông nghiệp và Môi trường với	qd003 cm d8 dieu 8 moi quan he cong tac giua so nong nghiep va moi truong voi
+QD003_CM/D9	Điều 9. Mối quan hệ công tác giữa Sở Nông nghiệp và Môi trường với các sở, ban, ngành, Ủy ban Mặt trận Tổ quốc Việt Nam và các tổ chức chính trị - xã hội cấp tỉnh	qd003 cm d9 dieu 9 moi quan he cong tac giua so nong nghiep va moi truong voi cac so ban nganh uy ban mat tran to quoc viet nam va cac to chuc chinh tri xa hoi cap tinh
+QD003_CM/D10	Điều 10. Mối quan hệ công tác giữa Sở Nông nghiệp và Môi trường với	qd003 cm d10 dieu 10 moi quan he cong tac giua so nong nghiep va moi truong voi
+QD003_CM/D11	Điều 11. Mối quan hệ công tác giữa Sở Nông nghiệp và Môi trường với	qd003 cm d11 dieu 11 moi quan he cong tac giua so nong nghiep va moi truong voi
+QD003_CM/D12	Điều 12. Hiệu lực thi hành	qd003 cm d12 dieu 12 hieu luc thi hanh
+QD003_CM/D13	Điều 13. Trách nhiệm thi hành	qd003 cm d13 dieu 13 trach nhiem thi hanh
+QD064_CM/D1	Điều 1. Phạm vi điều chỉnh	qd064 cm d1 dieu 1 pham vi dieu chinh
+QD064_CM/D2	Điều 2. Đối tượng áp dụng	qd064 cm d2 dieu 2 doi tuong ap dung
+QD064_CM/D3	Điều 3. Thẩm quyền ban hành tiêu chuẩn, định mức sử dụng máy móc, thiết bị chuyên dùng phục vụ công tác có giá mua dưới 500 triệu đồng/01 đơn vị tài sản	qd064 cm d3 dieu 3 tham quyen ban hanh tieu chuan dinh muc su dung may moc thiet bi chuyen dung phuc vu cong tac co gia mua duoi 500 trieu dong 01 don vi tai san
+QD064_CM/D4	Điều 4. Hiệu lực thi hành	qd064 cm d4 dieu 4 hieu luc thi hanh
+QD064_CM/D5	Điều 5. Điều khoản chuyển tiếp	qd064 cm d5 dieu 5 dieu khoan chuyen tiep
+QD064_CM/D6	Điều 6. Tổ chức thực hiện	qd064 cm d6 dieu 6 to chuc thuc hien
+QD07_CM/D1	Điều 1. Phạm vi điều chỉnh	qd07 cm d1 dieu 1 pham vi dieu chinh
+QD07_CM/D2	Điều 2. Đối tượng áp dụng	qd07 cm d2 dieu 2 doi tuong ap dung
+QD07_CM/D3	Điều 3. Nguyên tắc phân cấp	qd07 cm d3 dieu 3 nguyen tac phan cap
+QD07_CM/D4	Điều 4. Phân cấp thẩm quyền quyết định giao, thu hồi, điều chuyển, bán, thanh lý, tiêu hủy, xử lý tài sản công trong trường hợp bị mất, bị hủy hoại thuộc thẩm quyền quyết định của Chủ tịch Ủy ban nhân dân tỉnh theo quy định điểm b khoản 4 Điều 6, khoản 3 Điều 17, điểm d khoản 1 Điều 20, điểm b khoản 2 Điều 22, khoản 2 Điều 28, khoản 2 Điều 32, khoản 2 Điều 34 Nghị định số 186/2025/NĐ-CP	qd07 cm d4 dieu 4 phan cap tham quyen quyet dinh giao thu hoi dieu chuyen ban thanh ly tieu huy xu ly tai san cong trong truong hop bi mat bi huy hoai thuoc tham quyen quyet dinh cua chu tich uy ban nhan dan tinh theo quy dinh diem b khoan 4 dieu 6 khoan 3 dieu 17 diem d khoan 1 dieu 20 diem b khoan 2 dieu 22 khoan 2 dieu 28 khoan 2 dieu 32 khoan 2 dieu 34 nghi dinh so 186 2025 nd cp
+QD07_CM/D5	Điều 5. Phân cấp thẩm quyền quyết định khai thác tài sản công tại cơ quan nhà nước thuộc thẩm quyền quyết định của Chủ tịch Ủy ban nhân dân tỉnh theo quy định điểm b khoản 6 Điều 14 Nghị định số 186/2025/NĐ-CP	qd07 cm d5 dieu 5 phan cap tham quyen quyet dinh khai thac tai san cong tai co quan nha nuoc thuoc tham quyen quyet dinh cua chu tich uy ban nhan dan tinh theo quy dinh diem b khoan 6 dieu 14 nghi dinh so 186 2025 nd cp
+QD07_CM/D6	Điều 6. Phân cấp thẩm quyền quyết định khai thác tài sản công tại đơn vị sự nghiệp công lập thuộc thẩm quyền quyết định của Chủ tịch Ủy ban nhân dân tỉnh theo quy định điểm b khoản 6 Điều 50 Nghị định số 186/2025/NĐ-CP	qd07 cm d6 dieu 6 phan cap tham quyen quyet dinh khai thac tai san cong tai don vi su nghiep cong lap thuoc tham quyen quyet dinh cua chu tich uy ban nhan dan tinh theo quy dinh diem b khoan 6 dieu 50 nghi dinh so 186 2025 nd cp
+QD07_CM/D7	Điều 7. Phân cấp thẩm quyền quyết định bán tài sản công tại đơn vị sự nghiệp công lập thuộc thẩm quyền quyết định của Chủ tịch Ủy ban nhân dân tỉnh theo quy định điểm b khoản 2 Điều 58 Nghị định số 186/2025/NĐ-CP được sửa đổi, bổ sung bởi khoản 3 Điều 6 Nghị định số 286/2025/NĐ-CP	qd07 cm d7 dieu 7 phan cap tham quyen quyet dinh ban tai san cong tai don vi su nghiep cong lap thuoc tham quyen quyet dinh cua chu tich uy ban nhan dan tinh theo quy dinh diem b khoan 2 dieu 58 nghi dinh so 186 2025 nd cp duoc sua doi bo sung boi khoan 3 dieu 6 nghi dinh so 286 2025 nd cp
+QD07_CM/D8	Điều 8. Phân cấp thẩm quyền quyết định thanh lý tài sản công tại đơn vị sự nghiệp công lập thuộc thẩm quyền quyết định của Chủ tịch Ủy ban nhân dân tỉnh theo quy định điểm b khoản 2 Điều 59 Nghị định số 186/2025/NĐ-CP được sửa đổi, bổ sung bởi khoản 3 Điều 6 Nghị định số 286/2025/NĐ-CP	qd07 cm d8 dieu 8 phan cap tham quyen quyet dinh thanh ly tai san cong tai don vi su nghiep cong lap thuoc tham quyen quyet dinh cua chu tich uy ban nhan dan tinh theo quy dinh diem b khoan 2 dieu 59 nghi dinh so 186 2025 nd cp duoc sua doi bo sung boi khoan 3 dieu 6 nghi dinh so 286 2025 nd cp
+QD07_CM/D9	Điều 9. Phân cấp thẩm quyền quyết định thu hồi, điều chuyển tài sản công tại đơn vị sự nghiệp công lập thuộc thẩm quyền quyết định của Chủ tịch Ủy ban nhân dân tỉnh theo quy định khoản 2 Điều 56, khoản 2 Điều 57 Nghị định số 186/2025/NĐ-CP	qd07 cm d9 dieu 9 phan cap tham quyen quyet dinh thu hoi dieu chuyen tai san cong tai don vi su nghiep cong lap thuoc tham quyen quyet dinh cua chu tich uy ban nhan dan tinh theo quy dinh khoan 2 dieu 56 khoan 2 dieu 57 nghi dinh so 186 2025 nd cp
+QD07_CM/D10	Điều 10. Phân cấp thẩm quyền quyết định tiêu hủy tài sản công, xử lý tài sản công tại đơn vị sự nghiệp công lập trong trường hợp bị mất, bị hủy hoại thuộc thẩm quyền quyết định của Chủ tịch Ủy ban nhân dân tỉnh theo quy định khoản 1 Điều 60, khoản 2 Điều 61 Nghị định số 186/2025/NĐ-CP	qd07 cm d10 dieu 10 phan cap tham quyen quyet dinh tieu huy tai san cong xu ly tai san cong tai don vi su nghiep cong lap trong truong hop bi mat bi huy hoai thuoc tham quyen quyet dinh cua chu tich uy ban nhan dan tinh theo quy dinh khoan 1 dieu 60 khoan 2 dieu 61 nghi dinh so 186 2025 nd cp
+QD07_CM/D11	Điều 11. Phân cấp thẩm quyền quyết định phê duyệt phương án xử lý tài sản phục vụ hoạt động của dự án sử dụng vốn nhà nước thuộc thẩm quyền quyết định của Chủ tịch Ủy ban nhân dân tỉnh theo quy định khoản 2 Điều 91 Nghị định số 186/2025/NĐ-CP	qd07 cm d11 dieu 11 phan cap tham quyen quyet dinh phe duyet phuong an xu ly tai san phuc vu hoat dong cua du an su dung von nha nuoc thuoc tham quyen quyet dinh cua chu tich uy ban nhan dan tinh theo quy dinh khoan 2 dieu 91 nghi dinh so 186 2025 nd cp
+QD07_CM/D12	Điều 12. Hiệu lực thi hành	qd07 cm d12 dieu 12 hieu luc thi hanh
+QD07_CM/D13	Điều 13. Điều khoản chuyển tiếp	qd07 cm d13 dieu 13 dieu khoan chuyen tiep
+QD07_CM/D14	Điều 14. Trách nhiệm thi hành	qd07 cm d14 dieu 14 trach nhiem thi hanh
+QD108_CM/D1	Điều 1. Phạm vi điều chỉnh	qd108 cm d1 dieu 1 pham vi dieu chinh
+QD108_CM/D2	Điều 2. Đối tượng áp dụng	qd108 cm d2 dieu 2 doi tuong ap dung
+QD108_CM/D3	Điều 3. Nguồn vốn hỗ trợ	qd108 cm d3 dieu 3 nguon von ho tro
+QD108_CM/D4	Điều 4. Hỗ trợ tái định cư	qd108 cm d4 dieu 4 ho tro tai dinh cu
+QD108_CM/D5	Điều 5. Hỗ trợ ổn định đời sống, sản xuất cho người dân sau tái định cư	qd108 cm d5 dieu 5 ho tro on dinh doi song san xuat cho nguoi dan sau tai dinh cu
+QD108_CM/D6	Điều 6. Hiệu lực thi hành	qd108 cm d6 dieu 6 hieu luc thi hanh
+QD108_CM/D7	Điều 7. Tổ chức thực hiện	qd108 cm d7 dieu 7 to chuc thuc hien
+QD108_CM/D8	Điều 8. Trách nhiệm thi hành	qd108 cm d8 dieu 8 trach nhiem thi hanh
+QD127_CM/D1	Điều 1. Phạm vi điều chỉnh	qd127 cm d1 dieu 1 pham vi dieu chinh
+QD127_CM/D2	Điều 2. Đối tượng áp dụng	qd127 cm d2 dieu 2 doi tuong ap dung
+QD127_CM/D3	Điều 3. Phân cấp thẩm quyền quyết định tiêu chuẩn, định mức diện tích chuyên dùng	qd127 cm d3 dieu 3 phan cap tham quyen quyet dinh tieu chuan dinh muc dien tich chuyen dung
+QD127_CM/D4	Điều 4. Phân cấp thẩm quyền quyết định tiêu chuẩn, định mức diện tích công trình sự nghiệp	qd127 cm d4 dieu 4 phan cap tham quyen quyet dinh tieu chuan dinh muc dien tich cong trinh su nghiep
+QD127_CM/D5	Điều 5. Hiệu lực thi hành	qd127 cm d5 dieu 5 hieu luc thi hanh
+QD127_CM/D6	Điều 6. Tổ chức thực hiện	qd127 cm d6 dieu 6 to chuc thuc hien
+QD152_CM/D1	Điều 1. Phạm vi điều chỉnh	qd152 cm d1 dieu 1 pham vi dieu chinh
+QD152_CM/D2	Điều 2. Đối tượng áp dụng	qd152 cm d2 dieu 2 doi tuong ap dung
+QD152_CM/D3	Điều 3. Nguyên tắc xác định thẩm quyền	qd152 cm d3 dieu 3 nguyen tac xac dinh tham quyen
+QD152_CM/D4	Điều 4. Thẩm quyền quyết định phê duyệt chủ trương và dự kiến kinh phí thực hiện mua sắm, sửa chữa, cải tạo, nâng cấp tài sản, trang thiết bị, thuê hàng hóa, dịch vụ	qd152 cm d4 dieu 4 tham quyen quyet dinh phe duyet chu truong va du kien kinh phi thuc hien mua sam sua chua cai tao nang cap tai san trang thiet bi thue hang hoa dich vu
+QD152_CM/D5	Điều 5. Thẩm quyền quyết định phê duyệt chủ trương và dự kiến chi phí thực hiện sửa chữa, cải tạo, nâng cấp, mở rộng, xây dựng mới hạng mục công trình trong các dự án đã đầu tư xây dựng	qd152 cm d5 dieu 5 tham quyen quyet dinh phe duyet chu truong va du kien chi phi thuc hien sua chua cai tao nang cap mo rong xay dung moi hang muc cong trinh trong cac du an da dau tu xay dung
+QD152_CM/D6	Điều 6. Thẩm quyền quyết định phê duyệt dự kiến chi phí thực hiện hoạt động quy hoạch	qd152 cm d6 dieu 6 tham quyen quyet dinh phe duyet du kien chi phi thuc hien hoat dong quy hoach
+QD152_CM/D7	Điều 7. Trách nhiệm của các cơ quan, đơn vị được giao thẩm quyền quyết định phê duyệt	qd152 cm d7 dieu 7 trach nhiem cua cac co quan don vi duoc giao tham quyen quyet dinh phe duyet
+QD152_CM/D8	Điều 8. Tổ chức thực hiện	qd152 cm d8 dieu 8 to chuc thuc hien
+QD152_CM/D9	Điều 9. Hiệu lực thi hành	qd152 cm d9 dieu 9 hieu luc thi hanh
 QD1538/D1	Điều 1. Đính chính lỗi kỹ thuật trình bày tại Điều 4, Điều 11, Phụ lục I, Phụ lục II và Phụ lục III Thông tư số 36/2026/TT-BXD ngày 26 tháng 6 năm 2026 của Bộ trưởng Bộ Xây dựng hướng dẫn một số nội dung, phương pháp xác định và quản lý chi phí đầu tư xây dựng.	qd1538 d1 dieu 1 dinh chinh loi ky thuat trinh bay tai dieu 4 dieu 11 phu luc i phu luc ii va phu luc iii thong tu so 36 2026 tt bxd ngay 26 thang 6 nam 2026 cua bo truong bo xay dung huong dan mot so noi dung phuong phap xac dinh va quan ly chi phi dau tu xay dung
 QD1538/D2	Điều 2. Quyết định này có hiệu lực kể từ ngày ký và là một bộ phận không thể tách rời của Thông tư số 36/2026/TT-BXD ngày 26 tháng 6 năm 2026 của Bộ trưởng Bộ Xây dựng hướng dẫn một số nội dung, phương pháp xác định và quản lý chi phí đầu tư xây dựng.	qd1538 d2 dieu 2 quyet dinh nay co hieu luc ke tu ngay ky va la mot bo phan khong the tach roi cua thong tu so 36 2026 tt bxd ngay 26 thang 6 nam 2026 cua bo truong bo xay dung huong dan mot so noi dung phuong phap xac dinh va quan ly chi phi dau tu xay dung
 QD1538/D3	Điều 3. Thủ trưởng các đơn vị thuộc Bộ, các cơ quan, đơn vị, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./.	qd1538 d3 dieu 3 thu truong cac don vi thuoc bo cac co quan don vi to chuc ca nhan co lien quan chiu trach nhiem thi hanh quyet dinh nay
+QD156_CM/D1	Điều 1. Phạm vi điều chỉnh	qd156 cm d1 dieu 1 pham vi dieu chinh
+QD156_CM/D2	Điều 2. Đối tượng áp dụng	qd156 cm d2 dieu 2 doi tuong ap dung
+QD156_CM/D3	Điều 3. Nguyên tắc quản lý trật tự xây dựng	qd156 cm d3 dieu 3 nguyen tac quan ly trat tu xay dung
+QD156_CM/D4	Điều 4. Quản lý trật tự xây dựng	qd156 cm d4 dieu 4 quan ly trat tu xay dung
+QD156_CM/D5	Điều 5. Phân cấp cho Ủy ban nhân dân cấp xã quản lý trật tự xây dựng và tiếp nhận thông báo khởi công xây dựng	qd156 cm d5 dieu 5 phan cap cho uy ban nhan dan cap xa quan ly trat tu xay dung va tiep nhan thong bao khoi cong xay dung
+QD156_CM/D6	Điều 6. Sở Xây dựng	qd156 cm d6 dieu 6 so xay dung
+QD156_CM/D7	Điều 7. Trách nhiệm của Ban Quản lý Khu kinh tế tỉnh Cà Mau	qd156 cm d7 dieu 7 trach nhiem cua ban quan ly khu kinh te tinh ca mau
+QD156_CM/D8	Điều 8. Trách nhiệm của chủ đầu tư các dự án Khu nhà ở, Khu đô thị, Khu phát triển đô thị, Khu kinh tế, khu du lịch trên địa bàn tỉnh Cà Mau	qd156 cm d8 dieu 8 trach nhiem cua chu dau tu cac du an khu nha o khu do thi khu phat trien do thi khu kinh te khu du lich tren dia ban tinh ca mau
+QD156_CM/D9	Điều 9. Ủy ban nhân dân cấp xã	qd156 cm d9 dieu 9 uy ban nhan dan cap xa
+QD156_CM/D10	Điều 10. Hiệu lực thi hành	qd156 cm d10 dieu 10 hieu luc thi hanh
+QD156_CM/D11	Điều 11. Tổ chức thực hiện	qd156 cm d11 dieu 11 to chuc thuc hien
+QD164_CM/D1	Điều 1. Phạm vi điều chỉnh, đối tượng áp dụng	qd164 cm d1 dieu 1 pham vi dieu chinh doi tuong ap dung
+QD164_CM/D2	Điều 2. Quy định hành lang bảo vệ đê cấp IV	qd164 cm d2 dieu 2 quy dinh hanh lang bao ve de cap iv
+QD164_CM/D3	Điều 3. Trách nhiệm quản lý, bảo vệ hành lang bảo vệ đê	qd164 cm d3 dieu 3 trach nhiem quan ly bao ve hanh lang bao ve de
+QD164_CM/D4	Điều 4. Hiệu lực thi hành	qd164 cm d4 dieu 4 hieu luc thi hanh
+QD164_CM/D5	Điều 5. Điều khoản thi hành	qd164 cm d5 dieu 5 dieu khoan thi hanh
+QD164_CM/PLI	Phụ lục I. Phụ lục I	qd164 cm pli phu luc i phu luc i
+QD164_CM/PLII	Phụ lục II. Phụ lục II	qd164 cm plii phu luc ii phu luc ii
+QD164_CM/PLIII	Phụ lục III. Phụ lục III	qd164 cm pliii phu luc iii phu luc iii
+QD164_CM/PLIV	Phụ lục IV. Phụ lục IV	qd164 cm pliv phu luc iv phu luc iv
+QD165_CM/D1	Điều 1. Phạm vi điều chỉnh, đối tượng áp dụng	qd165 cm d1 dieu 1 pham vi dieu chinh doi tuong ap dung
+QD165_CM/D2	Điều 2. Nguyên tắc phân cấp	qd165 cm d2 dieu 2 nguyen tac phan cap
+QD165_CM/D3	Điều 3. Phân cấp công tác quản lý duy tu, bảo dưỡng hệ thống đê điều	qd165 cm d3 dieu 3 phan cap cong tac quan ly duy tu bao duong he thong de dieu
+QD165_CM/D4	Điều 4. Tổ chức thực hiện	qd165 cm d4 dieu 4 to chuc thuc hien
+QD165_CM/D5	Điều 5. Hiệu lực thi hành	qd165 cm d5 dieu 5 hieu luc thi hanh
+QD165_CM/D6	Điều 6. Điều khoản thi hành	qd165 cm d6 dieu 6 dieu khoan thi hanh
+QD166_CM/D1	Điều 1. Phạm vi điều chỉnh	qd166 cm d1 dieu 1 pham vi dieu chinh
+QD166_CM/D2	Điều 2. Đối tượng áp dụng	qd166 cm d2 dieu 2 doi tuong ap dung
+QD166_CM/D3	Điều 3. Nguyên tắc phân cấp quản lý, khai thác công trình thủy lợi	qd166 cm d3 dieu 3 nguyen tac phan cap quan ly khai thac cong trinh thuy loi
+QD166_CM/D4	Điều 4. Phân cấp quản lý, khai thác công trình thủy lợi	qd166 cm d4 dieu 4 phan cap quan ly khai thac cong trinh thuy loi
+QD166_CM/D5	Điều 5. Phạm vi bảo vệ công trình thủy lợi	qd166 cm d5 dieu 5 pham vi bao ve cong trinh thuy loi
+QD166_CM/D6	Điều 6. Trách nhiệm cơ quan, đơn vị được giao quản lý, khai thác công trình thủy lợi	qd166 cm d6 dieu 6 trach nhiem co quan don vi duoc giao quan ly khai thac cong trinh thuy loi
+QD166_CM/D7	Điều 7. Tổ chức thực hiện	qd166 cm d7 dieu 7 to chuc thuc hien
+QD166_CM/D8	Điều 8. Trách nhiệm thi hành	qd166 cm d8 dieu 8 trach nhiem thi hanh
+QD166_CM/PLI	Phụ lục I. DANH MỤC KÊNH DO SỞ NÔNG NGHIỆP VÀ MÔI TRƯỜNG QUẢN LÝ, KHAI THÁC	qd166 cm pli phu luc i danh muc kenh do so nong nghiep va moi truong quan ly khai thac
+QD166_CM/PLII	Phụ lục II. DANH MỤC CỐNG DO SỞ NÔNG NGHIỆP VÀ MÔI TRƯỜNG QUẢN LÝ, KHAI THÁC	qd166 cm plii phu luc ii danh muc cong do so nong nghiep va moi truong quan ly khai thac
+QD166_CM/PLIII	Phụ lục III. DANH MỤC TRẠM BƠM DO SỞ NÔNG NGHIỆP VÀ MÔI TRƯỜNG QUẢN LÝ, KHAI THÁC	qd166 cm pliii phu luc iii danh muc tram bom do so nong nghiep va moi truong quan ly khai thac
+QD166_CM/PLIV	Phụ lục IV. DANH MỤC KÊNH DO ỦY BAN NHÂN DÂN CẤP XÃ QUẢN LÝ, KHAI THÁC	qd166 cm pliv phu luc iv danh muc kenh do uy ban nhan dan cap xa quan ly khai thac
+QD166_CM/PLV	Phụ lục V. DANH MỤC CỐNG DO ỦY BAN NHÂN DÂN CẤP XÃ QUẢN LÝ, KHAI THÁC	qd166 cm plv phu luc v danh muc cong do uy ban nhan dan cap xa quan ly khai thac
+QD166_CM/PLVI	Phụ lục VI. DANH MỤC TRẠM BƠM DO ỦY BAN NHÂN DÂN CẤP XÃ QUẢN LÝ, KHAI THÁC	qd166 cm plvi phu luc vi danh muc tram bom do uy ban nhan dan cap xa quan ly khai thac
+QD166_CM/PLVII	Phụ lục VII. DANH MỤC HỒ CHỨA DO SỞ NÔNG NGHIỆP VÀ MÔI TRƯỜNG QUẢN LÝ, KHAI THÁC	qd166 cm plvii phu luc vii danh muc ho chua do so nong nghiep va moi truong quan ly khai thac
+QD166_CM/QDBH	Phụ lục QĐ. Quyết định ban hành: hiệu lực, thay thế	qd166 cm qdbh phu luc qd quyet dinh ban hanh hieu luc thay the
+QD167_CM/D1	Điều 1. Phạm vi điều chỉnh	qd167 cm d1 dieu 1 pham vi dieu chinh
+QD167_CM/D2	Điều 2. Đối tượng áp dụng	qd167 cm d2 dieu 2 doi tuong ap dung
+QD167_CM/D3	Điều 3. Nguyên tắc xét công nhận sáng kiến; hiệu quả áp dụng, khả năng nhân rộng của sáng kiến; hiệu quả áp dụng, phạm vi ảnh hưởng của đề tài khoa học, đề án khoa học, công trình khoa học và công nghệ	qd167 cm d3 dieu 3 nguyen tac xet cong nhan sang kien hieu qua ap dung kha nang nhan rong cua sang kien hieu qua ap dung pham vi anh huong cua de tai khoa hoc de an khoa hoc cong trinh khoa hoc va cong nghe
+QD167_CM/D4	Điều 4. Hủy bỏ kết quả công nhận sáng kiến; hiệu quả áp dụng, khả năng nhân rộng của sáng kiến; hiệu quả áp dụng, phạm vi ảnh hưởng của đề tài khoa học, đề án khoa học, công trình khoa học và công nghệ	qd167 cm d4 dieu 4 huy bo ket qua cong nhan sang kien hieu qua ap dung kha nang nhan rong cua sang kien hieu qua ap dung pham vi anh huong cua de tai khoa hoc de an khoa hoc cong trinh khoa hoc va cong nghe
+QD167_CM/D5	Điều 5. Thẩm quyền xét công nhận sáng kiến; hiệu quả áp dụng, khả năng nhân rộng của sáng kiến; hiệu quả áp dụng, phạm vi ảnh hưởng của đề tài khoa học, đề án khoa học, công trình khoa học và công nghệ trong phạm vi cơ sở	qd167 cm d5 dieu 5 tham quyen xet cong nhan sang kien hieu qua ap dung kha nang nhan rong cua sang kien hieu qua ap dung pham vi anh huong cua de tai khoa hoc de an khoa hoc cong trinh khoa hoc va cong nghe trong pham vi co so
+QD167_CM/D6	Điều 6. Đối tượng và điều kiện xét công nhận sáng kiến; hiệu quả áp dụng, khả năng nhân rộng của sáng kiến; đề tài khoa học, đề án khoa học, công trình khoa học và công nghệ trong phạm vi cơ sở	qd167 cm d6 dieu 6 doi tuong va dieu kien xet cong nhan sang kien hieu qua ap dung kha nang nhan rong cua sang kien de tai khoa hoc de an khoa hoc cong trinh khoa hoc va cong nghe trong pham vi co so
+QD167_CM/D7	Điều 7. Trình tự, thủ tục xét công nhận sáng kiến; hiệu quả áp dụng, khả năng nhân rộng của sáng kiến; đề tài khoa học, đề án khoa học, công trình khoa học và công nghệ trong phạm vi cơ sở	qd167 cm d7 dieu 7 trinh tu thu tuc xet cong nhan sang kien hieu qua ap dung kha nang nhan rong cua sang kien de tai khoa hoc de an khoa hoc cong trinh khoa hoc va cong nghe trong pham vi co so
+QD167_CM/D8	Điều 8. Thẩm quyền công nhận hiệu quả áp dụng, khả năng nhân rộng của sáng kiến; hiệu quả áp dụng, phạm vi ảnh hưởng của đề tài khoa học, đề án khoa học, công trình khoa học và công nghệ cấp tỉnh	qd167 cm d8 dieu 8 tham quyen cong nhan hieu qua ap dung kha nang nhan rong cua sang kien hieu qua ap dung pham vi anh huong cua de tai khoa hoc de an khoa hoc cong trinh khoa hoc va cong nghe cap tinh
+QD167_CM/D9	Điều 9. Điều kiện xét công nhận hiệu quả áp dụng, khả năng nhân rộng của sáng kiến; hiệu quả áp dụng, phạm vi ảnh hưởng của đề tài khoa học, đề án khoa học, công trình khoa học và công nghệ cấp tỉnh	qd167 cm d9 dieu 9 dieu kien xet cong nhan hieu qua ap dung kha nang nhan rong cua sang kien hieu qua ap dung pham vi anh huong cua de tai khoa hoc de an khoa hoc cong trinh khoa hoc va cong nghe cap tinh
+QD167_CM/D10	Điều 10. Trình tự, thủ tục xét công nhận hiệu quả áp dụng, khả năng nhân rộng của sáng kiến; hiệu quả áp dụng, phạm vi ảnh hưởng của đề tài khoa học, đề án khoa học, công trình khoa học và công nghệ cấp tỉnh	qd167 cm d10 dieu 10 trinh tu thu tuc xet cong nhan hieu qua ap dung kha nang nhan rong cua sang kien hieu qua ap dung pham vi anh huong cua de tai khoa hoc de an khoa hoc cong trinh khoa hoc va cong nghe cap tinh
+QD167_CM/D11	Điều 11. Hội đồng đánh giá, xét công nhận sáng kiến	qd167 cm d11 dieu 11 hoi dong danh gia xet cong nhan sang kien
+QD167_CM/D12	Điều 12. Cơ cấu tổ chức của Hội đồng đánh giá, xét công nhận sáng kiến	qd167 cm d12 dieu 12 co cau to chuc cua hoi dong danh gia xet cong nhan sang kien
+QD167_CM/D13	Điều 13. Nguyên tắc làm việc, nhiệm vụ, quyền hạn của Hội đồng đánh giá, xét công nhận sáng kiến	qd167 cm d13 dieu 13 nguyen tac lam viec nhiem vu quyen han cua hoi dong danh gia xet cong nhan sang kien
+QD167_CM/D14	Điều 14. Phổ biến sáng kiến	qd167 cm d14 dieu 14 pho bien sang kien
+QD167_CM/D15	Điều 15. Khuyến khích phong trào thi đua lao động sáng tạo	qd167 cm d15 dieu 15 khuyen khich phong trao thi dua lao dong sang tao
+QD167_CM/D16	Điều 16. Kinh phí thực hiện	qd167 cm d16 dieu 16 kinh phi thuc hien
+QD167_CM/D17	Điều 17. Điều khoản chuyển tiếp	qd167 cm d17 dieu 17 dieu khoan chuyen tiep
+QD167_CM/D18	Điều 18. Trách nhiệm thi hành	qd167 cm d18 dieu 18 trach nhiem thi hanh
+QD167_CM/PL1	Phụ lục 1. MẪU BÁO CÁO VÀ PHIẾU CHẤM ĐIỂM CÔNG NHẬN SÁNG KIẾN; HIỆU QUẢ ÁP DỤNG, KHẢ NĂNG NHÂN RỘNG CỦA SÁNG KIẾN; HIỆU QUẢ ÁP DỤNG, PHẠM VI ẢNH HƯỞNG CỦA ĐỀ TÀI KHOA HỌC, ĐỀ ÁN KHOA HỌC, CÔNG TRÌNH KHOA HỌC VÀ CÔNG NGHỆ	qd167 cm pl1 phu luc 1 mau bao cao va phieu cham diem cong nhan sang kien hieu qua ap dung kha nang nhan rong cua sang kien hieu qua ap dung pham vi anh huong cua de tai khoa hoc de an khoa hoc cong trinh khoa hoc va cong nghe
+QD167_CM/QDBH	Phụ lục QĐ. Quyết định ban hành: hiệu lực, thay thế	qd167 cm qdbh phu luc qd quyet dinh ban hanh hieu luc thay the
+QD180_CM/D1	Điều 1. Phạm vi điều chỉnh	qd180 cm d1 dieu 1 pham vi dieu chinh
+QD180_CM/D2	Điều 2. Đối tượng áp dụng	qd180 cm d2 dieu 2 doi tuong ap dung
+QD180_CM/D3	Điều 3. Thời gian lập, gửi dự toán ngân sách	qd180 cm d3 dieu 3 thoi gian lap gui du toan ngan sach
+QD180_CM/D4	Điều 4. Thời hạn và mẫu biểu báo cáo kết quả phân bổ, sử dụng số tăng thu so với dự toán và dự toán chi còn lại của ngân sách cấp xã	qd180 cm d4 dieu 4 thoi han va mau bieu bao cao ket qua phan bo su dung so tang thu so voi du toan va du toan chi con lai cua ngan sach cap xa
+QD180_CM/D5	Điều 5. Thời hạn và mẫu biểu báo cáo về thực hiện thu, chi ngân sách địa phương; tình hình sử dụng các khoản bổ sung có mục tiêu	qd180 cm d5 dieu 5 thoi han va mau bieu bao cao ve thuc hien thu chi ngan sach dia phuong tinh hinh su dung cac khoan bo sung co muc tieu
+QD180_CM/D6	Điều 6. Công khai tình hình thực hiện dự toán ngân sách cấp xã	qd180 cm d6 dieu 6 cong khai tinh hinh thuc hien du toan ngan sach cap xa
+QD180_CM/D7	Điều 7. Thời gian gửi báo cáo quyết toán của các đơn vị dự toán cấp I các cấp ở địa phương cho cơ quan tài chính	qd180 cm d7 dieu 7 thoi gian gui bao cao quyet toan cua cac don vi du toan cap i cac cap o dia phuong cho co quan tai chinh
+QD180_CM/D8	Điều 8. Hiệu lực thi hành	qd180 cm d8 dieu 8 hieu luc thi hanh
+QD180_CM/D9	Điều 9. Tổ chức thực hiện	qd180 cm d9 dieu 9 to chuc thuc hien
+QD180_CM/PL1	Phụ lục 1. DANH MỤC MẪU BIỂU	qd180 cm pl1 phu luc 1 danh muc mau bieu
+QD197_CM/D1	Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng	qd197 cm d1 dieu 1 pham vi dieu chinh va doi tuong ap dung
+QD197_CM/D2	Điều 2. Phân cấp cho Sở Xây dựng	qd197 cm d2 dieu 2 phan cap cho so xay dung
+QD197_CM/D3	Điều 3. Hiệu lực thi hành	qd197 cm d3 dieu 3 hieu luc thi hanh
+QD197_CM/D4	Điều 4. Tổ chức thực hiện	qd197 cm d4 dieu 4 to chuc thuc hien
+QD199_CM/D1	Điều 1. Phạm vi điều chỉnh	qd199 cm d1 dieu 1 pham vi dieu chinh
+QD199_CM/D2	Điều 2. Đối tượng áp dụng	qd199 cm d2 dieu 2 doi tuong ap dung
+QD199_CM/D3	Điều 3. Quy mô, chiều cao và thời hạn tồn tại của công trình	qd199 cm d3 dieu 3 quy mo chieu cao va thoi han ton tai cua cong trinh
+QD199_CM/D4	Điều 4. Hiệu lực thi hành	qd199 cm d4 dieu 4 hieu luc thi hanh
+QD199_CM/D5	Điều 5. Tổ chức thực hiện	qd199 cm d5 dieu 5 to chuc thuc hien
+QD202_CM/D1	Điều 1. Phạm vi điều chỉnh	qd202 cm d1 dieu 1 pham vi dieu chinh
+QD202_CM/D2	Điều 2. Đối tượng áp dụng	qd202 cm d2 dieu 2 doi tuong ap dung
+QD202_CM/D3	Điều 3. Nội dung phân cấp và trách nhiệm thực hiện	qd202 cm d3 dieu 3 noi dung phan cap va trach nhiem thuc hien
+QD202_CM/D4	Điều 4. Hiệu lực thi hành	qd202 cm d4 dieu 4 hieu luc thi hanh
+QD202_CM/D5	Điều 5. Tổ chức thực hiện	qd202 cm d5 dieu 5 to chuc thuc hien
+QD203_CM/D1	Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng	qd203 cm d1 dieu 1 pham vi dieu chinh va doi tuong ap dung
+QD203_CM/D2	Điều 2. Phân cấp thực hiện đánh giá an toàn công trình; xử lý đối với công trình có dấu hiệu nguy hiểm, không đảm bảo an toàn cho khai thác sử dụng và công trình hết hạn sử dụng theo thiết kế	qd203 cm d2 dieu 2 phan cap thuc hien danh gia an toan cong trinh xu ly doi voi cong trinh co dau hieu nguy hiem khong dam bao an toan cho khai thac su dung va cong trinh het han su dung theo thiet ke
+QD203_CM/D3	Điều 3. Phân cấp giải quyết sự cố công trình xây dựng trong thi công và khai thác, sử dụng	qd203 cm d3 dieu 3 phan cap giai quyet su co cong trinh xay dung trong thi cong va khai thac su dung
+QD203_CM/D4	Điều 4. Hiệu lực thi hành	qd203 cm d4 dieu 4 hieu luc thi hanh
+QD203_CM/D5	Điều 5. Tổ chức thực hiện	qd203 cm d5 dieu 5 to chuc thuc hien
+QD215_CM/D1	Điều 1. Phạm vi điều chỉnh	qd215 cm d1 dieu 1 pham vi dieu chinh
+QD215_CM/D2	Điều 2. Đối tượng áp dụng	qd215 cm d2 dieu 2 doi tuong ap dung
+QD215_CM/D3	Điều 3. Phân cấp thẩm quyền quyết định việc trang bị máy móc, thiết bị phục vụ hoạt động chung của cơ quan, tổ chức, đơn vị và máy móc, thiết bị gắn với nhà, vật kiến trúc, công trình xây dựng	qd215 cm d3 dieu 3 phan cap tham quyen quyet dinh viec trang bi may moc thiet bi phuc vu hoat dong chung cua co quan to chuc don vi va may moc thiet bi gan voi nha vat kien truc cong trinh xay dung
+QD215_CM/D4	Điều 4. Hiệu lực thi hành	qd215 cm d4 dieu 4 hieu luc thi hanh
+QD215_CM/D5	Điều 5. Tổ chức thực hiện	qd215 cm d5 dieu 5 to chuc thuc hien
+QD216_CM/D1	Điều 1. Phạm vi điều chỉnh	qd216 cm d1 dieu 1 pham vi dieu chinh
+QD216_CM/D2	Điều 2. Đối tượng áp dụng	qd216 cm d2 dieu 2 doi tuong ap dung
+QD216_CM/D3	Điều 3. Căn cứ xây dựng định mức kinh tế - kỹ thuật	qd216 cm d3 dieu 3 can cu xay dung dinh muc kinh te ky thuat
+QD216_CM/D4	Điều 4. Quy định viết tắt	qd216 cm d4 dieu 4 quy dinh viet tat
+QD216_CM/D5	Điều 5. Quy định về sử dụng định mức	qd216 cm d5 dieu 5 quy dinh ve su dung dinh muc
+QD216_CM/D6	Điều 6. Các quy định khác	qd216 cm d6 dieu 6 cac quy dinh khac
+QD216_CM/D7	Điều 7. Lập, điều chỉnh danh mục nguồn nước phải lập hành lang bảo vệ nguồn nước	qd216 cm d7 dieu 7 lap dieu chinh danh muc nguon nuoc phai lap hanh lang bao ve nguon nuoc
+QD216_CM/D8	Điều 8. Xây dựng phương án cắm mốc giới hành lang bảo vệ nguồn nước đối với nguồn nước khác theo quy định tại Điều 29 Nghị định số 53/2024/NĐ-CP	qd216 cm d8 dieu 8 xay dung phuong an cam moc gioi hanh lang bao ve nguon nuoc doi voi nguon nuoc khac theo quy dinh tai dieu 29 nghi dinh so 53 2024 nd cp
+QD216_CM/D9	Điều 9. Thực hiện cắm mốc giới hành lang bảo vệ nguồn nước	qd216 cm d9 dieu 9 thuc hien cam moc gioi hanh lang bao ve nguon nuoc
+QD216_CM/QDBH	Phụ lục QĐ. Quyết định ban hành: hiệu lực, thay thế	qd216 cm qdbh phu luc qd quyet dinh ban hanh hieu luc thay the
+QD222_CM/D1	Điều 1. Phạm vi điều chỉnh	qd222 cm d1 dieu 1 pham vi dieu chinh
+QD222_CM/D2	Điều 2. Đối tượng áp dụng	qd222 cm d2 dieu 2 doi tuong ap dung
+QD222_CM/D3	Điều 3. Bảng giá tính thuế tài nguyên	qd222 cm d3 dieu 3 bang gia tinh thue tai nguyen
+QD222_CM/D4	Điều 4. Hiệu lực thi hành	qd222 cm d4 dieu 4 hieu luc thi hanh
+QD222_CM/D5	Điều 5. Tổ chức thực hiện	qd222 cm d5 dieu 5 to chuc thuc hien
+QD222_CM/PL1	Phụ lục 1. BẢNG GIÁ TÍNH THUẾ TÀI NGUYÊN TRÊN ĐỊA BÀN TỈNH CÀ MAU	qd222 cm pl1 phu luc 1 bang gia tinh thue tai nguyen tren dia ban tinh ca mau
+QD4186_CM/D1	Điều 1. Đính chính Quyết định số 202/2026/QĐ-UBND ngày 20 tháng 10 năm 2026 của Ủy ban nhân dân tỉnh phân cấp cho Sở Xây dựng công bố các thông tin về giá các yếu tố chi phí trực tiếp cấu thành giá công tác xây dựng và chỉ số giá xây dựng trên địa bàn tỉnh Cà Mau, như sau:	qd4186 cm d1 dieu 1 dinh chinh quyet dinh so 202 2026 qd ubnd ngay 20 thang 10 nam 2026 cua uy ban nhan dan tinh phan cap cho so xay dung cong bo cac thong tin ve gia cac yeu to chi phi truc tiep cau thanh gia cong tac xay dung va chi so gia xay dung tren dia ban tinh ca mau nhu sau
+QD4186_CM/D2	Điều 2. Quyết định này có hiệu lực kể từ ngày ký, nội dung đính chính tại Quyết định này là một phần không tách rời của Quyết định số 202/2026/QĐ-UBND ngày 20 tháng 10 năm 2026 của Ủy ban nhân dân tỉnh phân cấp cho Sở Xây dựng công bố các thông tin về giá các yếu tố chi phí trực tiếp cấu thành giá công tác xây dựng và chỉ số giá xây dựng trên địa bàn tỉnh Cà Mau.	qd4186 cm d2 dieu 2 quyet dinh nay co hieu luc ke tu ngay ky noi dung dinh chinh tai quyet dinh nay la mot phan khong tach roi cua quyet dinh so 202 2026 qd ubnd ngay 20 thang 10 nam 2026 cua uy ban nhan dan tinh phan cap cho so xay dung cong bo cac thong tin ve gia cac yeu to chi phi truc tiep cau thanh gia cong tac xay dung va chi so gia xay dung tren dia ban tinh ca mau
+QD4186_CM/D3	Điều 3. Chánh Văn phòng Ủy ban nhân dân tỉnh; Giám đốc Sở Xây dựng; Giám đốc Sở Tài chính; Thủ trưởng các sở, ban, ngành tỉnh; Chủ tịch Ủy ban nhân dân các xã, phường và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./.	qd4186 cm d3 dieu 3 chanh van phong uy ban nhan dan tinh giam doc so xay dung giam doc so tai chinh thu truong cac so ban nganh tinh chu tich uy ban nhan dan cac xa phuong va cac to chuc ca nhan co lien quan chiu trach nhiem thi hanh quyet dinh nay
+QD50_CM/D1	Điều 1. Phạm vi điều chỉnh	qd50 cm d1 dieu 1 pham vi dieu chinh
+QD50_CM/D2	Điều 2. Đối tượng áp dụng	qd50 cm d2 dieu 2 doi tuong ap dung
+QD50_CM/D3	Điều 3. Nguyên tắc thực hiện	qd50 cm d3 dieu 3 nguyen tac thuc hien
+QD50_CM/D4	Điều 4. Hệ số điều chỉnh tăng thêm tiền lương	qd50 cm d4 dieu 4 he so dieu chinh tang them tien luong
+QD50_CM/D5	Điều 5. Hiệu lực thi hành	qd50 cm d5 dieu 5 hieu luc thi hanh
+QD50_CM/D6	Điều 6. Tổ chức thực hiện	qd50 cm d6 dieu 6 to chuc thuc hien
+QD72_CM/D1	Điều 1. Phạm vi điều chỉnh	qd72 cm d1 dieu 1 pham vi dieu chinh
+QD72_CM/D2	Điều 2. Đối tượng áp dụng	qd72 cm d2 dieu 2 doi tuong ap dung
+QD72_CM/D3	Điều 3. Tiêu chuẩn, định mức quản lý, sử dụng vật tư, phương tiện, trang thiết bị chuyên dùng phòng, chống thiên tai và nguồn kinh phí mua sắm trang thiết bị chuyên dùng	qd72 cm d3 dieu 3 tieu chuan dinh muc quan ly su dung vat tu phuong tien trang thiet bi chuyen dung phong chong thien tai va nguon kinh phi mua sam trang thiet bi chuyen dung
+QD72_CM/D4	Điều 4. Tổ chức thực hiện	qd72 cm d4 dieu 4 to chuc thuc hien
+QD72_CM/D5	Điều 5. Xử lý vướng mắc	qd72 cm d5 dieu 5 xu ly vuong mac
+QD72_CM/D6	Điều 6. Điều khoản thi hành	qd72 cm d6 dieu 6 dieu khoan thi hanh
+QD72_CM/PL1	Phụ lục 1. TIÊU CHUẨN, ĐỊNH MỨC QUẢN LÝ, SỬ DỤNG VẬT TƯ, PHƯƠNG TIỆN, TRANG THIẾT BỊ CHUYÊN DÙNG PHÒNG, CHỐNG THIÊN TAI TRÊN ĐỊA BÀN TỈNH CÀ MAU	qd72 cm pl1 phu luc 1 tieu chuan dinh muc quan ly su dung vat tu phuong tien trang thiet bi chuyen dung phong chong thien tai tren dia ban tinh ca mau
+QD73_CM/D1	Điều 1. Phạm vi điều chỉnh	qd73 cm d1 dieu 1 pham vi dieu chinh
+QD73_CM/D2	Điều 2. Đối tượng áp dụng	qd73 cm d2 dieu 2 doi tuong ap dung
+QD73_CM/D3	Điều 3. Nguyên tắc quản lý, bảo vệ hành lang bảo vệ bờ biển	qd73 cm d3 dieu 3 nguyen tac quan ly bao ve hanh lang bao ve bo bien
+QD73_CM/D4	Điều 4. Hành lang bảo vệ bờ biển	qd73 cm d4 dieu 4 hanh lang bao ve bo bien
+QD73_CM/D5	Điều 5. Mốc giới và quản lý, bảo vệ mốc giới hành lang bảo vệ bờ biển	qd73 cm d5 dieu 5 moc gioi va quan ly bao ve moc gioi hanh lang bao ve bo bien
+QD73_CM/D6	Điều 6. Thành phần, nơi lưu giữ và khai thác hồ sơ hành lang bảo vệ bờ biển	qd73 cm d6 dieu 6 thanh phan noi luu giu va khai thac ho so hanh lang bao ve bo bien
+QD73_CM/D7	Điều 7. Điều chỉnh, hiệu chỉnh hành lang bảo vệ bờ biển	qd73 cm d7 dieu 7 dieu chinh hieu chinh hanh lang bao ve bo bien
+QD73_CM/D8	Điều 8. Các hoạt động bị nghiêm cấm, bị hạn chế trong hành lang bảo vệ bờ biển	qd73 cm d8 dieu 8 cac hoat dong bi nghiem cam bi han che trong hanh lang bao ve bo bien
+QD73_CM/D9	Điều 9. Công khai thông tin, tuyên truyền và tiếp nhận phản ánh	qd73 cm d9 dieu 9 cong khai thong tin tuyen truyen va tiep nhan phan anh
+QD73_CM/D10	Điều 10. Trách nhiệm của Sở Nông nghiệp và Môi trường	qd73 cm d10 dieu 10 trach nhiem cua so nong nghiep va moi truong
+QD73_CM/D11	Điều 11. Trách nhiệm của Ủy ban nhân dân cấp xã có biển	qd73 cm d11 dieu 11 trach nhiem cua uy ban nhan dan cap xa co bien
+QD73_CM/D12	Điều 12. Trách nhiệm của cơ quan, đơn vị có liên quan	qd73 cm d12 dieu 12 trach nhiem cua co quan don vi co lien quan
+QD73_CM/D13	Điều 13. Quy định chuyển tiếp	qd73 cm d13 dieu 13 quy dinh chuyen tiep
+QD73_CM/D14	Điều 14. Điều khoản thi hành	qd73 cm d14 dieu 14 dieu khoan thi hanh
+QD73_CM/QDBH	Phụ lục QĐ. Quyết định ban hành: hiệu lực, thay thế	qd73 cm qdbh phu luc qd quyet dinh ban hanh hieu luc thay the
+QD81_CM/D1	Điều 1. Quy định kèm theo	qd81 cm d1 dieu 1 quy dinh kem theo
+QD81_CM/D2	Điều 2. Hiệu lực thi hành	qd81 cm d2 dieu 2 hieu luc thi hanh
+QD81_CM/D3	Điều 3. Tổ chức thực hiện	qd81 cm d3 dieu 3 to chuc thuc hien
+QD96_CM/D1	Điều 1. Phạm vi điều chỉnh	qd96 cm d1 dieu 1 pham vi dieu chinh
+QD96_CM/D2	Điều 2. Đối tượng áp dụng	qd96 cm d2 dieu 2 doi tuong ap dung
+QD96_CM/D3	Điều 3. Nội dung và mức chi	qd96 cm d3 dieu 3 noi dung va muc chi
+QD96_CM/D4	Điều 4. Hiệu lực thi hành	qd96 cm d4 dieu 4 hieu luc thi hanh
+QD96_CM/D5	Điều 5. Tổ chức thực hiện	qd96 cm d5 dieu 5 to chuc thuc hien
+QD98_CM/D1	Điều 1. Phạm vi điều chỉnh	qd98 cm d1 dieu 1 pham vi dieu chinh
+QD98_CM/D2	Điều 2. Đối tượng áp dụng	qd98 cm d2 dieu 2 doi tuong ap dung
+QD98_CM/D3	Điều 3. Nguyên tắc phối hợp	qd98 cm d3 dieu 3 nguyen tac phoi hop
+QD98_CM/D4	Điều 4. Hình thức phối hợp	qd98 cm d4 dieu 4 hinh thuc phoi hop
+QD98_CM/D5	Điều 5. Công tác tuyên truyền	qd98 cm d5 dieu 5 cong tac tuyen truyen
+QD98_CM/D6	Điều 6. Công tác xây dựng, quản lý, bảo vệ và xác định mốc giới bảo vệ đê điều	qd98 cm d6 dieu 6 cong tac xay dung quan ly bao ve va xac dinh moc gioi bao ve de dieu
+QD98_CM/D7	Điều 7. Công tác tiếp nhận và xử lý thông tin về vi phạm	qd98 cm d7 dieu 7 cong tac tiep nhan va xu ly thong tin ve vi pham
+QD98_CM/D8	Điều 8. Xử lý vi phạm	qd98 cm d8 dieu 8 xu ly vi pham
+QD98_CM/D9	Điều 9. Cưỡng chế, khắc phục hậu quả	qd98 cm d9 dieu 9 cuong che khac phuc hau qua
+QD98_CM/D10	Điều 10. Tổ chức thực hiện	qd98 cm d10 dieu 10 to chuc thuc hien
+QD98_CM/QDBH	Phụ lục QĐ. Quyết định ban hành: hiệu lực, thay thế	qd98 cm qdbh phu luc qd quyet dinh ban hanh hieu luc thay the
+TT02_2025_BNNMT/D1	Điều 1. Phạm vi điều chỉnh, đối tượng áp dụng	tt02 2025 bnnmt d1 dieu 1 pham vi dieu chinh doi tuong ap dung
+TT02_2025_BNNMT/D2	Điều 2. Áp dụng các quy định về thời hạn lưu trữ hồ sơ, tài liệu	tt02 2025 bnnmt d2 dieu 2 ap dung cac quy dinh ve thoi han luu tru ho so tai lieu
+TT02_2025_BNNMT/D3	Điều 3. Nhóm hồ sơ, tài liệu và thời hạn lưu trữ hồ sơ, tài liệu lĩnh vực nông nghiệp và môi trường	tt02 2025 bnnmt d3 dieu 3 nhom ho so tai lieu va thoi han luu tru ho so tai lieu linh vuc nong nghiep va moi truong
+TT02_2025_BNNMT/D4	Điều 4. Hiệu lực thi hành	tt02 2025 bnnmt d4 dieu 4 hieu luc thi hanh
+TT02_2025_BNNMT/D5	Điều 5. Tổ chức thực hiện	tt02 2025 bnnmt d5 dieu 5 to chuc thuc hien
+TT02_2025_BNNMT/PL1	Phụ lục 1. NHÓM HỒ SƠ, TÀI LIỆU VÀ THỜI HẠN LƯU TRỮ HỒ SƠ, TÀI LIỆU LĨNH VỰC NÔNG NGHIỆP VÀ MÔI TRƯỜNG	tt02 2025 bnnmt pl1 phu luc 1 nhom ho so tai lieu va thoi han luu tru ho so tai lieu linh vuc nong nghiep va moi truong
 TT08_2026/D1	Điều 1. Phạm vi điều chỉnh	tt08 2026 d1 dieu 1 pham vi dieu chinh
 TT08_2026/D2	Điều 2. Giải thích từ ngữ	tt08 2026 d2 dieu 2 giai thich tu ngu
 TT08_2026/D3	Điều 3. Yêu cầu về quy trình vận hành	tt08 2026 d3 dieu 3 yeu cau ve quy trinh van hanh
@@ -3138,6 +4225,20 @@ TT178_2026/D9	Điều 9. Lập, phân bổ, chấp hành dự toán và quyết 
 TT178_2026/D10	Điều 10. Công tác kiểm tra	tt178 2026 d10 dieu 10 cong tac kiem tra
 TT178_2026/D11	Điều 11. Điều khoản chuyển tiếp	tt178 2026 d11 dieu 11 dieu khoan chuyen tiep
 TT178_2026/D12	Điều 12. Hiệu lực thi hành	tt178 2026 d12 dieu 12 hieu luc thi hanh
+TT184_2026_BTC/D1	Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng	tt184 2026 btc d1 dieu 1 pham vi dieu chinh va doi tuong ap dung
+TT184_2026_BTC/D2	Điều 2. Phân cấp nguồn thu, nhiệm vụ chi ngân sách nhà nước	tt184 2026 btc d2 dieu 2 phan cap nguon thu nhiem vu chi ngan sach nha nuoc
+TT184_2026_BTC/D3	Điều 3. Giao dự toán thu ngân sách nhà nước	tt184 2026 btc d3 dieu 3 giao du toan thu ngan sach nha nuoc
+TT184_2026_BTC/D4	Điều 4. Phân bổ và giao dự toán chi ngân sách nhà nước	tt184 2026 btc d4 dieu 4 phan bo va giao du toan chi ngan sach nha nuoc
+TT184_2026_BTC/D5	Điều 5. Tạo nguồn thực hiện chính sách cải cách tiền lương năm 2027	tt184 2026 btc d5 dieu 5 tao nguon thuc hien chinh sach cai cach tien luong nam 2027
+TT184_2026_BTC/D6	Điều 6. Thời gian phân bổ, giao dự toán ngân sách nhà nước	tt184 2026 btc d6 dieu 6 thoi gian phan bo giao du toan ngan sach nha nuoc
+TT184_2026_BTC/D7	Điều 7. Tổ chức quản lý thu ngân sách nhà nước	tt184 2026 btc d7 dieu 7 to chuc quan ly thu ngan sach nha nuoc
+TT184_2026_BTC/D8	Điều 8. Tổ chức điều hành dự toán chi ngân sách nhà nước	tt184 2026 btc d8 dieu 8 to chuc dieu hanh du toan chi ngan sach nha nuoc
+TT184_2026_BTC/D9	Điều 9. Điều chỉnh dự toán đã giao cho các đơn vị sử dụng ngân sách	tt184 2026 btc d9 dieu 9 dieu chinh du toan da giao cho cac don vi su dung ngan sach
+TT184_2026_BTC/D10	Điều 10. Thực hiện chuyển nguồn	tt184 2026 btc d10 dieu 10 thuc hien chuyen nguon
+TT184_2026_BTC/D11	Điều 11. Thực hành tiết kiệm, chống lãng phí; phòng, chống tham nhũng	tt184 2026 btc d11 dieu 11 thuc hanh tiet kiem chong lang phi phong chong tham nhung
+TT184_2026_BTC/D12	Điều 12. Thực hiện công khai ngân sách nhà nước	tt184 2026 btc d12 dieu 12 thuc hien cong khai ngan sach nha nuoc
+TT184_2026_BTC/D13	Điều 13. Hiệu lực thi hành	tt184 2026 btc d13 dieu 13 hieu luc thi hanh
+TT184_2026_BTC/D14	Điều 14. Trách nhiệm tổ chức thực hiện	tt184 2026 btc d14 dieu 14 trach nhiem to chuc thuc hien
 TT32/D1	Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng	tt32 d1 dieu 1 pham vi dieu chinh va doi tuong ap dung
 TT32/D2	Điều 2. Kế hoạch tổ chức thí nghiệm	tt32 d2 dieu 2 ke hoach to chuc thi nghiem
 TT32/D3	Điều 3. Quan trắc công trình trong quá trình thi công xây dựng	tt32 d3 dieu 3 quan trac cong trinh trong qua trinh thi cong xay dung
@@ -3314,6 +4415,66 @@ TT56_2026/D8	Điều 8. Tiêu chí, điều kiện giải thể đơn vị sự 
 TT56_2026/D9	Điều 9. Hiệu lực thi hành	tt56 2026 d9 dieu 9 hieu luc thi hanh
 TT56_2026/D10	Điều 10. Điều khoản chuyển tiếp	tt56 2026 d10 dieu 10 dieu khoan chuyen tiep
 TT56_2026/D11	Điều 11. Trách nhiệm thi hành	tt56 2026 d11 dieu 11 trach nhiem thi hanh
+TT58_2026/D1	Điều 1. Phạm vi điều chỉnh	tt58 2026 d1 dieu 1 pham vi dieu chinh
+TT58_2026/D2	Điều 2. Đối tượng áp dụng	tt58 2026 d2 dieu 2 doi tuong ap dung
+TT58_2026/D3	Điều 3. Nguyên tắc áp dụng định mức	tt58 2026 d3 dieu 3 nguyen tac ap dung dinh muc
+TT58_2026/D4	Điều 4. Cơ sở xây dựng quy định kỹ thuật và định mức kinh tế - kỹ thuật	tt58 2026 d4 dieu 4 co so xay dung quy dinh ky thuat va dinh muc kinh te ky thuat
+TT58_2026/D5	Điều 5. Giải thích các thuật ngữ và quy định chữ viết tắt	tt58 2026 d5 dieu 5 giai thich cac thuat ngu va quy dinh chu viet tat
+TT58_2026/D6	Điều 6. Điều kiện chuẩn cho vùng điều tra (vùng chuẩn)	tt58 2026 d6 dieu 6 dieu kien chuan cho vung dieu tra vung chuan
+TT58_2026/D7	Điều 7. Hệ số điều chỉnh	tt58 2026 d7 dieu 7 he so dieu chinh
+TT58_2026/D8	Điều 8. Thành phần định mức kinh tế - kỹ thuật	tt58 2026 d8 dieu 8 thanh phan dinh muc kinh te ky thuat
+TT58_2026/D9	Điều 9. Cách tính định mức	tt58 2026 d9 dieu 9 cach tinh dinh muc
+TT58_2026/D10	Điều 10. Định mức cho các công tác khác	tt58 2026 d10 dieu 10 dinh muc cho cac cong tac khac
+TT58_2026/D11	Điều 11. Thành phần chi phí của dự toán điều tra	tt58 2026 d11 dieu 11 thanh phan chi phi cua du toan dieu tra
+TT58_2026/D12	Điều 12. Lập nhiệm vụ	tt58 2026 d12 dieu 12 lap nhiem vu
+TT58_2026/D13	Điều 13. Công tác điều tra	tt58 2026 d13 dieu 13 cong tac dieu tra
+TT58_2026/D14	Điều 14. Công tác nội nghiệp	tt58 2026 d14 dieu 14 cong tac noi nghiep
+TT58_2026/D15	Điều 15. Quy định kỹ thuật điều tra thông số kỹ thuật đê	tt58 2026 d15 dieu 15 quy dinh ky thuat dieu tra thong so ky thuat de
+TT58_2026/D16	Điều 16. Lập nhiệm vụ	tt58 2026 d16 dieu 16 lap nhiem vu
+TT58_2026/D17	Điều 17. Công tác điều tra	tt58 2026 d17 dieu 17 cong tac dieu tra
+TT58_2026/D18	Điều 18. Công tác nội nghiệp	tt58 2026 d18 dieu 18 cong tac noi nghiep
+TT58_2026/D19	Điều 19. Quy định kỹ thuật điều tra thông số kỹ thuật kè	tt58 2026 d19 dieu 19 quy dinh ky thuat dieu tra thong so ky thuat ke
+TT58_2026/D20	Điều 20. Lập nhiệm vụ	tt58 2026 d20 dieu 20 lap nhiem vu
+TT58_2026/D21	Điều 21. Công tác điều tra	tt58 2026 d21 dieu 21 cong tac dieu tra
+TT58_2026/D22	Điều 22. Công tác nội nghiệp	tt58 2026 d22 dieu 22 cong tac noi nghiep
+TT58_2026/D23	Điều 23. Quy định kỹ thuật điều tra thông số kỹ thuật cống qua đê	tt58 2026 d23 dieu 23 quy dinh ky thuat dieu tra thong so ky thuat cong qua de
+TT58_2026/D24	Điều 24. Lập nhiệm vụ	tt58 2026 d24 dieu 24 lap nhiem vu
+TT58_2026/D25	Điều 25. Công tác điều tra	tt58 2026 d25 dieu 25 cong tac dieu tra
+TT58_2026/D26	Điều 26. Công tác nội nghiệp	tt58 2026 d26 dieu 26 cong tac noi nghiep
+TT58_2026/D27	Điều 27. Quy định kỹ thuật điều tra thông số kỹ thuật cây chắn sóng bảo vệ đê biển	tt58 2026 d27 dieu 27 quy dinh ky thuat dieu tra thong so ky thuat cay chan song bao ve de bien
+TT58_2026/D28	Điều 28. Lập nhiệm vụ	tt58 2026 d28 dieu 28 lap nhiem vu
+TT58_2026/D29	Điều 29. Công tác điều tra	tt58 2026 d29 dieu 29 cong tac dieu tra
+TT58_2026/D30	Điều 30. Công tác nội nghiệp	tt58 2026 d30 dieu 30 cong tac noi nghiep
+TT58_2026/D31	Điều 31. Quy định kỹ thuật điều tra thông số kỹ thuật một số công trình phụ trợ phục vụ quản lý, bảo vệ đê điều	tt58 2026 d31 dieu 31 quy dinh ky thuat dieu tra thong so ky thuat mot so cong trinh phu tro phuc vu quan ly bao ve de dieu
+TT58_2026/D32	Điều 32. Lập nhiệm vụ	tt58 2026 d32 dieu 32 lap nhiem vu
+TT58_2026/D33	Điều 33. Công tác điều tra	tt58 2026 d33 dieu 33 cong tac dieu tra
+TT58_2026/D34	Điều 34. Công tác nội nghiệp	tt58 2026 d34 dieu 34 cong tac noi nghiep
+TT58_2026/D35	Điều 35. Quy định kỹ thuật điều tra hiện trạng sạt lở bờ sông, bờ biển	tt58 2026 d35 dieu 35 quy dinh ky thuat dieu tra hien trang sat lo bo song bo bien
+TT58_2026/D36	Điều 36. Thành phần công việc	tt58 2026 d36 dieu 36 thanh phan cong viec
+TT58_2026/D37	Điều 37. Các công việc chưa được tính trong định mức	tt58 2026 d37 dieu 37 cac cong viec chua duoc tinh trong dinh muc
+TT58_2026/D38	Điều 38. Định mức lao động	tt58 2026 d38 dieu 38 dinh muc lao dong
+TT58_2026/D39	Điều 39. Định mức sử dụng dụng cụ, thiết bị và vật liệu	tt58 2026 d39 dieu 39 dinh muc su dung dung cu thiet bi va vat lieu
+TT58_2026/D40	Điều 40. Thành phần công việc	tt58 2026 d40 dieu 40 thanh phan cong viec
+TT58_2026/D41	Điều 41. Các công việc chưa được tính trong định mức	tt58 2026 d41 dieu 41 cac cong viec chua duoc tinh trong dinh muc
+TT58_2026/D42	Điều 42. Định mức lao động	tt58 2026 d42 dieu 42 dinh muc lao dong
+TT58_2026/D43	Điều 43. Định mức sử dụng dụng cụ, thiết bị và vật liệu	tt58 2026 d43 dieu 43 dinh muc su dung dung cu thiet bi va vat lieu
+TT58_2026/D44	Điều 44. Thành phần công việc	tt58 2026 d44 dieu 44 thanh phan cong viec
+TT58_2026/D45	Điều 45. Các công việc chưa được tính trong định mức	tt58 2026 d45 dieu 45 cac cong viec chua duoc tinh trong dinh muc
+TT58_2026/D46	Điều 46. Định mức lao động	tt58 2026 d46 dieu 46 dinh muc lao dong
+TT58_2026/D47	Điều 47. Định mức sử dụng dụng cụ, thiết bị và vật liệu	tt58 2026 d47 dieu 47 dinh muc su dung dung cu thiet bi va vat lieu
+TT58_2026/D48	Điều 48. Thành phần công việc	tt58 2026 d48 dieu 48 thanh phan cong viec
+TT58_2026/D49	Điều 49. Các công việc chưa được tính trong định mức	tt58 2026 d49 dieu 49 cac cong viec chua duoc tinh trong dinh muc
+TT58_2026/D50	Điều 50. Định mức lao động	tt58 2026 d50 dieu 50 dinh muc lao dong
+TT58_2026/D51	Điều 51. Định mức sử dụng dụng cụ, thiết bị và vật liệu	tt58 2026 d51 dieu 51 dinh muc su dung dung cu thiet bi va vat lieu
+TT58_2026/D52	Điều 52. Thành phần công việc	tt58 2026 d52 dieu 52 thanh phan cong viec
+TT58_2026/D53	Điều 53. Các công việc chưa được tính trong định mức	tt58 2026 d53 dieu 53 cac cong viec chua duoc tinh trong dinh muc
+TT58_2026/D54	Điều 54. Định mức lao động	tt58 2026 d54 dieu 54 dinh muc lao dong
+TT58_2026/D55	Điều 55. Định mức sử dụng dụng cụ, thiết bị và vật liệu	tt58 2026 d55 dieu 55 dinh muc su dung dung cu thiet bi va vat lieu
+TT58_2026/D56	Điều 56. Thành phần công việc	tt58 2026 d56 dieu 56 thanh phan cong viec
+TT58_2026/D57	Điều 57. Các công việc chưa được tính trong định mức	tt58 2026 d57 dieu 57 cac cong viec chua duoc tinh trong dinh muc
+TT58_2026/D58	Điều 58. Định mức lao động	tt58 2026 d58 dieu 58 dinh muc lao dong
+TT58_2026/D59	Điều 59. Định mức sử dụng dụng cụ, thiết bị và vật liệu	tt58 2026 d59 dieu 59 dinh muc su dung dung cu thiet bi va vat lieu
+TT58_2026/QDBH	Phụ lục QĐ. Thông tư ban hành: hiệu lực, thay thế	tt58 2026 qdbh phu luc qd thong tu ban hanh hieu luc thay the
 TT59_2026/D1	Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng	tt59 2026 d1 dieu 1 pham vi dieu chinh va doi tuong ap dung
 TT59_2026/D2	Điều 2. Giải thích từ ngữ	tt59 2026 d2 dieu 2 giai thich tu ngu
 TT59_2026/D3	Điều 3. Nguyên tắc thống kê, đánh giá thiệt hại	tt59 2026 d3 dieu 3 nguyen tac thong ke danh gia thiet hai
@@ -3326,6 +4487,16 @@ TT59_2026/D9	Điều 9. Trách nhiệm thực hiện thống kê, đánh giá th
 TT59_2026/D10	Điều 10. Trách nhiệm công bố số liệu thiệt hại do thiên tai gây ra	tt59 2026 d10 dieu 10 trach nhiem cong bo so lieu thiet hai do thien tai gay ra
 TT59_2026/D11	Điều 11. Hiệu lực thi hành	tt59 2026 d11 dieu 11 hieu luc thi hanh
 TT59_2026/D12	Điều 12. Quy định chuyển tiếp	tt59 2026 d12 dieu 12 quy dinh chuyen tiep
+TT59_2026_BTC/D1	Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng	tt59 2026 btc d1 dieu 1 pham vi dieu chinh va doi tuong ap dung
+TT59_2026_BTC/D2	Điều 2. Lập, tổng hợp và gửi báo cáo quyết toán năm	tt59 2026 btc d2 dieu 2 lap tong hop va gui bao cao quyet toan nam
+TT59_2026_BTC/D3	Điều 3. Quy trình xét duyệt và tổng hợp quyết toán năm	tt59 2026 btc d3 dieu 3 quy trinh xet duyet va tong hop quyet toan nam
+TT59_2026_BTC/D4	Điều 4. Xét duyệt và thông báo kết quả xét duyệt quyết toán năm	tt59 2026 btc d4 dieu 4 xet duyet va thong bao ket qua xet duyet quyet toan nam
+TT59_2026_BTC/D5	Điều 5. Tổng hợp quyết toán năm	tt59 2026 btc d5 dieu 5 tong hop quyet toan nam
+TT59_2026_BTC/D6	Điều 6. Lập, gửi, xét duyệt và tổng hợp quyết toán năm đối với kinh phí uỷ quyền	tt59 2026 btc d6 dieu 6 lap gui xet duyet va tong hop quyet toan nam doi voi kinh phi uy quyen
+TT59_2026_BTC/D7	Điều 7. Trách nhiệm của các cơ quan, đơn vị trong việc xét duyệt và tổng hợp quyết toán năm	tt59 2026 btc d7 dieu 7 trach nhiem cua cac co quan don vi trong viec xet duyet va tong hop quyet toan nam
+TT59_2026_BTC/D8	Điều 8. Điều khoản chuyển tiếp	tt59 2026 btc d8 dieu 8 dieu khoan chuyen tiep
+TT59_2026_BTC/D9	Điều 9. Điều khoản thi hành	tt59 2026 btc d9 dieu 9 dieu khoan thi hanh
+TT59_2026_BTC/PL1	Phụ lục 1. DANH MỤC MẪU BIỂU, PHỤ LỤC KÈM THEO THÔNG TƯ	tt59 2026 btc pl1 phu luc 1 danh muc mau bieu phu luc kem theo thong tu
 TT73_2018/D1	Điều 1. Phạm vi điều chỉnh	tt73 2018 d1 dieu 1 pham vi dieu chinh
 TT73_2018/D2	Điều 2. Đối tượng áp dụng	tt73 2018 d2 dieu 2 doi tuong ap dung
 TT73_2018/D3	Điều 3. Nguyên tắc xác định nguồn tài chính của các đơn vị khai thác công trình thủy lợi sử dụng vốn nhà nước	tt73 2018 d3 dieu 3 nguyen tac xac dinh nguon tai chinh cua cac don vi khai thac cong trinh thuy loi su dung von nha nuoc
@@ -4585,7 +5756,7 @@ VBHN37_BNNMT/PL1	Phụ lục 1. QUY ĐỊNH VỀ PHÙ HIỆU, CẤP HIỆU, TH�
 VBHN42_BNNMT/D1	Điều 1. Phạm vi điều chỉnh	vbhn42 bnnmt d1 dieu 1 pham vi dieu chinh
 VBHN42_BNNMT/D2	Điều 2. Đối tượng áp dụng	vbhn42 bnnmt d2 dieu 2 doi tuong ap dung
 VBHN42_BNNMT/D3	Điều 3. Quy định về việc chấp thuận	vbhn42 bnnmt d3 dieu 3 quy dinh ve viec chap thuan
-VBHN42_BNNMT/D4	Điều 4. Quy định về việc lấy ý kiến	vbhn42 bnnmt d4 dieu 4 quy dinh ve viec lay y kien
+VBHN42_BNNMT/D4	Điều 4. (được bãi bỏ)	vbhn42 bnnmt d4 dieu 4 duoc bai bo
 VBHN42_BNNMT/D5	Điều 5. Hiệu lực thi hành	vbhn42 bnnmt d5 dieu 5 hieu luc thi hanh
 VBHN44_BNNMT/D1	Điều 1. Phạm vi điều chỉnh	vbhn44 bnnmt d1 dieu 1 pham vi dieu chinh
 VBHN44_BNNMT/D2	Điều 2. Đối tượng áp dụng	vbhn44 bnnmt d2 dieu 2 doi tuong ap dung

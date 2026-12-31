@@ -1,5 +1,5 @@
 LXD135 | Luật 135/2025/QH15 | Luật Xây dựng | hiệu lực 01/07/2026 | điều chuyển tiếp: LXD135/D95 | điều hiệu lực: LXD135/D94 | xây dựng
-VBHN146 | Văn bản hợp nhất 146/VBHN-VPQH | Luật Xây dựng (hợp nhất đến Luật 24/2026/QH16) | hiệu lực 01/07/2026 | hợp nhất của LXD135 (dùng bản này thay văn bản gốc) | điều chuyển tiếp: VBHN146/D95 | điều hiệu lực: VBHN146/D94 | xây dựng
+VBHN146 | Văn bản hợp nhất 222/2026/VBHN-LQ-VPQH | Luật Xây dựng (hợp nhất đến Luật 59/2026/QH16) | hiệu lực 01/07/2026 | hợp nhất của LXD135 (dùng bản này thay văn bản gốc) | điều chuyển tiếp: VBHN146/D95 | điều hiệu lực: VBHN146/D94 | xây dựng
 L24 | Luật 24/2026/QH16 | Luật sửa đổi, bổ sung một số điều của Luật Đầu tư (khoản 4 Điều 2 sửa khoản 1, 2 Điều 88 Luật Xây dựng) | hiệu lực 01/03/2027 | văn bản sửa đổi | điều chuyển tiếp: L24/D3 | xây dựng
 ND206 | Nghị định 206/2026/NĐ-CP | Quản lý chi phí đầu tư xây dựng | hiệu lực 01/07/2026 | điều chuyển tiếp: ND206/D36 | điều hiệu lực: ND206/D38 | xây dựng
 ND207 | Nghị định 207/2026/NĐ-CP | Quản lý chất lượng, thi công xây dựng và bảo trì công trình xây dựng | hiệu lực 01/07/2026 | điều chuyển tiếp: ND207/D53 | điều hiệu lực: ND207/D52 | xây dựng
@@ -44,6 +44,7 @@ LTL08 | Luật 08/2017/QH14 | Luật Thủy lợi | hiệu lực 01/07/2018 | đ
 VBHN155 | Văn bản hợp nhất 155/VBHN-VPQH | Luật Thủy lợi (hợp nhất đến Luật 21/2026/QH16) | hiệu lực 01/07/2018 | hợp nhất của LTL08 (dùng bản này thay văn bản gốc) | điều chuyển tiếp: VBHN155/D60 | điều hiệu lực: VBHN155/D59 | thủy lợi
 TT08_2026 | Thông tư 08/2026/TT-BNNMT | Quy định chi tiết một số điều của Luật Thủy lợi | hiệu lực 26/01/2026 | điều chuyển tiếp: TT08_2026/D35 | điều hiệu lực: TT08_2026/D34 | thủy lợi
 ND74_2026 | Nghị định 74/2026/NĐ-CP | Quản lý, sử dụng và khai thác tài sản kết cấu hạ tầng thủy lợi | hiệu lực 14/03/2026 | điều chuyển tiếp: ND74_2026/D31 | điều hiệu lực: ND74_2026/D32 | thủy lợi
+ND433_2026 | Nghị định 433/2026/NĐ-CP | Quản lý, sử dụng và khai thác tài sản kết cấu hạ tầng cấp nước sạch (khoản 6, khoản 7 Điều 31 sửa Nghị định 74/2026/NĐ-CP, 178/2026/NĐ-CP) | hiệu lực 03/12/2026 | điều chuyển tiếp: ND433_2026/D29 | điều hiệu lực: ND433_2026/D32 | thủy lợi
 ND115_2026 | Nghị định 115/2026/NĐ-CP | Giá sản phẩm, dịch vụ thủy lợi và chính sách hỗ trợ của Nhà nước trong quản lý, khai thác công trình thủy lợi (thay NĐ 96/2018) | hiệu lực 02/04/2026 | điều chuyển tiếp: ND115_2026/D30 | điều hiệu lực: ND115_2026/D31 | thủy lợi
 ND77_2018 | Nghị định 77/2018/NĐ-CP | Hỗ trợ phát triển thủy lợi nhỏ, thủy lợi nội đồng và tưới tiên tiến, tiết kiệm nước | hiệu lực 01/07/2018 | điều hiệu lực: ND77_2018/D12 | thủy lợi
 TT73_2018 | Thông tư 73/2018/TT-BTC | Hướng dẫn sử dụng nguồn tài chính trong quản lý, khai thác công trình thủy lợi sử dụng vốn nhà nước | hiệu lực 01/10/2018 | điều hiệu lực: TT73_2018/D17 | thủy lợi
@@ -113,7 +114,7 @@ VBHN33_BNNMT | Văn bản hợp nhất 33/VBHN-BNNMT | Thông tư hướng dẫn
 VBHN34_BNNMT | Văn bản hợp nhất 34/VBHN-BNNMT | Thông tư bảo đảm yêu cầu phòng, chống thiên tai trong quản lý, vận hành công trình (TT 13/2021 hợp nhất TT 10/2026) | hiệu lực 10/12/2021 | điều hiệu lực: VBHN34_BNNMT/D12 | thủy lợi
 VBHN36_BNNMT | Văn bản hợp nhất 36/VBHN-BNNMT | Nghị định về quy hoạch đê điều và phòng, chống lũ của tuyến sông có đê (NĐ 53/2019 hợp nhất NĐ 53/2026) | hiệu lực 17/06/2019 | điều hiệu lực: VBHN36_BNNMT/D23 | thủy lợi
 VBHN37_BNNMT | Văn bản hợp nhất 37/VBHN-BNNMT | Nghị định quy định chi tiết Luật Đê điều (NĐ 113/2007 hợp nhất NĐ 53/2026) | hiệu lực 27/07/2007 | điều hiệu lực: VBHN37_BNNMT/D11 | thủy lợi
-VBHN42_BNNMT | Văn bản hợp nhất 42/VBHN-BNNMT | Thông tư về chấp thuận, có ý kiến đối với hoạt động liên quan đến đê điều (TT 04/2021 hợp nhất TT 10/2026) | hiệu lực 15/08/2021 | điều hiệu lực: VBHN42_BNNMT/D5 | thủy lợi
+VBHN42_BNNMT | Văn bản hợp nhất 126/2026/VBHN-TT-BNNMT | Thông tư hướng dẫn thực hiện việc chấp thuận đối với các hoạt động liên quan đến đê điều (TT 04/2021 hợp nhất đến TT 80/2026) | hiệu lực 15/08/2021 | điều hiệu lực: VBHN42_BNNMT/D5 | thủy lợi
 VBHN44_BNNMT | Văn bản hợp nhất 44/VBHN-BNNMT | Thông tư quy trình duy tu, bảo dưỡng đê điều và xử lý khẩn cấp sự cố đê điều (TT 25/2023 hợp nhất TT 10/2026) | hiệu lực 15/02/2024 | điều hiệu lực: VBHN44_BNNMT/D7 | thủy lợi
 VBHN45_BNNMT | Văn bản hợp nhất 45/VBHN-BNNMT | Thông tư phân cấp đê và tải trọng xe cơ giới đi trên đê (TT 54/2013 hợp nhất TT 10/2026) | hiệu lực 07/02/2014 | điều hiệu lực: VBHN45_BNNMT/D15 | thủy lợi
 VBHN132 | Văn bản hợp nhất 132/VBHN-VPQH | Luật Phòng thủ dân sự (hợp nhất đến Luật 14/2026/QH16) | hiệu lực 01/07/2024 | điều hiệu lực: VBHN132/D55 | thủy lợi
@@ -134,6 +135,44 @@ ND104_2026 | Nghị định 104/2026/NĐ-CP | Lập dự toán, quản lý, sử
 TT178_2026 | Thông tư 178/2026/TT-BTC | Kinh phí duy tu, bảo dưỡng đê điều | hiệu lực 01/02/2027 | điều chuyển tiếp: TT178_2026/D11 | điều hiệu lực: TT178_2026/D12 | thủy lợi
 TT85_2026_BNNMT | Thông tư 85/2026/TT-BNNMT | Chức năng, nhiệm vụ, quyền hạn cơ quan chuyên môn về nông nghiệp và môi trường thuộc UBND cấp tỉnh, cấp xã | hiệu lực 03/02/2027 | điều chuyển tiếp: TT85_2026_BNNMT/D5 | điều hiệu lực: TT85_2026_BNNMT/D6 | thủy lợi
 L52_2026 | Luật 52/2026/QH16 | Sửa đổi Bộ luật Lao động, Luật Lưu trữ và một số luật | hiệu lực 01/03/2027 | văn bản sửa đổi | văn thư–lưu trữ
+QD166_CM | Quyết định 166/2026/QĐ-UBND | Quy định phân cấp quản lý, khai thác công trình thủy lợi trên địa bàn tỉnh Cà Mau | hiệu lực 15/08/2026 | tỉnh Cà Mau
+QD164_CM | Quyết định 164/2026/QĐ-UBND | Hành lang bảo vệ đê đối với đê cấp IV trên địa bàn tỉnh Cà Mau | hiệu lực 15/08/2026 | điều hiệu lực: QD164_CM/D4 | tỉnh Cà Mau
+QD165_CM | Quyết định 165/2026/QĐ-UBND | Phân cấp công tác quản lý duy tu, bảo dưỡng hệ thống đê điều trên địa bàn tỉnh Cà Mau | hiệu lực 15/08/2026 | điều hiệu lực: QD165_CM/D5 | tỉnh Cà Mau
+QD98_CM | Quyết định 98/2026/QĐ-UBND | Quy chế phối hợp quản lý, xử lý vi phạm pháp luật về đê điều trên địa bàn tỉnh Cà Mau | hiệu lực 12/06/2026 | tỉnh Cà Mau
+QD73_CM | Quyết định 73/2026/QĐ-UBND | Quy định quản lý, bảo vệ hành lang bảo vệ bờ biển trên địa bàn tỉnh Cà Mau | hiệu lực 24/05/2026 | điều chuyển tiếp: QD73_CM/D13 | tỉnh Cà Mau
+QD81_CM | Quyết định 81/2026/QĐ-UBND | Bảo đảm yêu cầu phòng, chống thiên tai khi quản lý, vận hành, sử dụng khu đô thị, khu công nghiệp, công trình phòng chống thiên tai, giao thông, hạ tầng kỹ thuật trên địa bàn tỉnh Cà Mau | hiệu lực 12/06/2026 | điều hiệu lực: QD81_CM/D2 | tỉnh Cà Mau
+QD72_CM | Quyết định 72/2026/QĐ-UBND | Tiêu chuẩn, định mức vật tư, phương tiện, trang thiết bị chuyên dùng phòng, chống thiên tai trên địa bàn tỉnh Cà Mau | hiệu lực 24/05/2026 | tỉnh Cà Mau
+QD96_CM | Quyết định 96/2026/QĐ-UBND | Nội dung chi và mức chi của Quỹ phòng, chống thiên tai tỉnh Cà Mau | hiệu lực 31/05/2026 | điều hiệu lực: QD96_CM/D4 | tỉnh Cà Mau
+QD108_CM | Quyết định 108/2026/QĐ-UBND | Mức hỗ trợ cụ thể thực hiện chính sách đặc thù về di dân, tái định cư các dự án thủy lợi trên địa bàn tỉnh Cà Mau | hiệu lực 20/06/2026 | điều hiệu lực: QD108_CM/D6 | tỉnh Cà Mau
+QD216_CM | Quyết định 216/2026/QĐ-UBND | Định mức kinh tế - kỹ thuật lập hành lang bảo vệ nguồn nước trên địa bàn tỉnh Cà Mau | hiệu lực 15/12/2026 | tỉnh Cà Mau
+QD203_CM | Quyết định 203/2026/QĐ-UBND | Phân cấp quản lý chất lượng công trình xây dựng trên địa bàn tỉnh Cà Mau | hiệu lực 09/11/2026 | điều hiệu lực: QD203_CM/D4 | tỉnh Cà Mau
+QD202_CM | Quyết định 202/2026/QĐ-UBND | Phân cấp cho Sở Xây dựng công bố thông tin giá các yếu tố chi phí trực tiếp và chỉ số giá xây dựng trên địa bàn tỉnh Cà Mau | hiệu lực 05/11/2026 | điều hiệu lực: QD202_CM/D4 | tỉnh Cà Mau
+QD4186_CM | Quyết định 4186/QĐ-UBND | Đính chính Quyết định 202/2026/QĐ-UBND phân cấp cho Sở Xây dựng công bố giá xây dựng | hiệu lực 19/11/2026 | văn bản sửa đổi | tỉnh Cà Mau
+QD156_CM | Quyết định 156/2026/QĐ-UBND | Quản lý trật tự xây dựng và phân cấp quản lý trật tự xây dựng, tiếp nhận thông báo khởi công trên địa bàn tỉnh Cà Mau | hiệu lực 30/07/2026 | điều hiệu lực: QD156_CM/D10 | tỉnh Cà Mau
+QD199_CM | Quyết định 199/2026/QĐ-UBND | Quy mô, chiều cao, thời hạn tồn tại của công trình để cấp giấy phép xây dựng có thời hạn trên địa bàn tỉnh Cà Mau | hiệu lực 01/11/2026 | điều hiệu lực: QD199_CM/D4 | tỉnh Cà Mau
+QD197_CM | Quyết định 197/2026/QĐ-UBND | Phân cấp cho Sở Xây dựng cấp chứng chỉ hành nghề hoạt động xây dựng cho cá nhân và giấy phép hoạt động xây dựng cho nhà thầu nước ngoài | hiệu lực 25/10/2026 | điều hiệu lực: QD197_CM/D3 | tỉnh Cà Mau
+QD152_CM | Quyết định 152/2026/QĐ-UBND | Thẩm quyền phê duyệt chủ trương, dự kiến kinh phí mua sắm, sửa chữa, cải tạo, nâng cấp tài sản, công trình từ kinh phí chi thường xuyên của tỉnh Cà Mau | hiệu lực 11/07/2026 | điều hiệu lực: QD152_CM/D9 | tỉnh Cà Mau
+QD50_CM | Quyết định 50/2026/QĐ-UBND | Hệ số điều chỉnh tăng thêm tiền lương làm cơ sở xác định chi phí tiền lương, nhân công trong giá, đơn giá sản phẩm, dịch vụ công trên địa bàn tỉnh Cà Mau | hiệu lực 29/04/2026 | điều hiệu lực: QD50_CM/D5 | tỉnh Cà Mau
+QD07_CM | Quyết định 07/2026/QĐ-CTUBND | Phân cấp thẩm quyền quyết định việc quản lý, sử dụng tài sản công tại cơ quan, tổ chức, đơn vị thuộc tỉnh Cà Mau | hiệu lực 01/02/2026 | điều chuyển tiếp: QD07_CM/D13 | điều hiệu lực: QD07_CM/D12 | tỉnh Cà Mau
+QD215_CM | Quyết định 215/2026/QĐ-UBND | Phân cấp thẩm quyền trang bị máy móc, thiết bị phục vụ hoạt động chung và gắn với công trình xây dựng thuộc tỉnh Cà Mau | hiệu lực 14/12/2026 | điều hiệu lực: QD215_CM/D4 | tỉnh Cà Mau
+QD127_CM | Quyết định 127/2026/QĐ-UBND | Phân cấp thẩm quyền quyết định tiêu chuẩn, định mức diện tích chuyên dùng, diện tích công trình sự nghiệp thuộc tỉnh Cà Mau | hiệu lực 10/06/2026 | điều hiệu lực: QD127_CM/D5 | tỉnh Cà Mau
+QD064_CM | Quyết định 064/2025/QĐ-UBND | Phân cấp thẩm quyền ban hành tiêu chuẩn, định mức sử dụng máy móc, thiết bị chuyên dùng trên địa bàn tỉnh Cà Mau | hiệu lực 12/01/2026 | điều chuyển tiếp: QD064_CM/D5 | điều hiệu lực: QD064_CM/D4 | tỉnh Cà Mau
+NQ76_CM | Nghị quyết 76/2026/NQ-HĐND | Nguyên tắc, tiêu chí và định mức phân bổ dự toán chi thường xuyên ngân sách tỉnh Cà Mau năm 2027 | hiệu lực 01/01/2027 | điều hiệu lực: NQ76_CM/D19 | tỉnh Cà Mau
+NQ64_CM | Nghị quyết 64/2026/NQ-HĐND | Phân cấp nguồn thu, nhiệm vụ chi và tỷ lệ phân chia giữa ngân sách cấp tỉnh và cấp xã tỉnh Cà Mau năm 2027, giai đoạn 2027 - 2030 | hiệu lực 01/01/2027 | điều hiệu lực: NQ64_CM/D10 | tỉnh Cà Mau
+QD180_CM | Quyết định 180/2026/QĐ-UBND | Lập, gửi dự toán, báo cáo chấp hành, công khai ngân sách và thời gian gửi báo cáo quyết toán ngân sách trên địa bàn tỉnh Cà Mau | hiệu lực 13/09/2026 | điều hiệu lực: QD180_CM/D8 | tỉnh Cà Mau
+NQ65_CM | Nghị quyết 65/2026/NQ-HĐND | Mức chi tiếp khách nước ngoài, hội nghị, hội thảo quốc tế và tiếp khách trong nước của tỉnh Cà Mau | hiệu lực 18/10/2026 | điều chuyển tiếp: NQ65_CM/D22 | tỉnh Cà Mau
+NQ09_CM | Nghị quyết 09/2025/NQ-HĐND | Mức chi công tác phí, chi hội nghị trên địa bàn tỉnh Cà Mau | hiệu lực 01/12/2025 | điều hiệu lực: NQ09_CM/D9 | tỉnh Cà Mau
+QD222_CM | Quyết định 222/2026/QĐ-UBND | Bảng giá tính thuế tài nguyên trên địa bàn tỉnh Cà Mau | hiệu lực 01/01/2027 | điều hiệu lực: QD222_CM/D4 | tỉnh Cà Mau
+QD167_CM | Quyết định 167/2026/QĐ-UBND | Quy định xét công nhận sáng kiến; hiệu quả áp dụng, phạm vi ảnh hưởng của đề tài, đề án, công trình khoa học trên địa bàn tỉnh Cà Mau | hiệu lực 07/08/2026 | điều chuyển tiếp: QD167_CM/D17 | tỉnh Cà Mau
+NQ08_CM | Nghị quyết 08/2026/NQ-HĐND | Nội dung và mức chi từ ngân sách nhà nước để thực hiện hoạt động sáng kiến trên địa bàn tỉnh Cà Mau | hiệu lực 01/06/2026 | điều hiệu lực: NQ08_CM/D5 | tỉnh Cà Mau
+QD003_CM | Quyết định 003/2025/QĐ-UBND | Chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Sở Nông nghiệp và Môi trường tỉnh Cà Mau | hiệu lực 03/07/2025 | điều hiệu lực: QD003_CM/D12 | tỉnh Cà Mau
+ND406_2026 | Nghị định 406/2026/NĐ-CP | Quản lý, sử dụng số lượng người làm việc trong đơn vị sự nghiệp công lập | hiệu lực 11/11/2026 | điều chuyển tiếp: ND406_2026/D17 | giá–tài chính
+ND73_2026 | Nghị định 73/2026/NĐ-CP | Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Ngân sách nhà nước | hiệu lực 10/03/2026 | điều chuyển tiếp: ND73_2026/D50 | giá–tài chính
+TT58_2026 | Thông tư 58/2026/TT-BNNMT | Quy định kỹ thuật và định mức kinh tế - kỹ thuật cho một số hoạt động điều tra cơ bản về đê điều và phòng, chống thiên tai | hiệu lực 01/03/2027 | thủy lợi
+TT02_2025_BNNMT | Thông tư 02/2025/TT-BNNMT | Quy định thời hạn lưu trữ hồ sơ, tài liệu lĩnh vực nông nghiệp và môi trường | hiệu lực 01/07/2025 | điều hiệu lực: TT02_2025_BNNMT/D4 | văn thư–lưu trữ
+TT59_2026_BTC | Thông tư 59/2026/TT-BTC | Quy định xét duyệt và tổng hợp quyết toán năm | hiệu lực 29/05/2026 | điều chuyển tiếp: TT59_2026_BTC/D8 | giá–tài chính
+TT184_2026_BTC | Thông tư 184/2026/TT-BTC | Quy định về tổ chức thực hiện dự toán ngân sách nhà nước năm 2027 | hiệu lực 01/01/2027 | điều hiệu lực: TT184_2026_BTC/D13 | giá–tài chính
+BLDS91 | Bộ luật 91/2015/QH13 | Bộ luật Dân sự | hiệu lực 01/01/2017 | điều chuyển tiếp: BLDS91/D688 | điều hiệu lực: BLDS91/D689 | hợp đồng–quyết toán
 
 VĂN BẢN ĐÃ HẾT HIỆU LỰC, KHÔNG CÓ NGUYÊN VĂN TRONG KHO (số hiệu cũ → mã văn bản thay; ngày hết hiệu lực; điều ghi việc thay). Người hỏi nêu số hiệu cũ thì nói ngay ở Trả lời ngắn là đã hết hiệu lực từ ngày nào, thay bằng văn bản nào, rồi trả lời theo văn bản thay; ngày hết hiệu lực ở tương lai thì nói còn hiệu lực đến ngày đó:
 89/2025/QH15 → L59; 01/01/2027; L59/D100/K3
@@ -254,6 +293,45 @@ VĂN BẢN ĐÃ HẾT HIỆU LỰC, KHÔNG CÓ NGUYÊN VĂN TRONG KHO (số hi�
 43/2015/NĐ-CP → VBHN08_BNNMT; 01/07/2024; VBHN08_BNNMT/D98/K2/c; trừ trường hợp quy định tại điểm a và điểm b khoản 2 Điều 97 của VBHN08_BNNMT
 167/2018/NĐ-CP → VBHN08_BNNMT; 01/07/2024; VBHN08_BNNMT/D98/K2/d
 24/2024/NĐ-CP → VBHN36; 04/08/2025; VBHN36/D145/K2/a
+106/2020/NĐ-CP → ND406_2026; 11/11/2026; ND406_2026/D17/K2
+163/2016/NĐ-CP → ND73_2026; 10/03/2026; ND73_2026/D51/K2
+45/2017/NĐ-CP → ND73_2026; 10/03/2026; ND73_2026/D51/K2
+149/2025/NĐ-CP → ND73_2026; 10/03/2026; ND73_2026/D51/K2
+137/2017/TT-BTC → TT59_2026_BTC; 29/05/2026; TT59_2026_BTC/D9/K2
+11/2025/QĐ-UBND → QD003_CM; 03/07/2025; QD003_CM/D12
+12/2025/QĐ-UBND → QD003_CM; 03/07/2025; QD003_CM/D12
+04/2021/QĐ-UBND → QD50_CM; 29/04/2026; QD50_CM/D5
+27/2022/QĐ-UBND → QD72_CM; 24/05/2026; QD72_CM/D6/K1
+03/2025/QĐ-UBND → QD73_CM; 24/05/2026; QD73_CM/QDBH
+03/2024/QĐ-UBND → QD81_CM; 12/06/2026; QD81_CM/D2/K2
+43/2022/QĐ-UBND → QD96_CM; 31/05/2026; QD96_CM/D4/K2
+04/2024/QĐ-UBND → QD96_CM; 31/05/2026; QD96_CM/D4/K2
+20/2018/QĐ-UBND → QD98_CM; 12/06/2026; QD98_CM/QDBH
+37/2020/QĐ-UBND → QD064_CM; 12/01/2026; QD064_CM/D4/K2
+12/2016/QĐ-UBND → QD108_CM; 20/06/2026; QD108_CM/D6/K2
+27/2021/QĐ-UBND → QD108_CM; 20/06/2026; QD108_CM/D6/K2
+19/2018/QĐ-UBND → QD127_CM; 10/06/2026; QD127_CM/D5/K2
+07/2023/QĐ-UBND → QD127_CM; 10/06/2026; QD127_CM/D5/K2
+34/2020/QĐ-UBND → QD156_CM; 30/07/2026; QD156_CM/D10/K2
+10/2023/QĐ-UBND → QD156_CM; 30/07/2026; QD156_CM/D10/K2
+20/2021/QĐ-UBND → QD165_CM; 15/08/2026; QD165_CM/D5/K2
+26/2019/QĐ-UBND → QD166_CM; 15/08/2026; QD166_CM/QDBH
+16/2024/QĐ-UBND → QD166_CM; 15/08/2026; QD166_CM/QDBH
+44/2019/QĐ-UBND → QD166_CM; 15/08/2026; QD166_CM/QDBH
+18/2025/QĐ-UBND → QD167_CM; 07/08/2026; QD167_CM/QDBH
+06/2019/QĐ-UBND → QD180_CM; 13/09/2026; QD180_CM/D8/K2
+36/2025/QĐ-UBND → QD180_CM; 13/09/2026; QD180_CM/D8/K2
+2594/QĐ-UBND → QD197_CM; 25/10/2026; QD197_CM/D3/K2
+38/2026/QĐ-UBND → QD199_CM; 01/11/2026; QD199_CM/D4/K2
+2440/QĐ-UBND → QD202_CM; 05/11/2026; QD202_CM/D4/K2
+037/2025/QĐ-UBND → QD203_CM; 09/11/2026; QD203_CM/D4/K2
+058/2025/QĐ-UBND → QD222_CM; 01/01/2027; QD222_CM/D4/K2
+14/2019/NQ-HĐND → NQ08_CM; 01/06/2026; NQ08_CM/D5/K2
+27/2023/NQ-HĐND → NQ09_CM; 01/12/2025; NQ09_CM/D9/K2
+13/2017/NQ-HĐND → NQ09_CM; 01/12/2025; NQ09_CM/D9/K2
+02/2025/NQ-HĐND → NQ64_CM; 01/01/2027; NQ64_CM/D10/K2
+45/2026/NQ-HĐND → NQ64_CM; 01/01/2027; NQ64_CM/D10/K2
+11/2025/NQ-HĐND → NQ76_CM; 01/01/2027; NQ76_CM/D19/K2
 15/2021/NĐ-CP → VBHN91; 30/12/2024; VBHN91/D75/K2; qua 175/2024/NĐ-CP
 53/2017/NĐ-CP → VBHN91; 30/12/2024; VBHN91/D75/K2; qua 175/2024/NĐ-CP
 46/2015/NĐ-CP → ND207; 26/01/2021; ND207/D52/K2; qua 06/2021/NĐ-CP
@@ -261,4 +339,4 @@ VĂN BẢN ĐÃ HẾT HIỆU LỰC, KHÔNG CÓ NGUYÊN VĂN TRONG KHO (số hi�
 139/2017/NĐ-CP → ND339; 28/01/2022; ND339/D90/K2; qua 16/2022/NĐ-CP
 21/2020/NĐ-CP → ND339; 28/01/2022; ND339/D90/K2; qua 16/2022/NĐ-CP
 63/2014/NĐ-CP → VBHN36; 27/02/2024; VBHN36/D145/K2/a; qua 24/2024/NĐ-CP
-CHỈ HẾT HIỆU LỰC MỘT PHẦN (phần còn lại phải tra riêng): 17/2025/NĐ-CP (xem VBHN36/D145/K2/a); 35/2023/NĐ-CP (xem ND210/D32/K2/b, ND207/D52/K2); 14/2026/NĐ-CP (xem ND207/D52/K2, VBHN91/D75/K3/d, ND212/D57/K4/c); 67/2026/NĐ-CP (xem ND207/D52/K2, VBHN91/D75/K3/a); 140/2025/NĐ-CP (xem VBHN91/D75/K3/b); 144/2025/NĐ-CP (xem VBHN91/D75/K3/c, ND212/D57/K4/a); 178/2025/NĐ-CP (xem VBHN91/D75/K3/đ, ND212/D57/K4/b); 125/2025/NĐ-CP (xem ND186_2025/D114/K2/d, ND254/D56/K2/b, ND286_2025/D8/K2/a, ND373_2026/D50/K1/b, ND74_2026/D32/K2/b); 127/2025/NĐ-CP (xem ND186_2025/D114/K2/đ, ND286_2025/D8/K2/b, ND74_2026/D32/K2/c); 131/2025/NĐ-CP (xem ND40_2026/D33/K3/b); 136/2025/NĐ-CP (xem ND40_2026/D33/K3/c); 60/2025/TT-BXD (xem VBHN89/D16/K2, TT37/D4, TT38/D2/K2); 09/2025/TT-BXD (xem TT37/D4)
+CHỈ HẾT HIỆU LỰC MỘT PHẦN (phần còn lại phải tra riêng): 17/2025/NĐ-CP (xem VBHN36/D145/K2/a); 35/2023/NĐ-CP (xem ND210/D32/K2/b, ND207/D52/K2); 14/2026/NĐ-CP (xem ND207/D52/K2, VBHN91/D75/K3/d, ND212/D57/K4/c); 67/2026/NĐ-CP (xem ND207/D52/K2, VBHN91/D75/K3/a); 140/2025/NĐ-CP (xem VBHN91/D75/K3/b); 144/2025/NĐ-CP (xem VBHN91/D75/K3/c, ND212/D57/K4/a); 178/2025/NĐ-CP (xem VBHN91/D75/K3/đ, ND212/D57/K4/b); 125/2025/NĐ-CP (xem ND186_2025/D114/K2/d, ND254/D56/K2/b, ND286_2025/D8/K2/a, ND373_2026/D50/K1/b, ND74_2026/D32/K2/b); 127/2025/NĐ-CP (xem ND186_2025/D114/K2/đ, ND286_2025/D8/K2/b, ND74_2026/D32/K2/c); 131/2025/NĐ-CP (xem ND40_2026/D33/K3/b); 136/2025/NĐ-CP (xem ND40_2026/D33/K3/c); 60/2025/TT-BXD (xem VBHN89/D16/K2, TT37/D4, TT38/D2/K2); 09/2025/TT-BXD (xem TT37/D4); 03/2022/TT-BTNMT (xem TT02_2025_BNNMT/D4/K2)

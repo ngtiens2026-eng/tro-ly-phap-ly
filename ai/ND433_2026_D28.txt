@@ -1,0 +1,8 @@
+MÃ: ND433_2026/D28
+VĂN BẢN: Quản lý, sử dụng và khai thác tài sản kết cấu hạ tầng cấp nước sạch (khoản 6, khoản 7 Điều 31 sửa Nghị định 74/2026/NĐ-CP, 178/2026/NĐ-CP) — Nghị định 433/2026/NĐ-CP; ban hành 03/12/2026; hiệu lực từ 03/12/2026
+Điều 28. Cơ sở dữ liệu về tài sản kết cấu hạ tầng cấp nước sạch
+1. Cơ sở dữ liệu về tài sản kết cấu hạ tầng cấp nước sạch là một bộ phận của Cơ sở dữ liệu quốc gia về tài sản công, được xây dựng và quản lý thống nhất trên phạm vi cả nước; thông tin trong Cơ sở dữ liệu về tài sản kết cấu hạ tầng cấp nước sạch có giá trị pháp lý như hồ sơ dạng giấy.
+2. Việc xây dựng và quản lý Cơ sở dữ liệu về tài sản kết cấu hạ tầng cấp nước sạch đảm bảo các yêu cầu sau:
+   a) Phù hợp với khung kiến trúc Chính phủ điện tử Việt Nam, đáp ứng quy chuẩn kỹ thuật cơ sở dữ liệu quốc gia, các tiêu chuẩn, quy chuẩn kỹ thuật công nghệ thông tin, an toàn, an ninh thông tin.
+   b) Bảo đảm tính tương thích, khả năng tích hợp với Cơ sở dữ liệu quốc gia về tài sản công; chia sẻ thông tin và khả năng mở rộng các trường dữ liệu trong thiết kế hệ thống và phần mềm ứng dụng.
+3. Ủy ban nhân dân cấp tỉnh chỉ đạo cơ quan, đơn vị quản lý tài sản, cơ quan chuyên môn về cấp nước sạch cấp tỉnh và các cơ quan có liên quan thực hiện báo cáo kê khai, nhập, duyệt dữ liệu về tài sản kết cấu hạ tầng cấp nước sạch vào Cơ sở dữ liệu về tài sản kết cấu hạ tầng cấp nước sạch theo quy định.
