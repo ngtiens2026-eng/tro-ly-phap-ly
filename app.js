@@ -3182,7 +3182,25 @@ function mmActiveDocId() {
 function mmDocName(doc) {
   if (!doc) return "";
   const title = doc.ten || doc.loai || doc.id;
+  if (doc.so_hieu && !mmIsVbhn(doc) && mmCoSo.test(doc.loai || "") && !title.startsWith(doc.loai)) return `${doc.loai} ${doc.so_hieu}: ${title}`;
   return doc.so_hieu && !title.includes(doc.so_hieu) ? `${title} (${doc.so_hieu})` : title;
+}
+
+/* 31/12/2026: cách ghi căn cứ — "Nghị định 433/2026/NĐ-CP", "Luật Xây dựng số 135/2025/QH15",
+   "Nghị định 214/2025/NĐ-CP (văn bản hợp nhất 36/VBHN-BTC)" — không kèm phần ghi chú trong tên. */
+const mmCoSo = /^(?:Nghị định|Nghị quyết|Thông tư|Thông tư liên tịch|Quyết định|Công văn|Chỉ thị)$/;
+function mmCite(doc) {
+  if (!doc) return "";
+  if (!doc.so_hieu) return mmDocName(doc);
+  const goc = (doc.ten || "").replace(/\s*\([^()]*(?:\([^()]*\)[^()]*)*\)\s*$/, "").trim();
+  const so = /^(?:Nghị định|Thông tư|Quyết định) \d+\/\d{4}\/[A-ZĐ-]+/.exec(goc)?.[0];
+  if (mmIsVbhn(doc) && so) return `${so} (văn bản hợp nhất ${doc.so_hieu})`;
+  if (mmIsVbhn(doc)) return goc && goc.length <= 60 ? `${goc} (văn bản hợp nhất ${doc.so_hieu})` : `Văn bản hợp nhất ${doc.so_hieu}`;
+  if (/^(?:Luật|Bộ luật)$/.test(doc.loai || "")) {
+    const ten = /^(?:Luật|Bộ luật)(?=\s)/.test(goc) ? goc : `${doc.loai} ${goc}`;
+    return goc && ten.length <= 60 && !/sửa đổi/i.test(ten) ? `${ten} số ${doc.so_hieu}` : `${doc.loai} số ${doc.so_hieu}`;
+  }
+  return [doc.loai, doc.so_hieu].filter(Boolean).join(" ");
 }
 
 function mmIsVbhn(doc) {
@@ -3443,7 +3461,7 @@ function mmBasis(code) {
   const doc = mmIndex().byId.get(unit.id_vb);
   const article = mmAtLevel(code, "dieu");
   const clause = mmAtLevel(code, "khoan");
-  const docLabel = mmDocName(doc);
+  const docLabel = mmCite(doc);
   if (unit.cap === "diem") {
     return [mmUnitName(code).replace(/^Điểm/, "điểm"), mmUnitName(clause).replace(/^Khoản/, "khoản"),
       mmUnitName(article), docLabel].filter(Boolean).join(" ");
@@ -3575,7 +3593,7 @@ function mmChapterRow(code, articles, doc) {
   const last = units.get(articles[articles.length - 1])?.so;
   const range = first && last ? `, Điều ${first}${first !== last ? `–${last}` : ""}` : "";
   return mmRow(code, mmUnitName(code, true), articles.length ? "" : mmCut(units.get(code).noi_dung, 900), {
-    list, basis: `${mmUnitName(code)}${range} ${mmDocName(doc)}`
+    list, basis: `${mmUnitName(code)}${range} ${mmCite(doc)}`
   });
 }
 
@@ -3906,11 +3924,9 @@ function mmRender(model) {
   const subtitle = mmNode("p", "mm-subtitle", model.subtitle);
   const intro = mmNode("div", "mm-intro");
   for (const line of model.intro) intro.append(mmNode("p", "", line));
-  if (!model.intro.length && !model.introTags.length) {
-    intro.append(mmNode("p", "", model.subtitle));
-  }
   mmRenderTags(intro, model.introTags);
   if (model.introNode) intro.append(model.introNode);
+  if (!intro.childNodes.length) intro.style.display = "none";   /* không có gì để nói thì bỏ khung, khỏi lặp lại tên văn bản */
 
   sheet.replaceChildren(title, subtitle, intro, board);
   if (model.aiNote) sheet.insertBefore(model.aiNote, board);
@@ -3918,7 +3934,7 @@ function mmRender(model) {
     sheet.append(mmNode("p", "mm-limit", `Còn ${model.rows.length - shown.length} mục — gõ cụ thể hơn`));
   }
 
-  const legal = [...model.docs].map(id => mmDocName(mmIndex().byId.get(id))).filter(Boolean);
+  const legal = [...model.docs].map(id => mmCite(mmIndex().byId.get(id))).filter(Boolean);
   sheet.append(mmNode("p", "mm-footer", `Căn cứ pháp lý: ${legal.join("; ")}.`));
   return board;
 }
@@ -6015,6 +6031,11 @@ if (document.readyState === "loading") {
           if (linhVuc === "dau_thau" && (a.doc.bo || []).includes(linhVuc)) s *= 1.3;
           if (linhVuc !== "xu_phat" && (a.doc.bo || []).includes("xu_phat")) s *= .5;   // 29/12/2026: không hỏi xử phạt thì hạ điểm văn bản xử phạt
           if (linhVuc === "xu_phat" && (a.doc.bo || []).includes("xu_phat") && a.doc.loai !== "Luật") s *= 1.6;
+          /* 31/12/2026: luật nền và văn bản mảng riêng không được chen lên trước văn bản chuyên ngành khi câu hỏi không nhắc tới */
+          if (!nhac.has(a.doc.id)) {
+            if (a.doc.id === "BLDS91") s *= /dan su|thua ke|boi thuong|dat coc|bao lanh|the chap|cam co|uy quyen|dai dien|phap nhan|thoi hieu|thoi han|bat kha khang|vo hieu|lai (?:suat|cham)|vay /.test(qf) ? .75 : .35;
+            else if (a.doc.id === "ND433_2026" && !/nuoc sach|cap nuoc/.test(qf)) s *= .35;
+          }
           return [i, s];
         }).sort((x, y) => y[1] - x[1]);
         const out = [], dem = new Map();
