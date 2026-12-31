@@ -1,11 +1,36 @@
 
     "use strict";
-    const DU_LIEU = window.__DU_LIEU__ || null;
+    const DU_LIEU = moGon(window.__DU_LIEU__ || null);
 
+    /* 31/12/2026: dữ liệu trên mạng đã gói gọn (goi_du_lieu.py) -> mở ra y như bản đầy đủ; bản một tệp nhúng sẵn bản đầy đủ thì giữ nguyên */
+    function moGon(g) {
+      if (!g || !g.gon) return g;
+      const dv = g.dv, ck = g.ck, bang = g.bang, dong = dv.ma ? dv.ma.split("\n") : [], tieuDe = dv.tieu_de.split("\ue000"), noiDung = dv.noi_dung.split("\ue000");
+      const ma = new Array(dong.length), don_vi = new Map(), canh = new Array(ck.nguon.length);
+      let truoc = "", vb = "", chaDieu = "";
+      for (let i = 0; i < dong.length; i++) {
+        let p = 0;
+        for (let n = dong[i].charCodeAt(0) - 48; n > 0; n--) p = truoc.indexOf("/", p) + 1;      // số khúc đầu giống mã liền trước
+        const m = ma[i] = truoc.slice(0, p) + dong[i].slice(1), dau = m.indexOf("/"), cuoi = m.lastIndexOf("/");
+        truoc = m + "/";
+        const id_vb = dau < 0 ? m : m.slice(0, dau), khuc = m.slice(cuoi + 1), cap = dv.ds_cap[dv.cap.charCodeAt(i) - 97];
+        if (vb !== id_vb) { vb = id_vb; chaDieu = ""; }
+        const cha = i in dv.cha ? dv.cha[i] : cap === "dieu" ? chaDieu : cuoi > dau ? m.slice(0, cuoi) : "";
+        if (cap === "dieu") chaDieu = cha;
+        const so = i in dv.so ? dv.so[i] : (/^(?:TM|PL|[DKCMP])([0-9A-Za-z][0-9A-Za-z_]*)$/.exec(khuc) || [0, khuc])[1], chu = noiDung[i];
+        don_vi.set(m, Object.assign({ id_vb: vb, cap, so, tieu_de: tieuDe[i], noi_dung: chu.charCodeAt(0) === 0xe001 ? noiDung[+chu.slice(1)] : chu, cha, con: [] }, dv.khac[i]));
+      }
+      for (const [m, u] of don_vi) if (u.cha) don_vi.get(u.cha)?.con.push(m);
+      const ten = x => typeof x === "number" ? ma[x] : x;
+      for (let i = 0; i < canh.length; i++) canh[i] = { nguon_ma: ten(ck.nguon[i]), dich_ma: ten(ck.dich[i]), loai: bang.loai[ck.loai[i]], trich: bang.trich[ck.trich[i]],
+        co_so: bang.co_so[ck.co_so[i]], hieu_luc_tu: bang.hieu_luc_tu[ck.hieu_luc_tu[i]], nhan: bang.nhan[ck.nhan[i]] };
+      const { gon, dv: _1, ck: _2, bang: _3, dau: _4, ...con } = g;
+      return Object.assign(con, { don_vi, canh });
+    }
     const data = DU_LIEU || {};
     const documents = data.van_ban || [];
     const docs = new Map(documents.map(doc => [doc.id, doc]));
-    const units = new Map(Object.entries(data.don_vi || {}));
+    const units = data.don_vi instanceof Map ? data.don_vi : new Map(Object.entries(data.don_vi || {}));
     const edges = data.canh || [];
     const questions = data.hoi_dap || [];
     /* 30/12/2026: văn bản cũ (hết hiệu lực) -> văn bản thay; dựng bằng lam_van_ban_cu.py, căn cứ là điều hiệu lực thi hành trong kho */
@@ -23,7 +48,7 @@
       ["het_hieu_luc", "VĂN BẢN ĐÃ HẾT HIỆU LỰC (tra chuyển tiếp)"]
     ];
     /* 17/12/2026: văn bản tới ngày hết hiệu lực tự rời mảng chính, sang mục "đã hết hiệu lực" */
-    const today = new Date(Date.now() + 7 * 36e5).toISOString().slice(0, 10);
+    let today = new Date(Date.now() + 7 * 36e5).toISOString().slice(0, 10);   // đổi khi trang mở qua đêm
     const expired = doc => !!doc.het_hieu_luc && doc.het_hieu_luc <= today;
     const types = ["Luật", "Nghị định", "Thông tư", "Văn bản hợp nhất", "Nghị quyết", "Quyết định", "Văn bản khác"];
     const levels = new Map(Object.entries({
@@ -234,16 +259,21 @@
         parent.set(code, unit.cha);
       }
     }
+    const khongCon = new Set();      // đa số đơn vị không có con: dùng chung một tập rỗng
     for (const [code, unit] of units) {
+      if (!unit.con?.length) { children.set(code, khongCon); continue; }
       const ordered = new Set();
-      for (const child of unit.con || []) {
+      for (const child of unit.con) {
         if (child === code || units.get(child)?.id_vb !== unit.id_vb) continue;
         if (!parent.has(child)) parent.set(child, code);
         if (parent.get(child) === code) ordered.add(child);
       }
       children.set(code, ordered);
     }
-    for (const [child, code] of parent) children.get(code).add(child);
+    for (const [child, code] of parent) {
+      if (children.get(code) === khongCon) children.set(code, new Set());
+      children.get(code).add(child);
+    }
 
     function orderedUnits(id) {
       if (orderCache.has(id)) return orderCache.get(id);
@@ -313,7 +343,7 @@
     }
     function renderTree() {
       const tree = $("tree"), fragment = document.createDocumentFragment();
-      const scroll = $("catalog").scrollTop;
+      const scroll = tree.firstChild ? $("catalog").scrollTop : 0;      // lần dựng đầu chưa có gì để giữ chỗ cuộn, khỏi bắt trình duyệt dàn trang sớm
       const previous = new Map([...tree.querySelectorAll("details[data-key]")]
         .map(node => [node.dataset.key, node.open]));
       for (const [sector, title] of sectors) {
@@ -345,7 +375,7 @@
         fragment.append(group);
       }
       tree.replaceChildren(fragment);
-      $("catalog").scrollTop = scroll;
+      if (scroll) $("catalog").scrollTop = scroll;
     }
     function homePage() {
       const head = el("header", undefined, "page-head");
@@ -1457,6 +1487,7 @@
         mounted.done = at === list.length;
         tryJump(mounted.done);
         if (!mounted.done) requestAnimationFrame(batch);
+        else lucRanh(() => mmNapTT([doc.id])?.catch(() => {}));      // tải sẵn tóm tắt để bấm sơ đồ là có ngay
       }
       requestAnimationFrame(batch);
     }
@@ -1507,6 +1538,26 @@
       }
     }
 
+    /* Chữ thường không dấu, giữa các từ đúng một dấu cách. 31/12/2026: tra bảng từng ký tự thay cho normalize + 4 lần thay thế (nhanh gấp 8 trên cả kho, kết quả y hệt). */
+    const sylBang = new Uint8Array(65536).fill(255), sylGiai = new TextDecoder("latin1");      // 255 = chưa tra, 0 = dấu rời (bỏ), 32 = ngắt từ
+    let sylDem = new Uint8Array(65536);
+    function sylKy(c) {
+      const b = sylBang[c];
+      return b !== 255 ? b : sylBang[c] = c >= 0x300 && c <= 0x36f ? 0 : (fold(String.fromCharCode(c)).replace(/[^a-z0-9]+/g, "") || " ").charCodeAt(0);
+    }
+    function syl(value) {
+      const s = String(value ?? "");
+      if (sylDem.length < s.length + 2) sylDem = new Uint8Array(s.length * 2);
+      let n = 1, ngat = true;
+      sylDem[0] = 32;
+      for (let i = 0; i < s.length; i++) {
+        const b = sylKy(s.charCodeAt(i));
+        if (b === 32) { if (!ngat) { sylDem[n++] = 32; ngat = true; } }
+        else if (b) { sylDem[n++] = b; ngat = false; }
+      }
+      if (!ngat || n === 1) sylDem[n++] = 32;
+      return sylGiai.decode(sylDem.subarray(0, n));
+    }
     const docSearch = documents.map(doc => ({
       doc, text: syl([doc.id, doc.loai, doc.so_hieu, doc.ten].join(" "))
     }));
@@ -1519,13 +1570,42 @@
        ưu tiên cụm liền nhau, văn bản đang hiệu lực, bản hợp nhất. */
     const STOP = new Set("của về và các được thế nào như là gì có không những một này đó khi thì với cho tại trong hay bị phải cần bao nhiêu ra sao".split(" "));   /* so khi còn dấu: "thì" ≠ "thi công" */
     let rankIx = null;
-    const khoDf = new Map();   // số đoạn chứa từng từ: gõ tiếp không phải đếm lại
-    function syl(value) { return " " + fold(value).replace(/[^a-z0-9]+/g, " ").trim() + " "; }
-    function buildRankIx() {
+    /* 31/12/2026: chỉ mục theo TỪ. Mỗi từ không dấu là một số (nút trên cây chữ cái: 36 nhánh a-z0-9), cả kho là một dãy số, mỗi đoạn giữ khúc [b, e) của mình,
+       tiêu đề là [b, he), tiêu đề Điều chứa nó là [ab, ae). Tìm = quét dãy số một lượt, không dò lại hàng chục triệu chữ mỗi lần gõ. */
+    let cayCon = new Int32Array(36 << 16), soNut = 0, tuDay = new Int32Array(1 << 20), soTu = 0;
+    const cayKy = b => b < 58 ? b - 22 : b - 97;      // "0".."9" -> 26..35, "a".."z" -> 0..25
+    function ghiTu(value) {      // thêm các từ của một chuỗi vào cuối dãy; ngắt từ y như syl()
+      const s = String(value ?? "");
+      if (tuDay.length < soTu + s.length + 1) { const moi = new Int32Array(Math.max(tuDay.length * 2, soTu + s.length + 1)); moi.set(tuDay); tuDay = moi; }
+      let nut = 0;
+      for (let i = 0; i < s.length; i++) {
+        const b = sylKy(s.charCodeAt(i));
+        if (b === 32) { if (nut) { tuDay[soTu++] = nut; nut = 0; } }
+        else if (b) {
+          const k = nut * 36 + cayKy(b);
+          if (!(nut = cayCon[k])) {
+            if ((soNut + 2) * 36 > cayCon.length) { const moi = new Int32Array(cayCon.length * 2); moi.set(cayCon); cayCon = moi; }
+            nut = cayCon[k] = ++soNut;
+          }
+        }
+      }
+      if (nut) tuDay[soTu++] = nut;
+    }
+    function nutTu(w) {      // số của một từ, 0 = kho không có
+      let nut = 0;
+      for (let i = 0; i < w.length; i++) if (!(nut = cayCon[nut * 36 + cayKy(w.charCodeAt(i))])) return 0;
+      return nut;
+    }
+    /* Dựng từng đoạn ngắn lúc trang rảnh; gõ tìm sớm hơn thì dựng nốt ngay. */
+    let rankDang = null;
+    function buildRankIx() { rankDang ||= rankTung(); while (!rankDang.next().done); }
+    function* rankTung() {
       const today = new Date(Date.now() + 7 * 36e5).toISOString().slice(0, 10), docs = new Map(documents.map(d => [d.id, d]));
-      const hasVbhn = new Set(documents.filter(d => d.hop_nhat_cua).map(d => d.hop_nhat_cua));
-      rankIx = [];
+      const hasVbhn = new Set(documents.filter(d => d.hop_nhat_cua).map(d => d.hop_nhat_cua)), rankMoi = [], tieuDe = new Map();
+      soTu = 0;
+      let dem = 0;
       for (const [code, unit] of units) {
+        if (!(++dem % 100)) yield;
         if (!["dieu", "khoan", "diem", "toan_van", "phu_luc"].includes(unit.cap)) continue;
         let art = unit, guard = 0;
         while (art && art.cap !== "dieu" && art.cha && guard++ < 6) art = units.get(art.cha);
@@ -1540,15 +1620,34 @@
           if (/^\((?:được |đã )?bãi bỏ|không còn nội dung/i.test(x.ban_hien_hanh || "")) { adj -= 12; break; }
         /* 23/12/2026: phụ lục dài hàng trăm đoạn → chấm điểm từng đoạn, kết quả mở đúng đoạn */
         if (unit.cap === "phu_luc") {
-          const a = syl(unitTitle(unit, code));
-          if (unit.tep) { const d = `Mẫu: ${unit.nhan || ""}. ${unit.tieu_de || ""}`, c = syl(d.replace("E-HSMT", "E-HSMT hồ sơ mời thầu").replace("E-HSDT", "E-HSDT hồ sơ dự thầu")); rankIx.push({code, d, t: c, h: c, a: " ", adj: 0, n: 0, m: true, ten: true}); }
-          for (const d of (unit.noi_dung || "").split("\n")) if (d.length > 11) rankIx.push({code, d, t: syl(boCT(d)), h: " ", a, adj: adj - 1, n: 0, m: code.includes("/PLM")});
+          const ab = soTu;
+          ghiTu(unitTitle(unit, code));
+          const ae = soTu;
+          if (unit.tep) {
+            const d = `Mẫu: ${unit.nhan || ""}. ${unit.tieu_de || ""}`, b = soTu;
+            ghiTu(d.replace("E-HSMT", "E-HSMT hồ sơ mời thầu").replace("E-HSDT", "E-HSDT hồ sơ dự thầu"));
+            rankMoi.push({code, d, b, he: soTu, e: soTu, ab: 0, ae: 0, adj: 0, n: 0, m: true, ten: true});
+          }
+          for (const d of (unit.noi_dung || "").split("\n")) if (d.length > 11) {
+            const b = soTu;
+            ghiTu(boCT(d));
+            rankMoi.push({code, d, b, he: b, e: soTu, ab, ae, adj: adj - 1, n: 0, m: code.includes("/PLM"), ten: false});
+          }
           continue;
         }
         adj += {dieu: 2, khoan: 2, diem: 1, toan_van: 0}[unit.cap];
-        rankIx.push({code, t: syl(unit.tieu_de + " " + boCT(unit.noi_dung)), h: syl(unit.tieu_de),
-          a: art && art !== unit ? syl(art.tieu_de) : " ", adj, n: (unit.noi_dung || "").length});
+        const khuc = u => {      // ghi tiêu đề của một đơn vị một lần, các khoản, điểm bên trong dùng chung
+          if (!tieuDe.has(u)) { const b = soTu; ghiTu(u.tieu_de); tieuDe.set(u, [b, soTu]); }
+          return tieuDe.get(u);
+        };
+        const [ab, ae] = art && art !== unit ? khuc(art) : [0, 0], b = soTu;
+        ghiTu(unit.tieu_de);
+        const he = soTu;
+        ghiTu(boCT(unit.noi_dung));
+        if (unit.cap === "dieu") tieuDe.set(unit, [b, he]);
+        rankMoi.push({code, d: undefined, b, he, e: soTu, ab, ae, adj, n: (unit.noi_dung || "").length, m: false, ten: false});
       }
+      rankIx = rankMoi;
     }
     function rankUnits(raw) {
       if (!rankIx) buildRankIx();
@@ -1556,25 +1655,52 @@
       const keep = goc.filter(w => !STOP.has(w));
       let words = (keep.length ? keep : goc).map(w => fold(w).replace(/[^a-z0-9]+/g, "")).filter(Boolean);
       const need = words.length <= 2 ? words.length : Math.ceil(words.length * 0.75);
-      const pairs = words.slice(1).map((w, i) => ` ${words[i]} ${w} `), phrase = ` ${words.join(" ")} `;
-      const out = [], pats = words.map((w, i) => i === words.length - 1 ? ` ${w}` : ` ${w} `);   /* từ cuối: cho gõ dở */
+      const out = [], so = words.map(nutTu), nTu = words.length, dem = new Array(nTu).fill(0), lop = [];
+      /* mỗi 32 từ hỏi là một lớp: mỗi từ một bit, quét dãy số một lượt là biết đoạn nào có từ nào (ở chính nó, ở tiêu đề Điều chứa nó) */
+      for (let k = 0; k < nTu; k += 32) {
+        const bit = new Int32Array(soNut + 1), cua = new Int32Array(rankIx.length), cha = new Int32Array(rankIx.length);
+        for (let i = k; i < Math.min(k + 32, nTu); i++) {
+          const ngan = [so[i]];
+          while (ngan.length) {
+            const nut = ngan.pop();
+            if (!nut) continue;
+            bit[nut] |= 1 << i - k;
+            if (i === nTu - 1) for (let c = 0; c < 36; c++) ngan.push(cayCon[nut * 36 + c]);      /* từ cuối: cho gõ dở */
+          }
+        }
+        let abCu = -1, aeCu = -1, aCu = 0;
+        for (let x = 0; x < rankIx.length; x++) {
+          const r = rankIx[x];
+          let m = 0;
+          for (let j = r.b; j < r.e; j++) m |= bit[tuDay[j]];
+          if (r.ab !== abCu || r.ae !== aeCu) { abCu = r.ab; aeCu = r.ae; aCu = 0; for (let j = r.ab; j < r.ae; j++) aCu |= bit[tuDay[j]]; }
+          cua[x] = m; cha[x] = aCu;
+          for (; m; m &= m - 1) dem[k + 31 - Math.clz32(m & -m)]++;
+        }
+        lop.push([cua, cha]);
+      }
       /* trọng số từ hiếm (phạt, lấn chiếm) cao hơn từ phổ biến (công trình, xây dựng) */
-      const wt = pats.map(p => { let df = khoDf.get(p); if (df === undefined) { df = 0; for (const r of rankIx) if (r.t.includes(p)) df++; khoDf.set(p, df); }
-        return 1 + Math.log((rankIx.length + 1) / (df + 1)); });
+      const wt = dem.map(df => 1 + Math.log((rankIx.length + 1) / (df + 1)));
       const wAvg = wt.reduce((x, y) => x + y, 0) / (wt.length || 1);
       const timMau = words.some(w => fold(w) === "mau");
-      for (const r of rankIx) {
+      const coDay = (b, e, tu, n) => {      // khúc [b, e) có n từ liền nhau so[tu], so[tu + 1]…
+        for (let j = b; j <= e - n; j++) { let i = 0; while (i < n && so[tu + i] && tuDay[j + i] === so[tu + i]) i++; if (i === n) return true; }
+        return false;
+      };
+      for (let x = 0; x < rankIx.length; x++) {
+        const r = rankIx[x];
         let hit = 0, own = 0, base = 0;
-        for (let i = 0; i < pats.length; i++) {
-          if (r.t.includes(pats[i])) { hit++; own++; base += 10 * wt[i] / wAvg; }
-          else if (r.a.includes(pats[i])) { hit++; base += 7 * wt[i] / wAvg; }
+        for (let i = 0; i < nTu; i++) {
+          const [cua, cha] = lop[i >> 5];
+          if (cua[x] >> (i & 31) & 1) { hit++; own++; base += 10 * wt[i] / wAvg; }
+          else if (cha[x] >> (i & 31) & 1) { hit++; base += 7 * wt[i] / wAvg; }
         }
         if (hit < need || !own) continue;
         let s = base + r.adj - Math.floor(Math.min(r.n, 4000) / 1000) * 0.5 - (r.m && !timMau ? 12 : 0) + (r.ten && timMau ? 14 : 0);      // mẫu biểu chỉ lên đầu khi hỏi "mẫu"
-        for (const p of pairs) s += r.t.includes(p) ? 6 : r.a.includes(p) ? 3 : 0;
-        if (words.length > 1 && r.t.includes(phrase)) s += 30;
-        if (words.length > 1 && r.h.includes(phrase)) s += 20;
-        for (const w of words) if (r.h.includes(` ${w} `)) s += 2;
+        for (let i = 1; i < nTu; i++) s += coDay(r.b, r.e, i - 1, 2) ? 6 : coDay(r.ab, r.ae, i - 1, 2) ? 3 : 0;
+        if (nTu > 1 && coDay(r.b, r.e, 0, nTu)) s += 30;
+        if (nTu > 1 && coDay(r.b, r.he, 0, nTu)) s += 20;
+        for (let i = 0; i < nTu; i++) if (coDay(r.b, r.he, i, 1)) s += 2;
         out.push([r.code, s, r.d]);
       }
       out.sort((x, y) => y[1] - x[1]);
@@ -1605,7 +1731,13 @@
       const co = new Set();                          /* mỗi phụ lục giữ đoạn điểm cao nhất */
       return out.filter(o => !o[2] || !co.has(o[0]) && co.add(o[0]));
     }
-    setTimeout(() => (window.requestIdleCallback || (f => f()))(() => { if (!rankIx) buildRankIx(); }), 2500);   /* dựng sẵn chỉ mục cho lần tìm đầu */
+    const lucRanh = window.requestIdleCallback ? f => requestIdleCallback(f) : f => setTimeout(() => { const t = performance.now(); f({ timeRemaining: () => 10 - (performance.now() - t) }); }, 30);
+    setTimeout(() => lucRanh(function dung(h) {      /* dựng sẵn chỉ mục cho lần tìm đầu */
+      if (rankIx) return;
+      rankDang ||= rankTung();
+      do if (rankDang.next().done) return; while (h.timeRemaining() > 4);
+      lucRanh(dung);
+    }), 800);
     /* ---- văn bản cũ → văn bản đang áp dụng ---- */
     function timVbCu(raw) {   // nhận 15/2021, 037/2025/QĐ-UBND, 2594/QĐ-UBND; số 0 đứng đầu có hay không đều được
       const gon = t => fold(t).replace(/\s*\/\s*/g, "/").replace(/(^|[^\d\/])0+(?=\d)/g, "$1"), q = gon(raw), ra = [];
@@ -1697,7 +1829,26 @@
         chon("Tình trạng", "tt", [["", "Mọi tình trạng"], ["dang", "Đang hiệu lực"], ["sap", "Chưa hiệu lực"]]));
       return bar;
     }
-    const chuCum = s => " " + String(s || "").toLocaleLowerCase("vi").normalize("NFC").replace(/(\d)([.,])(?=\d)/g, (m, so, dau) => so + (dau === "," ? "¬" : "¦")).replace(/%/g, " % ").replace(/[^\p{L}\p{N}¬¦%]+/gu, " ").trim() + " ";   // số giữ dấu phân cách và %: 0,5% khác 0,5 m3
+    /* Chữ thường CÓ dấu, giữa các từ đúng một dấu cách; số giữ dấu phân cách và %: 0,5% khác 0,5 m3. 31/12/2026: tra bảng từng ký tự, kết quả như bản dùng biểu thức. */
+    const cumBang = new Uint8Array(65536), cumGiai = new TextDecoder("utf-16le");      // 1 = chữ, số; 2 = ngắt từ
+    let cumDem = new Uint16Array(65536);
+    function chuCum(value) {
+      const s = String(value || "").toLocaleLowerCase("vi").normalize("NFC");
+      if (/[\ud800-\udfff]/.test(s)) return " " + s.replace(/(\d)([.,])(?=\d)/g, (m, so, dau) => so + (dau === "," ? "¬" : "¦")).replace(/%/g, " % ").replace(/[^\p{L}\p{N}¬¦%]+/gu, " ").trim() + " ";
+      if (cumDem.length < s.length * 3 + 2) cumDem = new Uint16Array(s.length * 4);
+      const so = c => c >= 48 && c <= 57;
+      let n = 1, ngat = true;
+      cumDem[0] = 32;
+      for (let i = 0; i < s.length; i++) {
+        let c = s.charCodeAt(i);
+        if (c === 37) { if (!ngat) cumDem[n++] = 32; cumDem[n++] = 37; cumDem[n++] = 32; ngat = true; continue; }
+        if ((c === 44 || c === 46) && so(s.charCodeAt(i - 1)) && so(s.charCodeAt(i + 1))) c = c === 44 ? 172 : 166;
+        const b = cumBang[c] ||= /[\p{L}\p{N}¬¦]/u.test(String.fromCharCode(c)) ? 1 : 2;
+        if (b === 1) { cumDem[n++] = c; ngat = false; } else if (!ngat) { cumDem[n++] = 32; ngat = true; }
+      }
+      if (!ngat || n === 1) cumDem[n++] = 32;
+      return cumGiai.decode(cumDem.subarray(0, n));
+    }
     const khoCum = new Map();   // chữ đã chuẩn hoá của từng đơn vị: gõ tiếp không phải tính lại
     const chuCumCua = code => {
       let t = khoCum.get(code);
@@ -4209,6 +4360,30 @@ function mmScheduleDraw() {
 
 /* Tóm tắt SOẠN SẴN (Gemini soạn theo mẫu PDF, máy kiểm số liệu) — 16/12/2026 */
 const mmTT = (typeof window !== "undefined" && window.__TOM_TAT__) || /*__TOM_TAT__*/null || {};
+/* 31/12/2026: trên mạng, tóm tắt chia theo văn bản (tt/<mã>.json), mở văn bản nào mới tải văn bản đó; data.tt = {mã: dấu của tệp} */
+const mmTai = new Map();
+function mmNapTT(ids) {      // -> null khi đã đủ, hoặc lời hứa xong khi tải đủ
+  const cho = [];
+  for (const id of new Set(ids)) {
+    const dau = data.tt?.[id];
+    if (!dau || mmTai.get(id) === true) continue;
+    if (!mmTai.has(id)) mmTai.set(id, (async () => {
+      let j;
+      for (const cach of ["force-cache", "reload"]) {
+        const r = await fetch(`tt/${id}.json?v=${dau}`, { cache: cach }).catch(() => null);
+        const moi = r?.ok ? await r.json().catch(() => null) : null;
+        if (moi?.tt) j = moi;      // lần hỏi lại hỏng thì giữ bản đã có
+        if (j?.dau === dau) break;      // máy chủ còn giữ bản cũ thì hỏi lại một lần, vẫn cũ thì dùng tạm
+      }
+      if (!j?.tt) throw new Error("chưa tải được tóm tắt");
+      Object.assign(mmTT, j.tt);
+      mmTai.set(id, true);
+    })().catch(e => { mmTai.delete(id); throw e; }));
+    cho.push(mmTai.get(id));
+  }
+  /* đợi mọi tệp xong rồi mới báo: tệp nào tải được thì tóm tắt của nó vẫn dùng được dù tệp khác hỏng */
+  return cho.length ? Promise.allSettled(cho).then(kq => { if (kq.some(x => x.status === "rejected")) throw new Error("chưa tải đủ tóm tắt"); }) : null;
+}
 function mmPre(model, request) {
   const { kind, code } = request;
   let used = 0;
@@ -4242,10 +4417,13 @@ function mmPre(model, request) {
   return used > 0;
 }
 
+let mmLan = 0;      // lần mở sau cùng: tóm tắt tải xong muộn thì không vẽ đè sơ đồ khác
 function mmOpen(request, trigger) {
   if (request.error) throw new Error(request.error);
   const model = mmBuild(request);
+  const lan = ++mmLan, choTT = mmNapTT([request.code, ...model.rows.map(r => r.code)].filter(Boolean).map(owner));
   const preDone = mmPre(model, request);
+  if (choTT) model.aiNote = mmNode("div", "mm-ai", "Đang tải tóm tắt soạn sẵn…");
   const overlay = document.getElementById("mm-overlay");
   const wasOpen = !overlay.hidden;
   if (!wasOpen) mmFocus = trigger;
@@ -4266,7 +4444,20 @@ function mmOpen(request, trigger) {
   }
   mmScheduleDraw();
   document.fonts?.ready.then(mmScheduleDraw);
-  if (!preDone) mmAi(model, JSON.stringify([request.kind, request.code, request.docId, request.query || ""]));
+  const hoiAi = () => mmAi(model, JSON.stringify([request.kind, request.code, request.docId, request.query || ""]));
+  const conMo = () => lan === mmLan && !overlay.hidden;
+  const veLai = hong => {
+    if (!conMo()) return;
+    model.aiNote = null;
+    const co = mmPre(model, request), cuon = overlay.scrollTop, ve = mmRender(model);
+    mmObserver?.disconnect(); mmObserver?.observe(ve);
+    overlay.scrollTop = cuon;
+    mmScheduleDraw();
+    if (hong) mmAiStatus(model, co ? "Chưa tải đủ tóm tắt soạn sẵn, nhánh còn thiếu đang hiện theo nguyên văn. " : "Chưa tải được tóm tắt soạn sẵn, sơ đồ đang hiện theo nguyên văn. ", true, () => mmOpen(request, null));
+    else if (!co) hoiAi();
+  };
+  if (choTT) choTT.then(() => veLai(false), () => veLai(true));
+  else if (!preDone) hoiAi();
   try { sessionStorage.setItem("tlpl_mm", JSON.stringify({ hash: location.hash, req: request })); } catch (e) {}
 }
 
@@ -4448,12 +4639,39 @@ if (document.readyState === "loading") {
       if (!ccTep.has(ten)) {
         const h = fetch((location.protocol === "file:" ? CC_TRANG : "") + ten, { cache: "no-cache" })
           .then(r => { if (!r.ok) throw Error("HTTP " + r.status); return r.json(); })
-          .then(d => { ccDa.set(ten, d); return d; });
+          .then(d => {
+            if (ten === "van_ban_moi.json") for (const x of d.ds) {   // danh sách do máy tự đưa lên mỗi ngày, có thể đi trước dữ liệu của trang
+              if (x.nap && !docs.has(x.nap)) delete x.nap;
+              if (!x.nap) {   // trang vừa nạp thêm mà danh sách chưa quét lại: cùng số, cùng ngày ban hành là đã có
+                const h = /^(\d+)\/(?:(\d{4})\/)?(VBHN.*)$/i.exec(x.so), m = h ? rcTimVbhn(h[1], h[2], h[3], x.ngay) : rcMuc().so.get(rcKhoa(x.so));
+                if (m?.id && m.ngay === x.ngay) x.nap = m.id;
+              }
+              if (x.dung?.length) {
+                x.dung = x.dung.filter(y => docs.has(owner(y[0])));
+                if (!x.dung.length) { x.nhom = "cung"; x.ngoaiKho = 1; }   // chỉ đụng tới văn bản mà bản trang đang mở chưa có
+              }
+            }
+            ccDa.set(ten, d); return d;
+          });
         h.catch(() => ccTep.delete(ten));
         ccTep.set(ten, h);
       }
       return ccTep.get(ten);
     }
+    let vmLay = Date.now();
+    document.addEventListener("visibilitychange", () => {   // thẻ mở lâu: quay lại sau hơn một giờ thì hỏi lại danh sách văn bản mới
+      if (document.hidden || Date.now() - vmLay < 36e5) return;
+      vmLay = Date.now();
+      ccTep.delete("van_ban_moi.json");
+      ccTai("van_ban_moi.json").catch(() => {});
+      const nay = new Date(Date.now() + 7 * 36e5).toISOString().slice(0, 10);
+      if (nay === today) return;   // để qua đêm: mọi phép so hiệu lực phải tính theo ngày mới
+      const cu = today;
+      today = nay;
+      rankIx = rankDang = null;      // điểm xếp hạng tính theo văn bản còn hiệu lực hay không
+      if (ccNho.rcc?.ngay === cu) ccNho.rcc.ngay = nay;
+      if (curView?.k === "rcc") for (const o of document.querySelectorAll("dialog .tn-khung input[type=date]")) if (o.value === cu) { o.value = nay; o.dispatchEvent(new Event("change")); }
+    });
     function ccKhi(ten, khung, ve) {   // đã tải thì vẽ ngay, để bấm Quay lại không bị nháy
       if (ccDa.has(ten)) { ve(ccDa.get(ten)); return; }
       const cho = el("p", "Đang tải dữ liệu…", "tn-mo");
@@ -4584,6 +4802,7 @@ if (document.readyState === "loading") {
       bao.hidden = true;
       s.append(luoi, bao);
       ccTai("van_ban_moi.json").then(d => {
+        if (vmCham(d) > 3) s.append(el("p", vmLoiCham(d), "cc-canh"));
         const ds = d.ds.filter(x => x.nhom !== "cung" && !x.nap);
         if (!ds.length || !bao.isConnected) return;
         const b = el("button", `${ds.length} văn bản mới liên quan văn bản trên trang`);
@@ -4605,6 +4824,13 @@ if (document.readyState === "loading") {
     const vmLuc = l => { const m = /^(\d{4}-\d{2}-\d{2}) (\d{2}:\d{2})$/.exec(l || ""); return m ? `${m[2]} ngày ${date(m[1])}` : l || "chưa rõ"; };
     const ccLui = n => new Date(Date.parse(n) - tnMotNgay).toISOString().slice(0, 10);   // ngày liền trước
     const vmTre = l => Math.round((Date.parse(today) - Date.parse(String(l || "").slice(0, 10))) / tnMotNgay);
+    const vmHong = d => (d.nguon || []).filter(x => !x.ok);
+    const vmCham = d => Math.max(vmTre(d.luc), ...vmHong(d).map(x => x.tot ? vmTre(x.tot) : 0));   // số ngày của phần cũ nhất
+    function vmLoiCham(d) {
+      const tre = vmTre(d.luc), hong = vmHong(d);
+      return [tre > 3 && `Danh sách văn bản mới đã ${tre} ngày chưa cập nhật. Văn bản ban hành sau ngày ${date(d.luc.slice(0, 10))} có thể chưa có ở đây.`,
+        hong.length && `Chưa đọc được ${hong.map(x => x.ten + (x.tot ? ` từ sau ngày ${date(x.tot)}` : "")).join(", ")}. Văn bản mới của nguồn này có thể thiếu.`].filter(Boolean).join(" ");
+    }
     function vmThe(x) {
       const the = el("section", null, "tn-hop cc-vb"), dau = el("p", null, "vb-cu-ten"), n = VM_NHOM[x.nhom] || VM_NHOM.cung;
       dau.append(el("b", x.so), el("span", n[0], "tn-nhan " + n[1]));
@@ -4618,6 +4844,8 @@ if (document.readyState === "loading") {
         the.append(p);
         if (trich) the.append(el("p", `“${trich}”`, "tn-mo"));
       }
+      if (x.ngoaiKho) the.append(el("p", "Có thay thế hoặc sửa đổi văn bản mà bản trang đang mở chưa có. Tải lại trang để xem đủ.", "tn-mo"));
+      if (x.chua_doc && !x.nap) the.append(el("p", "Máy chưa đọc hết nội dung văn bản này, có thể còn thay thế, sửa đổi văn bản khác. Xem bản gốc.", "tn-mo"));
       if (x.hen && x.hen > today) the.append(el("p", `Trang sẽ đổi sang bản này từ ${date(x.hen)}, ngày phần sửa đổi mới có hiệu lực.`, "tn-mo"));
       const nut = el("p", null, "cc-mo");
       if (x.nap && docs.has(x.nap)) nut.append(routeLink(x.nap, "Mở trên trang"));
@@ -4656,9 +4884,10 @@ if (document.readyState === "loading") {
       const nho = ccLuu("vbm", { loc: "tat", q: "" });
       if (v) { nho.q = v; if (curView?.k === "vbm") curView.v = undefined; }
       tnKhung("Văn bản mới ban hành", khung => ccKhi("van_ban_moi.json", khung, d => {
-        const tre = vmTre(d.luc), nguon = (d.nguon || []).map(x => `${x.ten} ${x.ok ? ccVn(x.so) + " văn bản" : "lỗi, chưa quét được"}`).join(", ");
+        const nguon = (d.nguon || []).map(x => `${x.ten} ${x.ok ? ccVn(x.so) + " văn bản" : "lỗi, chưa quét được"}`).join(", ");
         khung.append(el("p", `Quét lúc ${vmLuc(d.luc)}, lấy văn bản ban hành từ ${date(d.tu)}: ${nguon}.`, "tn-mo"));
-        if (tre > 3) khung.append(el("p", `Lượt quét gần nhất đã ${tre} ngày. Văn bản ban hành sau ngày đó có thể chưa có ở đây.`, "cc-canh"));
+        khung.append(el("p", "Máy tự quét, tự đọc và tự xếp nhóm, chưa có người kiểm. Đọc bản gốc trước khi áp dụng.", "tn-mo"));
+        if (vmHong(d).length || vmCham(d) > 3) khung.append(el("p", vmLoiCham(d), "cc-canh"));
         const LOC = { tat: () => true, dung: x => x.nhom !== "cung", chua: x => !x.nap, tinh: x => x.ng === "cm" };
         const ds = [...d.ds].sort((a, b) => b.ngay.localeCompare(a.ngay));
         const dem = k => ds.filter(LOC[k]).length;
@@ -4677,7 +4906,6 @@ if (document.readyState === "loading") {
         let hen;
         tim.addEventListener("input", () => { clearTimeout(hen); hen = setTimeout(loc, 120); });
         loc();
-        khung.append(el("p", "Máy tự quét và tự xếp nhóm theo tên văn bản. Đọc bản gốc trước khi áp dụng.", "tn-mo"));
       }));
     }
     function vmDauVanBan(doc) {   // dưới tên văn bản: có văn bản mới nào sửa, thay, hợp nhất nó không
@@ -4685,11 +4913,12 @@ if (document.readyState === "loading") {
       hop.hidden = true;
       const ids = new Set([doc.id, doc.hop_nhat_cua, ...documents.filter(x => x.hop_nhat_cua === doc.id).map(x => x.id)].filter(Boolean));
       ccTai("van_ban_moi.json").then(d => {
-        const ds = d.ds.filter(x => x.nhom !== "cung" && !x.nap && (x.dung || []).some(([ma]) => ids.has(owner(ma))));
+        const ds = d.ds.filter(x => !x.nap && vmKieu(x, ids));
         if (!ds.length) return;
         for (const x of ds) {
           const p = el("p", null, "cc-moi");
-          p.append(el("b", `${VM_NHOM[x.nhom][0]}: `), ccNgoai(x.lk, `${x.so} ngày ${date(x.ngay)} ↗`), x.hen && x.hen > today ? `, trang sẽ đổi sang bản này từ ${date(x.hen)}` : ", chưa có nguyên văn trên trang");
+          p.append(el("b", { thay: "Có văn bản mới thay thế: ", sua: "Có văn bản mới sửa đổi: ", hopnhat: "Có bản hợp nhất mới: " }[vmKieu(x, ids)]), ccNgoai(x.lk, `${x.so} ngày ${date(x.ngay)} ↗`), x.hl ? `, hiệu lực từ ${date(x.hl)}` : "",
+            x.hen && x.hen > today ? `, trang sẽ đổi sang bản này từ ${date(x.hen)}` : ". Trang chưa có nguyên văn; máy tự dò, chưa có người kiểm.");
           hop.append(p);
         }
         hop.hidden = false;
@@ -4702,6 +4931,8 @@ if (document.readyState === "loading") {
     // Bỏ dấu nhưng giữ nguyên độ dài chuỗi, để vị trí tìm thấy dùng được cho chuỗi gốc
     const rcGap = s => { const t = s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d"); return t.length === s.length ? t : [...s].map(c => c.toLowerCase().normalize("NFD")[0].replace("đ", "d")).join(""); };
     const rcKhoa = s => rcGap(String(s || "").normalize("NFC")).replace(/\s+/g, "").replace(/^0+(?=\d)/, "").replace(/\/ndcp$/, "/nd-cp");
+    // văn bản mới x làm gì với các văn bản trong ids: một nghị định có thể thay văn bản này mà chỉ sửa văn bản kia
+    const vmKieu = (x, ids) => { const k = (x.dung || []).filter(d => ids.has(owner(d[0]))).map(d => d[1]); return ["thay", "sua", "hopnhat"].find(t => k.includes(t)) || ""; };
     const rcXep = ["Hiến pháp", "Bộ luật", "Luật", "Pháp lệnh", "Nghị định", "Thông tư liên tịch", "Thông tư", "Nghị quyết", "Quyết định", "Chỉ thị", "Công văn"];
     function rcLoaiMa(ma) {   // loại văn bản suy từ ký hiệu; "" = văn bản nội bộ, cá biệt
       const f = rcGap(ma);
@@ -5024,7 +5255,9 @@ if (document.readyState === "loading") {
             const p = dau.so.split("/"), gan = p.length === 3 && !dau.tinh ? [...muc.so].filter(([k]) => { const q = k.split("/"); return q.length === 3 && q[0] === String(+p[0]) && q[2] === rcKhoa("1/" + p[2]).slice(2) && Math.abs(q[1] - p[1]) <= 2; }).map(x => x[1]) : [];
             dong.push({ muc: "xam", o: [dau.tinh ? `Văn bản của ${dau.tinh}, trang chỉ có văn bản trung ương và tỉnh Cà Mau.` : "Chưa có trong kho của trang, phải tra riêng."] });
             if (gan.length) dong.push({ muc: "xam", o: ["Có thể ghi nhầm năm. Trong kho có ", ...gan.flatMap((x, i) => [i ? "; " : "", rcLk(x), x.ten ? ` (${x.ten.slice(0, 70)}${x.ten.length > 70 ? "…" : ""})` : ""]), "."] });
-            const vm = dau.so && (ccDa.get("van_ban_moi.json")?.ds || []).find(x => rcKhoa(x.so) === rcKhoa(dau.so));
+            // trùng số chưa phải trùng văn bản: tỉnh khác, ngày khác, luật và nghị quyết của Quốc hội đánh số riêng
+            const vm = dau.so && !dau.tinh && (ccDa.get("van_ban_moi.json")?.ds || []).find(x => rcKhoa(x.so) === rcKhoa(dau.so) && (!dau.ngay || dau.ngay === "sai" || dau.ngay === x.ngay)
+              && !(/\/QH\d+$/i.test(x.so) && dau.ghiLoai && (dau.ghiLoai === "Nghị quyết") === /^(?:Bộ l|L)uật/.test(x.ten)));
             if (vm) { dong.length = 0; dong.push({ muc: "xam", o: [`Văn bản mới, ban hành ngày ${date(vm.ngay)}${vm.hl ? `, hiệu lực từ ${date(vm.hl)}` : ""}: ${vm.ten}. Trang chưa có nguyên văn. `, { u: vm.lk, chu: "Bản gốc ↗" }] }); }
             else if (dau.so && !dau.tinh) r.tra = rcTra(dau.so);
           }
@@ -5078,8 +5311,11 @@ if (document.readyState === "loading") {
             if (sap.length) ghi("xanh", "Sắp được sửa đổi: ", ...sap.flatMap((s, i) => [i ? "; " : "", rcLk(s.m, `${s.m.loai} số ${s.m.so}`), ` (từ ${date(s.hl)})`]), ".");
             if (dc.length) ghi("xanh", "Có đính chính, hướng dẫn: ", ...dc.flatMap((s, i) => [i ? "; " : "", rcLk(s.m, `${s.m.loai} số ${s.m.so}`)]), ".");
           }
-          const ids = new Set([m.id, m.hn].filter(Boolean));
-          for (const x of ccDa.get("van_ban_moi.json")?.ds || []) if (!x.nap && (x.nhom === "sua" || x.nhom === "thay") && (x.dung || []).some(d => ids.has(owner(d[0])))) ghi("vang", `Có văn bản mới ${x.nhom === "thay" ? "thay thế" : "sửa đổi"}, trang chưa có nguyên văn: ${x.so} ngày ${date(x.ngay)}. `, { u: x.lk, chu: "Bản gốc ↗" });
+          const ids = new Set([m.id, m.hn, m.goc?.id].filter(Boolean));
+          for (const x of ccDa.get("van_ban_moi.json")?.ds || []) {
+            const n = x.nap || x.ngay > D ? "" : vmKieu(x, ids);
+            if (n === "thay" || n === "sua") ghi("vang", `Máy dò thấy văn bản mới ${n === "thay" ? "thay thế" : "sửa đổi"}, chưa có người kiểm: ${x.so} ngày ${date(x.ngay)}${x.hl ? `, hiệu lực từ ${date(x.hl)}` : ""}. `, { u: x.lk, chu: "Bản gốc ↗" });
+          }
           // điều khoản được dẫn
           const daXem = new Set();
           for (const x of ds) for (const d of x.dieu) {
@@ -5167,6 +5403,14 @@ if (document.readyState === "loading") {
       if (r.tra) { const p = el("p"); p.append(ccNgoai(r.tra, "Tìm trên trang Chính phủ ↗")); the.append(p); }
       return the;
     }
+    function rcCanhMoi(ds = [], D = today) {   // danh sách văn bản mới thiếu hoặc cũ thì phải nói, kẻo "đang có hiệu lực" bị hiểu là đã đối chiếu tới hôm nay
+      const d = ccDa.get("van_ban_moi.json");
+      if (!d) return "Chưa tải được danh sách văn bản mới, kết quả chưa đối chiếu với văn bản vừa ban hành.";
+      // văn bản mới cùng lĩnh vực với văn bản được dẫn mà máy chưa đọc xong: có khi chính nó thay văn bản đang rà
+      const mang = new Set(ds.filter(r => !r.phu && r.m).flatMap(r => docs.get(r.m.id || r.m.hn)?.bo || []));
+      const chua = mang.size ? d.ds.filter(x => x.chua_doc && !x.nap && x.ngay <= D && (!x.mang || mang.has(x.mang))) : [];
+      return [vmCham(d) > 3 && vmLoiCham(d), chua.length && `Còn ${chua.length} văn bản mới máy chưa đọc hết nội dung, chưa biết có thay thế, sửa đổi văn bản được dẫn hay không: ${chua.slice(0, 5).map(x => x.so).join(", ")}${chua.length > 5 ? "…" : ""}. Xem mục Văn bản mới.`].filter(Boolean).join(" ");
+    }
     function rcVe(v) {
       const nho = ccLuu("rcc", { chu: "", ngay: today, soLuat: false, kemSua: true });
       if (v) nho.chu = v;
@@ -5178,9 +5422,10 @@ if (document.readyState === "loading") {
         bao.setAttribute("role", "status");
         const [lNgay, oNgay] = ccO("Rà tại ngày", "date", nho.ngay);
         const hang = el("div", null, "tn-cong-cu");
-        hang.append(tnNut("Rà căn cứ", () => { ra(); kq.scrollIntoView({ block: "start", behavior: "smooth" }); }), nutTep, tep, lNgay, tnNut("Xóa", () => { o.value = ""; bao.textContent = ""; ra(); o.focus(); }));
+        hang.append(tnNut("Rà căn cứ", () => { hoi(); ra(); kq.scrollIntoView({ block: "start", behavior: "smooth" }); }), nutTep, tep, lNgay, tnNut("Xóa", () => { o.value = ""; bao.textContent = ""; ra(); o.focus(); }));
         hang.firstChild.classList.add("cc-chinh");
         khung.append(label, hang, el("p", "Chữ và tệp chỉ đọc trên máy này, không gửi đi đâu.", "tn-mo"), bao, kq);
+        const hoi = () => { if (!ccDa.has("van_ban_moi.json")) ccTai("van_ban_moi.json").then(() => { if (khung.isConnected && o.value.trim()) ra(); }, () => {}); };
         const ra = () => {
           nho.chu = o.value; nho.ngay = tnNgay(oNgay.value) || today;
           kq.replaceChildren();
@@ -5196,7 +5441,8 @@ if (document.readyState === "loading") {
           tom.append(el("b", `${chinh.length} văn bản được dẫn, rà tại ngày ${date(D)}: `));
           for (const k of ["do", "vang", "xanh", "xam"]) if (dem(k)) tom.append(el("span", `${dem(k)} ${RC_NHAN[k][0].toLowerCase()}`, "tn-nhan " + RC_NHAN[k][1]), " ");
           const xep = [...ds].sort((a, b) => a.phu - b.phu || RC_HANG[a.muc] - RC_HANG[b.muc]);
-          kq.append(tom, ...xep.filter(r => !r.phu).map(rcThe));
+          const canhMoi = rcCanhMoi(ds, D);
+          kq.append(tom, ...(canhMoi ? [el("p", canhMoi, "cc-canh")] : []), ...xep.filter(r => !r.phu).map(rcThe));
           const phu = xep.filter(r => r.phu);
           if (phu.length) { const d = details(`${phu.length} văn bản chỉ nhắc trong tên văn bản khác`, false); d.append(...phu.map(rcThe)); kq.append(d); }
           if (noiBo || tc.length) kq.append(el("p", [noiBo && `${noiBo} số hiệu nội bộ hoặc cá biệt (tờ trình, hợp đồng, quyết định không có năm trong số hiệu) không rà.`, tc.length && `Tiêu chuẩn, quy chuẩn chưa rà được, phải tra riêng: ${tc.join(", ")}.`].filter(Boolean).join(" "), "tn-mo"));
@@ -5206,7 +5452,7 @@ if (document.readyState === "loading") {
           const viet = () => { oDe.value = rcDeNghi(ds, D, nho); oDe.rows = Math.min(16, oDe.value.split("\n").length * 2 + 1); };
           const lDe = el("div", null, "tn-truong"); lDe.append(oDe);
           const h2 = el("div", null, "tn-cong-cu");
-          h2.append(ccNutChep("Chép danh mục", () => oDe.value, "cc-chinh"), ccNutChep("Chép kết quả rà", () => rcChuKetQua(xep, D)));
+          h2.append(ccNutChep("Chép danh mục", () => oDe.value, "cc-chinh"), ccNutChep("Chép kết quả rà", () => rcChuKetQua(xep, D, canhMoi)));
           hop.append(el("h3", "Danh mục căn cứ đề nghị"), ccDanhDau("Ghi văn bản sửa đổi, bổ sung kèm theo", nho.kemSua, b => { nho.kemSua = b; viet(); }), ccDanhDau("Ghi cả số hiệu của luật", nho.soLuat, b => { nho.soLuat = b; viet(); }), lDe, h2,
             ccDongChu(["Cách ghi theo ", { ma: "ND30_2020/PLI", chu: "Phụ lục I Nghị định 30/2020/NĐ-CP" }, ": luật, pháp lệnh không ghi số, ký hiệu và cơ quan ban hành. Danh mục chỉ thay văn bản cũ bằng văn bản đang áp dụng; văn bản nào thật sự cần làm căn cứ thì người soạn quyết định."], "p", "tn-mo"));
           viet();
@@ -5224,11 +5470,11 @@ if (document.readyState === "loading") {
         o.addEventListener("input", () => { clearTimeout(hen); hen = setTimeout(() => { if (khung.isConnected) ra(); }, 500); });
         oNgay.addEventListener("change", ra);
         ra();
-        if (!ccDa.has("van_ban_moi.json")) ccTai("van_ban_moi.json").then(() => { if (khung.isConnected && o.value.trim()) ra(); }, () => {});
+        hoi();
       });
     }
-    function rcChuKetQua(ds, D) {
-      const dong = [`Kết quả rà căn cứ pháp lý tại ngày ${date(D)}`];
+    function rcChuKetQua(ds, D, canhMoi = rcCanhMoi(ds, D)) {
+      const dong = [`Kết quả rà căn cứ pháp lý tại ngày ${date(D)}`, canhMoi].filter(Boolean);
       let i = 0;
       for (const r of ds) if (!r.phu) {
         dong.push(`${++i}. ${r.ten}: ${RC_NHAN[r.muc][0].toLowerCase()}.`);
@@ -5832,7 +6078,7 @@ if (document.readyState === "loading") {
     /* Lối tắt trên thanh đầu trang */
     (() => {
       const st = document.getElementById("stats");
-      if (st && DU_LIEU) st.textContent = `${DU_LIEU.van_ban.length} văn bản · ${DU_LIEU.canh.length.toLocaleString("vi-VN")} liên kết · cập nhật ${String(DU_LIEU.tao_luc || "").split(" ")[0]}`;
+      if (st && documents.length) st.textContent = `${documents.length} văn bản · ${edges.length.toLocaleString("vi-VN")} liên kết · cập nhật ${String(data.tao_luc || "").split(" ")[0]}`;
       for (const c of document.querySelectorAll(".chip[data-go]")) c.addEventListener("click", ev => {
         const go = c.dataset.go;
         if (go === "faq") { ev.preventDefault(); document.querySelector(".faq")?.scrollIntoView({ behavior: "smooth" }); return; }
