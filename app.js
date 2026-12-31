@@ -5741,7 +5741,7 @@ if (document.readyState === "loading") {
       const luuViTri = () => {
         try {
           const ov = document.getElementById("mm-overlay");
-          sessionStorage.setItem("tlpl_vt", JSON.stringify({ hash: location.hash, y: scrollY, mmY: ov && !ov.hidden ? ov.scrollTop : 0 }));
+          sessionStorage.setItem("tlpl_vt", JSON.stringify({ hash: location.hash, y: scrollY, w: innerWidth, mmY: ov && !ov.hidden ? ov.scrollTop : 0 }));
         } catch (e) {}
       };
       addEventListener("pagehide", luuViTri);
@@ -5749,6 +5749,9 @@ if (document.readyState === "loading") {
       document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden") luuViTri(); });
       let vt = null, mm = null, pdfVt = null;
       try { vt = JSON.parse(sessionStorage.getItem("tlpl_vt") || "null"); mm = JSON.parse(sessionStorage.getItem("tlpl_mm") || "null"); } catch (e) {}
+      /* 31/12/2026: chỉ về chỗ cũ khi tải lại hoặc bấm Trở lại, và bề ngang màn hình chưa đổi; mở một liên kết mới thì phải tới đúng Điều đó */
+      const kieuMo = (performance.getEntriesByType && performance.getEntriesByType("navigation")[0] || {}).type;
+      if (vt && (kieuMo === "navigate" || (vt.w && vt.w !== innerWidth))) vt = null;
       try { pdfVt = JSON.parse(localStorage.getItem("tlpl_pdf") || "null"); localStorage.removeItem("tlpl_pdf"); } catch (e) {}
       /* vừa tải PDF (≤ 15 phút) mà trang bị nạp lại từ đầu (mất cả lịch sử, vd khung trình duyệt của Zalo) -> đưa về đúng chỗ cũ */
       if (pdfVt && Date.now() - pdfVt.t < 15 * 60 * 1000 && pdfVt.hash && !((history.state && history.state.mm) > 0)) {
