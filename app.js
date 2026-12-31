@@ -4285,7 +4285,7 @@ async function mmPdf() {
   const sheet = document.getElementById("mm-sheet");
   const label = btn.textContent;
   btn.disabled = true; btn.textContent = "Đang tạo PDF…";
-  const lanBam = mmLan, conDo = () => lanBam === mmLan && !document.getElementById("mm-overlay").hidden;      // sơ đồ lúc bấm vẫn đang mở
+  const ycBam = mmYc, conDo = () => ycBam === mmYc && !document.getElementById("mm-overlay").hidden;      // sơ đồ lúc bấm vẫn đang mở; so theo yêu cầu chứ không theo số lần mở: bấm Thử lại hay đóng rồi mở lại chính sơ đồ đó thì vẫn xuất
   let tre = 2500;
   const box = document.createElement("div");
   try {
@@ -4302,7 +4302,7 @@ async function mmPdf() {
     box.className = "mm-sheet mm-capture";
     box.innerHTML = sheet.innerHTML;
     box.querySelectorAll(".mm-ai button, .mm-limit button").forEach(b => b.remove());
-    for (const o of box.querySelectorAll(".mm-cho")) o.textContent = "Tóm tắt soạn sẵn chưa tải xong lúc xuất: bản này hiện theo nguyên văn.";
+    for (const o of box.querySelectorAll(".mm-cho")) o.textContent = mmChuaXong(o, "xuất");
     const brd = box.querySelector(".mm-board");
     const flat = brd && brd.classList.contains("mm-long");
     if (flat) brd.classList.add("mm-flat");
@@ -4442,13 +4442,22 @@ function mmPre(model, request) {
 let mmLan = 0;      // lần mở sau cùng: tóm tắt tải xong muộn thì không vẽ đè sơ đồ khác
 const mmHashVao = location.hash;      // địa chỉ lúc trang được mở: sau khi tải PDF, chỉ về chỗ cũ khi trang bị nạp lại đúng địa chỉ này (hoặc địa chỉ đang xem)
 let mmCho = null;      // tóm tắt của sơ đồ đang mở còn đang tải: xuất PDF thì đợi
+let mmYc = "";      // yêu cầu của sơ đồ đang mở: đang đợi để xuất PDF mà sơ đồ đã đổi sang yêu cầu khác thì thôi
+// câu ghi trên bản PDF, bản in khi tóm tắt chưa về kịp; sơ đồ đã có một phần tóm tắt (data-co) thì không gọi cả bản là nguyên văn
+const mmChuaXong = (o, luc) => o.dataset.co
+  ? `Tóm tắt soạn sẵn chưa tải đủ lúc ${luc}: nhánh đã có tóm tắt là do AI soạn sẵn theo nguyên văn, nhánh còn thiếu hiện theo nguyên văn. Xem nguyên văn trước khi trích dẫn.`
+  : `Tóm tắt soạn sẵn chưa tải xong lúc ${luc}: bản này hiện theo nguyên văn.`;
 function mmOpen(request, trigger) {
   if (request.error) throw new Error(request.error);
   const model = mmBuild(request);
   const lan = ++mmLan, choTT = mmNapTT([request.code, ...model.rows.map(r => r.code)].filter(Boolean).map(owner));
   const preDone = mmPre(model, request);
   mmCho = choTT;
-  if (choTT) model.aiNote = mmNode("div", "mm-ai mm-cho", "Đang tải tóm tắt soạn sẵn…");
+  try { mmYc = JSON.stringify(request); } catch (e) { mmYc = "?" + lan; }
+  if (choTT) {
+    model.aiNote = mmNode("div", "mm-ai mm-cho", "Đang tải tóm tắt soạn sẵn…");
+    if (preDone) model.aiNote.dataset.co = "1";      // vài nhánh đã có tóm tắt (văn bản tải từ trước), phần còn lại đang tải
+  }
   const overlay = document.getElementById("mm-overlay");
   const wasOpen = !overlay.hidden;
   if (!wasOpen) mmFocus = trigger;
@@ -4642,7 +4651,7 @@ function mmInit() {
   window.addEventListener("beforeprint", mmDraw);
   window.addEventListener("afterprint", mmScheduleDraw);
   /* in lúc tóm tắt còn đang tải: bản in không mang câu "Đang tải…" mà ghi rõ là bản nguyên văn; in xong trả lại câu cũ */
-  window.addEventListener("beforeprint", () => { for (const o of document.querySelectorAll("#mm-sheet .mm-cho")) { o.dataset.cu ??= o.textContent; o.textContent = "Tóm tắt soạn sẵn chưa tải xong lúc in: bản này hiện theo nguyên văn."; } });
+  window.addEventListener("beforeprint", () => { for (const o of document.querySelectorAll("#mm-sheet .mm-cho")) { o.dataset.cu ??= o.textContent; o.textContent = mmChuaXong(o, "in"); } });
   window.addEventListener("afterprint", () => { for (const o of document.querySelectorAll("#mm-sheet .mm-cho[data-cu]")) { o.textContent = o.dataset.cu; delete o.dataset.cu; } });
   window.matchMedia("print").addEventListener("change", mmDraw);
 }
