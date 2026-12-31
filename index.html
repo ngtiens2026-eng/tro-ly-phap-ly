@@ -1363,7 +1363,7 @@ a.tn-cc { display: inline-flex; align-items: center; text-decoration: none; }
 </section>
   <noscript>Hãy bật JavaScript để tra cứu dữ liệu nhúng trong tệp.</noscript>
 
-  <link rel="preload" as="script" href="app.js?v=20261231152315">
+  <link rel="preload" as="script" href="app.js?v=20261231175600">
 <div id="nap-du-lieu" style="position:fixed;inset:auto 0 0 0;z-index:9999;padding:12px 16px;background:linear-gradient(#22c55e,#22c55e) 0 0/0 4px no-repeat #14532d;color:#fff;font:15px/1.4 system-ui,sans-serif;text-align:center">Đang tải dữ liệu tra cứu…</div>
 <script>
 (async () => {
@@ -1371,51 +1371,60 @@ a.tn-cc { display: inline-flex; align-items: center; text-decoration: none; }
   // 31/12/2026: dữ liệu bản gói có ghi dấu ở cuối tệp. GitHub đổi dấu MỌI tệp mỗi lần đăng danh sách văn bản mới, nên lấy thẳng bản trình duyệt đã lưu
   // rồi đối dấu của chính lần dựng này; lệch, hỏng hay tải dở thì lấy lại từ mạng.
   const lay = async (ban, tin) => {
-    const dung = ban === "20261231152315";      // trang chính chưa theo kịp phien_ban.txt thì không biết dấu đúng, để trình duyệt tự hỏi máy chủ
-    for (const cach of dung ? ["force-cache", "reload"] : ["default"]) {
-      const r = await fetch("du_lieu.json?v=" + ban, { cache: cach, signal: tin });
-      if (!r.ok && cach === "force-cache") continue;      // trang báo lỗi 404, 503 lỡ được lưu: hỏi lại mạng
-      if (!r.ok) throw new Error("HTTP " + r.status);
-      let chu;
-      if (r.body && r.body.getReader) {      // đổi sang chữ ngay từng khúc, khỏi dồn 21 MB lại một lần
-        const doc = r.body.getReader(), giai = new TextDecoder(), phan = [];
-        let n = 0;
-        for (;;) {
-          const { done, value } = await doc.read();
-          if (done) break;
-          phan.push(giai.decode(value, { stream: true })); n += value.length;
-          const pt = Math.min(100, Math.round(n / 21672172 * 100));
-          bao.textContent = "Đang tải dữ liệu tra cứu… " + pt + "%";
-          bao.style.backgroundSize = pt + "% 4px";
-        }
-        chu = phan.join("") + giai.decode();
-      } else chu = await r.text();      // khung trình duyệt cũ không đọc được từng khúc
-      let d = null;
-      performance.mark("nap-tai-xong");
-      try { d = JSON.parse(chu); } catch (e) {}
-      performance.mark("nap-doc-xong");
-      const dung_ = d && typeof d === "object" && Array.isArray(d.van_ban);
-      if (dung_ && (cach !== "force-cache" || d.dau === "84491f089dd2")) return d;
-      if (cach !== "force-cache") throw new Error(d === null ? "dữ liệu tải về bị thiếu" : "dữ liệu không đúng dạng");
+    const dung = ban === "20261231175600";      // trang chính chưa theo kịp phien_ban.txt thì không biết dấu đúng, để trình duyệt tự hỏi máy chủ
+    for (const cach of [dung ? "force-cache" : "default", "reload"]) {
+      const chot = cach === "reload";      // lượt cuối: hỏng là báo lỗi; lượt đầu hỏng (đứt mạng, trang lỗi lỡ được lưu, sai dấu) thì hỏi lại mạng một lần
+      try {
+        const r = await fetch("du_lieu.json?v=" + (dung ? "84491f089dd2" : ban), { cache: cach, signal: tin });      // lấy theo dấu của dữ liệu: lần dựng sau không đổi dữ liệu thì vẫn là địa chỉ này
+        if (!r.ok && !chot) continue;      // trang báo lỗi 404, 503 lỡ được lưu: hỏi lại mạng
+        if (!r.ok) throw new Error("HTTP " + r.status);
+        let chu;
+        if (r.body && r.body.getReader) {      // đổi sang chữ ngay từng khúc, khỏi dồn 21 MB lại một lần
+          const doc = r.body.getReader(), giai = new TextDecoder(), phan = [];
+          let n = 0;
+          for (;;) {
+            const { done, value } = await doc.read();
+            if (done) break;
+            phan.push(giai.decode(value, { stream: true })); n += value.length;
+            const pt = Math.min(100, Math.round(n / 21672172 * 100));
+            bao.textContent = "Đang tải dữ liệu tra cứu… " + pt + "%";
+            bao.style.backgroundSize = pt + "% 4px";
+          }
+          chu = phan.join("") + giai.decode();
+        } else chu = await r.text();      // khung trình duyệt cũ không đọc được từng khúc
+        let d = null;
+        performance.mark("nap-tai-xong");
+        try { d = JSON.parse(chu); } catch (e) {}
+        performance.mark("nap-doc-xong");
+        const dung_ = d && typeof d === "object" && Array.isArray(d.van_ban);
+        if (dung_ && (cach !== "force-cache" || d.dau === "84491f089dd2")) return d;
+        if (chot) throw new Error(d === null ? "dữ liệu tải về bị thiếu" : "dữ liệu không đúng dạng");
+      } catch (e) {      // đứt mạng giữa lần lấy đầu: hỏi lại mạng một lần; đã bị ngưng (chuyển sang bản mới) thì thôi
+        if (chot || (tin && tin.aborted)) throw e;
+      }
     }
     throw new Error("không lấy được dữ liệu");
   };
+  // địa chỉ đã là ?v=<bản mới> mà còn kèm #mục thì replace chỉ cuộn trang, không tải lại: phải reload
+  const sang = s => location.search === "?v=" + s ? location.reload() : location.replace(location.pathname + "?v=" + s + location.hash);
   const ngung = new AbortController();
-  let dl = lay("20261231152315", ngung.signal);      // tải luôn, không đợi câu trả lời của phien_ban.txt
+  let dl = lay("20261231175600", ngung.signal);      // tải luôn, không đợi câu trả lời của phien_ban.txt
   dl.catch(() => {});
   // 19/12/2026: GitHub Pages cho trình duyệt giữ index.html ~10 phút -> hỏi phien_ban.txt (không qua bộ nhớ đệm);
   // có bản mới hơn thì mở lại chính trang với ?v=<bản mới> (địa chỉ mới nên tải index.html mới), mỗi bản chỉ chuyển 1 lần.
-  let pb = "20261231152315";
+  let pb = "20261231175600";
   try {
-    const t = await fetch("phien_ban.txt?t=" + Date.now(), { cache: "no-store" });
+    const hen = new AbortController();      // dữ liệu đã xong mà tệp này chưa trả lời: đợi thêm 2 giây rồi mở trang, lần hỏi 5 phút sau vẫn mời tải bản mới
+    dl.then(d => d.dau === "84491f089dd2" ? 2000 : 15000, () => 2000).then(ms => setTimeout(() => hen.abort(), ms));      // dữ liệu lấy về lệch dấu = trang chính và dữ liệu không cùng bản: đợi tệp này lâu hơn (tối đa 15 giây) để biết có bản mới
+    const t = await fetch("phien_ban.txt?t=" + Date.now(), { cache: "no-store", signal: hen.signal });
     const s = t.ok ? (await t.text()).trim() : "";
     if (/^\d{14}$/.test(s) && s > pb) {
       const khoa = "pb-chuyen-" + s;
       let da = true;      // không ghi nhớ được (trình duyệt chặn lưu trữ) thì không chuyển trang, khỏi chuyển mãi; vẫn lấy dữ liệu bản mới
-      try { da = !!sessionStorage.getItem(khoa); if (!da) sessionStorage.setItem(khoa, "1"); } catch (e) {}
+      try { if (!sessionStorage.getItem(khoa)) { sessionStorage.setItem(khoa, "1"); da = false; } } catch (e) {}      // ghi được rồi mới coi là chưa chuyển
       if (!da) {
         ngung.abort();
-        location.replace(location.pathname + "?v=" + s + location.hash);
+        sang(s);
         return;
       }
       pb = s;
@@ -1437,7 +1446,7 @@ a.tn-cc { display: inline-flex; align-items: center; text-decoration: none; }
       d.style.cssText = "position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:9999;display:flex;gap:12px;align-items:center;padding:10px 14px;background:#14532d;color:#fff;border-radius:10px;box-shadow:0 6px 20px #0004;font:14px/1.4 system-ui,sans-serif";
       d.innerHTML = '<span>Trang vừa được cập nhật.</span><button type="button" style="border:0;border-radius:6px;padding:6px 12px;background:#fff;color:#14532d;font-weight:700;cursor:pointer">Tải bản mới</button><button type="button" aria-label="Để sau" style="border:0;background:none;color:#fff;font-size:18px;cursor:pointer">×</button>';
       const [nut, bo] = d.querySelectorAll("button");
-      nut.onclick = () => location.replace(location.pathname + "?v=" + s + location.hash);
+      nut.onclick = () => sang(s);
       bo.onclick = () => d.remove();
       document.body.append(d);
     } catch (e) {}

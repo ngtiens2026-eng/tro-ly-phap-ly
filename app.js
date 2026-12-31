@@ -1598,7 +1598,11 @@
     }
     /* Dựng từng đoạn ngắn lúc trang rảnh; gõ tìm sớm hơn thì dựng nốt ngay. */
     let rankDang = null;
-    function buildRankIx() { rankDang ||= rankTung(); while (!rankDang.next().done); }
+    function buildRankIx() {
+      rankDang ||= rankTung();
+      while (!rankDang.next().done);
+      if (!rankIx) { rankDang = rankTung(); while (!rankDang.next().done); }      // lượt dựng trước hỏng giữa chừng (thiếu bộ nhớ): dựng lại từ đầu, khỏi chết ô tìm
+    }
     function* rankTung() {
       const today = new Date(Date.now() + 7 * 36e5).toISOString().slice(0, 10), docs = new Map(documents.map(d => [d.id, d]));
       const hasVbhn = new Set(documents.filter(d => d.hop_nhat_cua).map(d => d.hop_nhat_cua)), rankMoi = [], tieuDe = new Map();
@@ -1732,12 +1736,13 @@
       return out.filter(o => !o[2] || !co.has(o[0]) && co.add(o[0]));
     }
     const lucRanh = window.requestIdleCallback ? f => requestIdleCallback(f) : f => setTimeout(() => { const t = performance.now(); f({ timeRemaining: () => 10 - (performance.now() - t) }); }, 30);
-    setTimeout(() => lucRanh(function dung(h) {      /* dựng sẵn chỉ mục cho lần tìm đầu */
+    function dungRanh(h) {      /* dựng sẵn chỉ mục cho lần tìm đầu; đổi ngày (cong_cu.js) thì gọi lại */
       if (rankIx) return;
       rankDang ||= rankTung();
       do if (rankDang.next().done) return; while (h.timeRemaining() > 4);
-      lucRanh(dung);
-    }), 800);
+      lucRanh(dungRanh);
+    }
+    setTimeout(() => lucRanh(dungRanh), 800);
     /* ---- văn bản cũ → văn bản đang áp dụng ---- */
     function timVbCu(raw) {   // nhận 15/2021, 037/2025/QĐ-UBND, 2594/QĐ-UBND; số 0 đứng đầu có hay không đều được
       const gon = t => fold(t).replace(/\s*\/\s*/g, "/").replace(/(^|[^\d\/])0+(?=\d)/g, "$1"), q = gon(raw), ra = [];
@@ -4265,8 +4270,13 @@ function mmDraw() {
 /* 17/12/2026: Tải PDF màu — chụp sơ đồ thành ảnh rồi ghép trang A4 dọc, giữ nguyên màu, không phụ thuộc hộp thoại in */
 function mmLoadJs(src) {
   return new Promise((ok, fail) => {
-    if (document.querySelector(`script[src="${src}"]`)) return ok();
-    const s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = () => fail(new Error("không tải được thư viện"));
+    const hong = () => fail(new Error("không tải được thư viện"));
+    const cu = document.querySelector(`script[src="${src}"]`);
+    if (cu?.dataset.xong) return ok();
+    if (cu) { cu.addEventListener("load", ok); cu.addEventListener("error", hong); return; }      // đang tải dở: đợi chính thẻ đó
+    const s = document.createElement("script"); s.src = src;
+    s.onload = () => { s.dataset.xong = "1"; ok(); };
+    s.onerror = () => { s.remove(); hong(); };      // gỡ thẻ hỏng: lần bấm sau tải lại, không tưởng là đã có thư viện
     document.head.append(s);
   });
 }
@@ -4275,15 +4285,24 @@ async function mmPdf() {
   const sheet = document.getElementById("mm-sheet");
   const label = btn.textContent;
   btn.disabled = true; btn.textContent = "Đang tạo PDF…";
+  const lanBam = mmLan, conDo = () => lanBam === mmLan && !document.getElementById("mm-overlay").hidden;      // sơ đồ lúc bấm vẫn đang mở
+  let tre = 2500;
   const box = document.createElement("div");
   try {
     await mmLoadJs("https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js");
     await mmLoadJs("https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js");
+    if (mmCho) {      // tóm tắt đang tải thì đợi cho PDF mang tóm tắt, quá 8 giây thì xuất bản đang hiện
+      let hen;
+      await Promise.race([mmCho.catch(() => {}), new Promise(ok => { hen = setTimeout(ok, 8000); })]);
+      clearTimeout(hen);
+    }
+    if (!conDo()) { tre = 0; return; }      // trong lúc đợi (thư viện, tóm tắt) đã đóng sơ đồ hoặc mở sơ đồ khác: thôi, không xuất nhầm sơ đồ khác, không tải về khi đã đóng
     /* bản sao cố định khổ rộng 1000px để điện thoại và máy tính ra cùng một bố cục */
     box.style.cssText = "position:fixed;left:-10000px;top:0;width:1000px;background:#fff;padding:28px 32px;box-sizing:border-box";
     box.className = "mm-sheet mm-capture";
     box.innerHTML = sheet.innerHTML;
     box.querySelectorAll(".mm-ai button, .mm-limit button").forEach(b => b.remove());
+    for (const o of box.querySelectorAll(".mm-cho")) o.textContent = "Tóm tắt soạn sẵn chưa tải xong lúc xuất: bản này hiện theo nguyên văn.";
     const brd = box.querySelector(".mm-board");
     const flat = brd && brd.classList.contains("mm-long");
     if (flat) brd.classList.add("mm-flat");
@@ -4340,7 +4359,7 @@ async function mmPdf() {
     /* 21/12/2026: trình duyệt mở từ ứng dụng (Zalo, Messenger…) có thể nạp lại trang gốc sau khi tải -> nhớ chỗ đang mở 15 phút */
     try {
       const mmNow = JSON.parse(sessionStorage.getItem("tlpl_mm") || "null");
-      localStorage.setItem("tlpl_pdf", JSON.stringify({ t: Date.now(), hash: location.hash, req: mmNow && mmNow.req, y: scrollY,
+      if (conDo()) localStorage.setItem("tlpl_pdf", JSON.stringify({ t: Date.now(), hash: location.hash, vao: mmHashVao, req: mmNow && mmNow.req, y: scrollY,      // đã đóng sơ đồ lúc đang vẽ PDF: không nhớ nữa
         mmY: document.getElementById("mm-overlay").scrollTop }));
     } catch (e) {}
     pdf.save(`So do - ${ten}.pdf`);
@@ -4349,7 +4368,7 @@ async function mmPdf() {
     btn.textContent = "Lỗi: " + (e?.message || "không tạo được PDF") + " — dùng nút In";
   } finally {
     box.remove();
-    setTimeout(() => { btn.disabled = false; btn.textContent = label; }, 2500);
+    setTimeout(() => { btn.disabled = false; btn.textContent = label; }, tre);
   }
 }
 
@@ -4369,12 +4388,15 @@ function mmNapTT(ids) {      // -> null khi đã đủ, hoặc lời hứa xong 
     if (!dau || mmTai.get(id) === true) continue;
     if (!mmTai.has(id)) mmTai.set(id, (async () => {
       let j;
-      for (const cach of ["force-cache", "reload"]) {
-        const r = await fetch(`tt/${id}.json?v=${dau}`, { cache: cach }).catch(() => null);
-        const moi = r?.ok ? await r.json().catch(() => null) : null;
-        if (moi?.tt) j = moi;      // lần hỏi lại hỏng thì giữ bản đã có
-        if (j?.dau === dau) break;      // máy chủ còn giữ bản cũ thì hỏi lại một lần, vẫn cũ thì dùng tạm
-      }
+      const ngat = new AbortController(), hen = setTimeout(() => ngat.abort(), 30000);      // mạng treo không trả lời: 30 giây cho cả hai lần hỏi, hết thì báo và cho Thử lại
+      try {
+        for (const cach of ["force-cache", "reload"]) {
+          const r = await fetch(`tt/${id}.json?v=${dau}`, { cache: cach, signal: ngat.signal }).catch(() => null);
+          const moi = r?.ok ? await r.json().catch(() => null) : null;
+          if (moi?.tt) j = moi;      // lần hỏi lại hỏng thì giữ bản đã có
+          if (j?.dau === dau || ngat.signal.aborted) break;      // máy chủ còn giữ bản cũ thì hỏi lại một lần, vẫn cũ thì dùng tạm
+        }
+      } finally { clearTimeout(hen); }
       if (!j?.tt) throw new Error("chưa tải được tóm tắt");
       Object.assign(mmTT, j.tt);
       mmTai.set(id, true);
@@ -4418,12 +4440,15 @@ function mmPre(model, request) {
 }
 
 let mmLan = 0;      // lần mở sau cùng: tóm tắt tải xong muộn thì không vẽ đè sơ đồ khác
+const mmHashVao = location.hash;      // địa chỉ lúc trang được mở: sau khi tải PDF, chỉ về chỗ cũ khi trang bị nạp lại đúng địa chỉ này (hoặc địa chỉ đang xem)
+let mmCho = null;      // tóm tắt của sơ đồ đang mở còn đang tải: xuất PDF thì đợi
 function mmOpen(request, trigger) {
   if (request.error) throw new Error(request.error);
   const model = mmBuild(request);
   const lan = ++mmLan, choTT = mmNapTT([request.code, ...model.rows.map(r => r.code)].filter(Boolean).map(owner));
   const preDone = mmPre(model, request);
-  if (choTT) model.aiNote = mmNode("div", "mm-ai", "Đang tải tóm tắt soạn sẵn…");
+  mmCho = choTT;
+  if (choTT) model.aiNote = mmNode("div", "mm-ai mm-cho", "Đang tải tóm tắt soạn sẵn…");
   const overlay = document.getElementById("mm-overlay");
   const wasOpen = !overlay.hidden;
   if (!wasOpen) mmFocus = trigger;
@@ -4616,6 +4641,9 @@ function mmInit() {
   overlay.addEventListener("scroll", mmScheduleDraw, { capture: true, passive: true });
   window.addEventListener("beforeprint", mmDraw);
   window.addEventListener("afterprint", mmScheduleDraw);
+  /* in lúc tóm tắt còn đang tải: bản in không mang câu "Đang tải…" mà ghi rõ là bản nguyên văn; in xong trả lại câu cũ */
+  window.addEventListener("beforeprint", () => { for (const o of document.querySelectorAll("#mm-sheet .mm-cho")) { o.dataset.cu ??= o.textContent; o.textContent = "Tóm tắt soạn sẵn chưa tải xong lúc in: bản này hiện theo nguyên văn."; } });
+  window.addEventListener("afterprint", () => { for (const o of document.querySelectorAll("#mm-sheet .mm-cho[data-cu]")) { o.textContent = o.dataset.cu; delete o.dataset.cu; } });
   window.matchMedia("print").addEventListener("change", mmDraw);
 }
 
@@ -4669,6 +4697,7 @@ if (document.readyState === "loading") {
       const cu = today;
       today = nay;
       rankIx = rankDang = null;      // điểm xếp hạng tính theo văn bản còn hiệu lực hay không
+      lucRanh(dungRanh);      // dựng lại lúc rảnh, khỏi khựng ở lần gõ tìm đầu của ngày mới
       if (ccNho.rcc?.ngay === cu) ccNho.rcc.ngay = nay;
       if (curView?.k === "rcc") for (const o of document.querySelectorAll("dialog .tn-khung input[type=date]")) if (o.value === cu) { o.value = nay; o.dispatchEvent(new Event("change")); }
     });
@@ -6000,7 +6029,8 @@ if (document.readyState === "loading") {
       if (vt && (kieuMo === "navigate" || (vt.w && vt.w !== innerWidth))) vt = null;
       try { pdfVt = JSON.parse(localStorage.getItem("tlpl_pdf") || "null"); localStorage.removeItem("tlpl_pdf"); } catch (e) {}
       /* vừa tải PDF (≤ 15 phút) mà trang bị nạp lại từ đầu (mất cả lịch sử, vd khung trình duyệt của Zalo) -> đưa về đúng chỗ cũ */
-      if (pdfVt && Date.now() - pdfVt.t < 15 * 60 * 1000 && pdfVt.hash && !((history.state && history.state.mm) > 0)) {
+      /* 31/12/2026: chỉ khi địa chỉ đang mở là địa chỉ lúc tải PDF hoặc địa chỉ lúc vào trang; mở một liên kết tới Điều khác thì phải tới đúng Điều đó */
+      if (pdfVt && Date.now() - pdfVt.t < 15 * 60 * 1000 && pdfVt.hash && !((history.state && history.state.mm) > 0) && (location.hash === pdfVt.hash || location.hash === (pdfVt.vao || ""))) {
         /* giữ trang chủ làm bước lùi: [trang chủ] -> [văn bản] -> [sơ đồ] */
         if (location.hash !== pdfVt.hash) { history.pushState(null, "", pdfVt.hash); route(); }
         vt = { hash: pdfVt.hash, y: pdfVt.y, mmY: pdfVt.mmY };
