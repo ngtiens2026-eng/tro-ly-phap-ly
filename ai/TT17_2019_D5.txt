@@ -1,0 +1,8 @@
+MÃ: TT17_2019/D5
+VĂN BẢN: Hướng dẫn xác định chi phí tiền lương, chi phí nhân công trong giá, đơn giá sản phẩm, dịch vụ công sử dụng kinh phí ngân sách nhà nước do doanh nghiệp thực hiện — Thông tư 17/2019/TT-BLĐTBXH; ban hành 06/11/2019; hiệu lực từ 21/12/2019
+Điều 5. Xác định tiền lương của lao động quản lý doanh nghiệp
+Tiền lương của lao động quản lý doanh nghiệp tính trong giá, đơn giá sản phẩm, dịch vụ công được xác định theo công thức sau: Vql = Σ (j = 1 đến m) (Tqlj x (MLcbj / 26)) (3) Trong đó:
+1. Vql: là tiền lương của lao động quản lý doanh nghiệp tính trong giá, đơn giá sản phẩm, dịch vụ công. Đối với sản phẩm, dịch vụ công đang trích lập dự toán theo hướng dẫn của Bộ Xây dựng thì tiền lương của lao động quản lý doanh nghiệp được tính trong chi phí chung.
+2. m: số vị trí, chức danh lao động quản lý doanh nghiệp tính trong giá, đơn giá sản phẩm, dịch vụ công.
+3. Tqlj: là tổng số ngày công định mức lao động của vị trí, chức danh lao động quản lý doanh nghiệp thứ j do các Bộ, ngành, Ủy ban nhân dân cấp tỉnh ban hành để thực hiện sản phẩm, dịch vụ công.
+4. TLcbj: là mức lương cơ bản theo hạng tổng công ty và công ty, tính theo tháng của vị trí, chức danh lao động quản lý doanh nghiệp thứ j do Bộ, ngành, Ủy ban nhân dân cấp tỉnh quy định nhưng không vượt quá mức lương cơ bản quy định tại Mục IV Phụ lục ban hành kèm theo Thông tư này.

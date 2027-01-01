@@ -12,3 +12,4 @@ VĂN BẢN: Quản lý, sử dụng, khai thác nhà, đất là tài sản côn
 7. Giá cho thuê nhà là giá trúng đấu giá. Trong đó, mức tiền thuê đất trong đơn giá cho thuê nhà trúng đấu giá được xác định lại theo công thức sau:
 LIÊN KẾT (đã ghi trong hệ thống):
 - khoản 5 Điều 15 Nghị định 108/2024/NĐ-CP được sửa đổi bởi khoản 7 Điều 1 Nghị định 286/2025/NĐ-CP (từ 03/11/2025) [Máy bắt]
+- điểm a khoản 1 Điều 15 Nghị định 108/2024/NĐ-CP bị thay / bỏ cụm từ bởi điểm d khoản 15 Điều 1 Nghị định 286/2025/NĐ-CP (từ 03/11/2025) [Máy bắt]

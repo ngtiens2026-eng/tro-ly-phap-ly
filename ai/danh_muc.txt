@@ -34,6 +34,7 @@ TT34 | Thông tư 34/2026/TT-BXD | Phân cấp công trình xây dựng | hiệu
 TT39 | Thông tư 39/2026/TT-BXD | Hệ thống thông tin, cơ sở dữ liệu về hoạt động xây dựng | hiệu lực 01/07/2026 | xây dựng
 TT40 | Thông tư 40/2026/TT-BXD | Xác định và quản lý chi phí bảo trì công trình xây dựng | hiệu lực 01/07/2026 | điều chuyển tiếp: TT40/D8 | điều hiệu lực: TT40/D7 | xây dựng
 TT41 | Thông tư 41/2026/TT-BXD | Quản lý chất lượng vật liệu xây dựng | hiệu lực 01/07/2026 | điều chuyển tiếp: TT41/D17 | điều hiệu lực: TT41/D18 | xây dựng
+TT89_2026 | Thông tư 89/2026/TT-BXD | Ban hành Quy chuẩn kỹ thuật quốc gia về sản phẩm, hàng hóa vật liệu xây dựng (QCVN 16:2026/BXD) | hiệu lực 01/07/2027 | điều chuyển tiếp: TT89_2026/D3 | điều hiệu lực: TT89_2026/D2 | xây dựng
 L59 | Luật 59/2026/QH16 | Ngân sách nhà nước (gộp đầu tư công; thay Luật NSNN 89/2025 và Luật Đầu tư công 58/2024) | hiệu lực 01/01/2027 | điều chuyển tiếp: L59/D102 | điều hiệu lực: L59/D100 | hợp đồng–quyết toán
 ND193 | Nghị định 193/2026/NĐ-CP | Quyết toán vốn đầu tư dự án | hiệu lực 01/07/2026 | điều chuyển tiếp: ND193/D29 | điều hiệu lực: ND193/D31 | hợp đồng–quyết toán
 TT79_2026 | Thông tư 79/2026/TT-BTC | Quản lý thu, chi của chủ đầu tư, ban quản lý dự án | hiệu lực 01/07/2026 | điều chuyển tiếp: TT79_2026/D16 | điều hiệu lực: TT79_2026/D15 | hợp đồng–quyết toán
@@ -143,6 +144,7 @@ QD73_CM | Quyết định 73/2026/QĐ-UBND | Quy định quản lý, bảo vệ 
 QD81_CM | Quyết định 81/2026/QĐ-UBND | Bảo đảm yêu cầu phòng, chống thiên tai khi quản lý, vận hành, sử dụng khu đô thị, khu công nghiệp, công trình phòng chống thiên tai, giao thông, hạ tầng kỹ thuật trên địa bàn tỉnh Cà Mau | hiệu lực 12/06/2026 | điều hiệu lực: QD81_CM/D2 | tỉnh Cà Mau
 QD72_CM | Quyết định 72/2026/QĐ-UBND | Tiêu chuẩn, định mức vật tư, phương tiện, trang thiết bị chuyên dùng phòng, chống thiên tai trên địa bàn tỉnh Cà Mau | hiệu lực 24/05/2026 | tỉnh Cà Mau
 QD96_CM | Quyết định 96/2026/QĐ-UBND | Nội dung chi và mức chi của Quỹ phòng, chống thiên tai tỉnh Cà Mau | hiệu lực 31/05/2026 | điều hiệu lực: QD96_CM/D4 | tỉnh Cà Mau
+QD100_CM | Quyết định 100/2026/QĐ-UBND | Quy định mực nước tương ứng các cấp báo động lũ (ngập lụt) trên các tuyến sông thuộc địa bàn tỉnh Cà Mau | hiệu lực 20/06/2026 | điều hiệu lực: QD100_CM/D5 | tỉnh Cà Mau
 QD108_CM | Quyết định 108/2026/QĐ-UBND | Mức hỗ trợ cụ thể thực hiện chính sách đặc thù về di dân, tái định cư các dự án thủy lợi trên địa bàn tỉnh Cà Mau | hiệu lực 20/06/2026 | điều hiệu lực: QD108_CM/D6 | tỉnh Cà Mau
 QD216_CM | Quyết định 216/2026/QĐ-UBND | Định mức kinh tế - kỹ thuật lập hành lang bảo vệ nguồn nước trên địa bàn tỉnh Cà Mau | hiệu lực 15/12/2026 | tỉnh Cà Mau
 QD203_CM | Quyết định 203/2026/QĐ-UBND | Phân cấp quản lý chất lượng công trình xây dựng trên địa bàn tỉnh Cà Mau | hiệu lực 09/11/2026 | điều hiệu lực: QD203_CM/D4 | tỉnh Cà Mau
@@ -153,6 +155,7 @@ QD199_CM | Quyết định 199/2026/QĐ-UBND | Quy mô, chiều cao, thời hạ
 QD197_CM | Quyết định 197/2026/QĐ-UBND | Phân cấp cho Sở Xây dựng cấp chứng chỉ hành nghề hoạt động xây dựng cho cá nhân và giấy phép hoạt động xây dựng cho nhà thầu nước ngoài | hiệu lực 25/10/2026 | điều hiệu lực: QD197_CM/D3 | tỉnh Cà Mau
 QD152_CM | Quyết định 152/2026/QĐ-UBND | Thẩm quyền phê duyệt chủ trương, dự kiến kinh phí mua sắm, sửa chữa, cải tạo, nâng cấp tài sản, công trình từ kinh phí chi thường xuyên của tỉnh Cà Mau | hiệu lực 11/07/2026 | điều hiệu lực: QD152_CM/D9 | tỉnh Cà Mau
 QD50_CM | Quyết định 50/2026/QĐ-UBND | Hệ số điều chỉnh tăng thêm tiền lương làm cơ sở xác định chi phí tiền lương, nhân công trong giá, đơn giá sản phẩm, dịch vụ công trên địa bàn tỉnh Cà Mau | hiệu lực 29/04/2026 | điều hiệu lực: QD50_CM/D5 | tỉnh Cà Mau
+QD125_CM | Quyết định 125/2026/QĐ-UBND | Phân công nhiệm vụ quản lý nhà nước về giá trên địa bàn tỉnh Cà Mau | hiệu lực 10/06/2026 | điều hiệu lực: QD125_CM/D10 | tỉnh Cà Mau
 QD07_CM | Quyết định 07/2026/QĐ-CTUBND | Phân cấp thẩm quyền quyết định việc quản lý, sử dụng tài sản công tại cơ quan, tổ chức, đơn vị thuộc tỉnh Cà Mau | hiệu lực 01/02/2026 | điều chuyển tiếp: QD07_CM/D13 | điều hiệu lực: QD07_CM/D12 | tỉnh Cà Mau
 QD215_CM | Quyết định 215/2026/QĐ-UBND | Phân cấp thẩm quyền trang bị máy móc, thiết bị phục vụ hoạt động chung và gắn với công trình xây dựng thuộc tỉnh Cà Mau | hiệu lực 14/12/2026 | điều hiệu lực: QD215_CM/D4 | tỉnh Cà Mau
 QD127_CM | Quyết định 127/2026/QĐ-UBND | Phân cấp thẩm quyền quyết định tiêu chuẩn, định mức diện tích chuyên dùng, diện tích công trình sự nghiệp thuộc tỉnh Cà Mau | hiệu lực 10/06/2026 | điều hiệu lực: QD127_CM/D5 | tỉnh Cà Mau
@@ -173,6 +176,33 @@ TT02_2025_BNNMT | Thông tư 02/2025/TT-BNNMT | Quy định thời hạn lưu tr
 TT59_2026_BTC | Thông tư 59/2026/TT-BTC | Quy định xét duyệt và tổng hợp quyết toán năm | hiệu lực 29/05/2026 | điều chuyển tiếp: TT59_2026_BTC/D8 | giá–tài chính
 TT184_2026_BTC | Thông tư 184/2026/TT-BTC | Quy định về tổ chức thực hiện dự toán ngân sách nhà nước năm 2027 | hiệu lực 01/01/2027 | điều hiệu lực: TT184_2026_BTC/D13 | giá–tài chính
 BLDS91 | Bộ luật 91/2015/QH13 | Bộ luật Dân sự | hiệu lực 01/01/2017 | điều chuyển tiếp: BLDS91/D688 | điều hiệu lực: BLDS91/D689 | hợp đồng–quyết toán
+ND102_2021 | Nghị định 102/2021/NĐ-CP | Sửa đổi, bổ sung một số điều của các Nghị định về xử phạt vi phạm hành chính trong lĩnh vực thuế, hóa đơn; hải quan; kinh doanh bảo hiểm, kinh doanh xổ số; quản lý, sử dụng tài sản công; thực hành tiết kiệm, chống lãng phí; dự trữ quốc gia; kho bạc nhà nước; kế toán, kiểm toán độc lập (phần sửa Nghị định 63/2019/NĐ-CP) | hiệu lực 01/01/2022 | văn bản sửa đổi | điều chuyển tiếp: ND102_2021/D7 | điều hiệu lực: ND102_2021/D9 | xử phạt
+ND265_2026 | Nghị định 265/2026/NĐ-CP | Quy định xử phạt vi phạm hành chính trong lĩnh vực tiết kiệm, chống lãng phí (phần bãi bỏ một số quy định của Nghị định 63/2019/NĐ-CP) | hiệu lực 01/07/2026 | văn bản sửa đổi | điều chuyển tiếp: ND265_2026/D17 | điều hiệu lực: ND265_2026/D16 | xử phạt
+ND228_2025 | Nghị định 228/2025/NĐ-CP | Quy định xử phạt vi phạm hành chính trong lĩnh vực kiểm toán độc lập (phần bãi bỏ một số quy định của Nghị định 41/2018/NĐ-CP) | hiệu lực 18/08/2025 | văn bản sửa đổi | điều hiệu lực: ND228_2025/D43 | xử phạt
+TT29_2020 | Thông tư 29/2020/TT-BTC | Hướng dẫn thực hiện việc xử phạt vi phạm hành chính trong lĩnh vực quản lý, sử dụng tài sản công | hiệu lực 02/06/2020 | điều hiệu lực: TT29_2020/D11 | xử phạt
+TT45_2026 | Thông tư 45/2026/TT-BTC | Sửa đổi, bổ sung một số điều của Thông tư 29/2020/TT-BTC hướng dẫn thực hiện việc xử phạt vi phạm hành chính trong lĩnh vực quản lý tài sản công | hiệu lực 15/06/2026 | văn bản sửa đổi | xử phạt
+ND87_2024 | Nghị định 87/2024/NĐ-CP | Quy định xử phạt vi phạm hành chính trong quản lý giá (các điều về phương án giá và mức phạt chung) | hiệu lực 12/07/2024 | điều chuyển tiếp: ND87_2024/D32 | điều hiệu lực: ND87_2024/D31 | xử phạt, giá–tài chính
+ND114_2026 | Nghị định 114/2026/NĐ-CP | Sửa đổi, bổ sung một số điều của Nghị định 87/2024/NĐ-CP quy định xử phạt vi phạm hành chính trong quản lý giá | hiệu lực 20/05/2026 | văn bản sửa đổi | xử phạt, giá–tài chính
+VBHN43_BTC | Văn bản hợp nhất 43/2026/VBHN-TT-BTC | Thông tư quy định hoạt động đào tạo, bồi dưỡng kiến thức và thi, cấp, thu hồi chứng chỉ nghiệp vụ chuyên môn về đấu thầu (TT 02/2024 hợp nhất TT 105/2025, TT 129/2026) | hiệu lực 06/03/2024 | điều chuyển tiếp: VBHN43_BTC/D37 | điều hiệu lực: VBHN43_BTC/D38 | đấu thầu
+TT56_2022 | Thông tư 56/2022/TT-BTC | Hướng dẫn một số nội dung về cơ chế tự chủ tài chính của đơn vị sự nghiệp công lập; xử lý tài sản, tài chính khi tổ chức lại, giải thể đơn vị sự nghiệp công lập | hiệu lực 01/11/2022 | điều chuyển tiếp: TT56_2022/D20 | điều hiệu lực: TT56_2022/D21 | giá–tài chính
+TT03_2026 | Thông tư 03/2026/TT-BTC | Sửa đổi, bổ sung một số điều của Thông tư 56/2022/TT-BTC hướng dẫn một số nội dung về cơ chế tự chủ tài chính của đơn vị sự nghiệp công lập | hiệu lực 20/02/2026 | văn bản sửa đổi | giá–tài chính
+TT17_2019 | Thông tư 17/2019/TT-BLĐTBXH | Hướng dẫn xác định chi phí tiền lương, chi phí nhân công trong giá, đơn giá sản phẩm, dịch vụ công sử dụng kinh phí ngân sách nhà nước do doanh nghiệp thực hiện | hiệu lực 21/12/2019 | giá–tài chính, thủy lợi
+ND161_2026 | Nghị định 161/2026/NĐ-CP | Quy định mức lương cơ sở và chế độ tiền thưởng đối với cán bộ, công chức, viên chức và lực lượng vũ trang | hiệu lực 01/07/2026 | điều hiệu lực: ND161_2026/D6 | giá–tài chính
+ND399_2026 | Nghị định 399/2026/NĐ-CP | Quy định mức lương tối thiểu đối với người lao động làm việc theo hợp đồng lao động | hiệu lực 01/01/2027 | giá–tài chính
+VBHN12_VPQH | Văn bản hợp nhất 12/VBHN-VPQH | Luật Thuế giá trị gia tăng (trích các khoản về thuế suất dùng cho công trình thủy lợi) | hiệu lực 01/07/2025 | giá–tài chính, hợp đồng–quyết toán
+TT141_2025 | Thông tư 141/2025/TT-BTC | Hướng dẫn chế độ quản lý, tính hao mòn, khấu hao tài sản cố định tại cơ quan, tổ chức, đơn vị và tài sản cố định do Nhà nước giao cho doanh nghiệp quản lý không tính thành phần vốn nhà nước tại doanh nghiệp | hiệu lực 01/01/2026 | điều chuyển tiếp: TT141_2025/D18 | điều hiệu lực: TT141_2025/D19 | giá–tài chính
+TT06_2025 | Thông tư 06/2025/TT-BNV | Quy định chi tiết một số điều của Luật Lưu trữ | hiệu lực 01/07/2025 | điều hiệu lực: TT06_2025/D43 | văn thư–lưu trữ
+TT42_2026 | Thông tư 42/2026/TT-BNV | Sửa đổi, bổ sung một số điều của Thông tư 05/2025/TT-BNV và Thông tư 06/2025/TT-BNV | hiệu lực 01/03/2027 | văn bản sửa đổi | văn thư–lưu trữ
+TT07_2025 | Thông tư 07/2025/TT-BXD | Quy định thời hạn lưu trữ hồ sơ, tài liệu thuộc lĩnh vực quản lý nhà nước của Bộ Xây dựng | hiệu lực 01/07/2025 | văn thư–lưu trữ, xây dựng
+TT74_2025 | Thông tư 74/2025/TT-BTC | Quy định thời hạn lưu trữ hồ sơ, tài liệu ngành Tài chính | hiệu lực 18/08/2025 | văn thư–lưu trữ
+TT27_2022 | Thông tư 27/2022/TT-BNNPTNT | Hướng dẫn xây dựng định mức kinh tế - kỹ thuật trong quản lý, khai thác công trình thủy lợi | hiệu lực 28/02/2023 | điều chuyển tiếp: TT27_2022/D22 | điều hiệu lực: TT27_2022/D23 | thủy lợi
+QD18_2021 | Quyết định 18/2021/QĐ-TTg | Quy định về dự báo, cảnh báo, truyền tin thiên tai và cấp độ rủi ro thiên tai | hiệu lực 01/07/2021 | điều hiệu lực: QD18_2021/D62 | thủy lợi
+VBHN64_BTC | Văn bản hợp nhất 64/2026/VBHN-NĐ-BTC | Nghị định về bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe cơ giới, bảo hiểm cháy, nổ bắt buộc, bảo hiểm bắt buộc trong hoạt động xây dựng (NĐ 67/2023 hợp nhất NĐ 220/2026; phần bảo hiểm trong hoạt động xây dựng) | hiệu lực 06/09/2023 | điều chuyển tiếp: VBHN64_BTC/D76 | điều hiệu lực: VBHN64_BTC/D77 | xây dựng, hợp đồng–quyết toán
+VBHN54_BXD | Văn bản hợp nhất 54/VBHN-BXD | Nghị định quy định về thí nghiệm chuyên ngành xây dựng (NĐ 62/2016 hợp nhất NĐ 35/2023, NĐ 14/2026) | hiệu lực 01/07/2016 | điều chuyển tiếp: VBHN54_BXD/D8 | xây dựng
+VBHN156_VPQH | Văn bản hợp nhất 156/VBHN-VPQH | Luật Chất lượng sản phẩm, hàng hóa (hợp nhất đến Luật 78/2025/QH15) | hiệu lực 01/07/2008 | điều hiệu lực: VBHN156_VPQH/D71 | xây dựng
+QD1040_BXD | Quyết định 1040/QĐ-BXD | Công bố mẫu hợp đồng xây dựng | hiệu lực 01/07/2026 | hợp đồng–quyết toán, xây dựng
+TT28_2023 | Thông tư 28/2023/TT-BTC | Quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thẩm định dự án đầu tư xây dựng | hiệu lực 01/07/2023 | xây dựng
+TT27_2023 | Thông tư 27/2023/TT-BTC | Quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thẩm định thiết kế kỹ thuật, phí thẩm định dự toán xây dựng | hiệu lực 01/07/2023 | xây dựng
 
 VĂN BẢN ĐÃ HẾT HIỆU LỰC, KHÔNG CÓ NGUYÊN VĂN TRONG KHO (số hiệu cũ → mã văn bản thay; ngày hết hiệu lực; điều ghi việc thay). Người hỏi nêu số hiệu cũ thì nói ngay ở Trả lời ngắn là đã hết hiệu lực từ ngày nào, thay bằng văn bản nào, rồi trả lời theo văn bản thay; ngày hết hiệu lực ở tương lai thì nói còn hiệu lực đến ngày đó:
 89/2025/QH15 → L59; 01/01/2027; L59/D100/K3
@@ -222,6 +252,7 @@ VĂN BẢN ĐÃ HẾT HIỆU LỰC, KHÔNG CÓ NGUYÊN VĂN TRONG KHO (số hi�
 80/2025/TT-BTC → TT134; 09/09/2026; TT134/D6/K2
 28/2012/TT-BKHCN → TT14_2026; 25/05/2026; TT14_2026/D16/K2
 02/2017/TT-BKHCN → TT14_2026; 25/05/2026; TT14_2026/D16/K2
+04/2025/TT-BKHCN → TT14_2026; 25/05/2026; TT14_2026/D16/K2
 68/2020/TT-BTC → TT178_2026; 01/02/2027; TT178_2026/D12/K2; trừ quy định tại Điều 4, Điều 5 Thông tư số 68/2020/TT-BTC tiếp tục được áp dụng theo quy định tại khoản 2 Điều 11 của TT178_2026
 14/2024/TT-BXD → TT33; 01/07/2026; TT33/D11/K2
 06/2021/TT-BXD → TT34; 01/07/2026; TT34/D4/K2
@@ -332,6 +363,48 @@ VĂN BẢN ĐÃ HẾT HIỆU LỰC, KHÔNG CÓ NGUYÊN VĂN TRONG KHO (số hi�
 02/2025/NQ-HĐND → NQ64_CM; 01/01/2027; NQ64_CM/D10/K2
 45/2026/NQ-HĐND → NQ64_CM; 01/01/2027; NQ64_CM/D10/K2
 11/2025/NQ-HĐND → NQ76_CM; 01/01/2027; NQ76_CM/D19/K2
+25/2021/QĐ-UBND → QD100_CM; 20/06/2026; QD100_CM/D5/K2
+78/2024/QĐ-UBND → QD125_CM; 10/06/2026; QD125_CM/D10/K2/a
+20/2025/QĐ-UBND → QD125_CM; 10/06/2026; QD125_CM/D10/K2/b
+04/2023/TT-BXD → TT89_2026; 01/07/2027; TT89_2026/D2/K2
+10/2024/TT-BXD → TT41; 01/07/2026; TT41/D18/K3
+285/2006/QĐ-TTg → VBHN118; 04/09/2018; VBHN118/D34/K4
+01/2016/QĐ-TTg → VBHN29_BNNMT; 20/08/2021; VBHN29_BNNMT/D38/K3
+37/2019/QĐ-TTg → VBHN29_BNNMT; 20/08/2021; VBHN29_BNNMT/D38/K3
+23/2010/NĐ-CP → ND166_2017; 01/01/2018; ND166_2017/D34/K3
+08/2012/QĐ-TTg → ND166_2017; 01/01/2018; ND166_2017/D34/K3
+30/2010/QĐ-TTg → ND166_2017; 01/01/2018; ND166_2017/D34/K3
+341/2016/TT-BTC → ND166_2017; 01/01/2018; ND166_2017/D34/K3
+43/2022/NĐ-CP → ND433_2026; 03/12/2026; ND433_2026/D32/K2
+17/2011/TT-BNNPTNT → TT80_2026; 01/01/2027; TT80_2026/D8/K2
+71/2006/TT-BTC → TT56_2022; 01/11/2022; TT56_2022/D21/K2/a
+113/2007/TT-BTC → TT56_2022; 01/11/2022; TT56_2022/D21/K2/a
+90/2017/TT-BTC → TT56_2022; 01/11/2022; TT56_2022/D21/K2/b
+145/2017/TT-BTC → TT56_2022; 01/11/2022; TT56_2022/D21/K2/c
+01/2024/TT-BTC → TT74_2025; 18/08/2025; TT74_2025/D4/K2
+293/2025/NĐ-CP → ND399_2026; 01/01/2027; ND399_2026/D5/K2
+73/2024/NĐ-CP → ND161_2026; 01/07/2026; ND161_2026/D6/K2
+23/2023/TT-BTC → TT141_2025; 01/01/2026; TT141_2025/D19/K2
+07/2014/TT-BTC → TT29_2020; 02/06/2020; TT29_2020/D11/K2
+26/2015/TT-BLĐTBXH → TT17_2019; 21/12/2019; TT17_2019/D9/K2
+44/2014/QĐ-TTg → QD18_2021; 01/07/2021; QD18_2021/D62/K2
+03/2020/QĐ-TTg → QD18_2021; 01/07/2021; QD18_2021/D62/K2
+46/2005/TT-BNV → TT06_2025; 01/07/2025; TT06_2025/D43/K2/a
+09/2014/TT-BNV → TT06_2025; 01/07/2025; TT06_2025/D43/K2/b
+10/2014/TT-BNV → TT06_2025; 01/07/2025; TT06_2025/D43/K2/c
+16/2014/TT-BNV → TT06_2025; 01/07/2025; TT06_2025/D43/K2/d
+02/2020/TT-BNV → TT06_2025; 01/07/2025; TT06_2025/D43/K2/đ
+01/2023/TT-BNV → TT06_2025; 01/07/2025; TT06_2025/D43/K2/e
+210/2016/TT-BTC → TT27_2023; 01/07/2023; TT27_2023/D7/K2
+209/2016/TT-BTC → TT28_2023; 01/07/2023; TT28_2023/D7/K2
+03/2021/NĐ-CP → VBHN64_BTC; 06/09/2023; VBHN64_BTC/D77/K2/a
+23/2018/NĐ-CP → VBHN64_BTC; 06/09/2023; VBHN64_BTC/D77/K2/b
+97/2021/NĐ-CP → VBHN64_BTC; 06/09/2023; VBHN64_BTC/D77/K2/b
+119/2015/NĐ-CP → VBHN64_BTC; 06/09/2023; VBHN64_BTC/D77/K2/c
+20/2022/NĐ-CP → VBHN64_BTC; 06/09/2023; VBHN64_BTC/D77/K2/c
+02/2026/NQ-HĐND → NQ65_CM; 18/10/2026; NQ65_CM/QDBH
+33/2005/QH11 → BLDS91; 01/01/2017; BLDS91/D689
+04/2019/TT-BKHĐT → VBHN43_BTC; 01/01/2024; VBHN43_BTC/D38/K3
 15/2021/NĐ-CP → VBHN91; 30/12/2024; VBHN91/D75/K2; qua 175/2024/NĐ-CP
 53/2017/NĐ-CP → VBHN91; 30/12/2024; VBHN91/D75/K2; qua 175/2024/NĐ-CP
 46/2015/NĐ-CP → ND207; 26/01/2021; ND207/D52/K2; qua 06/2021/NĐ-CP
@@ -339,4 +412,4 @@ VĂN BẢN ĐÃ HẾT HIỆU LỰC, KHÔNG CÓ NGUYÊN VĂN TRONG KHO (số hi�
 139/2017/NĐ-CP → ND339; 28/01/2022; ND339/D90/K2; qua 16/2022/NĐ-CP
 21/2020/NĐ-CP → ND339; 28/01/2022; ND339/D90/K2; qua 16/2022/NĐ-CP
 63/2014/NĐ-CP → VBHN36; 27/02/2024; VBHN36/D145/K2/a; qua 24/2024/NĐ-CP
-CHỈ HẾT HIỆU LỰC MỘT PHẦN (phần còn lại phải tra riêng): 17/2025/NĐ-CP (xem VBHN36/D145/K2/a); 35/2023/NĐ-CP (xem ND210/D32/K2/b, ND207/D52/K2); 14/2026/NĐ-CP (xem ND207/D52/K2, VBHN91/D75/K3/d, ND212/D57/K4/c); 67/2026/NĐ-CP (xem ND207/D52/K2, VBHN91/D75/K3/a); 140/2025/NĐ-CP (xem VBHN91/D75/K3/b); 144/2025/NĐ-CP (xem VBHN91/D75/K3/c, ND212/D57/K4/a); 178/2025/NĐ-CP (xem VBHN91/D75/K3/đ, ND212/D57/K4/b); 125/2025/NĐ-CP (xem ND186_2025/D114/K2/d, ND254/D56/K2/b, ND286_2025/D8/K2/a, ND373_2026/D50/K1/b, ND74_2026/D32/K2/b); 127/2025/NĐ-CP (xem ND186_2025/D114/K2/đ, ND286_2025/D8/K2/b, ND74_2026/D32/K2/c); 131/2025/NĐ-CP (xem ND40_2026/D33/K3/b); 136/2025/NĐ-CP (xem ND40_2026/D33/K3/c); 60/2025/TT-BXD (xem VBHN89/D16/K2, TT37/D4, TT38/D2/K2); 09/2025/TT-BXD (xem TT37/D4); 03/2022/TT-BTNMT (xem TT02_2025_BNNMT/D4/K2)
+CHỈ HẾT HIỆU LỰC MỘT PHẦN (phần còn lại phải tra riêng): 17/2025/NĐ-CP (xem VBHN36/D145/K2/a); 35/2023/NĐ-CP (xem ND210/D32/K2/b, ND207/D52/K2); 14/2026/NĐ-CP (xem ND207/D52/K2, VBHN91/D75/K3/d, ND212/D57/K4/c); 67/2026/NĐ-CP (xem ND207/D52/K2, VBHN91/D75/K3/a); 140/2025/NĐ-CP (xem VBHN91/D75/K3/b); 144/2025/NĐ-CP (xem VBHN91/D75/K3/c, ND212/D57/K4/a); 178/2025/NĐ-CP (xem VBHN91/D75/K3/đ, ND212/D57/K4/b); 125/2025/NĐ-CP (xem ND186_2025/D114/K2/d, ND254/D56/K2/b, ND286_2025/D8/K2/a, ND373_2026/D50/K1/b, ND74_2026/D32/K2/b); 127/2025/NĐ-CP (xem ND186_2025/D114/K2/đ, ND286_2025/D8/K2/b, ND74_2026/D32/K2/c); 131/2025/NĐ-CP (xem ND40_2026/D33/K3/b); 136/2025/NĐ-CP (xem ND40_2026/D33/K3/c); 60/2025/TT-BXD (xem VBHN89/D16/K2, TT37/D4, TT38/D2/K2); 09/2025/TT-BXD (xem TT37/D4); 03/2022/TT-BTNMT (xem TT02_2025_BNNMT/D4/K2); 04/2023/TT-BXD (xem TT41/D18/K2); 18/2025/TT-BNNMT (xem TT10_2026/D28); 06/2020/TT-BKHCN (xem TT14_2026/D16/K2); 07/2024/TT-BKHCN (xem TT14_2026/D16/K2); 109/2013/NĐ-CP (xem ND87_2024/D31); 49/2016/NĐ-CP (xem ND87_2024/D31)

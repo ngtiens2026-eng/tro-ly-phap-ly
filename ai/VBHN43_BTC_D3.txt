@@ -1,0 +1,32 @@
+MÃ: VBHN43_BTC/D3
+VĂN BẢN: Thông tư quy định hoạt động đào tạo, bồi dưỡng kiến thức và thi, cấp, thu hồi chứng chỉ nghiệp vụ chuyên môn về đấu thầu (TT 02/2024 hợp nhất TT 105/2025, TT 129/2026) — Văn bản hợp nhất 43/2026/VBHN-TT-BTC; ban hành 29/09/2026; hiệu lực từ 06/03/2024
+Điều 3. Giải thích từ ngữ
+1. Chứng chỉ nghiệp vụ chuyên môn về đấu thầu là chứng chỉ điện tử được cấp trong các trường hợp quy định tại khoản 2 Điều 7 của Thông tư này. Mẫu chứng chỉ quy định tại Phụ lục số 2 ban hành kèm theo Thông tư này.
+2. Chi phí thi, cấp chứng chỉ nghiệp vụ chuyên môn về đấu thầu là chi phí dự thi và cấp chứng chỉ nghiệp vụ chuyên môn về đấu thầu.
+3. Hệ thống quản lý cấp chứng chỉ nghiệp vụ chuyên môn về đấu thầu (sau đây gọi là Hệ thống) là hệ thống công nghệ thông tin có địa chỉ tại https://chungchidauthau.mof.gov.vn thực hiện các chức năng:
+   a) Đăng tải thông tin liên quan đến hoạt động tổ chức thi, cấp, thu hồi chứng chỉ nghiệp vụ chuyên môn về đấu thầu;
+   b) Tiếp nhận và phản hồi thông tin đối với hồ sơ đăng ký thi cấp chứng chỉ nghiệp vụ chuyên môn về đấu thầu;
+   c) Tổ chức thi trực tuyến nghiệp vụ chuyên môn về đấu thầu;
+   d) Quản lý cơ sở dữ liệu cá nhân được cấp , thu hồi chứng chỉ nghiệp vụ chuyên môn về đấu thầu;
+   đ) Quản lý cơ sở dữ liệu cơ quan tổ chức thi, cấp, thu hồi chứng chỉ nghiệp vụ chuyên môn về đấu thầu;
+   e) Các chức năng liên quan khác.
+4. Hướng dẫn sử dụng là tài liệu điện tử được đăng tải trên Hệ thống để hướng dẫn người dùng thực hiện các giao dịch trên Hệ thống.
+5. Tổ chức tham gia Hệ thống là các cơ quan, đơn vị tham gia Hệ thống để thực hiện hoạt động như sau:
+   a) Tiếp nhận hồ sơ đăng ký thi cấp chứng chỉ nghiệp vụ chuyên môn về đấu thầu;
+   b) Tổ chức thi nghiệp vụ chuyên môn về đấu thầu;
+   c) Cấp, thu hồi chứng chỉ nghiệp vụ chuyên môn về đấu thầu.
+6. Tài khoản tham gia Hệ thống là tài khoản được cấp cho Tổ chức tham gia Hệ thống để thực hiện hoạt động quy định tại khoản 5 Điều này.
+7. Tài khoản chức năng là tài khoản được tạo bởi Tài khoản tham gia Hệ thống để thực hiện các nhiệm vụ được giao trên Hệ thống.
+8. Thi trực tuyến là hình thức thí sinh làm bài thi trên máy tính thông qua phần mềm thi thuộc Hệ thống.
+9. Trung tâm Hỗ trợ đấu thầu (sau đây gọi là Trung tâm) là đơn vị sự nghiệp công lập thuộc Cục Quản lý đấu thầu, Bộ Tài chính có nhiệm vụ xây dựng, quản lý, vận hành, duy trì và nâng cấp Hệ thống.
+LIÊN KẾT (đã ghi trong hệ thống):
+- khoản 1 Điều 3 Văn bản hợp nhất 43/2026/VBHN-TT-BTC được sửa đổi bởi khoản 1 Điều 1 văn bản số 105/2025/TT-BTC (chưa có trong kho) (từ 31/10/2025) [Đã xác minh]
+- khoản 2 Điều 3 Văn bản hợp nhất 43/2026/VBHN-TT-BTC bị thay / bỏ cụm từ bởi điểm a khoản 17 Điều 1 văn bản số 105/2025/TT-BTC (chưa có trong kho) (từ 31/10/2025) [Đã xác minh]
+- khoản 3 Điều 3 Văn bản hợp nhất 43/2026/VBHN-TT-BTC bị thay / bỏ cụm từ bởi điểm a khoản 17 Điều 1 văn bản số 105/2025/TT-BTC (chưa có trong kho) (từ 31/10/2025) [Đã xác minh]
+- điểm b khoản 3 Điều 3 Văn bản hợp nhất 43/2026/VBHN-TT-BTC bị thay / bỏ cụm từ bởi điểm a khoản 17 Điều 1 văn bản số 105/2025/TT-BTC (chưa có trong kho) (từ 31/10/2025) [Đã xác minh]
+- điểm d khoản 3 Điều 3 Văn bản hợp nhất 43/2026/VBHN-TT-BTC bị thay / bỏ cụm từ bởi điểm a khoản 17 Điều 1 văn bản số 105/2025/TT-BTC (chưa có trong kho) (từ 31/10/2025) [Đã xác minh]
+- khoản 5 Điều 3 Văn bản hợp nhất 43/2026/VBHN-TT-BTC bị thay / bỏ cụm từ bởi điểm b khoản 17 Điều 1 văn bản số 105/2025/TT-BTC (chưa có trong kho) (từ 31/10/2025) [Đã xác minh]
+- điểm a khoản 5 Điều 3 Văn bản hợp nhất 43/2026/VBHN-TT-BTC bị thay / bỏ cụm từ bởi điểm b khoản 17 Điều 1 văn bản số 105/2025/TT-BTC (chưa có trong kho) (từ 31/10/2025) [Đã xác minh]
+- điểm a khoản 5 Điều 3 Văn bản hợp nhất 43/2026/VBHN-TT-BTC bị thay / bỏ cụm từ bởi điểm a khoản 17 Điều 1 văn bản số 105/2025/TT-BTC (chưa có trong kho) (từ 31/10/2025) [Đã xác minh]
+- khoản 6 Điều 3 Văn bản hợp nhất 43/2026/VBHN-TT-BTC bị thay / bỏ cụm từ bởi điểm b khoản 17 Điều 1 văn bản số 105/2025/TT-BTC (chưa có trong kho) (từ 31/10/2025) [Đã xác minh]
+- khoản 9 Điều 3 Văn bản hợp nhất 43/2026/VBHN-TT-BTC bị thay / bỏ cụm từ bởi điểm a khoản 17 Điều 1 văn bản số 105/2025/TT-BTC (chưa có trong kho) (từ 31/10/2025) [Đã xác minh]

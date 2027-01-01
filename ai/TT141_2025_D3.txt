@@ -1,0 +1,19 @@
+MÃ: TT141_2025/D3
+VĂN BẢN: Hướng dẫn chế độ quản lý, tính hao mòn, khấu hao tài sản cố định tại cơ quan, tổ chức, đơn vị và tài sản cố định do Nhà nước giao cho doanh nghiệp quản lý không tính thành phần vốn nhà nước tại doanh nghiệp — Thông tư 141/2025/TT-BTC; ban hành 31/12/2025; hiệu lực từ 01/01/2026
+Điều 3. Tiêu chuẩn tài sản cố định
+1. Xác định tài sản:
+   a) Tài sản sử dụng độc lập được xác định là một tài sản.
+   b) Một hệ thống gồm nhiều bộ phận tài sản riêng lẻ liên kết với nhau để cùng thực hiện một hay một số chức năng nhất định, mà nếu thiếu bất kỳ một bộ phận nào trong đó thì cả hệ thống không thể hoạt động được thì hệ thống đó được xác định là một tài sản.
+   c) Một hệ thống gồm nhiều bộ phận tài sản riêng lẻ, liên kết với nhau, trong đó mỗi bộ phận cấu thành có thời gian sử dụng để tính hao mòn khác nhau hoặc có chức năng hoạt động độc lập thì mỗi bộ phận tài sản riêng lẻ đó được xác định là một tài sản.
+   d) Từng con súc vật được xác định là một tài sản.
+   đ) Vườn cây lâu năm thuộc khuôn viên đất độc lập hoặc từng cây lâu năm riêng lẻ được xác định là một tài sản; từng thảm cỏ, thảm cây xanh, từng cây cảnh được xác định là một tài sản.
+   e) Quyền sử dụng đất đối với từng thửa đất hoặc phần diện tích được giao cho cơ quan, tổ chức, đơn vị trong từng thửa đất được xác định là một tài sản.
+   g) Quyền sở hữu trí tuệ được đăng ký theo từng Giấy chứng nhận đăng ký quyền tác giả, Giấy chứng nhận đăng ký quyền liên quan đến quyền tác giả, văn bằng bảo hộ các đối tượng sở hữu công nghiệp, Bằng bảo hộ giống cây trồng được xác định là một tài sản.
+   h) Mỗi sản phẩm phần mềm được xác định là một tài sản. Đối với sản phẩm phần mềm là bộ phận không thể tách rời của phần cứng, được cài đặt sẵn trong máy móc, thiết bị khi thực hiện mua sắm và không thể vận hành máy móc, thiết bị khi không có sản phẩm phần mềm đó thì được xác định chung với máy móc, thiết bị là một tài sản.
+   i) Thương hiệu của từng đơn vị sự nghiệp công lập được xác định là một tài sản.
+2. Tài sản quy định tại khoản 1 Điều này (trừ trường hợp quy định tại khoản 3 Điều này) được xác định là tài sản cố định khi đáp ứng các tiêu chuẩn sau đây:
+   a) Trường hợp tài sản là quyền sử dụng đất, nhà, công trình xây dựng và vật kiến trúc gắn liền với đất thì không phân biệt giá trị và thời gian sử dụng để tính hao mòn.
+   b) Trường hợp tài sản không thuộc phạm vi quy định tại điểm a khoản này thì phải thỏa mãn đồng thời 02 tiêu chuẩn sau đây: - Có thời gian sử dụng để tính hao mòn từ 01 (một) năm trở lên; - Có nguyên giá từ 10.000.000 đồng (mười triệu đồng) trở lên.
+3. Tài sản quy định tại khoản 1 Điều này tại đơn vị sự nghiệp công lập tự bảo đảm chi thường xuyên và chi đầu tư (trừ trường hợp giá dịch vụ sự nghiệp công theo quy định của pháp luật do đơn vị cung cấp không bao gồm chi phí khấu hao); tài sản tại đơn vị sự nghiệp công lập thuộc đối tượng phải kết cấu chi phí khấu hao tài sản cố định vào giá dịch vụ theo quy định của pháp luật và tài sản của đơn vị sự nghiệp công lập được sử dụng toàn bộ thời gian vào hoạt động kinh doanh, cho thuê, liên doanh, liên kết mà không hình thành pháp nhân mới theo quy định của pháp luật được xác định là tài sản cố định khi đáp ứng các tiêu chuẩn sau đây:
+   a) Trường hợp tài sản là quyền sử dụng đất, nhà, công trình xây dựng và vật kiến trúc gắn liền với đất thì không phân biệt giá trị và thời gian sử dụng để tính hao mòn.
+   b) Trường hợp tài sản không thuộc phạm vi quy định tại điểm a khoản này thì được xác định là tài sản cố định khi thỏa mãn đồng thời 02 tiêu chuẩn sau đây: - Có thời gian sử dụng để tính khấu hao từ 01 (một) năm trở lên; - Đáp ứng tiêu chuẩn về nguyên giá tài sản cố định theo quy định áp dụng cho doanh nghiệp.

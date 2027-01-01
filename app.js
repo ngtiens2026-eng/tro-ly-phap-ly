@@ -66,7 +66,7 @@
     const page = $("page"), dialog = $("dialog"), body = $("dialog-body");
     const input = $("query"), results = $("results");
     const mobile = matchMedia("(max-width: 899.98px)");
-    const legend = "Đã xác minh = chú thích văn bản hợp nhất / bảng hiệu lực; Suy luận = công cụ AI ghép, đã kiểm mã và câu trích; Máy bắt = dò mẫu câu — đối chiếu văn bản gốc trước khi trích dẫn";
+    const legend = "Đã xác minh = chú thích văn bản hợp nhất / bảng hiệu lực / đã đối chiếu bản gốc; Suy luận = công cụ AI ghép, đã kiểm mã và câu trích; Máy bắt = dò mẫu câu — đối chiếu văn bản gốc trước khi trích dẫn";
     const incoming = new Map(), outgoing = new Map(), changes = new Map();
     const byDoc = new Map(), children = new Map(), parent = new Map(), orderCache = new Map();
     let activeDoc = "", activeCode = "", mounted = null;
@@ -225,6 +225,7 @@
     function unitTitle(unit, code) {
       let so = unit.so;
       if (unit.cap === "phu_luc") {
+        if (code?.endsWith("/QDBH")) return unit.tieu_de;   // phần quyết định, nghị quyết ban hành đứng trước quy định kèm theo, không phải phụ lục
         if (unit.nhan) return [unit.nhan, unit.tieu_de].filter(Boolean).join(". ");   // 24/12/2026: mẫu biểu kèm tệp gốc
         if (/^phụ lục/i.test(unit.tieu_de || "")) return unit.tieu_de;
         if (/^phụ lục\.?$/i.test(String(unit.noi_dung || "").split("\n", 1)[0].trim())) so = "";   // bản gốc không đánh số phụ lục
@@ -1387,7 +1388,9 @@
       dates.append(validity(doc));
       if (doc.ngay_ban_hanh) dates.append(` · Ban hành ngày ${date(doc.ngay_ban_hanh)}`);
       head.append(dates);
-      if (incoming.get(doc.id)?.some(e => e.loai === "bai_bo")) head.append(el("p", "(đã bị bãi bỏ)", "expired"));
+      const boVb = (incoming.get(doc.id) || []).filter(e => e.loai === "bai_bo");
+      if (boVb.length) head.append(el("p", boVb.every(e => e.hieu_luc_tu && e.hieu_luc_tu > today)
+        ? `(bị bãi bỏ từ ${date(boVb.map(e => e.hieu_luc_tu).sort()[0])})` : "(đã bị bãi bỏ)", "expired"));
       for (const other of documents) {
         if (other.hop_nhat_cua !== doc.id) continue;
         const line = el("p", undefined, "meta");
@@ -3661,10 +3664,12 @@ function mmSourceId(edge) {
 function mmSourceName(edge) {
   if (!edge.nguon_ma) return "nguồn chưa có mã";
   if (units.has(edge.nguon_ma)) return refName(edge.nguon_ma) || edge.nguon_ma;
-  return edge.nguon_ma;
+  const ma = String(edge.nguon_ma);   // 01/01/2027: nguồn ngoài kho, nguồn cấp văn bản
+  return ma.startsWith("NGOAI:") ? ngoaiName(ma) : refName(ma) || ma;
 }
 
 function mmSourceDoc(edge) {
+  if (String(edge.nguon_ma || "").startsWith("NGOAI:")) return ngoaiName(vbNguon(edge.nguon_ma));
   const id = mmSourceId(edge);
   const doc = mmIndex().byId.get(id);
   return doc ? [doc.loai, doc.so_hieu || doc.ten].filter(Boolean).join(" ")
@@ -3698,6 +3703,31 @@ function mmTags(edges, grouped = false) {
         + (inferred ? ` · ${inferred} cạnh suy luận` : "")
     };
   });
+}
+
+/* 01/01/2027: tóm tắt soạn sẵn viết theo chữ của văn bản đang có trên trang, nên văn bản sửa đổi, bãi bỏ đến sau phải hiện thành nhãn
+   (trước đây nhánh có tóm tắt thì giấu hết nhãn, dễ lấy nhầm mức đã bị bãi bỏ). Gom theo văn bản sửa đổi; bỏ văn bản đã gộp vào bản hợp nhất
+   và văn bản tóm tắt đã nhắc số hiệu. */
+function mmDoi(codes, today, chu = "", tren = false) {      // tren: nhãn chung ở đầu sơ đồ, việc bãi bỏ đã có lời báo riêng
+  const goc = codes[0], id = units.get(goc)?.id_vb, nhom = new Map();
+  const gop = new Set((DU_LIEU.nguon?.[id]?.hn?.sua || []).map(x => x.so));
+  for (const edge of mmEdges(codes)) {
+    if (edge.loai === "huong_dan" || tren && edge.loai === "bai_bo") continue;
+    const ma = String(edge.nguon_ma || ""), ngoai = ma.startsWith("NGOAI:"), vb = ngoai ? null : mmIndex().byId.get(mmSourceId(edge));
+    const so = ngoai ? (/^NGOAI:(\d+\/\d{4}\/[^/]+)/.exec(ma)?.[1] || "") : vb?.so_hieu || "";
+    if (!so || gop.has(so) || chu.includes(so)) continue;
+    if (String(units.get(edge.dich_ma)?.noi_dung || "").includes(`(Bổ sung theo ${so}`)) continue;      // chính khoản, điểm này do văn bản đó thêm vào
+    const k = so + "/" + (edge.hieu_luc_tu || "");
+    if (!nhom.has(k)) nhom.set(k, { so, ten: vb ? [vb.loai, so].filter(Boolean).join(" ") : (/\/NĐ-CP$/.test(so) ? "Nghị định " : /\/TT-/.test(so) ? "Thông tư " : "văn bản ") + so, ngay: edge.hieu_luc_tu, ds: [] });
+    nhom.get(k).ds.push(edge);
+  }
+  const ra = [...nhom.values()].sort((a, c) => String(a.ngay || "").localeCompare(String(c.ngay || ""))).map(({ ten, ngay, ds }) => {
+    const bo = ds.some(e => e.loai === "bai_bo" && e.dich_ma === goc), motPhan = !bo && ds.every(e => e.loai === "bai_bo");
+    const sau = mmFuture(ngay, today), viec = bo ? "bãi bỏ" : motPhan ? "bãi bỏ một phần" : ds.every(e => e.loai === "bo_sung") ? "bổ sung" : "sửa đổi";
+    return { code: ds.find(e => units.has(e.nguon_ma))?.nguon_ma, tron: true,
+      text: sau ? `Từ ${mmDate(ngay)} bị ${viec} bởi ${ten}`.replace("bị bổ sung", "được bổ sung").replace("bị sửa đổi", "được sửa đổi") : `Đã ${bo || motPhan ? "bị" : "được"} ${viec} bởi ${ten}${ngay ? `, từ ${mmDate(ngay)}` : ""}` };
+  });
+  return ra.length > 4 ? [...ra.slice(0, 1), { text: `… và ${ra.length - 4} văn bản khác`, tron: true }, ...ra.slice(-3)] : ra;
 }
 
 function mmCurrent(code, today) {
@@ -3827,6 +3857,7 @@ function mmBuild(request) {
     const roleOf = edge => edge.dich_ma === code
       ? (kind === "dieu" ? "Điều này" : `${mmUnitName(code)} này`)
       : `${mmUnitName(edge.dich_ma)} (chứa nội dung này)`;
+    const dau = model.intro.length;
     for (const edge of repeals) {
       if (mmFuture(edge.hieu_luc_tu, today)) {
         model.intro.push(`${roleOf(edge)} sẽ bị bãi bỏ từ ${mmDate(edge.hieu_luc_tu)} theo ${mmSourceName(edge)}.`);
@@ -3839,6 +3870,7 @@ function mmBuild(request) {
     if (doc.het_hieu_luc && !mmFuture(doc.het_hieu_luc, today)) {
       model.intro.push(`Mốc hết hiệu lực của văn bản: ${mmDate(doc.het_hieu_luc)}.`);
     }
+    model.canhBao = model.intro.slice(dau);
 
     model.introTags = mmTags([
       ...direct, ...repeals.filter(edge => !direct.includes(edge))
@@ -4015,7 +4047,7 @@ function mmRenderTags(container, tags) {
   for (const item of tags) {
     const exists = units.has(item.code);
     list.append(exists ? mmButton(item.text, "mm-tag", ev => mmJump(item.code, ev.currentTarget))
-      : mmNode("span", "mm-tag", `${item.text} · Thiếu đơn vị nguồn để mở`));
+      : mmNode("span", "mm-tag", item.tron ? item.text : `${item.text} · Thiếu đơn vị nguồn để mở`));
   }
   container.append(list);
 }
@@ -4071,7 +4103,7 @@ function mmRender(model) {
       basis.append(go);
     } else basis.append(document.createTextNode(item.basis));
     card.append(basis);
-    if (!item.ai) mmRenderTags(card, item.tags);
+    mmRenderTags(card, item.ai ? item.doi : item.tags);
     row.append(branch, card);
     board.append(row);
   }
@@ -4079,7 +4111,7 @@ function mmRender(model) {
   const title = mmNode("h1", "mm-sheet-title", model.title);
   const subtitle = mmNode("p", "mm-subtitle", model.subtitle);
   const intro = mmNode("div", "mm-intro");
-  for (const line of model.intro) intro.append(mmNode("p", "", line));
+  for (const line of model.intro) { const p = mmNode("p"); mmRich(p, line); intro.append(p); }      // "Cách đọc" có chữ đậm **…**
   mmRenderTags(intro, model.introTags);
   if (model.introNode) intro.append(model.introNode);
   if (!intro.childNodes.length) intro.style.display = "none";   /* không có gì để nói thì bỏ khung, khỏi lặp lại tên văn bản */
@@ -4415,16 +4447,20 @@ function mmPre(model, request) {
       const n = s.nhanh?.[r.code];
       if (!n?.noi_dung) continue;
       r.ai = n.noi_dung; r.pill = n.the || ""; if (n.nhan) { r.label = n.nhan; r.small = ""; }
+      r.doi = mmDoi(mmTree(r.code), model.today, r.ai + " " + r.pill);
       used++;
     }
     if (used) {
       if (s.vong_tron) model.detail = s.vong_tron;
-      if (s.cach_doc) { model.intro = ["Cách đọc: " + s.cach_doc]; model.introTags = []; }
+      if (s.cach_doc) {
+        model.intro = [...(model.canhBao || []), "Cách đọc: " + s.cach_doc];
+        model.introTags = model.rows.some(r => r.code === code) ? [] : mmDoi([code, ...mmAncestors(code)], model.today, s.cach_doc, true).filter(t => !model.rows.some(r => r.doi?.some(x => x.text === t.text)));
+      }
     }
   } else if (kind === "khoan") {
     const d = mmAtLevel(code, "dieu"), n = d && mmTT[d]?.nhanh?.[code];
     if (n?.noi_dung) {
-      model.intro = []; model.introTags = [];
+      model.intro = [...(model.canhBao || [])]; model.introTags = mmDoi([code, ...mmAncestors(code)], model.today, n.noi_dung, true);
       const p = mmNode("p"); p.append(mmNode("strong", "", "Tóm tắt khoản: ")); mmRich(p, n.noi_dung);
       model.introNode = p; used++;
     }
@@ -4432,7 +4468,7 @@ function mmPre(model, request) {
     for (const r of model.rows) {
       const s = mmTT[r.code];
       if (!s?.tom_tat) continue;
-      r.ai = s.tom_tat; r.pill = s.vong_tron || ""; used++;
+      r.ai = s.tom_tat; r.pill = s.vong_tron || ""; r.doi = mmDoi(mmTree(r.code), model.today, r.ai); used++;
     }
   }
   if (used) model.aiNote = mmNode("div", "mm-ai", "Tóm tắt do AI soạn sẵn theo nguyên văn, máy đã kiểm con số. Bấm tên nhánh để xem nguyên văn trước khi trích dẫn.");
@@ -4885,6 +4921,7 @@ if (document.readyState === "loading") {
       if (x.ngoaiKho) the.append(el("p", "Có thay thế hoặc sửa đổi văn bản mà bản trang đang mở chưa có. Tải lại trang để xem đủ.", "tn-mo"));
       if (x.chua_doc && !x.nap) the.append(el("p", "Máy chưa đọc hết nội dung văn bản này, có thể còn thay thế, sửa đổi văn bản khác. Xem bản gốc.", "tn-mo"));
       if (x.hen && x.hen > today) the.append(el("p", `Trang sẽ đổi sang bản này từ ${date(x.hen)}, ngày phần sửa đổi mới có hiệu lực.`, "tn-mo"));
+      if (x.xet && !x.nap) the.append(el("p", "Đã xét: " + x.xet, "tn-mo"));
       const nut = el("p", null, "cc-mo");
       if (x.nap && docs.has(x.nap)) nut.append(routeLink(x.nap, "Mở trên trang"));
       if (x.lk) nut.append(ccNgoai(x.lk, "Bản gốc ↗"));
@@ -4924,7 +4961,7 @@ if (document.readyState === "loading") {
       tnKhung("Văn bản mới ban hành", khung => ccKhi("van_ban_moi.json", khung, d => {
         const nguon = (d.nguon || []).map(x => `${x.ten} ${x.ok ? ccVn(x.so) + " văn bản" : "lỗi, chưa quét được"}`).join(", ");
         khung.append(el("p", `Quét lúc ${vmLuc(d.luc)}, lấy văn bản ban hành từ ${date(d.tu)}: ${nguon}.`, "tn-mo"));
-        khung.append(el("p", "Máy tự quét, tự đọc và tự xếp nhóm, chưa có người kiểm. Đọc bản gốc trước khi áp dụng.", "tn-mo"));
+        khung.append(el("p", "Máy tự quét, tự đọc và tự xếp nhóm. Văn bản có dòng “Đã xét” đã được đối chiếu với bản gốc, các văn bản còn lại chưa có người kiểm. Đọc bản gốc trước khi áp dụng.", "tn-mo"));
         if (vmHong(d).length || vmCham(d) > 3) khung.append(el("p", vmLoiCham(d), "cc-canh"));
         const LOC = { tat: () => true, dung: x => x.nhom !== "cung", chua: x => !x.nap, tinh: x => x.ng === "cm" };
         const ds = [...d.ds].sort((a, b) => b.ngay.localeCompare(a.ngay));
@@ -4956,7 +4993,7 @@ if (document.readyState === "loading") {
         for (const x of ds) {
           const p = el("p", null, "cc-moi");
           p.append(el("b", { thay: "Có văn bản mới thay thế: ", sua: "Có văn bản mới sửa đổi: ", hopnhat: "Có bản hợp nhất mới: " }[vmKieu(x, ids)]), ccNgoai(x.lk, `${x.so} ngày ${date(x.ngay)} ↗`), x.hl ? `, hiệu lực từ ${date(x.hl)}` : "",
-            x.hen && x.hen > today ? `, trang sẽ đổi sang bản này từ ${date(x.hen)}` : ". Trang chưa có nguyên văn; máy tự dò, chưa có người kiểm.");
+            x.hen && x.hen > today ? `, trang sẽ đổi sang bản này từ ${date(x.hen)}` : x.xet ? `. Đã xét: ${x.xet}` : ". Trang chưa có nguyên văn; máy tự dò, chưa có người kiểm.");
           hop.append(p);
         }
         hop.hidden = false;
@@ -5227,6 +5264,7 @@ if (document.readyState === "loading") {
       const cao = Math.max(0, ...so);
       return { cao, du: cao > 0 && new Set(so).size >= cao * .95 };
     }
+    const rcTenNguon = ma => String(ma).startsWith("NGOAI:") ? ngoaiName(ma) : refName(ma);
     function rcKiemDieu(m, x, D) {   // -> {muc, dong, ma} cho một điểm, khoản, Điều được dẫn
       const ten = rcTenDieu(x), duoi = `/D${x.d}` + (x.k ? `/K${x.k}` : "") + (x.c ? `/${x.c}` : "");
       const ids = [m.hn, m.id].filter(Boolean), co = ids.map(i => i + duoi).find(c => units.has(c));
@@ -5257,9 +5295,9 @@ if (document.readyState === "loading") {
         }
       }
       const lk = { ma: co, chu: ten[0].toUpperCase() + ten.slice(1) };
-      if (bo) return { muc: "do", ma: co, dong: [lk, " đã bị bãi bỏ theo ", { ma: bo.nguon_ma, chu: refName(bo.nguon_ma) }, "."] };
+      if (bo) return { muc: "do", ma: co, dong: [lk, " đã bị bãi bỏ theo ", { ma: bo.nguon_ma, chu: rcTenNguon(bo.nguon_ma) }, "."] };
       const boi = [...new Map(sua.map(e => [owner(e.nguon_ma), e])).values()].filter(e => owner(e.nguon_ma) !== m.id && owner(e.nguon_ma) !== m.hn);
-      if (boi.length) return { muc: "vang", ma: co, dong: [lk, " đã được sửa đổi, bổ sung theo ", ...boi.slice(0, 3).flatMap((e, i) => [i ? "; " : "", { ma: e.nguon_ma, chu: refName(e.nguon_ma) }]), ". Dùng nội dung sau sửa đổi."] };
+      if (boi.length) return { muc: "vang", ma: co, dong: [lk, " đã được sửa đổi, bổ sung theo ", ...boi.slice(0, 3).flatMap((e, i) => [i ? "; " : "", { ma: e.nguon_ma, chu: rcTenNguon(e.nguon_ma) }]), ". Dùng nội dung sau sửa đổi."] };
       return { muc: "xanh", ma: co, dong: [lk, units.get(dieu)?.tieu_de ? `: ${units.get(dieu).tieu_de}.` : " có trong văn bản."] };
     }
     const RC_HANG = { do: 0, vang: 1, xam: 2, xanh: 3 };
@@ -5296,7 +5334,7 @@ if (document.readyState === "loading") {
             // trùng số chưa phải trùng văn bản: tỉnh khác, ngày khác, luật và nghị quyết của Quốc hội đánh số riêng
             const vm = dau.so && !dau.tinh && (ccDa.get("van_ban_moi.json")?.ds || []).find(x => rcKhoa(x.so) === rcKhoa(dau.so) && (!dau.ngay || dau.ngay === "sai" || dau.ngay === x.ngay)
               && !(/\/QH\d+$/i.test(x.so) && dau.ghiLoai && (dau.ghiLoai === "Nghị quyết") === /^(?:Bộ l|L)uật/.test(x.ten)));
-            if (vm) { dong.length = 0; dong.push({ muc: "xam", o: [`Văn bản mới, ban hành ngày ${date(vm.ngay)}${vm.hl ? `, hiệu lực từ ${date(vm.hl)}` : ""}: ${vm.ten}. Trang chưa có nguyên văn. `, { u: vm.lk, chu: "Bản gốc ↗" }] }); }
+            if (vm) { dong.length = 0; dong.push({ muc: "xam", o: [`Văn bản mới, ban hành ngày ${date(vm.ngay)}${vm.hl ? `, hiệu lực từ ${date(vm.hl)}` : ""}: ${vm.ten}. Trang chưa có nguyên văn. ${vm.xet ? `Đã xét: ${vm.xet} ` : ""}`, { u: vm.lk, chu: "Bản gốc ↗" }] }); }
             else if (dau.so && !dau.tinh) r.tra = rcTra(dau.so);
           }
         } else {
@@ -5352,7 +5390,7 @@ if (document.readyState === "loading") {
           const ids = new Set([m.id, m.hn, m.goc?.id].filter(Boolean));
           for (const x of ccDa.get("van_ban_moi.json")?.ds || []) {
             const n = x.nap || x.ngay > D ? "" : vmKieu(x, ids);
-            if (n === "thay" || n === "sua") ghi("vang", `Máy dò thấy văn bản mới ${n === "thay" ? "thay thế" : "sửa đổi"}, chưa có người kiểm: ${x.so} ngày ${date(x.ngay)}${x.hl ? `, hiệu lực từ ${date(x.hl)}` : ""}. `, { u: x.lk, chu: "Bản gốc ↗" });
+            if (n === "thay" || n === "sua") ghi("vang", `${x.xet ? "Có" : "Máy dò thấy"} văn bản mới ${n === "thay" ? "thay thế" : "sửa đổi"}${x.xet ? "" : ", chưa có người kiểm"}: ${x.so} ngày ${date(x.ngay)}${x.hl ? `, hiệu lực từ ${date(x.hl)}` : ""}. ${x.xet ? `Đã xét: ${x.xet} ` : ""}`, { u: x.lk, chu: "Bản gốc ↗" });
           }
           // điều khoản được dẫn
           const daXem = new Set();

@@ -1,0 +1,22 @@
+MÃ: QD18_2021/D45
+VĂN BẢN: Quy định về dự báo, cảnh báo, truyền tin thiên tai và cấp độ rủi ro thiên tai — Quyết định 18/2021/QĐ-TTg; ban hành 22/04/2021; hiệu lực từ 01/07/2021
+Điều 45. Cấp độ rủi ro thiên tai do lũ, ngập lụt
+1. Rủi ro thiên tai cấp độ 1 gồm các trường hợp sau:
+   a) Dự báo mực nước lũ cao từ báo động 1 đến dưới báo động 2 tại các trạm thủy văn thuộc khu vực 1, khu vực 2, khu vực 3 trên một lưu vực sông;
+   b) Dự báo mực nước lũ cao từ báo động 2 đến dưới báo động 3 tại các trạm thủy văn thuộc khu vực 1 trên một lưu vực sông.
+2. Rủi ro thiên tai cấp độ 2 gồm các trường hợp sau:
+   a) Dự báo mực nước lũ cao từ báo động 1 đến dưới báo động 2 tại các trạm thủy văn thuộc khu vực 4 trên một lưu vực sông;
+   b) Dự báo mực nước lũ cao từ báo động 2 đến dưới báo động 3 tại các trạm thủy văn thuộc khu vực 2, khu vực 3 trên một lưu vực sông;
+   c) Dự báo mực nước lũ cao từ báo động 3 đến dưới báo động 3 cộng 1,0 m tại các trạm thủy văn thuộc khu vực 1, khu vực 2 trên một lưu vực sông;
+   d) Dự báo mực nước lũ cao từ báo động 1 đến dưới báo động 3 tại các trạm thủy văn thuộc khu vực 1 hoặc mực nước lũ cao từ báo động 1 đến dưới báo động 2 tại các trạm thủy văn thuộc khu vực 2, khu vực 3 trên nhiều lưu vực sông.
+3. Rủi ro thiên tai cấp độ 3 gồm các trường hợp sau:
+   a) Dự báo mực nước lũ cao từ báo động 2 đến dưới báo động 3 cộng 0,3 m tại các trạm thủy văn thuộc khu vực 4;
+   b) Dự báo mực nước lũ cao từ báo động 3 trở lên tại các trạm thủy văn thuộc khu vực 3;
+   c) Dự báo mực nước lũ cao từ báo động 3 cộng 1,0 m trở lên tại các trạm thủy văn thuộc khu vực 1, khu vực 2;
+   d) Dự báo mực nước lũ cao từ báo động 1 đến dưới báo động 2 tại các trạm thủy văn thuộc khu vực 4 hoặc mực nước lũ cao từ báo động 2 đến dưới báo động 3 tại các trạm thủy văn thuộc khu vực 3 hoặc mực nước lũ cao từ báo động 2 đến dưới báo động 3 cộng 1,0 m tại các trạm thủy văn thuộc khu vực 2 hoặc mực nước lũ cao từ báo động 3 đến dưới báo động 3 cộng 1,0 m tại các trạm thủy văn thuộc khu vực 1 trên nhiều lưu vực sông.
+4. Rủi ro thiên tai cấp độ 4 xảy ra khi dự báo mực nước lũ cao từ báo động 3 cộng 0,3 m đến lũ lịch sử tại các trạm thủy văn thuộc khu vực 4.
+5. Rủi ro thiên tai cấp độ 5 xảy ra khi dự báo mực nước lũ cao vượt lũ lịch sử tại các trạm thủy văn thuộc khu vực 4.
+6. Danh sách các trạm thủy văn thuộc các khu vực 1, khu vực 2, khu vực 3 và khu vực 4 được quy định chi tiết tại Phụ lục XIII Quyết định này.
+7. Trường hợp trong khu vực dự báo có nhiều vùng có cấp độ rủi ro thiên tai ở các mức khác nhau thì lấy cấp độ rủi ro theo mức cao nhất.
+8. Những nơi có công trình phòng, chống lũ, mức lũ lịch sử được thay bằng mức lũ thiết kế.
+9. Căn cứ nhu cầu thực tế về công tác phòng, chống thiên tai, các tỉnh, thành phố trực thuộc Trung ương phối hợp với Bộ Tài nguyên và Môi trường xác định cấp độ rủi ro thiên tai cho các trạm thủy văn (vị trí báo lũ) trên địa bàn quản lý chưa được quy định trong Quyết định này.

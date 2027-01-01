@@ -5,3 +5,5 @@ VĂN BẢN: Luật Quản lý, sử dụng tài sản công (hợp nhất đến
 2. Hệ thống phần mềm hệ điều hành, phần mềm hệ thống và phần mềm ứng dụng.
 3. Cơ sở dữ liệu quốc gia về tài sản công.
 4. Hệ thống giao dịch điện tử về tài sản công.
+LIÊN KẾT (đã ghi trong hệ thống):
+- khoản 4 Điều 125 Văn bản hợp nhất 97/VBHN-VPQH bị bãi bỏ bởi khoản 2 Điều 64 văn bản số 29/2026/QH16 (chưa có trong kho) (từ 01/07/2027) [Đã xác minh]

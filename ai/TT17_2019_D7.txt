@@ -1,0 +1,15 @@
+MÃ: TT17_2019/D7
+VĂN BẢN: Hướng dẫn xác định chi phí tiền lương, chi phí nhân công trong giá, đơn giá sản phẩm, dịch vụ công sử dụng kinh phí ngân sách nhà nước do doanh nghiệp thực hiện — Thông tư 17/2019/TT-BLĐTBXH; ban hành 06/11/2019; hiệu lực từ 21/12/2019
+Điều 7. Xác định chi phí khác
+1. Chi phí khác của lao động trực tiếp sản xuất và lao động chuyên môn, nghiệp vụ, thừa hành, phục vụ được tính theo công thức sau: Vlđkhác = Σ (i = 1 đến n) (Tlđi x ((CĐăci + CĐki) / 26)) + BHlđ (4) Trong đó:
+   a) Vlđkhác: là chi phí khác của từng loại lao động trực tiếp sản xuất và lao động chuyên môn, nghiệp vụ, thừa hành, phục vụ tính trong giá, đơn giá sản phẩm, dịch vụ công.
+   b) Tlđi: là tổng số ngày công định mức lao động của chức danh, công việc thứ i trong từng loại lao động được hưởng tiền ăn giữa ca, chế độ khác do Bộ, ngành, Ủy ban nhân dân cấp tỉnh ban hành để thực hiện sản phẩm, dịch vụ công.
+   c) CĐăci: là tiền ăn giữa ca của vị trí, chức danh lao động thứ i theo quy định pháp luật.
+   d) CĐki: là các chế độ khác của vị trí, chức danh lao động thứ i (nếu có) theo quy định pháp luật.
+   đ) BHlđ: là chi phí bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp, kinh phí công đoàn thuộc trách nhiệm đóng của người sử dụng lao động đối với từng loại lao động trực tiếp sản xuất và lao động chuyên môn, nghiệp vụ, thừa hành, phục vụ được xác định theo quy định pháp luật.
+2. Chi phí khác của lao động quản lý doanh nghiệp được tính theo công thức sau: Vqlkhác = Σ (j = 1 đến m) (Tqlj x ((CĐăcj + CĐkj) / 26)) + BHql (5) Trong đó:
+   a) Vqlkhác: là chi phí khác của lao động quản lý doanh nghiệp tính trong giá, đơn giá sản phẩm, dịch vụ công.
+   b) Tqlj: là tổng số ngày công định mức lao động của vị trí, chức danh lao động quản lý doanh nghiệp thứ j được hưởng tiền ăn giữa ca, chế độ khác do các Bộ, ngành, Ủy ban nhân dân cấp tỉnh ban hành để thực hiện sản phẩm, dịch vụ công.
+   c) CĐăcj: là tiền ăn giữa ca củavị trí, chức danh lao động quản lý doanh nghiệp thứ j theo quy định pháp luật.
+   d) CĐkj: là các chế độ khác của vị trí, chức danh lao động quản lý doanh nghiệp thứ j (nếu có) theo quy định pháp luật.
+   đ) BHql: là chi phí bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp, kinh phí công đoàn thuộc trách nhiệm đóng của người sử dụng lao động đối với lao động quản lý doanh nghiệp được xác định theo quy định pháp luật.

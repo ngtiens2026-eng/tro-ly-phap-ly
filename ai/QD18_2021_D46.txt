@@ -1,0 +1,17 @@
+MÃ: QD18_2021/D46
+VĂN BẢN: Quy định về dự báo, cảnh báo, truyền tin thiên tai và cấp độ rủi ro thiên tai — Quyết định 18/2021/QĐ-TTg; ban hành 22/04/2021; hiệu lực từ 01/07/2021
+Điều 46. Cấp độ rủi ro thiên tai do lũ quét, sạt lở đất, sụt lún đất do mưa lũ hoặc dòng chảy
+1. Rủi ro thiên tai cấp độ 1 gồm các trường hợp sau:
+   a) Cảnh báo tổng lượng mưa từ 100 mm đến 200 mm trong 24 giờ và mưa đã xảy ra trước đó từ 1 ngày đến 2 ngày tại vùng có nguy cơ thấp hoặc trung bình thuộc các tỉnh trong khu vực 1; vùng có nguy cơ trung bình thuộc các tỉnh trong khu vực 2; vùng có nguy cơ cao thuộc các tỉnh trong khu vực 3; vùng có nguy cơ cao đến rất cao thuộc các tỉnh trong khu vực 4;
+   b) Cảnh báo tổng lượng mưa từ trên 200 mm đến 400 mm trong 24 giờ và mưa đã xảy ra trước đó trên 2 ngày tại vùng có nguy cơ thấp thuộc các tỉnh trong khu vực 1 và khu vực 2; tại vùng có nguy cơ trung bình thuộc các tỉnh trong khu vực 3; tại vùng có nguy cơ cao thuộc các tỉnh trong khu vực 4;
+   c) Cảnh báo tổng lượng mưa trên 400 mm trong 24 giờ và mưa đã xảy ra trước đó trên 2 ngày tại vùng có nguy cơ thấp thuộc các tỉnh trong khu vực 3; tại vùng có nguy cơ trung bình thuộc các tỉnh trong khu vực 4.
+2. Rủi ro thiên tai cấp độ 2 gồm các trường hợp sau:
+   a) Cảnh báo tổng lượng mưa từ 100 mm đến 200 mm trong 24 giờ và mưa đã xảy ra trước đó từ 1 ngày đến 2 ngày tại vùng có nguy cơ cao thuộc các tỉnh trong khu vực 1 và khu vực 2; tại vùng có nguy cơ rất cao thuộc các tỉnh trong khu vực 3;
+   b) Cảnh báo tổng lượng mưa từ trên 200 mm đến 400 mm trong 24 giờ và mưa đã xảy ra trước đó trên 2 ngày tại vùng có nguy cơ trung bình thuộc các tỉnh trong khu vực 1 và khu vực 2; tại vùng có nguy cơ cao thuộc các tỉnh trong khu vực 3; tại vùng có nguy cơ rất cao thuộc các tỉnh trong khu vực 4;
+   c) Cảnh báo tổng lượng mưa trên 400 mm trong 24 giờ và mưa đã xảy ra trước đó trên 2 ngày tại vùng có nguy cơ thấp hoặc trung bình thuộc các tỉnh trong khu vực 1 và khu vực 2; tại vùng có nguy cơ trung bình hoặc cao thuộc các tỉnh trong khu vực 3; tại vùng có nguy cơ cao hoặc rất cao thuộc các tỉnh trong khu vực 4.
+3. Rủi ro thiên tai cấp độ 3 gồm các trường hợp sau:
+   a) Cảnh báo tổng lượng mưa từ 100 mm đến 200 mm trong 24 giờ và mưa đã xảy ra trước đó từ 1 ngày đến 2 ngày tại vùng có nguy cơ rất cao thuộc các tỉnh trong khu vực 1 và khu vực 2;
+   b) Cảnh báo tổng lượng mưa từ trên 200 mm đến 400 mm trong 24 giờ và mưa đã xảy ra trước đó trên 2 ngày tại vùng có nguy cơ cao hoặc rất cao thuộc các tỉnh trong khu vực 1 và khu vực 2; tại vùng có nguy cơ rất cao thuộc các tỉnh trong khu vực 3;
+   c) Cảnh báo tổng lượng mưa trên 400 mm trong 24 giờ và mưa đã xảy ra trước đó trên 2 ngày tại vùng có nguy cơ cao hoặc rất cao thuộc các tỉnh trong khu vực 1 và khu vực 2; tại vùng có nguy cơ rất cao thuộc các tỉnh trong khu vực 3.
+4. Trường hợp khu vực cảnh báo xuất hiện nhiều vùng có cấp độ rủi ro thiên tai ở các mức khác nhau thì lấy cấp độ rủi ro theo mức cao nhất.
+5. Danh sách các tỉnh thuộc các khu vực 1, khu vực 2, khu vực 3 và khu vực 4 được quy định tại Bảng 5 Phụ lục XII Quyết định này.

@@ -25,3 +25,4 @@ LIÊN KẾT (đã ghi trong hệ thống):
 - điểm b khoản 3 Điều 12 Văn bản hợp nhất 29/VBHN-BNNMT bị thay / bỏ cụm từ bởi khoản 3 Điều 14 Nghị định 53/2026/NĐ-CP (từ 05/02/2026) [Đã xác minh]
 - điểm c khoản 3 Điều 12 Văn bản hợp nhất 29/VBHN-BNNMT bị thay / bỏ cụm từ bởi điểm a khoản 1 Điều 52 Nghị định 200/2025/NĐ-CP (từ 23/08/2025) [Đã xác minh]
 - điểm e khoản 4 Điều 12 Văn bản hợp nhất 29/VBHN-BNNMT bị thay / bỏ cụm từ bởi điểm a khoản 1 Điều 52 Nghị định 200/2025/NĐ-CP (từ 23/08/2025) [Đã xác minh]
+- điểm b khoản 3 Điều 12 Văn bản hợp nhất 29/VBHN-BNNMT bị thay / bỏ cụm từ bởi điểm c khoản 1 Điều 52 Nghị định 200/2025/NĐ-CP (từ 23/08/2025) [Máy bắt]

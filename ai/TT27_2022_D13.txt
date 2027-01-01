@@ -1,0 +1,11 @@
+MÃ: TT27_2022/D13
+VĂN BẢN: Hướng dẫn xây dựng định mức kinh tế - kỹ thuật trong quản lý, khai thác công trình thủy lợi — Thông tư 27/2022/TT-BNNPTNT; ban hành 30/12/2022; hiệu lực từ 28/02/2023
+Điều 13. Lập định mức điện năng bơm tưới chi tiết
+1. Tổng hợp, phân loại trạm bơm tưới
+   a) Thống kê, tổng hợp, phân loại và phân nhóm các trạm bơm điện tưới có các thông số kỹ thuật và điều kiện làm việc tương tự nhau; xác định diện tích tưới của các đối tượng: các loại cây trồng, lúa, màu, thủy sản trong khu tưới của trạm bơm;
+   b) Chọn các trạm bơm điện đại diện cho từng nhóm để khảo sát xác định hiệu suất, lưu lượng máy bơm thực tế và công suất máy bơm thực tế theo chiều cao cột nước bơm thường xuyên.
+2. Tính toán định mức điện năng bơm tưới chi tiết
+   a) Khảo sát, xác định lưu lượng, công suất thực tế của từng loại máy bơm;
+   b) Khảo sát, xác định hệ số sử dụng nước của hệ thống tưới trạm bơm điện theo thực tế. Tính toán mức tưới toàn vụ tại mặt ruộng trong khu vực diện tích tưới của trạm bơm;
+   c) Tính định mức điện năng bơm tưới chi tiết cho từng loại máy bơm Tính định mức điện năng bơm tưới chi tiết cho từng loại máy bơm theo công thức sau: Ei = [Mmr / (Qtti x ηht)] x Ntti Trong đó: Ei: Định mức điện tưới của loại máy bơm i (kwh/ha-vụ); Qtti: Lưu lượng thực tế loại máy bơm i ứng với chiều cao cột nước bơm thường xuyên (đơn vị là: m3/h); Ntti: Công suất thực tế loại máy bơm i ứng với chiều cao cột nước bơm thường xuyên (đơn vị là: kw); ηht: Hệ số sử dụng nước của hệ thống tưới trạm bơm; Mmr: Mức tưới toàn vụ tại mặt ruộng của cây trồng, lúa, màu hoặc nuôi trồng thủy sản, được tính toán cho từng khu vực diện tích tưới của trạm bơm. Phương pháp xác định mức tưới toàn vụ của cây trồng theo tiêu chuẩn kỹ thuật tưới tiêu nước do cơ quan có thẩm quyền công bố, ban hành. Đơn vị là m3/ha-vụ;
+3. Rà soát, đánh giá kết quả tính toán định mức tiêu thụ điện năng bơm tưới chi tiết cho từng loại máy bơm với Bảng 12 Phụ lục II ban hành kèm theo Thông tư này.
