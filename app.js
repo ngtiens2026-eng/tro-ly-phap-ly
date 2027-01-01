@@ -3223,7 +3223,7 @@ const mmLevels = {
 const mmVerbs = {
   sua_doi: "Sửa đổi bởi", bo_sung: "Bổ sung bởi",
   huong_dan: "Hướng dẫn bởi", bai_bo: "Bãi bỏ bởi",
-  thay_cum_tu: "Thay, bỏ cụm từ bởi"
+  thay_cum_tu: "Thay, bỏ cụm từ bởi", thay_phu_luc: "Phụ lục, biểu mẫu được thay bởi"
 };
 const mmRoman = Array.from({ length: 30 }, (_, i) => {
   const n = i + 1;

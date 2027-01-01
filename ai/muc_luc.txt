@@ -2809,6 +2809,7 @@ ND347/D39	Điều 39. Bãi bỏ Điều 74 Nghị định số 217/2026/NĐ-CP n
 ND347/D40	Điều 40. Điều khoản chuyển tiếp	nd347 d40 dieu 40 dieu khoan chuyen tiep
 ND347/D41	Điều 41. Hiệu lực thi hành	nd347 d41 dieu 41 hieu luc thi hanh
 ND347/D42	Điều 42. Tổ chức thực hiện	nd347 d42 dieu 42 to chuc thuc hien
+ND347/PLIII	Phụ lục III. DANH MỤC CÔNG TRÌNH, PHƯƠNG TIỆN GIAO THÔNG THUỘC DIỆN THẨM ĐỊNH THIẾT KẾ VỀ PHÒNG CHÁY VÀ CHỮA CHÁY DO CƠ QUAN QUẢN LÝ CHUYÊN NGÀNH THẨM ĐỊNH	nd347 pliii phu luc iii danh muc cong trinh phuong tien giao thong thuoc dien tham dinh thiet ke ve phong chay va chua chay do co quan quan ly chuyen nganh tham dinh
 ND347_2025/D1	Điều 1. Phạm vi điều chỉnh	nd347 2025 d1 dieu 1 pham vi dieu chinh
 ND347_2025/D2	Điều 2. Giải thích từ ngữ	nd347 2025 d2 dieu 2 giai thich tu ngu
 ND347_2025/D3	Điều 3. Quy định chung về thực hiện thủ tục hành chính thuộc lĩnh vực Kho bạc Nhà nước	nd347 2025 d3 dieu 3 quy dinh chung ve thuc hien thu tuc hanh chinh thuoc linh vuc kho bac nha nuoc
