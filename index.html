@@ -5,6 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
   <title>Trợ lý pháp lý</title>
+  <link rel="manifest" href="trang.webmanifest">
+  <link rel="icon" type="image/png" sizes="48x48" href="bieu_tuong/the_48.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="bieu_tuong/tron_192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="bieu_tuong/apple_180.png">
+  <meta name="apple-mobile-web-app-title" content="Trợ lý pháp lý">
+  <meta name="theme-color" content="#0d3527">
   <meta name="claude:search" content="Trang tra cứu văn bản pháp luật xây dựng và đấu thầu Việt Nam, chạy offline. Mục lục từng văn bản bên trái, toàn văn ở giữa, liên kết sửa đổi bổ sung bên phải. Có ô tạo sơ đồ tư duy theo Điều, Chương hoặc tổng quan văn bản.">
   <style>
     :root {
@@ -1343,7 +1349,7 @@ a.tn-cc { display: inline-flex; align-items: center; text-decoration: none; }
 </section>
   <noscript>Hãy bật JavaScript để tra cứu dữ liệu nhúng trong tệp.</noscript>
 
-  <link rel="preload" as="script" href="app.js?v=20270101221105">
+  <link rel="preload" as="script" href="app.js?v=20270102111337">
 <div id="nap-du-lieu" style="position:fixed;inset:auto 0 0 0;z-index:9999;padding:12px 16px;background:linear-gradient(#22c55e,#22c55e) 0 0/0 4px no-repeat #14532d;color:#fff;font:15px/1.4 system-ui,sans-serif;text-align:center">Đang tải dữ liệu tra cứu…</div>
 <script>
 (async () => {
@@ -1351,7 +1357,7 @@ a.tn-cc { display: inline-flex; align-items: center; text-decoration: none; }
   // 31/12/2026: dữ liệu bản gói có ghi dấu ở cuối tệp. GitHub đổi dấu MỌI tệp mỗi lần đăng danh sách văn bản mới, nên lấy thẳng bản trình duyệt đã lưu
   // rồi đối dấu của chính lần dựng này; lệch, hỏng hay tải dở thì lấy lại từ mạng.
   const lay = async (ban, tin) => {
-    const dung = ban === "20270101221105";      // trang chính chưa theo kịp phien_ban.txt thì không biết dấu đúng, để trình duyệt tự hỏi máy chủ
+    const dung = ban === "20270102111337";      // trang chính chưa theo kịp phien_ban.txt thì không biết dấu đúng, để trình duyệt tự hỏi máy chủ
     for (const cach of [dung ? "force-cache" : "default", "reload"]) {
       const chot = cach === "reload";      // lượt cuối: hỏng là báo lỗi; lượt đầu hỏng (đứt mạng, trang lỗi lỡ được lưu, sai dấu) thì hỏi lại mạng một lần
       try {
@@ -1388,11 +1394,11 @@ a.tn-cc { display: inline-flex; align-items: center; text-decoration: none; }
   // địa chỉ đã là ?v=<bản mới> mà còn kèm #mục thì replace chỉ cuộn trang, không tải lại: phải reload
   const sang = s => location.search === "?v=" + s ? location.reload() : location.replace(location.pathname + "?v=" + s + location.hash);
   const ngung = new AbortController();
-  let dl = lay("20270101221105", ngung.signal);      // tải luôn, không đợi câu trả lời của phien_ban.txt
+  let dl = lay("20270102111337", ngung.signal);      // tải luôn, không đợi câu trả lời của phien_ban.txt
   dl.catch(() => {});
   // 19/12/2026: GitHub Pages cho trình duyệt giữ index.html ~10 phút -> hỏi phien_ban.txt (không qua bộ nhớ đệm);
   // có bản mới hơn thì mở lại chính trang với ?v=<bản mới> (địa chỉ mới nên tải index.html mới), mỗi bản chỉ chuyển 1 lần.
-  let pb = "20270101221105";
+  let pb = "20270102111337";
   try {
     const hen = new AbortController();      // dữ liệu đã xong mà tệp này chưa trả lời: đợi thêm 2 giây rồi mở trang, lần hỏi 5 phút sau vẫn mời tải bản mới
     dl.then(d => d.dau === "9eadcbe39779" ? 2000 : 15000, () => 2000).then(ms => setTimeout(() => hen.abort(), ms));      // dữ liệu lấy về lệch dấu = trang chính và dữ liệu không cùng bản: đợi tệp này lâu hơn (tối đa 15 giây) để biết có bản mới

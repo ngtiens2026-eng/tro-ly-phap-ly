@@ -1,0 +1,38 @@
+{
+ "id": "/tro-ly-phap-ly/",
+ "name": "Trợ lý pháp lý",
+ "short_name": "Trợ lý pháp lý",
+ "lang": "vi",
+ "description": "Tra cứu văn bản pháp luật xây dựng, đấu thầu, thủy lợi: điều nào sửa, điều nào hướng dẫn.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#0d3527",
+ "theme_color": "#0d3527",
+ "icons": [
+  {
+   "src": "bieu_tuong/tron_192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "bieu_tuong/tron_512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "bieu_tuong/phu_192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "bieu_tuong/phu_512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
